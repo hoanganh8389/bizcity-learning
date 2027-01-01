@@ -26,7 +26,7 @@ Trước khi làm:
 3. Nêu điểm cần tôi duyệt và cách quay lại. Dừng chờ tôi duyệt.
 
 Sau khi tôi duyệt, làm trên bản thử với quyền tối thiểu. Kiểm theo:
-- Bốn số trước và sau khớp nhau
+- Các số trước và sau khớp nhau
 - Khôi phục vào bản khác, không đè lên bản gốc
 - Tài khoản hạn chế không xem và không đổi được danh sách người dùng
 - Ca sai: Dùng một tệp sao lưu cố ý bị cắt cụt: quy trình phải báo lỗi, không được báo thành công.

@@ -1,6 +1,6 @@
 # Bằng chứng SW-008
 
-Lần chạy đã ghi: [2027-01-01](2027-01-01-ban-thu-v0.6.1.md), do AI soạn bài tự làm, chưa có người thứ hai làm lại.
+Lần chạy đã ghi: [2027-01-01](2027-01-01-ban-thu-v0.6.1.md) do AI soạn bài tự làm; [lần làm lại theo README](2027-01-01-lam-lai-theo-readme.md) do một trợ lý AI khác. Chưa có người thật làm.
 
 Mỗi lần chạy lưu một tệp `YYYY-MM-DD-<ten-moi-truong>.md` gồm:
 

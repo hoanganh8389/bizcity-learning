@@ -21,12 +21,12 @@ Trước khi làm:
 2. Đưa kế hoạch theo các việc sau, không thêm tính năng không có trong nguồn:
    - Cài bản thử theo kế hoạch đã duyệt ở SW-007
    - Đổi mật khẩu mặc định ngay lần đăng nhập đầu
-   - Tạo công ty mẫu, kho, khách, mặt hàng và ghi lại checklist
+   - Khai chi nhánh, kho, khách, mặt hàng mẫu và ghi lại checklist
 3. Nêu điểm cần tôi duyệt và cách quay lại. Dừng chờ tôi duyệt.
 
 Sau khi tôi duyệt, làm trên bản thử với quyền tối thiểu. Kiểm theo:
 - Đăng nhập được bằng tài khoản do học viên giữ
-- Có đủ công ty, kho, khách, hàng mẫu
+- Có đủ chi nhánh, kho, khách, hàng mẫu
 - Checklist đủ để cài lại, có ghi phiên bản
 - Ca sai: Sau khi đổi, đăng nhập lại bằng mật khẩu mặc định: phải bị từ chối.
 

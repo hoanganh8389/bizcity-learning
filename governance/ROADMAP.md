@@ -4,7 +4,7 @@
 |---|---|---|
 | P0 Audit và canon | Ghim nguồn, đối chiếu canon | Một phần: xem việc chờ bên dưới |
 | P1 Khung | 6 volume, 36 chapter, 36 Small Win, khuôn mẫu, bộ kiểm | Xong bản nháp |
-| P2 Small Win đầu tiên | Làm thật SW-001, 003, 007, 008, 009, 011 | Đã soạn đủ sáu bài; bốn bài có bằng chứng tự chạy. Chờ người thứ hai làm lại và người rà |
+| P2 Small Win đầu tiên | Làm thật SW-001, 003, 007, 008, 009, 011 | Đã soạn đủ sáu bài, AI đã làm thử cả sáu. Chờ người thật làm lại và người rà |
 | P3 Pilot | Chủ cửa hàng và kế toán học thử | Chưa bắt đầu |
 | P4 Xuất bản | Trang /dao-tao/ | Chưa bắt đầu |
 | P5 Mở rộng | Đủ 36 lab, từng kết nối có bằng chứng | Chưa bắt đầu |
@@ -20,6 +20,6 @@
 
 ## Để đóng P2
 
-- Một người không tham gia viết làm lại SW-001 và SW-003 trên giấy.
-- Một người làm lại SW-007, 008, 009, 011 từ README, không được nhắc.
+- Một người thật, không tham gia viết, làm lại SW-001 và SW-003 trên giấy.
+- Một người thật làm lại SW-007, 008, 009, 011 từ README, không được nhắc. SW-008 cần ưu tiên: lần làm lại đầu trượt ở bước khai hàng, README đã sửa nhưng chưa ai thử lại.
 - Người rà nguồn ký vào `sources/source-review-log.md`, rồi mới nâng trạng thái bài.

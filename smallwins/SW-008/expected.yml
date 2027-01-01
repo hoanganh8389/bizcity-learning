@@ -2,7 +2,7 @@ id: SW-008
 status: AUTHOR_RUN
 pass:
   - "Đăng nhập được bằng tài khoản do học viên giữ"
-  - "Có đủ công ty, kho, khách, hàng mẫu"
+  - "Có đủ chi nhánh, kho, khách, hàng mẫu"
   - "Checklist đủ để cài lại, có ghi phiên bản"
 negative_test: "Sau khi đổi, đăng nhập lại bằng mật khẩu mặc định: phải bị từ chối."
 fail_if:
