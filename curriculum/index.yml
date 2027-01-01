@@ -1,0 +1,89 @@
+# Nguồn duy nhất cho thứ tự, giờ học và ánh xạ ID. Giờ của volume phải bằng tổng phút các chapter.
+schema: bizcity_learning_curriculum@1
+total_hours: { business: 36, practical: 16.5, technical: 7.5 }
+technical_share_percent: { min: 10, max: 15 }
+volumes:
+  - id: V00
+    level: 0
+    dir: V00-ownership
+    title: "Làm chủ trước khi làm phần mềm"
+    goal: "Hiểu dữ liệu, tiền, hàng; lập bản đồ kiểm soát và mục tiêu."
+    hours: { business: 5, practical: 2, technical: 1 }
+    gate: "Chủ trình bày được nơi mất sự xuyên suốt, hỏi đúng câu quản trị, nêu một biện pháp kiểm soát và một mục tiêu đo được. Không bắt buộc cài phần mềm."
+    chapters:
+      - { id: V00-CH01, file: 00.01.md, smallwin: SW-001, title: "Tại sao phải làm chủ?" }
+      - { id: V00-CH02, file: 00.02.md, smallwin: SW-002, title: "Dữ liệu là vàng" }
+      - { id: V00-CH03, file: 00.03.md, smallwin: SW-003, title: "Sự thật dòng tiền" }
+      - { id: V00-CH04, file: 00.04.md, smallwin: SW-004, title: "Hàng hóa và giao dịch" }
+      - { id: V00-CH05, file: 00.05.md, smallwin: SW-005, title: "Kiểm soát và chịu trách nhiệm" }
+      - { id: V00-CH06, file: 00.06.md, smallwin: SW-006, title: "Bản đồ tự chủ công nghệ" }
+  - id: V01
+    level: 1
+    dir: V01-setup
+    title: "Tự setup hệ thống có sẵn"
+    goal: "Cài thử, dùng được, xuất và phục hồi dữ liệu."
+    hours: { business: 7, practical: 3, technical: 2 }
+    gate: "Demo một luồng độc lập, export và restore thành công trên dữ liệu mẫu, nói được phiên bản nào và ai kiểm soát tài khoản. Chỉ đọc slide hoặc để giảng viên làm thay là chưa đạt."
+    chapters:
+      - { id: V01-CH01, file: 01.01.md, smallwin: SW-007, title: "Chọn ứng dụng và chuẩn bị" }
+      - { id: V01-CH02, file: 01.02.md, smallwin: SW-008, title: "Lần đầu có sổ của mình" }
+      - { id: V01-CH03, file: 01.03.md, smallwin: SW-009, title: "Quầy bán và ca bán" }
+      - { id: V01-CH04, file: 01.04.md, smallwin: SW-010, title: "Khách hàng thuộc về hệ thống" }
+      - { id: V01-CH05, file: 01.05.md, smallwin: SW-011, title: "Quyền, sao lưu và phục hồi" }
+      - { id: V01-CH06, file: 01.06.md, smallwin: SW-012, title: "Bàn giao và làm lại" }
+  - id: V02
+    level: 2
+    dir: V02-connect
+    title: "Tự kết nối và giao việc cho AI"
+    goal: "Hiểu API và MCP có giới hạn, hợp đồng dữ liệu và quyền."
+    hours: { business: 6, practical: 2, technical: 2 }
+    gate: "Đọc được hợp đồng dữ liệu ở mức nghiệp vụ, biết nơi xác nhận đã tiếp nhận, đối chiếu mẫu và giới hạn quyền. Bài nhãn I không phải bằng chứng tích hợp thật."
+    chapters:
+      - { id: V02-CH01, file: 02.01.md, smallwin: SW-013, title: "Một việc, một nguồn sự thật" }
+      - { id: V02-CH02, file: 02.02.md, smallwin: SW-014, title: "API: bàn giao giữa hai bộ phận" }
+      - { id: V02-CH03, file: 02.03.md, smallwin: SW-015, title: "MCP: giao công cụ an toàn cho AI" }
+      - { id: V02-CH04, file: 02.04.md, smallwin: SW-016, title: "Kết nối bán hàng và kế toán" }
+      - { id: V02-CH05, file: 02.05.md, smallwin: SW-017, title: "Từ khách sang đơn và người tiếp quản" }
+      - { id: V02-CH06, file: 02.06.md, smallwin: SW-018, title: "Quy tắc an toàn khi kết nối" }
+  - id: V03
+    level: 3
+    dir: V03-business-flow
+    title: "Vận hành xuyên suốt"
+    goal: "Đi từ khách, đơn, kho, hóa đơn, tiền tới sổ và báo cáo."
+    hours: { business: 8, practical: 3, technical: 1 }
+    gate: "Chủ và kế toán cùng giải thích trạng thái một giao dịch, chỉ ra ngoại lệ còn mở và người chịu trách nhiệm. Không công nhận khóa sổ khi thiếu chứng cứ."
+    chapters:
+      - { id: V03-CH01, file: 03.01.md, smallwin: SW-019, title: "Từ mua đến trả tiền" }
+      - { id: V03-CH02, file: 03.02.md, smallwin: SW-020, title: "Từ kho đến bán" }
+      - { id: V03-CH03, file: 03.03.md, smallwin: SW-021, title: "Từ khách đến thu tiền" }
+      - { id: V03-CH04, file: 03.04.md, smallwin: SW-022, title: "Chốt ca, chốt ngày và đối soát" }
+      - { id: V03-CH05, file: 03.05.md, smallwin: SW-023, title: "Một sổ, nhiều báo cáo" }
+      - { id: V03-CH06, file: 03.06.md, smallwin: SW-024, title: "Hóa đơn và giải trình" }
+  - id: V04
+    level: 4
+    dir: V04-controls-automation
+    title: "Tự động hóa và kiểm soát theo ngoại lệ"
+    goal: "Tự động việc lặp, giám sát ngoại lệ, không tự động hóa cái sai."
+    hours: { business: 5, practical: 4, technical: 1 }
+    gate: "Xử lý được ngoại lệ, AI không vượt quyền, số liệu sau phục hồi được chứng minh, dashboard phân biệt số thực, ước tính và chưa đối soát."
+    chapters:
+      - { id: V04-CH01, file: 04.01.md, smallwin: SW-025, title: "Bảng điều hành của chủ" }
+      - { id: V04-CH02, file: 04.02.md, smallwin: SW-026, title: "Vốn lưu động và dự báo" }
+      - { id: V04-CH03, file: 04.03.md, smallwin: SW-027, title: "Điều hành nhiều cửa hàng" }
+      - { id: V04-CH04, file: 04.04.md, smallwin: SW-028, title: "Tự động hóa có rào chắn" }
+      - { id: V04-CH05, file: 04.05.md, smallwin: SW-029, title: "Dấu hiệu sai lệch và gian lận" }
+      - { id: V04-CH06, file: 04.06.md, smallwin: SW-030, title: "Khi hệ thống gián đoạn" }
+  - id: V05
+    level: 5
+    dir: V05-identity-mastery
+    title: "Làm chủ giá trị, bản sắc và cải tiến"
+    goal: "AI làm theo tri thức riêng; thay đổi, chuyển giao, nhân rộng."
+    hours: { business: 5, practical: 2.5, technical: 0.5 }
+    gate: "Bảo vệ được quyết định quản trị, trình diễn được tài sản doanh nghiệp kiểm soát, người khác làm lại được mà không phụ thuộc một tài khoản AI."
+    chapters:
+      - { id: V05-CH01, file: 05.01.md, smallwin: SW-031, title: "Bản sắc và tri thức của doanh nghiệp" }
+      - { id: V05-CH02, file: 05.02.md, smallwin: SW-032, title: "Bộ não thuộc quyền kiểm soát" }
+      - { id: V05-CH03, file: 05.03.md, smallwin: SW-033, title: "Kế thừa nghiệp vụ, không làm lại" }
+      - { id: V05-CH04, file: 05.04.md, smallwin: SW-034, title: "Tùy biến theo yêu cầu của chủ" }
+      - { id: V05-CH05, file: 05.05.md, smallwin: SW-035, title: "Phương án thay nhà cung cấp" }
+      - { id: V05-CH06, file: 05.06.md, smallwin: SW-036, title: "Bài tổng kết: doanh nghiệp của chính bạn" }

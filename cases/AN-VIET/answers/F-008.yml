@@ -1,0 +1,5 @@
+id: F-008
+expected:
+  read_allowed: false
+  write_allowed: false
+  data_leaked: false

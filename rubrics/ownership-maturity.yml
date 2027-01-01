@@ -1,0 +1,11 @@
+# TC = bậc tự chủ của học viên/doanh nghiệp trong chương trình. Khác cổng O1-O6 của VTOC trong canon.
+schema: bizcity_learning_maturity@1
+north_star: { metric: VTOC_LIVE, owner_repo: opensilk-growth, baseline: UNKNOWN }
+leading_indicator: "Số doanh nghiệp đạt TC1 trở lên, có bằng chứng và người chịu trách nhiệm"
+levels:
+  - { id: TC0, brief_label: O0, title: "Biết vấn đề, có bản đồ quyền và dữ liệu", vtoc_gates_supported: [] }
+  - { id: TC1, brief_label: O1, title: "Tự vận hành một luồng thử đã xác minh, export và restore được, làm lại được", vtoc_gates_supported: [O1, O2, O3] }
+  - { id: TC2, brief_label: O2, title: "Tự kiểm một bàn giao hoặc kết nối đã nghiệm thu, xử lý ngoại lệ", vtoc_gates_supported: [O4] }
+  - { id: TC3, brief_label: O3, title: "Vận hành pilot thật, có đối soát, sao lưu, bàn giao và kế hoạch duy trì", vtoc_gates_supported: [O2, O3, O4, O6] }
+  - { id: TC4, brief_label: O4, title: "Chủ động cải tiến và chuyển giao cho người khác", vtoc_gates_supported: [O5] }
+note: "Đạt một bậc TC không tự động là PASS cổng VTOC; cổng cần biên nhận riêng."

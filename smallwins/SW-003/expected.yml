@@ -1,0 +1,10 @@
+id: SW-003
+status: NOT_RUN
+pass:
+  - "Lãi gộp 3.000.000, tiền cuối 13.000.000, tiền giảm 7.000.000"
+  - "Phải thu 6.000.000, tồn 40 đơn vị bằng 4.000.000"
+  - "Người nghe nhắc lại được lý do bằng lời của họ"
+negative_test: "Đổi giả định khách trả đủ ngay: tiền cuối phải thành 19.000.000, lãi gộp vẫn 3.000.000."
+fail_if:
+  - "Lấy cả 10.000.000 tiền nhập làm giá vốn rồi kết luận lỗ."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

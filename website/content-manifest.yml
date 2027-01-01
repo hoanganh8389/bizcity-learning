@@ -1,0 +1,5 @@
+# Chỉ nội dung PUBLIC_APPROVED được liệt kê ở public_items.
+schema: bizcity_learning_site@1
+base_path: /dao-tao/
+approved_by_owner: false
+public_items: []

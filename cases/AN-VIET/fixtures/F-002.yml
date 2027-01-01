@@ -1,0 +1,8 @@
+id: F-002
+title: "Gửi lại đơn bán do mất mạng"
+base: F-001
+reset_before_run: true
+event:
+  type: resend_sale
+  same_business_id: true
+  times: 2

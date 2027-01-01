@@ -1,0 +1,8 @@
+id: F-004
+title: "Trả lại 2 đơn vị, hàng còn tốt, giảm khoản phải thu"
+base: F-001
+reset_before_run: true
+event:
+  type: sales_return
+  quantity: 2
+  refund: receivable

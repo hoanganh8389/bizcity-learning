@@ -1,0 +1,10 @@
+id: SW-020
+status: NOT_RUN
+pass:
+  - "Lô hết hạn sớm hơn được xuất trước"
+  - "Tồn từng lô và tổng tồn đúng sau khi xuất"
+  - "Chênh lệch 2 đơn vị thành biên bản, không tự sửa tồn"
+negative_test: "Xuất nhiều hơn số còn của lô đầu: phần thiếu phải sang lô kế tiếp theo hạn."
+fail_if:
+  - "Nói FEFO là phương pháp tính giá vốn."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

@@ -1,0 +1,10 @@
+id: SW-028
+status: NOT_RUN
+pass:
+  - "Không có tin nào đi khi chưa duyệt"
+  - "Lời nhắc dẫn đúng số nợ và đơn"
+  - "Lỗi sinh ra một việc chờ có người nhận"
+negative_test: "Đánh dấu khách đã trả ngay trước khi duyệt: lời nhắc phải bị hủy."
+fail_if:
+  - "Cho máy tự hạch toán khi gặp lỗi để khỏi dồn việc."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

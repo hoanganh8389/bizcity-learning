@@ -1,0 +1,10 @@
+id: SW-017
+status: NOT_RUN
+pass:
+  - "Từ đơn mở ngược được về khách và yêu cầu"
+  - "Mỗi bước có một người xử lý"
+  - "Không có bút toán nào sinh ra từ CRM"
+negative_test: "Hủy yêu cầu trước khi thành đơn: không được còn đơn hay doanh thu."
+fail_if:
+  - "Tính doanh thu ngay khi khách nhắn \"ok em\"."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

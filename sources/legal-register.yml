@@ -1,0 +1,8 @@
+# Chép từ MASTER-BRIEF mục 3. Chưa mở lại văn bản và chưa có chuyên gia rà trong repo này.
+schema: bizcity_learning_legal@1
+items:
+  - { id: personal-data, title: "Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15", url: "https://congbao.chinhphu.vn/van-ban/luat-so-91-2025-qh15-45578.htm", used_by: [SW-002, SW-010], checked_at: null, reviewer: null, status: UNREVIEWED }
+  - { id: accounting, title: "Văn bản hợp nhất 243/2026/VBHN-LQ-VPQH, Luật Kế toán", url: "https://vanban.chinhphu.vn/?classid=2629&docid=221000&pageid=27160", used_by: [SW-023, SW-024], checked_at: null, reviewer: null, status: UNREVIEWED }
+  - { id: tax-administration, title: "Luật Quản lý thuế 108/2025/QH15", url: "https://vanban.chinhphu.vn/?docid=216541&pageid=27160", used_by: [SW-024], checked_at: null, reviewer: null, status: UNREVIEWED }
+  - { id: tax-administration-consolidated, title: "Văn bản hợp nhất 162/2026", url: "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/162-vbhn-vpqh.signed.pdf", used_by: [SW-024], checked_at: null, reviewer: null, status: UNREVIEWED }
+  - { id: e-invoice, title: "Nghị định 254/2026/NĐ-CP về hóa đơn, chứng từ điện tử", url: "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-so-254-2026-nd-cp-ve-hoa-don-dien-tu-chung-tu-dien-tu-119260713164251972.htm", used_by: [SW-024], checked_at: null, reviewer: null, status: UNREVIEWED }

@@ -1,0 +1,9 @@
+id: SW-002
+status: NOT_RUN
+pass:
+  - "Đủ mười nhóm, mỗi nhóm có nguồn gốc, người giữ và mức nhạy cảm"
+  - "Tệp xuất mở được, số dòng khớp với màn hình nguồn"
+negative_test: "Thử để một người không có việc liên quan mở nhóm nhạy cảm: phải bị chặn, hoặc ghi thành rủi ro cần xử lý."
+fail_if:
+  - "Đưa danh sách khách thật vào công cụ AI công khai để nhờ phân loại."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

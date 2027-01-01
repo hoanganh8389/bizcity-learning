@@ -1,0 +1,8 @@
+id: F-008
+title: "Người phụ trách B thử xem và sửa A"
+base: none
+reset_before_run: true
+event:
+  type: cross_scope_access
+  actor_scope: B
+  target_scope: A

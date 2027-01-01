@@ -1,0 +1,5 @@
+id: F-003
+expected:
+  difference_quantity: -2
+  difference_value: -200000
+  auto_adjust: false

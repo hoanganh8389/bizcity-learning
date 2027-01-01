@@ -1,0 +1,9 @@
+id: F-006
+title: "Đặt 100, thực nhận 98, hóa đơn 100"
+base: none
+reset_before_run: true
+event:
+  type: three_way_match
+  ordered: 100
+  received: 98
+  invoiced: 100

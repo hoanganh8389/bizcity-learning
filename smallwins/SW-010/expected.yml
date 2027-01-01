@@ -1,0 +1,9 @@
+id: SW-010
+status: NOT_RUN
+pass:
+  - "Người mới nêu đúng lời hứa dang dở mà không hỏi người cũ"
+  - "Hồ sơ ghi được ai phụ trách từ lúc nào"
+negative_test: "Tạo một khách khác trùng tên: hai hồ sơ phải tách nhau."
+fail_if:
+  - "Ghi nhận xét riêng tư không cần thiết vào hồ sơ khách."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

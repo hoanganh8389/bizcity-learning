@@ -1,0 +1,10 @@
+id: SW-024
+status: NOT_RUN
+pass:
+  - "Bộ chứng cứ có đơn, giao nhận, thu tiền, sổ và hóa đơn mẫu"
+  - "Mỗi điểm lệch có giải thích hoặc trạng thái chờ"
+  - "Kế toán ghi ý kiến duyệt hoặc trả lại"
+negative_test: "Bỏ một chứng từ khỏi bộ: người duyệt phải phát hiện và trả lại."
+fail_if:
+  - "Phát hành hoặc nộp thật từ bài thực hành."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

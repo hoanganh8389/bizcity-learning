@@ -1,0 +1,12 @@
+id: F-001
+revenue: 9000000
+cogs: 6000000
+gross_profit: 3000000
+stock_quantity: 40
+stock_value: 4000000
+receivable: 6000000
+payable: 0
+cash: 13000000
+cash_change_after_capital: -7000000
+total_assets: 23000000
+equity: 23000000

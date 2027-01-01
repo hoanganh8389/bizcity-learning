@@ -1,0 +1,9 @@
+id: SW-013
+status: NOT_RUN
+pass:
+  - "Mỗi loại dữ liệu có đúng một nơi được sửa"
+  - "Mười cặp ghép đều dựa trên mã hoặc bằng chứng, không dựa vào tên giống"
+negative_test: "Thêm hai khách trùng tên khác số điện thoại: không được ghép."
+fail_if:
+  - "Cho phép sửa giá ở cả hai nơi rồi đồng bộ hai chiều."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

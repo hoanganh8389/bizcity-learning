@@ -1,0 +1,6 @@
+id: F-009
+title: "Khôi phục bản sao lưu trên bản thử"
+base: F-001
+reset_before_run: true
+event:
+  type: restore

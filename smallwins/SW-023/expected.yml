@@ -1,0 +1,9 @@
+id: SW-023
+status: NOT_RUN
+pass:
+  - "Từ 3.000.000 mở được tới từng chứng từ"
+  - "Tồn và phải thu khớp, có ghi ngày và phạm vi"
+negative_test: "Đổi ngày báo cáo về trước khi bán: lãi gộp phải bằng 0."
+fail_if:
+  - "So hai báo cáo khác ngày hoặc khác chi nhánh rồi kết luận sổ sai."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

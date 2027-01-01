@@ -1,0 +1,10 @@
+id: SW-016
+status: NOT_RUN
+pass:
+  - "Chỉ có một giao dịch hợp lệ"
+  - "Doanh thu và giá vốn không đổi sau lần gửi lại"
+  - "Lần gửi lỗi có trạng thái và người theo dõi"
+negative_test: "Gửi cùng mã nhưng khác số tiền: không được âm thầm ghi đè, phải thành ngoại lệ."
+fail_if:
+  - "Gọi kết quả chạy với bản giả lập là tích hợp đã nghiệm thu."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

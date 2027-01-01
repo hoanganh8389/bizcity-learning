@@ -1,0 +1,5 @@
+id: F-005
+expected:
+  receivable: 6000000
+  cash: 13000000
+  forecast_counts_unpaid_as_cash: false

@@ -1,0 +1,9 @@
+id: SW-014
+status: NOT_RUN
+pass:
+  - "Sơ đồ có bước xác nhận đã nhận và mã tham chiếu"
+  - "Nêu được ít nhất hai lỗi có thể gặp và người xử lý"
+negative_test: "Gửi hoặc mô phỏng một yêu cầu thiếu trường bắt buộc: phải bị từ chối với lý do đọc được."
+fail_if:
+  - "Coi \"đã gửi\" là \"đã ghi nhận\"."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

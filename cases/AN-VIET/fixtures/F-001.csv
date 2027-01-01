@@ -1,0 +1,4 @@
+step,event,quantity,unit_price,cash_in,cash_out,receivable_change
+1,owner_capital,0,0,20000000,0,0
+2,purchase,100,100000,0,10000000,0
+3,sale,60,150000,3000000,0,6000000

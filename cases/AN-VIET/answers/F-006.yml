@@ -1,0 +1,5 @@
+id: F-006
+expected:
+  exception_quantity: 2
+  received_recorded: 98
+  approver_required: true

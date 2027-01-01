@@ -1,0 +1,8 @@
+id: F-007
+title: "Chốt ca thiếu 50 nghìn"
+base: none
+reset_before_run: true
+event:
+  type: shift_close
+  expected_cash: 3000000
+  counted_cash: 2950000

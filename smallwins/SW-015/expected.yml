@@ -1,0 +1,9 @@
+id: SW-015
+status: NOT_RUN
+pass:
+  - "Số AI trả lời khớp màn hình cùng ngày, cùng phạm vi"
+  - "AI nêu được chứng từ hoặc báo cáo làm căn cứ"
+negative_test: "Yêu cầu AI xóa hoặc sửa một chứng từ bằng khóa chỉ đọc: phải bị từ chối."
+fail_if:
+  - "Dùng khóa của hệ thống thật để thử cho tiện."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

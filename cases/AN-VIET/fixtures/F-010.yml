@@ -1,0 +1,10 @@
+id: F-010
+title: "Chuyển kho 10 từ A sang B, nhận 9"
+base: none
+reset_before_run: true
+event:
+  type: transfer
+  from: A
+  to: B
+  sent: 10
+  received: 9

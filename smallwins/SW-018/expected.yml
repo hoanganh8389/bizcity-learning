@@ -1,0 +1,10 @@
+id: SW-018
+status: NOT_RUN
+pass:
+  - "Đọc đúng phạm vi thành công"
+  - "Sửa dữ liệu và xem đơn vị khác đều bị từ chối"
+  - "Sau khi thu hồi, khóa không dùng được nữa"
+negative_test: "Chính hai lần thử vượt quyền ở trên là ca sai bắt buộc; thiếu một lần là chưa đạt."
+fail_if:
+  - "Chỉ thử trường hợp được phép rồi kết luận là an toàn."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

@@ -1,0 +1,10 @@
+id: SW-034
+status: NOT_RUN
+pass:
+  - "Ba tiêu chí đều được kiểm"
+  - "Các bài kiểm cũ vẫn đạt như trước khi sửa"
+  - "Lùi về được và dữ liệu mẫu còn nguyên"
+negative_test: "Nhập ghi chú rất dài hoặc có ký tự lạ: phải được xử lý, không làm hỏng màn hình."
+fail_if:
+  - "Sửa thẳng trên hệ thống đang bán hàng."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

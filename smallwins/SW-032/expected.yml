@@ -1,0 +1,9 @@
+id: SW-032
+status: NOT_RUN
+pass:
+  - "Năm câu trả lời đều đối chiếu được với tài liệu"
+  - "Sau khi sửa nguồn, câu trả lời đổi theo"
+negative_test: "Hỏi điều không có trong ba tài liệu: câu trả lời đạt là \"không có trong tài liệu\"."
+fail_if:
+  - "Giữ cả bản cũ lẫn bản mới của chính sách trong kho."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

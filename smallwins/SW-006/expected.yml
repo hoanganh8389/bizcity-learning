@@ -1,0 +1,9 @@
+id: SW-006
+status: NOT_RUN
+pass:
+  - "Hai sơ đồ: hôm nay và sau ba mươi ngày"
+  - "Một mục tiêu đo được, có người chịu trách nhiệm và ngày kiểm lại"
+negative_test: "Giả sử việc đã chọn thất bại: sơ đồ phải chỉ ra đường quay về cách làm cũ."
+fail_if:
+  - "Đặt mục tiêu thay toàn bộ hệ thống trong một tháng."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

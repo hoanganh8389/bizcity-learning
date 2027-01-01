@@ -1,0 +1,5 @@
+id: F-002
+expected:
+  accepted_transactions: 1
+  revenue: 9000000
+  cogs: 6000000

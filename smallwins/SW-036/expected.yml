@@ -1,0 +1,10 @@
+id: SW-036
+status: NOT_RUN
+pass:
+  - "Một luồng chạy lại được trước người chấm"
+  - "Phần mô phỏng được ghi nhãn rõ"
+  - "Hồ sơ đủ các mục trong rubrics/capstone.md"
+negative_test: "Người chấm chọn ngẫu nhiên một con số và yêu cầu mở về chứng từ."
+fail_if:
+  - "Trình bày cả hệ thống nhưng không luồng nào làm lại được."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

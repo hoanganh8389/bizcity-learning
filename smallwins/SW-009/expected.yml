@@ -1,0 +1,10 @@
+id: SW-009
+status: NOT_RUN
+pass:
+  - "Tồn giảm đúng số đã bán"
+  - "Tiền trong ca tăng đúng số đã thu"
+  - "Mở được đơn từ báo cáo"
+negative_test: "Bán vượt số tồn: ghi lại hệ thống chặn, cảnh báo hay cho qua, rồi so với chính sách của cửa hàng."
+fail_if:
+  - "Chỉ nhìn tổng doanh thu mà không đối chiếu tồn."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

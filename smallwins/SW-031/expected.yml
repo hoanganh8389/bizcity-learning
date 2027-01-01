@@ -1,0 +1,9 @@
+id: SW-031
+status: NOT_RUN
+pass:
+  - "Một trang giá trị và một quy trình, có người giữ và phiên bản"
+  - "Nhân viên xử lý tình huống mới đúng tinh thần mà không hỏi chủ"
+negative_test: "Đưa một tình huống quy trình chưa nói tới: tài liệu phải chỉ ra ai là người quyết."
+fail_if:
+  - "Để AI viết giá trị của doanh nghiệp từ con số không."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

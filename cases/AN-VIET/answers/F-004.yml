@@ -1,0 +1,8 @@
+id: F-004
+expected:
+  revenue: 8700000
+  cogs: 5800000
+  gross_profit: 2900000
+  stock_value: 4200000
+  receivable: 5700000
+  cash: 13000000

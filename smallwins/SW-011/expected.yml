@@ -1,0 +1,10 @@
+id: SW-011
+status: NOT_RUN
+pass:
+  - "Bốn số trước và sau khớp nhau"
+  - "Khôi phục vào bản khác, không đè lên bản gốc"
+  - "Tài khoản hạn chế không mở được mục quản trị"
+negative_test: "Dùng một tệp sao lưu cố ý bị cắt cụt: quy trình phải báo lỗi, không được báo thành công."
+fail_if:
+  - "Khôi phục đè lên bản đang chạy để \"thử cho nhanh\"."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

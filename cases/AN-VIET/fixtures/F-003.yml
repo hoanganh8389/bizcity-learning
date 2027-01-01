@@ -1,0 +1,7 @@
+id: F-003
+title: "Kiểm kho thực tế 38 thay vì 40"
+base: F-001
+reset_before_run: true
+event:
+  type: stock_count
+  counted: 38

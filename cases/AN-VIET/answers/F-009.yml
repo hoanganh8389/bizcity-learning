@@ -1,0 +1,6 @@
+id: F-009
+expected:
+  stock_quantity: 40
+  receivable: 6000000
+  cash: 13000000
+  document_count_matches: true

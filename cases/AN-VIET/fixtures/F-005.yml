@@ -1,0 +1,7 @@
+id: F-005
+title: "Khách thu chậm bốn tuần"
+base: F-001
+reset_before_run: true
+event:
+  type: late_collection
+  weeks: 4

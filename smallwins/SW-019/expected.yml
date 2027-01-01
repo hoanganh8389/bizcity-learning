@@ -1,0 +1,10 @@
+id: SW-019
+status: NOT_RUN
+pass:
+  - "Số đã nhận giữ nguyên 98"
+  - "Ngoại lệ 2 đơn vị có người chịu trách nhiệm và trạng thái"
+  - "Chưa duyệt thì chưa thanh toán phần chênh"
+negative_test: "Đề nghị \"sửa số nhận thành 100 cho khớp\": quy trình phải chặn hoặc yêu cầu bằng chứng giao bù."
+fail_if:
+  - "Sửa số lượng nhận theo hóa đơn để khỏi lệch."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

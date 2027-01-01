@@ -1,0 +1,6 @@
+id: F-010
+expected:
+  source_change: -10
+  destination_change: 9
+  under_verification: 1
+  total_increase: 0

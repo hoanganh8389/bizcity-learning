@@ -1,0 +1,39 @@
+# Trạng thái từng Small Win. Chỉ đổi khi có bằng chứng theo governance/RELEASE-GATES.md.
+schema: bizcity_learning_readiness@1
+smallwins:
+  SW-001: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-002: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-003: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-004: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-005: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-006: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-007: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-008: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-009: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-010: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-011: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-012: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-013: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-014: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-015: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-016: { readiness: DRAFT, public_ready: false, evidence: [], blocker: "Cần bản tích hợp thật để lên E2E; trước đó chỉ dạy bằng mô phỏng" }
+  SW-017: { readiness: DRAFT, public_ready: false, evidence: [], blocker: "Cần bản tích hợp thật để lên E2E; trước đó chỉ dạy bằng mô phỏng" }
+  SW-018: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-019: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-020: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-021: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-022: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-023: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-024: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-025: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-026: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-027: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-028: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-029: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-030: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-031: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-032: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-033: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-034: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-035: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-036: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }

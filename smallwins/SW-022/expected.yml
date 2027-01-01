@@ -1,0 +1,10 @@
+id: SW-022
+status: NOT_RUN
+pass:
+  - "Chênh lệch ghi đúng âm 50.000"
+  - "Phiếu điều tra có người và hạn, không quy kết ai"
+  - "Danh sách chứng từ còn chờ được đính kèm"
+negative_test: "Thử chốt ngày khi còn một ca chưa đóng: theo quy trình của bài phải dừng lại."
+fail_if:
+  - "Thu ngân tự bỏ tiền túi bù cho khớp rồi không ghi lại."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

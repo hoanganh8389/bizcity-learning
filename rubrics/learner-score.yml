@@ -1,0 +1,14 @@
+schema: bizcity_learning_rubric@1
+pass_score: 80
+criteria:
+  - { id: flow, weight: 25, title: "Hiểu nghiệp vụ và bất cập xuyên suốt", evidence: "Bản đồ, câu hỏi và trách nhiệm" }
+  - { id: control, weight: 25, title: "Kiểm soát dữ liệu, số liệu và ngoại lệ", evidence: "Đối soát, fixture đúng, truy chứng từ" }
+  - { id: ownership, weight: 20, title: "Quyền tự chủ, hạ tầng, sao lưu, bàn giao", evidence: "Export, restore, checklist, người giữ" }
+  - { id: ai, weight: 15, title: "Dùng AI có kiểm soát và làm lại được", evidence: "Prompt, nguồn, kiểm thử, giải thích" }
+  - { id: identity, weight: 15, title: "Giữ tri thức, giá trị và bản sắc", evidence: "SOP, nguồn, phiên bản, duyệt" }
+automatic_fail:
+  - "Lộ khóa, mật khẩu hoặc dữ liệu cá nhân"
+  - "Ghi dữ liệu ngoài quyền"
+  - "Sai số trọng yếu chưa giải thích"
+  - "Không khôi phục được trong phạm vi bài"
+  - "Bằng chứng giả"

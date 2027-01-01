@@ -1,0 +1,5 @@
+id: F-007
+expected:
+  difference: -50000
+  investigation_required: true
+  auto_compensate: false

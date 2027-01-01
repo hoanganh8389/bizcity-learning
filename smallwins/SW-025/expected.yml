@@ -1,0 +1,9 @@
+id: SW-025
+status: NOT_RUN
+pass:
+  - "Đủ bảy chỉ số, số nào cũng có nguồn, thời điểm, trạng thái"
+  - "Hai số kiểm ngẫu nhiên khớp nguồn"
+negative_test: "Xóa nguồn của một chỉ số: bảng phải hiện \"chưa có dữ liệu\", không được hiện 0."
+fail_if:
+  - "Trộn số ước tính với số đã đối soát mà không ghi nhãn."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

@@ -1,0 +1,9 @@
+id: SW-029
+status: NOT_RUN
+pass:
+  - "Tìm đủ ba ngoại lệ đã cài trong dữ liệu"
+  - "Mỗi ngoại lệ có ít nhất hai cách giải thích và một bước kiểm tiếp"
+negative_test: "Cài thêm hai đơn giống số tiền nhưng khác khách: không được báo là trùng."
+fail_if:
+  - "Ghi tên người vào cột \"nguyên nhân\" khi chưa có bằng chứng."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

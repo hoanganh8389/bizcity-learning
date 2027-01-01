@@ -1,0 +1,10 @@
+id: SW-026
+status: NOT_RUN
+pass:
+  - "Số dư cuối tuần này là số dư đầu tuần sau"
+  - "Khoản phải thu vẫn 6.000.000 cho tới khi có tiền thật"
+  - "Mỗi tuần thiếu tiền có một biện pháp được duyệt"
+negative_test: "Bỏ trống lịch thu của một khách: dự báo phải ghi thiếu dữ liệu, không tự đoán ngày."
+fail_if:
+  - "Cộng khoản phải thu vào tiền hiện có."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

@@ -1,0 +1,10 @@
+id: SW-012
+status: NOT_RUN
+pass:
+  - "Người thứ hai hoàn tất mà không cần trợ giúp ngoài tài liệu"
+  - "Tài liệu không chứa mật khẩu hay khóa thật"
+  - "Mọi chỗ kẹt đã được sửa vào checklist"
+negative_test: "Tìm mật khẩu, khóa và dữ liệu cá nhân trong gói bàn giao: phải không còn gì."
+fail_if:
+  - "Đứng cạnh nhắc từng bước rồi ghi là đã bàn giao."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

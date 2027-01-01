@@ -1,0 +1,9 @@
+id: SW-005
+status: NOT_RUN
+pass:
+  - "Năm rủi ro đều có kiểm soát, người giữ và bằng chứng"
+  - "Không có người nào tự duyệt việc của chính mình ở rủi ro cao mà không có kiểm soát bù"
+negative_test: "Chọn một kiểm soát và hỏi bằng chứng tuần trước: không có bằng chứng thì coi như chưa chạy."
+fail_if:
+  - "Viết \"nhắc nhở nhân viên cẩn thận\" và gọi đó là kiểm soát."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

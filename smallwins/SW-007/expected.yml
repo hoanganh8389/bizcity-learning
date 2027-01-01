@@ -1,0 +1,9 @@
+id: SW-007
+status: NOT_RUN
+pass:
+  - "Kế hoạch nêu phiên bản, điều kiện, từng bước, cách quay lại"
+  - "Mỗi bước dẫn được về một dòng trong tài liệu nguồn"
+negative_test: "Hỏi AI về một tính năng không có trong nguồn: câu trả lời đạt là \"chưa thấy trong nguồn\"."
+fail_if:
+  - "Duyệt kế hoạch khi AI chưa nói nó đọc phiên bản nào."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

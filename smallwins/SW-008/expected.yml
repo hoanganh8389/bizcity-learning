@@ -1,0 +1,10 @@
+id: SW-008
+status: NOT_RUN
+pass:
+  - "Đăng nhập được bằng tài khoản do học viên giữ"
+  - "Có đủ công ty, kho, khách, hàng mẫu"
+  - "Checklist đủ để cài lại, có ghi phiên bản"
+negative_test: "Đăng nhập lại bằng mật khẩu mặc định: phải bị từ chối."
+fail_if:
+  - "Nhập dữ liệu khách thật vào bản thử hoặc bản demo dùng chung."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

@@ -1,0 +1,9 @@
+id: SW-004
+status: NOT_RUN
+pass:
+  - "Mỗi mũi tên có chứng từ, thời điểm và người xác nhận"
+  - "Quy đổi đơn vị tính được kiểm bằng một ví dụ số"
+negative_test: "Tìm một bước không có chứng từ hoặc không có người xác nhận; nếu không tìm ra, nhờ thủ kho phản biện sơ đồ."
+fail_if:
+  - "Vẽ quy trình mong muốn thay vì việc đang diễn ra thật."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

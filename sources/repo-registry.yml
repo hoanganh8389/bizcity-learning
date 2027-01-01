@@ -1,0 +1,76 @@
+# Ghim commit cho mọi nguồn. Đường dẫn đã kiểm có tồn tại tại commit này; nội dung chưa được rà và phần mềm chưa được chạy thử.
+schema: bizcity_learning_sources@1
+pinned_at: "2027-01-01"
+repositories:
+  - id: open-ketoan
+    url: https://github.com/hoanganh8389/open-ketoan
+    ref: 8f2340d449bb38ca2dccb3b59f2f0f732bb947e3
+    latest_release: v0.6.1
+    license: GPL-2.0-or-later
+    role: "Kế toán, kho, mua bán, API và MCP"
+    note: "Bản phát hành chính thức mới nhất là v0.6.1; v0.7.0-rc.1 là bản thử. Nhánh main có thể mới hơn bản phát hành."
+  - id: open-kiot
+    url: https://github.com/hoanganh8389/open-kiot
+    ref: eddc26a5c2913b447e62a91cc75995603c2c21df
+    latest_release: null
+    license: GPL-2.0-or-later
+    role: "Bán hàng tại quầy, chạy độc lập"
+    note: "Chưa có bản phát hành. Nối kế toán mới chạy với bản giả lập và thử tay một phần."
+  - id: open-cake
+    url: https://github.com/hoanganh8389/open-cake
+    ref: d0a34f13022d60b3a2a4dbbcefee4dfac3aa58dd
+    latest_release: v0.1.0
+    license: GPL-2.0-or-later
+    role: "Khách hàng và hội thoại"
+    note: "v0.1.0 là bản thử. Giao diện chạy dữ liệu mẫu; kênh thật và nối ứng dụng khác mới một phần."
+  - id: open-backend
+    url: https://github.com/hoanganh8389/open-backend
+    ref: c770b86405230a07fac0ac17662077b4ff5ad173
+    latest_release: v0.9.18
+    license: GPL-2.0-or-later
+    role: "Nền tảng chung, Silk"
+    note: "v0.9.19 là bản thử. Chủ yếu dùng cho khái niệm và bài tùy biến."
+  - id: open-ba
+    url: https://github.com/hoanganh8389/open-ba
+    ref: 05ea69c3a8133a7a20b9ddadbde583fad522f852
+    latest_release: null
+    license: MIT
+    role: "Thư viện nghiệp vụ"
+    note: "Các playbook đang ở mức nháp."
+  - id: open-pos
+    url: https://github.com/hoanganh8389/open-pos
+    ref: db504ae1ed274a7891106e4d3b3630c0e9cec772
+    latest_release: null
+    license: null
+    role: "Plugin bán hàng WordPress"
+    note: "Cần Open Kế Toán và cầu nối. Không lẫn với Open Kiot."
+  - id: open-crm
+    url: https://github.com/hoanganh8389/open-crm
+    ref: fd81c2c7f71e6187821fcff127498c315cb2a142
+    latest_release: null
+    license: null
+    role: "Plugin CRM WordPress"
+    note: "Chưa nghiệm thu. Không lẫn với Open Cake."
+  - id: twin-brain
+    url: https://github.com/hoanganh8389/twin-brain
+    ref: d796df5395a58ab4d104bf373d509eb9cc712cfd
+    latest_release: twin-brain-2026-11-15
+    license: GPL-2.0-or-later
+    role: "Kho tri thức và trợ lý Zalo"
+    note: "Khả năng mới đọc từ README, chưa chạy thử."
+  - id: bizcity-open-setup
+    url: https://github.com/hoanganh8389/bizcity-open-setup
+    ref: a9c23d7d9525b786fcca6b9eb93a4a9069b299e1
+    latest_release: null
+    license: null
+    role: "Cổng cài đặt nhiều site"
+    note: "Phải kiểm trạng thái thực tế trước khi dùng trong lớp."
+  - id: opensilk-growth
+    url: https://github.com/hoanganh8389/opensilk-growth
+    ref: e5096f1a180feda7949e0e20ee368592c8aa477e
+    latest_release: null
+    license: MIT
+    role: "Thông điệp và canon thương hiệu"
+    note: "Nguồn tầm nhìn, giá trị và North Star."
+unresolved:
+  - { id: voice, note: "Chưa xác định repo Voice; chờ chủ dự án chỉ nguồn" }

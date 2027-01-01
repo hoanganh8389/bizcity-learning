@@ -1,0 +1,10 @@
+id: SW-035
+status: NOT_RUN
+pass:
+  - "Người nhận khôi phục được mà không cần người cũ"
+  - "Số liệu đối chiếu khớp"
+  - "Khóa cũ được thay sau bàn giao"
+negative_test: "Giả sử người hỗ trợ cũ không nghe máy: gói vẫn phải đủ để làm."
+fail_if:
+  - "Gói chỉ có mã nguồn mà thiếu dữ liệu hoặc cấu hình."
+  - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"
