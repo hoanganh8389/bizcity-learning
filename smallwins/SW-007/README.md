@@ -1,6 +1,6 @@
 # SW-007: Kế hoạch cài đặt do AI soạn, chủ duyệt
 
-Bài: [01.01 Chọn ứng dụng và chuẩn bị](../../curriculum/V01-setup/chapters/01.01.md) · Dữ liệu mẫu: không dùng fixture số · Cách làm: W/S
+Bài: [01.01 Chọn ứng dụng và chuẩn bị](../../curriculum/V01-setup/chapters/01.01.md) · Dữ liệu mẫu: không dùng fixture số · Cách làm: trên giấy, rồi trên bản thử (W/S)
 
 ## Các bước
 
@@ -8,7 +8,7 @@ Bài: [01.01 Chọn ứng dụng và chuẩn bị](../../curriculum/V01-setup/ch
 2. Nhờ AI đọc README đúng phiên bản và soạn kế hoạch
 3. Đối chiếu kế hoạch với nguồn, gạch bỏ điều không có trong nguồn, rồi duyệt
 4. Làm ca sai: Hỏi AI về một tính năng không có trong nguồn: câu trả lời đạt là "chưa thấy trong nguồn".
-5. Lưu bằng chứng theo [hướng dẫn](evidence/README.md) và nói lại kết quả bằng lời của mình.
+5. Lưu bài làm vào thư mục của bạn, ghi ngày và người xem lại, rồi nói lại kết quả bằng lời của mình. Người soạn khóa lưu theo [hướng dẫn bằng chứng](evidence/README.md).
 
 Cần AI hỗ trợ thì dùng [prompt.md](prompt.md).
 

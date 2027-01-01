@@ -1,6 +1,6 @@
 # SW-009: Một đơn bán, kiểm đủ đơn, tiền và tồn
 
-Bài: [01.03 Quầy bán và ca bán](../../curriculum/V01-setup/chapters/01.03.md) · Dữ liệu mẫu: [F-001](../../cases/AN-VIET/fixtures/F-001.csv) · Cách làm: R/S
+Bài: [01.03 Quầy bán và ca bán](../../curriculum/V01-setup/chapters/01.03.md) · Dữ liệu mẫu: [F-001](../../cases/AN-VIET/fixtures/F-001.csv) · Cách làm: trên bản thử (R/S)
 
 ## Các bước
 
@@ -8,7 +8,7 @@ Bài: [01.03 Quầy bán và ca bán](../../curriculum/V01-setup/chapters/01.03.
 2. Bán một đơn mẫu, in hoặc lưu phiếu
 3. So tồn, tiền và đơn sau khi bán; đóng ca
 4. Làm ca sai: Bán vượt số tồn: ghi lại hệ thống chặn, cảnh báo hay cho qua, rồi so với chính sách của cửa hàng.
-5. Lưu bằng chứng theo [hướng dẫn](evidence/README.md) và nói lại kết quả bằng lời của mình.
+5. Lưu bài làm vào thư mục của bạn, ghi ngày và người xem lại, rồi nói lại kết quả bằng lời của mình. Người soạn khóa lưu theo [hướng dẫn bằng chứng](evidence/README.md).
 
 Cần AI hỗ trợ thì dùng [prompt.md](prompt.md).
 

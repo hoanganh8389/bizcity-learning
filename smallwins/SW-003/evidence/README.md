@@ -1,6 +1,8 @@
 # Bằng chứng SW-003
 
-Chưa có lần chạy nào được ghi nhận. Mỗi lần chạy lưu một tệp `YYYY-MM-DD-<ten-moi-truong>.md` gồm:
+Lần làm đã ghi: [2027-01-01](2027-01-01-lam-lai-tren-giay.md), do trợ lý AI làm, chưa có người thật.
+
+Mỗi lần chạy lưu một tệp `YYYY-MM-DD-<ten-moi-truong>.md` gồm:
 
 - người làm, người kiểm, ngày giờ;
 - phiên bản phần mềm và commit hoặc thẻ nguồn, nếu có dùng phần mềm;

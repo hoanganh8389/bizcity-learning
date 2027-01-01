@@ -1,5 +1,5 @@
 id: SW-003
-status: NOT_RUN
+status: AI_RUN
 pass:
   - "Lãi gộp 3.000.000, tiền cuối 13.000.000, tiền giảm 7.000.000"
   - "Phải thu 6.000.000, tồn 40 đơn vị bằng 4.000.000"

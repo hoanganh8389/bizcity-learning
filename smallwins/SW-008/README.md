@@ -1,6 +1,6 @@
 # SW-008: Công ty mẫu trong Open Kế Toán thử
 
-Bài: [01.02 Lần đầu có sổ của mình](../../curriculum/V01-setup/chapters/01.02.md) · Dữ liệu mẫu: [F-001](../../cases/AN-VIET/fixtures/F-001.csv) · Cách làm: R/S
+Bài: [01.02 Lần đầu có sổ của mình](../../curriculum/V01-setup/chapters/01.02.md) · Dữ liệu mẫu: [F-001](../../cases/AN-VIET/fixtures/F-001.csv) · Cách làm: trên bản thử (R/S)
 
 ## Các bước
 
@@ -8,7 +8,7 @@ Bài: [01.02 Lần đầu có sổ của mình](../../curriculum/V01-setup/chapt
 2. Đổi mật khẩu mặc định ngay lần đăng nhập đầu
 3. Tạo công ty mẫu, kho, khách, mặt hàng và ghi lại checklist
 4. Làm ca sai: Sau khi đổi, đăng nhập lại bằng mật khẩu mặc định: phải bị từ chối.
-5. Lưu bằng chứng theo [hướng dẫn](evidence/README.md) và nói lại kết quả bằng lời của mình.
+5. Lưu bài làm vào thư mục của bạn, ghi ngày và người xem lại, rồi nói lại kết quả bằng lời của mình. Người soạn khóa lưu theo [hướng dẫn bằng chứng](evidence/README.md).
 
 Cần AI hỗ trợ thì dùng [prompt.md](prompt.md).
 

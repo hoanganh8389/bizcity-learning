@@ -13,9 +13,9 @@ Doanh nghiệp đạt bậc tự chủ TC0 đến TC4: chưa đo.
 
 | Small Win | Bài | Cách làm | Trạng thái | Bằng chứng | Đang vướng |
 |---|---|---|---|---:|---|
-| [SW-001](../smallwins/SW-001/README.md) | Tại sao phải làm chủ? | W | DRAFT | 0 |  |
+| [SW-001](../smallwins/SW-001/README.md) | Tại sao phải làm chủ? | W | DRAFT | 1 |  |
 | [SW-002](../smallwins/SW-002/README.md) | Dữ liệu là vàng | W | DRAFT | 0 |  |
-| [SW-003](../smallwins/SW-003/README.md) | Sự thật dòng tiền | W | DRAFT | 0 |  |
+| [SW-003](../smallwins/SW-003/README.md) | Sự thật dòng tiền | W | DRAFT | 1 |  |
 | [SW-004](../smallwins/SW-004/README.md) | Hàng hóa và giao dịch | W | DRAFT | 0 |  |
 | [SW-005](../smallwins/SW-005/README.md) | Kiểm soát và chịu trách nhiệm | W | DRAFT | 0 |  |
 | [SW-006](../smallwins/SW-006/README.md) | Bản đồ tự chủ công nghệ | W | DRAFT | 0 |  |

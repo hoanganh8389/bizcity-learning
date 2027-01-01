@@ -1,9 +1,9 @@
 # Trạng thái từng Small Win. Chỉ đổi khi có bằng chứng theo governance/RELEASE-GATES.md.
 schema: bizcity_learning_readiness@1
 smallwins:
-  SW-001: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-001: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-001/evidence/2027-01-01-lam-lai-tren-giay.md], blocker: null }
   SW-002: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
-  SW-003: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-003: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-003/evidence/2027-01-01-lam-lai-tren-giay.md], blocker: null }
   SW-004: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
   SW-005: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
   SW-006: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
