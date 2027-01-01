@@ -1,5 +1,5 @@
 id: SW-007
-status: NOT_RUN
+status: AUTHOR_RUN
 pass:
   - "Kế hoạch nêu phiên bản, điều kiện, từng bước, cách quay lại"
   - "Mỗi bước dẫn được về một dòng trong tài liệu nguồn"

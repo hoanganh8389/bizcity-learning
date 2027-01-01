@@ -10,9 +10,9 @@ Câu hỏi tôi cần trả lời: Tôi có tự dựng được một cuốn s�
 Kết quả tôi muốn có: Công ty mẫu trong Open Kế Toán thử.
 
 Nguồn phải đọc:
-- https://github.com/hoanganh8389/open-ketoan/blob/8f2340d449bb38ca2dccb3b59f2f0f732bb947e3/docs/huong-dan/00-bat-dau.md
-- https://github.com/hoanganh8389/open-ketoan/blob/8f2340d449bb38ca2dccb3b59f2f0f732bb947e3/docs/huong-dan/thiet-lap-nhanh.md
-- https://github.com/hoanganh8389/open-ketoan/blob/8f2340d449bb38ca2dccb3b59f2f0f732bb947e3/docs/ops/DEPLOY.md
+- https://github.com/hoanganh8389/open-ketoan/blob/7e652a00b6f3dcfb62a0f467922971ec601f045c/docs/huong-dan/00-bat-dau.md
+- https://github.com/hoanganh8389/open-ketoan/blob/7e652a00b6f3dcfb62a0f467922971ec601f045c/docs/huong-dan/thiet-lap-nhanh.md
+- https://github.com/hoanganh8389/open-ketoan/blob/7e652a00b6f3dcfb62a0f467922971ec601f045c/docs/ops/DEPLOY.md
 Dữ liệu mẫu: tôi sẽ dán nội dung F-001.
 Chỉ dùng dữ liệu mẫu. Đừng yêu cầu mật khẩu, khóa hay dữ liệu khách thật.
 
@@ -28,7 +28,7 @@ Sau khi tôi duyệt, làm trên bản thử với quyền tối thiểu. Kiểm
 - Đăng nhập được bằng tài khoản do học viên giữ
 - Có đủ công ty, kho, khách, hàng mẫu
 - Checklist đủ để cài lại, có ghi phiên bản
-- Ca sai: Đăng nhập lại bằng mật khẩu mặc định: phải bị từ chối.
+- Ca sai: Sau khi đổi, đăng nhập lại bằng mật khẩu mặc định: phải bị từ chối.
 
 Cuối cùng nói rõ cái đã kiểm, cái chưa kiểm và bằng chứng; đưa checklist để người khác làm lại.
 Không tự ghi sổ, chuyển tiền, nộp thuế, phát hành hóa đơn, nhắn khách hay xóa dữ liệu thật.

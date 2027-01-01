@@ -25,3 +25,5 @@ verified: { environment: null, source_ref: null, date: null, reviewer: null, evi
 **Khi phần mềm chưa sẵn sàng:** làm bài trên giấy với cùng dữ liệu mẫu và ghi nhãn mô phỏng; không tạo ảnh hay nhật ký giả.
 
 **Bàn giao:** học viên khác làm lại từ [README](README.md) mà không được nhắc.
+
+**Đã thử:** [bằng chứng 2027-01-01](evidence/2027-01-01-ai-doc-nguon.md). Đọc mục "Chưa kiểm" trước khi mở lớp.

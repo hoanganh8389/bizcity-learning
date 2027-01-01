@@ -7,11 +7,11 @@ smallwins:
   SW-004: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
   SW-005: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
   SW-006: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
-  SW-007: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
-  SW-008: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
-  SW-009: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-007: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-007/evidence/2027-01-01-ai-doc-nguon.md], blocker: null }
+  SW-008: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-008/evidence/2027-01-01-ban-thu-v0.6.1.md], blocker: null }
+  SW-009: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-009/evidence/2027-01-01-kiot-doc-lap.md], blocker: null }
   SW-010: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
-  SW-011: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-011: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-011/evidence/2027-01-01-hai-ban-v0.6.1.md], blocker: null }
   SW-012: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
   SW-013: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
   SW-014: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }

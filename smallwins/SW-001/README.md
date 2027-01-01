@@ -12,6 +12,43 @@ Bài: [00.01 Tại sao phải làm chủ?](../../curriculum/V00-ownership/chapte
 
 Cần AI hỗ trợ thì dùng [prompt.md](prompt.md).
 
+## Bảng để điền
+
+| Công cụ | Dùng để | Người đứng tên | Dữ liệu nằm ở đâu | Xuất ra được không, đã thử ngày nào |
+|---|---|---|---|---|
+| | | | | |
+
+Cột cuối chỉ ghi "được" khi đã xuất và mở được tệp. Chưa thử thì ghi "chưa thử".
+
+| Phụ thuộc | Nếu mất thì hỏng việc gì | Việc xử lý | Người làm | Ngày xong |
+|---|---|---|---|---|
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+
+Chọn ba dòng bằng hai câu hỏi: mất công cụ này thì bao lâu sau phải ngừng bán, và ai ngoài bạn có thể khóa bạn ra ngoài?
+
+<details>
+<summary>Lời giải mẫu: An Việt (mở sau khi tự làm)</summary>
+
+| Công cụ | Dùng để | Người đứng tên | Dữ liệu nằm ở đâu | Xuất ra được không, đã thử ngày nào |
+|---|---|---|---|---|
+| Phần mềm bán hàng thuê tháng | Bán tại quầy, tồn kho | Nhân viên cũ | Máy chủ nhà cung cấp | Chưa thử |
+| Trang bán hàng mạng xã hội | Đăng bài, nhận tin | Nhân viên cũ | Nền tảng | Một phần: không có danh sách khách |
+| Bảng tính công nợ | Ai nợ bao nhiêu | Chủ | Máy tính của chủ | Được, đã mở tệp 02/01 |
+| Tên miền trang web | Địa chỉ cửa hàng | Không ai nhớ | Nhà đăng ký | Không áp dụng |
+| Ứng dụng ngân hàng | Thu, chi | Chủ | Ngân hàng | Được, đã mở sao kê 02/01 |
+
+| Phụ thuộc | Nếu mất thì hỏng việc gì | Việc xử lý | Người làm | Ngày xong |
+|---|---|---|---|---|
+| Phần mềm bán hàng đứng tên nhân viên cũ | Ngừng bán ngay, mất số tồn | Chuyển tài khoản về chủ, xuất thử hàng và tồn | Chủ | 05/01 |
+| Tên miền không ai nhớ mật khẩu | Mất trang web và thư theo tên miền | Khôi phục quyền với nhà đăng ký | Chủ | 08/01 |
+| Trang mạng xã hội đứng tên nhân viên cũ | Mất kênh nhận đơn | Thêm chủ làm quản trị, gỡ người cũ | Quản lý | 05/01 |
+
+Ca sai: phần mềm bán hàng từng được ghi "xuất được" vì nhà cung cấp nói vậy. Xuất thử chỉ ra được báo cáo PDF, không có tồn từng mặt hàng. Ô đó phải sửa thành "một phần".
+
+</details>
+
 ## Đạt khi
 
 - Mỗi công cụ có người đứng tên, nơi giữ dữ liệu và cách xuất
