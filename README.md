@@ -8,7 +8,7 @@ Chương trình dành cho chủ doanh nghiệp Việt Nam và đội ngũ của 
 
 Đây không phải khóa học sử dụng AI. AI là phương tiện; người chủ giữ quyền quyết định.
 
-> **Trạng thái 01/01/2027:** khung chương trình, 36 bài đều là bản nháp. Chưa bài nào được nghiệm thu để mở lớp. Xem [bảng tiến độ](governance/SCOREBOARD.md).
+> **Trạng thái 01/01/2027:** khung chương trình, 36 bài đều là bản nháp. Sáu bài đầu đã soạn đủ để làm thử, đều có lần làm thử do AI thực hiện, chưa có người thật làm lại. Chưa bài nào được nghiệm thu để mở lớp. Xem [bảng tiến độ](governance/SCOREBOARD.md).
 
 ## Thử một câu hỏi
 

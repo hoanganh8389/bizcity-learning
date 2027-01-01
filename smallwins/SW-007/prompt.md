@@ -10,9 +10,9 @@ Câu hỏi tôi cần trả lời: Tôi nên thử phần mềm nào trước, v
 Kết quả tôi muốn có: Kế hoạch cài đặt do AI soạn, chủ duyệt.
 
 Nguồn phải đọc:
-- https://github.com/hoanganh8389/open-ketoan/blob/8f2340d449bb38ca2dccb3b59f2f0f732bb947e3/README.md
-- https://github.com/hoanganh8389/open-ketoan/blob/8f2340d449bb38ca2dccb3b59f2f0f732bb947e3/docs/huong-dan/00-bat-dau.md
-- https://github.com/hoanganh8389/open-ketoan/blob/8f2340d449bb38ca2dccb3b59f2f0f732bb947e3/docs/trien-khai.md
+- https://github.com/hoanganh8389/open-ketoan/blob/7e652a00b6f3dcfb62a0f467922971ec601f045c/README.md
+- https://github.com/hoanganh8389/open-ketoan/blob/7e652a00b6f3dcfb62a0f467922971ec601f045c/docs/huong-dan/00-bat-dau.md
+- https://github.com/hoanganh8389/open-ketoan/blob/7e652a00b6f3dcfb62a0f467922971ec601f045c/docs/trien-khai.md
 Chỉ dùng dữ liệu mẫu. Đừng yêu cầu mật khẩu, khóa hay dữ liệu khách thật.
 
 Trước khi làm:

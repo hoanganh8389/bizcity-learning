@@ -1,9 +1,9 @@
 id: SW-001
-status: NOT_RUN
+status: AI_RUN
 pass:
   - "Mỗi công cụ có người đứng tên, nơi giữ dữ liệu và cách xuất"
   - "Có đúng ba phụ thuộc, mỗi cái có người xử lý và ngày hẹn"
-negative_test: "Chọn một công cụ ghi \"xuất được\" rồi yêu cầu xuất thử: nếu không ra tệp đọc được thì phải sửa bảng."
+negative_test: "Chọn một công cụ mà nhà cung cấp nói là xuất được rồi xuất thử. Không ra tệp mở được, hoặc tệp thiếu dữ liệu cần để bán tiếp, thì sửa ô đó trong bảng."
 fail_if:
   - "Ghi tên phần mềm nhưng bỏ trống người đứng tên tài khoản."
   - "Có khóa, mật khẩu hoặc dữ liệu cá nhân trong bằng chứng"

@@ -1,17 +1,17 @@
 # Trạng thái từng Small Win. Chỉ đổi khi có bằng chứng theo governance/RELEASE-GATES.md.
 schema: bizcity_learning_readiness@1
 smallwins:
-  SW-001: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-001: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-001/evidence/2027-01-01-lam-lai-tren-giay.md], blocker: null }
   SW-002: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
-  SW-003: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-003: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-003/evidence/2027-01-01-lam-lai-tren-giay.md], blocker: null }
   SW-004: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
   SW-005: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
   SW-006: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
-  SW-007: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
-  SW-008: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
-  SW-009: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-007: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-007/evidence/2027-01-01-ai-doc-nguon.md], blocker: null }
+  SW-008: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-008/evidence/2027-01-01-ban-thu-v0.6.1.md, smallwins/SW-008/evidence/2027-01-01-lam-lai-theo-readme.md], blocker: null }
+  SW-009: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-009/evidence/2027-01-01-kiot-doc-lap.md], blocker: null }
   SW-010: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
-  SW-011: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-011: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-011/evidence/2027-01-01-hai-ban-v0.6.1.md, smallwins/SW-011/evidence/2027-01-01-lam-lai-theo-readme.md], blocker: null }
   SW-012: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
   SW-013: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
   SW-014: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }

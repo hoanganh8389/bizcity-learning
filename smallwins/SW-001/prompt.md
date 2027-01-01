@@ -11,7 +11,7 @@ Kết quả tôi muốn có: Bản đồ phần mềm và ba phụ thuộc cần
 
 Nguồn phải đọc:
 - Mô tả tôi cung cấp trong cuộc trò chuyện này.
-Chỉ dùng dữ liệu mẫu. Đừng yêu cầu mật khẩu, khóa hay dữ liệu khách thật.
+Tôi chỉ mô tả công cụ bằng lời. Đừng yêu cầu mật khẩu, khóa, tệp đã xuất hay dữ liệu khách.
 
 Trước khi làm:
 1. Giải thích bằng ngôn ngữ kinh doanh, nêu giả định và điều chưa biết.
@@ -24,7 +24,7 @@ Trước khi làm:
 Sau khi tôi duyệt, làm trên bản thử với quyền tối thiểu. Kiểm theo:
 - Mỗi công cụ có người đứng tên, nơi giữ dữ liệu và cách xuất
 - Có đúng ba phụ thuộc, mỗi cái có người xử lý và ngày hẹn
-- Ca sai: Chọn một công cụ ghi "xuất được" rồi yêu cầu xuất thử: nếu không ra tệp đọc được thì phải sửa bảng.
+- Ca sai: Chọn một công cụ mà nhà cung cấp nói là xuất được rồi xuất thử. Không ra tệp mở được, hoặc tệp thiếu dữ liệu cần để bán tiếp, thì sửa ô đó trong bảng.
 
 Cuối cùng nói rõ cái đã kiểm, cái chưa kiểm và bằng chứng; đưa checklist để người khác làm lại.
 Không tự ghi sổ, chuyển tiền, nộp thuế, phát hành hóa đơn, nhắn khách hay xóa dữ liệu thật.

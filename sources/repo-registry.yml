@@ -1,4 +1,4 @@
-# Ghim commit cho mọi nguồn. Đường dẫn đã kiểm có tồn tại tại commit này; nội dung chưa được rà và phần mềm chưa được chạy thử.
+# Ghim commit cho mọi nguồn. Đường dẫn đã kiểm có tồn tại tại commit này; phần mềm chưa chạy thử, trừ chỗ ghi rõ ở note.
 schema: bizcity_learning_sources@1
 pinned_at: "2027-01-01"
 repositories:
@@ -9,13 +9,20 @@ repositories:
     license: GPL-2.0-or-later
     role: "Kế toán, kho, mua bán, API và MCP"
     note: "Bản phát hành chính thức mới nhất là v0.6.1; v0.7.0-rc.1 là bản thử. Nhánh main có thể mới hơn bản phát hành."
+  - id: open-ketoan-v0.6.1
+    url: https://github.com/hoanganh8389/open-ketoan
+    ref: 7e652a00b6f3dcfb62a0f467922971ec601f045c
+    latest_release: v0.6.1
+    license: GPL-2.0-or-later
+    role: "Bản phát hành dùng cho các bài cài đặt"
+    note: "Commit của thẻ v0.6.1. Đã cài và chạy thử ngày 2027-01-01 cho SW-008 và SW-011. Bản này không có màn bán tại quầy."
   - id: open-kiot
     url: https://github.com/hoanganh8389/open-kiot
     ref: eddc26a5c2913b447e62a91cc75995603c2c21df
     latest_release: null
     license: GPL-2.0-or-later
     role: "Bán hàng tại quầy, chạy độc lập"
-    note: "Chưa có bản phát hành. Nối kế toán mới chạy với bản giả lập và thử tay một phần."
+    note: "Chưa có bản phát hành. Đã chạy độc lập ngày 2027-01-01 cho SW-009. Nối kế toán mới chạy với bản giả lập và thử tay một phần."
   - id: open-cake
     url: https://github.com/hoanganh8389/open-cake
     ref: d0a34f13022d60b3a2a4dbbcefee4dfac3aa58dd

@@ -10,9 +10,9 @@ Câu hỏi tôi cần trả lời: Nếu máy hỏng tối nay, sáng mai tôi l
 Kết quả tôi muốn có: Khôi phục bản sao lưu ở nơi khác và đối chiếu.
 
 Nguồn phải đọc:
-- https://github.com/hoanganh8389/open-ketoan/blob/8f2340d449bb38ca2dccb3b59f2f0f732bb947e3/docs/ops/SAO-LUU-KHOI-PHUC.md
-- https://github.com/hoanganh8389/open-ketoan/blob/8f2340d449bb38ca2dccb3b59f2f0f732bb947e3/docs/huong-dan/phan-quyen.md
-- https://github.com/hoanganh8389/open-ketoan/blob/8f2340d449bb38ca2dccb3b59f2f0f732bb947e3/docs/huong-dan/nguoi-dung.md
+- https://github.com/hoanganh8389/open-ketoan/blob/7e652a00b6f3dcfb62a0f467922971ec601f045c/docs/ops/SAO-LUU-KHOI-PHUC.md
+- https://github.com/hoanganh8389/open-ketoan/blob/7e652a00b6f3dcfb62a0f467922971ec601f045c/docs/huong-dan/phan-quyen.md
+- https://github.com/hoanganh8389/open-ketoan/blob/7e652a00b6f3dcfb62a0f467922971ec601f045c/docs/huong-dan/nguoi-dung.md
 - https://github.com/hoanganh8389/open-backend/blob/c770b86405230a07fac0ac17662077b4ff5ad173/docs/silk/trust.restore-integrity.silk.md
 Dữ liệu mẫu: tôi sẽ dán nội dung F-009.
 Chỉ dùng dữ liệu mẫu. Đừng yêu cầu mật khẩu, khóa hay dữ liệu khách thật.
@@ -26,9 +26,9 @@ Trước khi làm:
 3. Nêu điểm cần tôi duyệt và cách quay lại. Dừng chờ tôi duyệt.
 
 Sau khi tôi duyệt, làm trên bản thử với quyền tối thiểu. Kiểm theo:
-- Bốn số trước và sau khớp nhau
+- Các số trước và sau khớp nhau
 - Khôi phục vào bản khác, không đè lên bản gốc
-- Tài khoản hạn chế không mở được mục quản trị
+- Tài khoản hạn chế không xem và không đổi được danh sách người dùng
 - Ca sai: Dùng một tệp sao lưu cố ý bị cắt cụt: quy trình phải báo lỗi, không được báo thành công.
 
 Cuối cùng nói rõ cái đã kiểm, cái chưa kiểm và bằng chứng; đưa checklist để người khác làm lại.

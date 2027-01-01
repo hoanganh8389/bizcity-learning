@@ -1,6 +1,8 @@
 # Bằng chứng SW-008
 
-Chưa có lần chạy nào được ghi nhận. Mỗi lần chạy lưu một tệp `YYYY-MM-DD-<ten-moi-truong>.md` gồm:
+Lần chạy đã ghi: [2027-01-01](2027-01-01-ban-thu-v0.6.1.md) do AI soạn bài tự làm; [lần làm lại theo README](2027-01-01-lam-lai-theo-readme.md) do một trợ lý AI khác. Chưa có người thật làm.
+
+Mỗi lần chạy lưu một tệp `YYYY-MM-DD-<ten-moi-truong>.md` gồm:
 
 - người làm, người kiểm, ngày giờ;
 - phiên bản phần mềm và commit hoặc thẻ nguồn, nếu có dùng phần mềm;

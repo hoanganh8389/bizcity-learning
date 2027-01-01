@@ -8,4 +8,6 @@
 - North Star của hệ sinh thái là VTOC-Live. Chỉ số "O1+ có bằng chứng" trong brief được giữ làm chỉ số dẫn dắt của chương trình.
 - Chưa tìm thấy repo Voice.
 
-Chưa làm: đọc kỹ nội dung từng nguồn, chạy phần mềm, mở lại văn bản pháp luật, kiểm trang bizcity.vn.
+- AI soạn bài đã đọc các phần cài đặt, sao lưu, phân quyền của Open Kế Toán v0.6.1 và README Open Kiot, rồi chạy thử cho SW-008, 009, 011. Chưa có người rà ký.
+
+Chưa làm: người rà đọc và ký từng nguồn, chạy phần mềm cho 32 bài còn lại, mở lại văn bản pháp luật, kiểm trang bizcity.vn.

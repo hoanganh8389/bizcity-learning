@@ -10,8 +10,7 @@ Câu hỏi tôi cần trả lời: Bán xong một đơn, tôi kiểm ở đâu 
 Kết quả tôi muốn có: Một đơn bán, kiểm đủ đơn, tiền và tồn.
 
 Nguồn phải đọc:
-- https://github.com/hoanganh8389/open-ketoan/blob/8f2340d449bb38ca2dccb3b59f2f0f732bb947e3/docs/huong-dan/pos-don-ban.md
-- https://github.com/hoanganh8389/open-ketoan/blob/8f2340d449bb38ca2dccb3b59f2f0f732bb947e3/docs/huong-dan/pos-ca-ban.md
+- https://github.com/hoanganh8389/open-kiot/blob/eddc26a5c2913b447e62a91cc75995603c2c21df/README.md
 - https://github.com/hoanganh8389/open-kiot/blob/eddc26a5c2913b447e62a91cc75995603c2c21df/docs/huong-dan/dung-doc-lap.md
 Dữ liệu mẫu: tôi sẽ dán nội dung F-001.
 Chỉ dùng dữ liệu mẫu. Đừng yêu cầu mật khẩu, khóa hay dữ liệu khách thật.
@@ -27,7 +26,7 @@ Trước khi làm:
 Sau khi tôi duyệt, làm trên bản thử với quyền tối thiểu. Kiểm theo:
 - Tồn giảm đúng số đã bán
 - Tiền trong ca tăng đúng số đã thu
-- Mở được đơn từ báo cáo
+- Mở được đơn từ danh sách đơn hàng
 - Ca sai: Bán vượt số tồn: ghi lại hệ thống chặn, cảnh báo hay cho qua, rồi so với chính sách của cửa hàng.
 
 Cuối cùng nói rõ cái đã kiểm, cái chưa kiểm và bằng chứng; đưa checklist để người khác làm lại.

@@ -13,9 +13,9 @@ Doanh nghiệp đạt bậc tự chủ TC0 đến TC4: chưa đo.
 
 | Small Win | Bài | Cách làm | Trạng thái | Bằng chứng | Đang vướng |
 |---|---|---|---|---:|---|
-| [SW-001](../smallwins/SW-001/README.md) | Tại sao phải làm chủ? | W | DRAFT | 0 |  |
+| [SW-001](../smallwins/SW-001/README.md) | Tại sao phải làm chủ? | W | DRAFT | 1 |  |
 | [SW-002](../smallwins/SW-002/README.md) | Dữ liệu là vàng | W | DRAFT | 0 |  |
-| [SW-003](../smallwins/SW-003/README.md) | Sự thật dòng tiền | W | DRAFT | 0 |  |
+| [SW-003](../smallwins/SW-003/README.md) | Sự thật dòng tiền | W | DRAFT | 1 |  |
 | [SW-004](../smallwins/SW-004/README.md) | Hàng hóa và giao dịch | W | DRAFT | 0 |  |
 | [SW-005](../smallwins/SW-005/README.md) | Kiểm soát và chịu trách nhiệm | W | DRAFT | 0 |  |
 | [SW-006](../smallwins/SW-006/README.md) | Bản đồ tự chủ công nghệ | W | DRAFT | 0 |  |
@@ -24,11 +24,11 @@ Doanh nghiệp đạt bậc tự chủ TC0 đến TC4: chưa đo.
 
 | Small Win | Bài | Cách làm | Trạng thái | Bằng chứng | Đang vướng |
 |---|---|---|---|---:|---|
-| [SW-007](../smallwins/SW-007/README.md) | Chọn ứng dụng và chuẩn bị | W/S | DRAFT | 0 |  |
-| [SW-008](../smallwins/SW-008/README.md) | Lần đầu có sổ của mình | R/S | DRAFT | 0 |  |
-| [SW-009](../smallwins/SW-009/README.md) | Quầy bán và ca bán | R/S | DRAFT | 0 |  |
+| [SW-007](../smallwins/SW-007/README.md) | Chọn ứng dụng và chuẩn bị | W/S | DRAFT | 1 |  |
+| [SW-008](../smallwins/SW-008/README.md) | Lần đầu có sổ của mình | R/S | DRAFT | 2 |  |
+| [SW-009](../smallwins/SW-009/README.md) | Quầy bán và ca bán | R/S | DRAFT | 1 |  |
 | [SW-010](../smallwins/SW-010/README.md) | Khách hàng thuộc về hệ thống | R/S | DRAFT | 0 |  |
-| [SW-011](../smallwins/SW-011/README.md) | Quyền, sao lưu và phục hồi | S | DRAFT | 0 |  |
+| [SW-011](../smallwins/SW-011/README.md) | Quyền, sao lưu và phục hồi | S | DRAFT | 2 |  |
 | [SW-012](../smallwins/SW-012/README.md) | Bàn giao và làm lại | S | DRAFT | 0 |  |
 
 ## V02 Tự kết nối và giao việc cho AI
