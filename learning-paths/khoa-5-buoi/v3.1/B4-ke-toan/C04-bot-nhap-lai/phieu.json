@@ -1,0 +1,17 @@
+{
+ "title": "Phiếu so hai cách nhập: gõ mới và chép phiếu cũ",
+ "dau": [1],
+ "nhap": ["B2", "C2", "B3", "C3", "B4", "C4", "B6", "C6", "B8", "C8"],
+ "rows": [
+  ["Cùng ba khoản chi giao hàng", "Gõ mới từng phiếu", "Chép phiếu cũ", "Bớt được", "Ghi chú"],
+  ["Số phiếu đã lập", "", "", "", "Hai cách phải lập cùng số phiếu"],
+  ["Số ô phải gõ", "", "", "=B3-C3", "Mỗi ô bạn tự gõ chữ hoặc số đếm là 1"],
+  ["Số phút (bấm đồng hồ)", "", "", "=IF(OR(B4=0,C4=0),\"Tự bấm giờ\",B4-C4)", "Từ lúc bấm phiếu đầu tới lúc ghi phiếu cuối"],
+  ["Tổng tiền đúng (đ)", "=120000+130000+250000", "=B5", "", "Cộng ba số tiền trên giấy"],
+  ["Tổng tiền phần mềm ghi được (đ)", "", "", "", "Ô Tổng chi ở màn Thu, chi tiền"],
+  ["Lệch tiền (đ)", "=IF(B6=0,0,B6-B5)", "=IF(C6=0,0,C6-C5)", "", "Phải là 0"],
+  ["Số phiếu phải sửa lại", "", "", "", "Không phải sửa thì gõ 0"],
+  ["Số ô gõ giảm (%)", "=IF(B3=0,0,ROUND((B3-C3)/B3*100,0))", "", "", ""],
+  ["Kiểm", "=IF(OR(B6=0,C6=0),\"Chưa điền đủ\",IF(AND(B2=C2,B7=0,C7=0),\"Hai cách ra cùng số\",\"Có cách ra số sai\"))", "", "", ""]
+ ]
+}

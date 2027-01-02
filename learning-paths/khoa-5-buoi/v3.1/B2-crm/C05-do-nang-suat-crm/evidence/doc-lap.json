@@ -1,0 +1,62 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T14:41:56.923Z",
+  "ket_qua": {
+    "co_hoi": 3,
+    "da_mua": 1,
+    "khong_moi": 1,
+    "cu_dung": 5,
+    "moi_dung": 5,
+    "moi_sai": 0,
+    "vi_du": {
+      "phut": [
+        5,
+        2
+      ],
+      "moi_phut": [
+        1,
+        2.5
+      ],
+      "he_so": 2.5,
+      "ket_qua": "Đo xong, bảng đã rõ"
+    },
+    "sai": {
+      "anh_binh": "Cách mới xếp sai",
+      "moi_dung": 4,
+      "moi_sai": 1,
+      "moi_phut": 4,
+      "he_so": "Sửa lỗi trước",
+      "ket_qua": "Cách mới còn xếp sai"
+    },
+    "tu_lam": {
+      "co_hoi": 2,
+      "da_mua": 2,
+      "khong_moi": 1,
+      "phut_la_so_gia_dinh": true,
+      "phut": [
+        2,
+        3
+      ],
+      "moi_phut": [
+        2.5,
+        1.67
+      ],
+      "he_so": 0.7
+    },
+    "lam_tron": "phút 2.5 và 2.6: cách mới chậm hơn nhưng hệ số hiện 1",
+    "excel": "Excel 16 thật, dấu thập phân là dấu chấm; không ô nào bị cắt chữ"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Nhỏ: làm đúng hết bước 3 mà phiếu hiện “Khách xếp sai: 5” ở cả hai cách và hệ số “Sửa lỗi trước”, vì chưa gõ cột Soát lại. Trang không báo trước, tưởng mình làm sai."
+  ],
+  "gop_y": [
+    "Hệ số làm tròn 1 chữ số (bài 2 làm tròn 2): 0,96 hiện thành 1, giấu mất chuyện chậm hơn.",
+    "Anh Bình có Mua lần cuối hôm nay, khớp cả Đã mua lẫn Không mời; định nghĩa chỉ nói “dù họ có đang hỏi hay không”.",
+    "Cách mới luôn làm sau, khi đã biết mặt 5 khách, nên lượt đầu dễ có lợi cho cách mới; phần Đến lượt bạn có đảo thứ tự, nên nói rõ vì sao.",
+    "Bảo “đừng nhìn nhãn màu” nhưng nhãn nằm ngay dưới tên ở Hộp thư; khó tránh."
+  ],
+  "luu_y": "Số phút là số giả định, không đo người thật."
+}

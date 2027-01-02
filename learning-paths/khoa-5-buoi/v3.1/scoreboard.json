@@ -97,17 +97,39 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "QUEUED",
-   "FE": null,
+   "stage": "EVIDENCE_REVIEW",
+   "FE": 3,
    "VR": [
-    0,
-    0,
-    0,
-    0,
-    0
+    2,
+    1,
+    2,
+    2,
+    1
    ],
-   "gates": {},
-   "next_action": "Soạn bài và chạy thử",
+   "gates": {
+    "G01": "PASS",
+    "G02": "PASS",
+    "G03": "PASS",
+    "G04": "PASS",
+    "G05": "PENDING",
+    "G06": "PENDING",
+    "G07": "PASS",
+    "G08": "N/A"
+   },
+   "run_id": "20270102T142908Z-chinh",
+   "replay_run_id": "20270102T143019Z-lam-lai",
+   "doc_lap": null,
+   "elapsed_sec": 70,
+   "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+   },
+   "so_anh": 5,
+   "public_url": null,
+   "public_checked_at": null,
+   "hold_reason": null,
+   "next_action": "Phiên độc lập làm theo trang",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B1-lam-chu-cong-nghe/C03-tien-va-so-lieu-o-dau/README.md"
   },
   {
@@ -630,17 +652,39 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "QUEUED",
-   "FE": null,
+   "stage": "EVIDENCE_REVIEW",
+   "FE": 2,
    "VR": [
-    0,
-    0,
-    0,
-    0,
-    0
+    2,
+    1,
+    2,
+    2,
+    1
    ],
-   "gates": {},
-   "next_action": "Soạn bài và chạy thử",
+   "gates": {
+    "G01": "PASS",
+    "G02": "PASS",
+    "G03": "PASS",
+    "G04": "PASS",
+    "G05": "PENDING",
+    "G06": "PENDING",
+    "G07": "PASS",
+    "G08": "N/A"
+   },
+   "run_id": "20270102T143200Z-chinh",
+   "replay_run_id": "20270102T143445Z-lam-lai",
+   "doc_lap": null,
+   "elapsed_sec": 164,
+   "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+   },
+   "so_anh": 7,
+   "public_url": null,
+   "public_checked_at": null,
+   "hold_reason": null,
+   "next_action": "Phiên độc lập làm theo trang",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B4-ke-toan/C01-don-hang-tu-quay-toi-so/README.md"
   },
   {
@@ -694,17 +738,39 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "QUEUED",
-   "FE": null,
+   "stage": "EVIDENCE_REVIEW",
+   "FE": 2,
    "VR": [
-    0,
-    0,
-    0,
-    0,
-    0
+    2,
+    1,
+    2,
+    2,
+    1
    ],
-   "gates": {},
-   "next_action": "Soạn bài và chạy thử",
+   "gates": {
+    "G01": "PASS",
+    "G02": "PASS",
+    "G03": "PASS",
+    "G04": "PASS",
+    "G05": "PENDING",
+    "G06": "PENDING",
+    "G07": "PASS",
+    "G08": "N/A"
+   },
+   "run_id": "20270102T142047Z-chinh",
+   "replay_run_id": "20270102T142153Z-lam-lai",
+   "doc_lap": null,
+   "elapsed_sec": 65,
+   "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+   },
+   "so_anh": 5,
+   "public_url": null,
+   "public_checked_at": null,
+   "hold_reason": null,
+   "next_action": "Phiên độc lập làm theo trang",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B4-ke-toan/C03-tien-lang-phi-o-dau/README.md"
   },
   {
@@ -715,17 +781,39 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "QUEUED",
-   "FE": null,
+   "stage": "EVIDENCE_REVIEW",
+   "FE": 2,
    "VR": [
-    0,
-    0,
-    0,
-    0,
-    0
+    2,
+    1,
+    2,
+    2,
+    1
    ],
-   "gates": {},
-   "next_action": "Soạn bài và chạy thử",
+   "gates": {
+    "G01": "PASS",
+    "G02": "PASS",
+    "G03": "PASS",
+    "G04": "PASS",
+    "G05": "PENDING",
+    "G06": "PENDING",
+    "G07": "PASS",
+    "G08": "N/A"
+   },
+   "run_id": "20270102T142256Z-chinh",
+   "replay_run_id": "20270102T142433Z-lam-lai",
+   "doc_lap": null,
+   "elapsed_sec": 96,
+   "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+   },
+   "so_anh": 6,
+   "public_url": null,
+   "public_checked_at": null,
+   "hold_reason": null,
+   "next_action": "Phiên độc lập làm theo trang",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B4-ke-toan/C04-bot-nhap-lai/README.md"
   },
   {
@@ -736,17 +824,39 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "QUEUED",
-   "FE": null,
+   "stage": "EVIDENCE_REVIEW",
+   "FE": 2,
    "VR": [
-    0,
-    0,
-    0,
-    0,
-    0
+    2,
+    1,
+    2,
+    2,
+    1
    ],
-   "gates": {},
-   "next_action": "Soạn bài và chạy thử",
+   "gates": {
+    "G01": "PASS",
+    "G02": "PASS",
+    "G03": "PASS",
+    "G04": "PASS",
+    "G05": "PENDING",
+    "G06": "PENDING",
+    "G07": "PASS",
+    "G08": "N/A"
+   },
+   "run_id": "20270102T142613Z-chinh",
+   "replay_run_id": "20270102T142737Z-lam-lai",
+   "doc_lap": null,
+   "elapsed_sec": 82,
+   "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+   },
+   "so_anh": 7,
+   "public_url": null,
+   "public_checked_at": null,
+   "hold_reason": null,
+   "next_action": "Phiên độc lập làm theo trang",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B4-ke-toan/C05-kiem-moi-ngay/README.md"
   },
   {
@@ -843,28 +953,28 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "EVIDENCE_REVIEW",
+   "stage": "PAGE_READY",
    "FE": 1,
    "VR": [
     2,
-    1,
     2,
     2,
-    1
+    2,
+    2
    ],
    "gates": {
     "G01": "PASS",
     "G02": "PASS",
     "G03": "PASS",
     "G04": "PASS",
-    "G05": "PENDING",
+    "G05": "PASS",
     "G06": "PENDING",
     "G07": "PASS",
     "G08": "N/A"
    },
    "run_id": "20270102T142017Z-chinh",
    "replay_run_id": "20270102T142139Z-lam-lai",
-   "doc_lap": "FAIL",
+   "doc_lap": "PASS",
    "elapsed_sec": 80,
    "app": {
     "ten": "ketoan",
@@ -875,7 +985,7 @@
    "public_url": null,
    "public_checked_at": null,
    "hold_reason": null,
-   "next_action": "Phiên độc lập làm theo trang",
+   "next_action": "Công khai rồi kiểm URL",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B5-tai-chinh/C03-thu-hoi-tien-cua-minh/README.md"
   },
   {
@@ -886,28 +996,28 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "EVIDENCE_REVIEW",
+   "stage": "PAGE_READY",
    "FE": 2,
    "VR": [
     2,
-    1,
     2,
     2,
-    1
+    2,
+    2
    ],
    "gates": {
     "G01": "PASS",
     "G02": "PASS",
     "G03": "PASS",
     "G04": "PASS",
-    "G05": "PENDING",
+    "G05": "PASS",
     "G06": "PENDING",
     "G07": "PASS",
     "G08": "N/A"
    },
    "run_id": "20270102T141107Z-chinh",
    "replay_run_id": "20270102T141219Z-lam-lai",
-   "doc_lap": "FAIL",
+   "doc_lap": "PASS",
    "elapsed_sec": 70,
    "app": {
     "ten": "ketoan",
@@ -918,7 +1028,7 @@
    "public_url": null,
    "public_checked_at": null,
    "hold_reason": null,
-   "next_action": "Phiên độc lập làm theo trang",
+   "next_action": "Công khai rồi kiểm URL",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B5-tai-chinh/C04-quay-vong-von/README.md"
   },
   {

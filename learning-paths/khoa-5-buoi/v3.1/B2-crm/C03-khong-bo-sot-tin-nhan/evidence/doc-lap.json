@@ -1,0 +1,48 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T14:41:56.923Z",
+  "ket_qua": {
+    "dang_cho": 5,
+    "nguoi_giu": "Chủ shop (dev)",
+    "cua_toi": 1,
+    "nhap_con_nguyen": true,
+    "tin_da_gui": 0,
+    "luc_15": {
+      "du": 3,
+      "sap": 1,
+      "qua": 0
+    },
+    "luc_17": {
+      "du": 3,
+      "sap": 2,
+      "qua": 1,
+      "ket_qua": "Có việc quá hẹn, làm trước"
+    },
+    "sai": {
+      "dong_huong": "Thiếu giờ hẹn",
+      "du": 2,
+      "qua": 0,
+      "sap": 2,
+      "ket_qua": "Còn việc chưa đủ"
+    },
+    "tu_lam": {
+      "cua_toi": 2,
+      "du": 5,
+      "sap": 3,
+      "qua": 0,
+      "huong": "Xong",
+      "chi": "Còn giờ"
+    },
+    "excel": "Excel 16 thật, dấu thập phân là dấu chấm; không ô nào bị cắt chữ"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [],
+  "gop_y": [
+    "“Hẹn xong trước mấy giờ” mà lúc đúng 17 giờ, việc hẹn 17 vẫn báo “Sắp tới hẹn”: đã hết giờ rồi. Đổi công thức sang >= hoặc đổi lời.",
+    "Giá 390.000đ: trang nói lấy từ bình luận cũ nhưng khung chat đang mở không có giá; nó ở dòng Nguyễn Thu Hương thứ hai.",
+    "Màn 1366x768 chỉ thấy khoảng 4 khách ở Chờ trả lời, phải kéo xuống mới thấy Cô Chi.",
+    "Ảnh 05-check khoanh gần hết màn nên không chỉ vào đâu; ảnh 06-result, 07-thieu-hen khoanh cả phiếu."
+  ]
+}

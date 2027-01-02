@@ -1,0 +1,106 @@
+{
+ "title": "Bảng kiểm cuối ngày",
+ "dau": [
+  1
+ ],
+ "nhap": [
+  "B2",
+  "C2",
+  "F2",
+  "B3",
+  "C3",
+  "F3",
+  "B4",
+  "C4",
+  "F4",
+  "B5",
+  "C5",
+  "F5",
+  "B6",
+  "C6",
+  "F6"
+ ],
+ "rows": [
+  [
+   "Mục kiểm",
+   "Trên Open Kiot",
+   "Số đối chiếu",
+   "Lệch",
+   "Kết quả",
+   "Ai xử lý",
+   "Số đối chiếu lấy ở đâu"
+  ],
+  [
+   "Số đơn",
+   "",
+   "",
+   "=B2-C2",
+   "=IF(AND(B2=0,C2=0),\"\",IF(D2=0,\"Khớp\",\"Lệch\"))",
+   "",
+   "Đếm chứng từ kế toán"
+  ],
+  [
+   "Tiền bán trong ngày (đ)",
+   "",
+   "",
+   "=B3-C3",
+   "=IF(AND(B3=0,C3=0),\"\",IF(D3=0,\"Khớp\",\"Lệch\"))",
+   "",
+   "Cộng chứng từ kế toán"
+  ],
+  [
+   "Tiền mặt trong két (đ)",
+   "",
+   "",
+   "=B4-C4",
+   "=IF(AND(B4=0,C4=0),\"\",IF(D4=0,\"Khớp\",\"Lệch\"))",
+   "",
+   "Tự đếm két"
+  ],
+  [
+   "Sản phẩm A còn lại",
+   "",
+   "",
+   "=B5-C5",
+   "=IF(AND(B5=0,C5=0),\"\",IF(D5=0,\"Khớp\",\"Lệch\"))",
+   "",
+   "Tự đếm trên kệ"
+  ],
+  [
+   "Túi đựng còn lại",
+   "",
+   "",
+   "=B6-C6",
+   "=IF(AND(B6=0,C6=0),\"\",IF(D6=0,\"Khớp\",\"Lệch\"))",
+   "",
+   "Tự đếm trên kệ"
+  ],
+  [
+   "Số mục lệch",
+   "=COUNTIF(E2:E6,\"Lệch\")",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Mục lệch chưa có người xử lý",
+   "=IF(AND(E2=\"Lệch\",COUNTIF(F2:F2,\"\")=1),1,0)+IF(AND(E3=\"Lệch\",COUNTIF(F3:F3,\"\")=1),1,0)+IF(AND(E4=\"Lệch\",COUNTIF(F4:F4,\"\")=1),1,0)+IF(AND(E5=\"Lệch\",COUNTIF(F5:F5,\"\")=1),1,0)+IF(AND(E6=\"Lệch\",COUNTIF(F6:F6,\"\")=1),1,0)",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Kết luận",
+   "=IF(OR(B2=0,B3=0,B4=0,C4=0),\"Chưa điền đủ\",IF(B7=0,\"Khớp hết\",IF(B8>0,\"Còn mục chưa giao\",\"Đã giao hết việc\")))",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ ]
+}

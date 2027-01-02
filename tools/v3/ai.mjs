@@ -56,7 +56,8 @@ export function kiemAI(goc = GOC) {
   ok([G.phat_hanh.nen, ...G.phat_hanh.module].every((m) => /^[0-9a-f]{40}$/.test(m.commit)), 'Gói: commit phải đủ 40 ký tự');
   ok(G.trang_thai === 'DANG_KY_QUAN_TAM' || (G.gia && G.checkout && G.chinh_sach_cap_nhat && G.cong.every((c) => c[1] === 'DAT')), 'Gói: chưa đủ cổng thì chỉ nhận đăng ký quan tâm');
   const LO = /(eyJ[\w-]{20,}\.|Bearer\s+[\w.-]{12,}|\bkt_[A-Za-z0-9]{12,}|sk-\w{20,})/, NGOAI = /open[-_ ]?(crm|pos)\b/i;
-  const quet = (d) => { for (const e of readdirSync(d, { withFileTypes: true })) { const p = join(d, e.name); if (e.isDirectory()) { quet(p); continue; } if (!/\.(json|md|mjs)$/.test(e.name)) continue; const s = readFileSync(p, 'utf8'), f = p.slice(goc.length + 1).replace(/\\/g, '/'); ok(!LO.test(s), `${f}: có dấu hiệu lộ khoá`); if (!/\/(goi\/goi\.json|GOI\.md)$/.test(f)) ok(!NGOAI.test(s), `${f}: nhắc Open CRM hoặc Open POS, ngoài phạm vi khóa học`); } };
+  // doc-lap.json là lời người chấm ghi lại chữ thấy trên màn hình, không phải lời dạy
+  const quet = (d) => { for (const e of readdirSync(d, { withFileTypes: true })) { const p = join(d, e.name); if (e.isDirectory()) { quet(p); continue; } if (!/\.(json|md|mjs)$/.test(e.name)) continue; const s = readFileSync(p, 'utf8'), f = p.slice(goc.length + 1).replace(/\\/g, '/'); ok(!LO.test(s), `${f}: có dấu hiệu lộ khoá`); if (!/\/(goi\/goi\.json|GOI\.md|evidence\/doc-lap\.json)$/.test(f)) ok(!NGOAI.test(s), `${f}: nhắc Open CRM hoặc Open POS, ngoài phạm vi khóa học`); } };
   quet(join(goc, V3));
   return loi;
 }

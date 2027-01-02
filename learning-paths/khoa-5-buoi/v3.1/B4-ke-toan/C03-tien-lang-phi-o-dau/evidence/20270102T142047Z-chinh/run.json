@@ -1,0 +1,218 @@
+{
+  "run_id": "20270102T142047Z-chinh",
+  "chapter_id": "V3.1.B4.C03",
+  "kind": "chinh",
+  "curriculum_version": "V3.1",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt tháng 01/2027; chuan-bi.mjs lập năm phiếu chi: thuê cửa hàng 1.200.000đ, điện nước 300.000đ, giao hàng 500.000đ hai phiếu, túi đựng 100.000đ",
+  "phieu_sha": "a250f257569210e5e5e902a05ec5d9fc2371201f6963d0248c74e9ea69d28cfc",
+  "kich_ban_sha": "b34950def396a219d61f46fa53c79df57b5cf70bd537a09f2026e70f39281328",
+  "started_at": "2027-01-02T14:20:47.358Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "thue",
+      "nhan": "Thuê cửa hàng",
+      "value": 1200000,
+      "unit": "đ"
+    },
+    {
+      "id": "dien-nuoc",
+      "nhan": "Điện nước",
+      "value": 300000,
+      "unit": "đ"
+    },
+    {
+      "id": "giao-hang",
+      "nhan": "Giao hàng, cộng hai dòng",
+      "value": 1000000,
+      "unit": "đ"
+    },
+    {
+      "id": "tui",
+      "nhan": "Túi đựng hàng",
+      "value": 100000,
+      "unit": "đ"
+    },
+    {
+      "id": "cong",
+      "nhan": "Cộng các khoản chi",
+      "value": 2600000,
+      "unit": "đ"
+    },
+    {
+      "id": "vuot",
+      "nhan": "Giao hàng vượt mức bình thường",
+      "value": 500000,
+      "unit": "đ"
+    },
+    {
+      "id": "so-khoan",
+      "nhan": "Số khoản cần xem lại",
+      "value": 1,
+      "unit": "khoản"
+    },
+    {
+      "id": "so-phieu",
+      "nhan": "Số phiếu chi giao hàng",
+      "value": 2,
+      "unit": "phiếu"
+    },
+    {
+      "id": "moi-phieu",
+      "nhan": "Số tiền mỗi phiếu chi giao hàng",
+      "value": 500000,
+      "unit": "đ"
+    },
+    {
+      "id": "kiem",
+      "nhan": "Ô Kiểm",
+      "value": "Đã có việc để kiểm"
+    }
+  ],
+  "actual": [
+    {
+      "id": "thue",
+      "value": 1200000,
+      "khop": true
+    },
+    {
+      "id": "dien-nuoc",
+      "value": 300000,
+      "khop": true
+    },
+    {
+      "id": "giao-hang",
+      "value": 1000000,
+      "khop": true
+    },
+    {
+      "id": "tui",
+      "value": 100000,
+      "khop": true
+    },
+    {
+      "id": "so-phieu",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "moi-phieu",
+      "value": 500000,
+      "khop": true
+    },
+    {
+      "id": "cong",
+      "value": 2600000,
+      "khop": true
+    },
+    {
+      "id": "vuot",
+      "value": 500000,
+      "khop": true
+    },
+    {
+      "id": "so-khoan",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "kiem",
+      "value": "Đã có việc để kiểm",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T142047Z-chinh/01-khoan-chi.png",
+      "step": 1,
+      "file": "01-khoan-chi.png",
+      "sha256": "fb78aca91c0dd066f97262644c3fd3b3ba9adff10a6643390a70c4d3e1e9213d",
+      "raw_sha256": "74612a93bd04dcfdf35e7dcb04cfdd936c4f9410333276e7329b6ffb44a627f9",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/bao-cao/chi-tiet-chi-phi-khoan-muc",
+      "at": "2027-01-02T14:21:23.106Z",
+      "alt": "Chi tiết chi phí tháng 01/2027 có năm dòng, trong đó hai dòng Trả tiền giao hàng, tổng cộng 2.600.000"
+    },
+    {
+      "id": "20270102T142047Z-chinh/02-hai-phieu.png",
+      "step": 3,
+      "file": "02-hai-phieu.png",
+      "sha256": "034fff8ce4ecbe69527ad70556a4dce1dab9e45912b7ab1a961b8b81a1cf56eb",
+      "raw_sha256": "3fa3e1bccb3ed893850801b33c957d1159ad790835b1acafe3ccfc0d0a244668",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/quy/thu-chi",
+      "at": "2027-01-02T14:21:28.174Z",
+      "alt": "Màn Thu, chi tiền lọc chữ giao hàng: hai phiếu chi khác số, cùng ngày 02/01/2027, cùng 500.000"
+    },
+    {
+      "id": "20270102T142047Z-chinh/03-so-muc.png",
+      "step": 2,
+      "file": "03-so-muc.png",
+      "sha256": "bbd096ba450637a987a7cc081de9dff83b9c495933aa3dfa5e12523e1b4c392d",
+      "raw_sha256": "5b341e8f78ead568a2e2962f0b8a632f5783dcc9ea7d0cc42bb17c5105246030",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:21:31.108Z",
+      "alt": "Phiếu so với mức bình thường: giao hàng vượt 500.000, cần xem lại; ba khoản kia bình thường"
+    },
+    {
+      "id": "20270102T142047Z-chinh/04-check.png",
+      "step": 4,
+      "file": "04-check.png",
+      "sha256": "71401ee27a416c7815ba1bd11443712f2a34269d7f73b3ce6ea670f6a0260a42",
+      "raw_sha256": "127c37114c720c917e6c27f0cac1b90a198a790b4b6f0874a35cee64536a4244",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:21:32.925Z",
+      "alt": "Phiếu đã ghi khoản đang nghi 500.000, người cần hỏi và mức tháng sau; ô Kiểm báo Đã có việc để kiểm"
+    },
+    {
+      "id": "20270102T142047Z-chinh/05-lay-so-da-chi.png",
+      "step": "ca-sai",
+      "file": "05-lay-so-da-chi.png",
+      "sha256": "7e8a20c4fbccd5ac99c87a87f72761a3eee024a23a70ffab488c5503d2fdfa1a",
+      "raw_sha256": "a682f9aa9128c3a2f503a5aeb42aba80863871bf5764f5bc31dcc5e22c46fcd3",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:21:51.835Z",
+      "alt": "Lấy chính số đã chi làm mức bình thường: giao hàng thành Bình thường, không còn khoản nào cần xem lại"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Lấy số đã chi làm mức bình thường thì khoản vượt biến mất",
+      "dat": true,
+      "thay": "0 khoản cần xem lại; Không có khoản vượt"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:21:52.255Z",
+  "elapsed_sec": 65
+}

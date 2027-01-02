@@ -121,6 +121,6 @@ Số đơn 300.000đ vừa ghi và ảnh chi tiết đơn. Bài cuối buổi n�
 
 ---
 
-[← Bài trước: Khách hàng của tôi được lưu ở đâu?](../../B1-lam-chu-cong-nghe/C01-khach-hang-luu-o-dau/README.md) · [Mục lục](../../README.md)
+[← Bài trước: Khách hàng của tôi được lưu ở đâu?](../../B1-lam-chu-cong-nghe/C01-khach-hang-luu-o-dau/README.md) · [Mục lục](../../README.md) · [Bài sau →: Tiền và số liệu của tôi được quản ở đâu?](../../B1-lam-chu-cong-nghe/C03-tien-va-so-lieu-o-dau/README.md)
 
 <sub>V3.1.B1.C02 · chạy trên Open Kiot bản [60d4842c](https://github.com/hoanganh8389/open-kiot/tree/60d4842cf72cab2302deb26784cb4e38c6c237d5) · cập nhật 2027-01-02 · dữ liệu mẫu, không phải khách thật</sub>

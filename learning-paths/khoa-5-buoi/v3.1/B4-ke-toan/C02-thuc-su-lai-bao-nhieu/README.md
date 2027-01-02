@@ -129,6 +129,6 @@ Phiếu tính lãi đã điền, ghi rõ tháng 01/2027. Cuối mỗi tháng, ch
 
 ---
 
-[Mục lục](../../README.md)
+[← Bài trước: Một đơn hàng đi từ quầy tới sổ sách thế nào?](../../B4-ke-toan/C01-don-hang-tu-quay-toi-so/README.md) · [Mục lục](../../README.md) · [Bài sau →: Tiền đang bị lãng phí ở đâu?](../../B4-ke-toan/C03-tien-lang-phi-o-dau/README.md)
 
 <sub>V3.1.B4.C02 · chạy trên Open Kế Toán bản [7e652a00](https://github.com/hoanganh8389/open-ketoan/tree/7e652a00b6f3dcfb62a0f467922971ec601f045c) · cập nhật 2027-01-02 · dữ liệu mẫu, không phải khách thật</sub>

@@ -1,74 +1,61 @@
 {
   "result": "PASS",
   "by": "phiên AI độc lập",
-  "at": "2027-01-02T11:18:07.065Z",
+  "at": "2027-01-02T14:41:56.923Z",
   "ket_qua": {
     "lien_he": 5,
     "loc_dang_hoi": 4,
-    "bo_qua": [
-      "Anh Bình"
-    ],
-    "duoc_soan": [
-      "Anh Khoa - sỉ HN",
-      "Nguyễn Thu Hương",
-      "Chị An"
-    ],
-    "tin_mau_1": [
-      "Chào Chị An, món bạn hỏi shop đã ghi lại. Bạn cần thêm ảnh hay số đo thì nhắn shop nhé.",
-      "Chào Nguyễn Thu Hương, món bạn hỏi shop đã ghi lại. Bạn cần thêm ảnh hay số đo thì nhắn shop nhé.",
-      "Chào Anh Khoa, món bạn hỏi shop đã ghi lại. Bạn cần thêm ảnh hay số đo thì nhắn shop nhé."
-    ],
-    "phieu_vi_du": {
-      "phut_cu": 6,
-      "phut_moi": 4,
-      "ns_cu": 0.5,
-      "ns_moi": 0.75,
-      "he_so": 1.5
+    "duoc_soan": 3,
+    "mau_da_luu": 2,
+    "tin_dung_ten": 3,
+    "tin_da_gui": 0,
+    "vi_du": {
+      "phut": [
+        6,
+        4
+      ],
+      "nang_suat": [
+        0.5,
+        0.75
+      ],
+      "he_so": 1.5,
+      "ket_luan": "Hai cách cùng đủ chuẩn, so được"
     },
-    "thu_sai": {
-      "dong_anh_binh": "Sai: khách đã từ chối",
+    "sai": {
+      "anh_binh": "Sai: khách đã từ chối",
       "ho_so_dung": 3,
-      "so_loi": 1,
-      "ns_moi": 0.75,
-      "he_so": "Sửa lỗi trước",
-      "sau_khi_xoa": 1.5
+      "nang_suat": 0.75,
+      "he_so": "Sửa lỗi trước"
     },
     "tu_lam": {
       "phut_la_so_gia_dinh": true,
-      "phut_cu": 5,
-      "phut_moi": 2,
-      "ns_cu": 0.6,
-      "ns_moi": 1.5,
-      "he_so": 2.5,
-      "tin_mau_2": [
-        "Chào Chị An, bạn có cần xem thêm ảnh thật của món đang hỏi không? Nhắn shop, shop chụp cho xem nhé.",
-        "Chào Nguyễn Thu Hương, bạn có cần xem thêm ảnh thật của món đang hỏi không? Nhắn shop, shop chụp cho xem nhé.",
-        "Chào Anh Khoa, bạn có cần xem thêm ảnh thật của món đang hỏi không? Nhắn shop, shop chụp cho xem nhé."
-      ]
+      "phut": [
+        2,
+        2.5
+      ],
+      "nang_suat": [
+        1.5,
+        1.2
+      ],
+      "he_so": 0.8
     },
-    "tin_da_gui": 0,
-    "anh_binh_co_chi_trong": true,
-    "cach_tinh_phieu": "tinhPhieu trong chung.mjs, không mở bằng Excel"
+    "go_dau_phay": "2,5 trong Excel dùng dấu chấm ra #VALUE! ở năng suất và hệ số, kết luận vẫn ghi so được",
+    "loc_co_san": {
+      "bo_khach_tu_choi": "vẫn 5 liên hệ, còn Anh Bình",
+      "khach_tu_choi": 0
+    },
+    "excel": "Excel 16 thật, dấu thập phân là dấu chấm; không ô nào bị cắt chữ"
   },
   "ca_sai": true,
   "tu_lam": true,
   "ket": [
-    "Nhỏ, đoán đúng ngay: bước 2 không nói gọi Nguyễn Thu Hương thế nào (bước 1 gọi 'chị Hương'). Gõ tay 'Chị Hương', nhưng mẫu chèn ra 'Nguyễn Thu Hương'; trang không nói tên trống xưng hô có được chấm Đ không. Tôi chấm Đ.",
-    "Nhỏ, đoán đúng ngay: bước 5 bảo gõ số phút (của mình) nhưng ảnh, câu Bạn sẽ thấy và phần Thử làm sai đều cần 6 và 4. Trang không bảo gõ 6 và 4. Tôi gõ 6 và 4.",
-    "Nhỏ: Chuẩn bị bảo lượt đầu chỉ xem qua rồi mới bấm giờ ở Đến lượt bạn, nhưng bước 2, 3, 4 lại bảo bấm giờ và ghi số phút. Tôi làm theo từng bước."
+    "Nhỏ: “Lẻ 30 giây thì tính là nửa phút” không nói gõ 2,5 hay 2.5. Gõ dấu phẩy trên Excel tiếng Anh ra #VALUE!, trang bài này không có lời chỉ cách sửa (bài 5 có).",
+    "Nhỏ: bài 1 vừa dạy nút “Khách từ chối nhận tin”. Ở bài này bấm nút lọc “Bỏ khách từ chối nhận tin” vẫn còn Anh Bình, vì anh chỉ mang nhãn. Trang không nhắc; phải nhìn nhãn mới đúng."
   ],
   "gop_y": [
-    "Phiếu: dòng 'Hồ sơ được soạn' hiện 3 cả khi chưa soạn tin nào; nên là 'Hồ sơ được phép soạn'.",
-    "Bước 1: nhãn Đang hỏi ở hàng thứ hai, dưới các thẻ Liên hệ, Nhóm; không phải 'hàng trên cùng'.",
-    "Chữ 'hồ sơ' dùng ở bước 5 mà chưa giải thích là một tin soạn đúng cho một khách.",
-    "Hộp thư có hai dòng Nguyễn Thu Hương; Đến lượt bạn chỉ ghi 'chị Hương', không nhắc chọn dòng 'Còn size M không shop?'.",
-    "Bài so công bằng chưa trọn: cách mới luôn làm sau, khi đã quen lời; cách mới gồm cả phút tạo mẫu nên với 3 khách có thể chậm hơn. Nên nói trước là hệ số có thể dưới 1.",
-    "Phần mềm: Chị An và Nguyễn Thu Hương có hình nữ ở Hộp thư nhưng hình nam ở Danh bạ; số đếm trên thẻ Liên hệ gần như không đọc được; màn hiện chữ kỹ thuật 'PHASE-011 Send Guard', 'cake.quick_reply'."
+    "Kết luận của phiếu vẫn ghi “Hai cách cùng đủ chuẩn, so được” khi chưa có phút hoặc khi hệ số lỗi.",
+    "Phiếu rất rộng (khoảng 260 ký tự); cột Kiểm cách mới dễ nằm ngoài màn laptop, trong khi cột B, C, D, F thừa chỗ.",
+    "Nhãn chưa chọn ở khung chat là chữ trắng trên nền nhạt, khó đọc."
   ],
-  "tu_lam_khong_thay_dap_an": {
-    "by": "cùng phiên, chỉ được đưa bản trang đã cắt đáp án và ảnh",
-    "at": "2027-01-02",
-    "khop_dap_an": true
-  },
-  "sau_gop_y": "Làm trên bản chữ trước khi sửa. Đã sửa ba chỗ kẹt và nhãn phiếu theo góp ý, rồi chạy lại hai lượt bằng kịch bản; chưa có phiên độc lập làm lại trên bản chữ mới. Chưa đo được thời gian người thật."
+  "luu_y": "Người làm đã lỡ đọc doc-lap.json cũ của bài này trước khi làm, nên bài này không hoàn toàn mù. Số phút là số giả định, không đo người thật."
 }

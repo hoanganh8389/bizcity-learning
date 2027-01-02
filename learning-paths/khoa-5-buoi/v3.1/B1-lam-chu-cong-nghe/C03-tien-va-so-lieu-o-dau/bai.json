@@ -1,0 +1,86 @@
+{
+ "app": "ketoan",
+ "fixture": "An Việt tháng 01/2027: góp 20.000.000đ, mua hàng trả 10.000.000đ, bán 60 cái × 150.000đ cho Khách mẫu Bình, khách trả 3.000.000đ",
+ "FE": 3,
+ "tra_loi": "Khách nằm ở phần mềm khách hàng, đơn nằm ở máy bán, còn tiền và công nợ nằm ở phần mềm kế toán. Một con số chỉ đáng tin khi bạn mở được tới tờ chứng từ sinh ra nó.",
+ "mo_ta": "Tìm xem tiền và số liệu cửa hàng nằm ở đâu: đọc số tiền trên trang Tổng quan, mở sổ quỹ, lần tới tận hóa đơn gốc rồi xem khách còn nợ. Có ảnh.",
+ "mo_dau": "Có người hỏi: “Cửa hàng mình đang có bao nhiêu tiền?”. Bạn mở máy, đọc một con số. Người ta hỏi tiếp: “Số đó ở đâu ra?”. Bài này đi từ một con số trên màn hình tới đúng tờ hóa đơn đã tạo ra nó.",
+ "claim": "Tôi biết tiền và số liệu của mình nằm ở đâu, và lần được tới chứng từ gốc.",
+ "ket_qua": "Bạn có một tờ ghi chú: cửa hàng mẫu có 13.000.000đ, khách nợ 6.000.000đ, mỗi số kèm tên báo cáo, tháng và số chứng từ.",
+ "cot_loi": ["cuoi-ky", "tien-hang", "khach-no"],
+ "chuan_bi": [
+  "Mở bản thử Open Kế Toán, đăng nhập bằng thông tin lớp học mà người phụ trách lớp đưa cho bạn: **đơn vị**, **email** và **mật khẩu**.",
+  "Bấm nút vàng **Chọn chi nhánh** ở trên cùng, chọn **An Việt - Cửa hàng 1**. Nút đổi thành **AV01** là đúng.",
+  "Lấy một tờ giấy, kẻ bốn cột: **Con số**, **Xem ở đâu**, **Tháng nào**, **Chứng từ nào**."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Đọc số tiền đang có",
+   "lam": "Ở trang **Tổng quan**, bấm **Thu gọn** ở cuối cột bên trái cho màn hình rộng ra. Tìm khung **Tình hình tài chính**, đọc ô **Tiền** và ô **Phải thu**. Chép hai số ra giấy.",
+   "anh": "tong-quan",
+   "thay": "**Tiền** 13.000.000, **Phải thu** 6.000.000. Phải thu là tiền khách còn nợ bạn. Khoan chép ô **Lợi nhuận**: đầu tháng, ô này chưa trừ vốn của hàng đã bán."
+  },
+  {
+   "tieu_de": "Hỏi: 13 triệu ở đâu ra?",
+   "lam": "Bấm **Báo cáo** ở trên cùng, gõ `sổ quỹ` vào ô tìm, bấm **Sổ quỹ tiền mặt**. Gõ `01/01/2027` vào ô ngày đầu, `31/01/2027` vào ô ngày cuối, rồi bấm **Tìm kiếm**.",
+   "anh": "so-quy",
+   "thay": "Đầu kỳ 20.000.000, thu 3.000.000 ở phiếu **BH0001**, chi 10.000.000 ở phiếu **PC0001**. **Số tồn cuối kỳ** 13.000.000, đúng bằng ô **Tiền** lúc nãy. Mỗi dòng đều có số chứng từ."
+  },
+  {
+   "tieu_de": "Mở tận tờ hóa đơn gốc",
+   "lam": "Bấm vào chữ **BH0001** trong sổ quỹ. Xem dòng hàng và ô **Đã thanh toán**. Xem xong, nhấn **Esc** để đóng. Chỉ đọc, đừng bấm nút nào khác.",
+   "anh": "chung-tu",
+   "thay": "Tờ hóa đơn ghi 60 Sản phẩm A, thành tiền 9.000.000, khách mới trả 3.000.000. Vậy bán được 9 triệu nhưng tiền vào két chỉ có 3 triệu."
+  },
+  {
+   "tieu_de": "Tìm phần tiền còn lại",
+   "lam": "Bấm **Báo cáo**, gõ `công nợ phải thu`, bấm **Tổng hợp công nợ phải thu khách hàng**. Chọn lại tháng 01/2027 như ở bước 2.",
+   "anh": "cong-no",
+   "thay": "**Khách mẫu Bình** còn nợ 6.000.000. Lấy 9.000.000 trên hóa đơn trừ 3.000.000 đã trả là vừa đúng. Phần còn thiếu không mất đi đâu, nó đang ở chỗ khách."
+  },
+  {
+   "tieu_de": "Ghi lại chỗ ở của từng con số",
+   "lam": "Điền tờ giấy. Dòng một: 13.000.000, **Sổ quỹ tiền mặt**, tháng 01/2027, BH0001 và PC0001. Dòng hai: 6.000.000, **Tổng hợp công nợ phải thu khách hàng**, tháng 01/2027, BH0001.\n\nỞ mặt sau, ghi ba dòng: thông tin khách ở **Open Cake**; đơn bán và hàng ở quầy trong **Open Kiot**; tiền, công nợ và sổ sách ở **Open Kế Toán**.",
+   "thay": "Lần sau có ai hỏi một con số, bạn biết mở phần mềm nào, báo cáo nào và đưa ra tờ chứng từ nào."
+  }
+ ],
+ "expected": [
+  {"id": "tien", "nhan": "Ô Tiền ở trang Tổng quan", "value": 13000000, "unit": "đ"},
+  {"id": "phai-thu", "nhan": "Ô Phải thu ở trang Tổng quan", "value": 6000000, "unit": "đ"},
+  {"id": "dau-ky", "nhan": "Tiền mặt đầu kỳ", "value": 20000000, "unit": "đ"},
+  {"id": "thu", "nhan": "Tiền thu từ BH0001", "value": 3000000, "unit": "đ"},
+  {"id": "chi", "nhan": "Tiền chi ở PC0001", "value": 10000000, "unit": "đ"},
+  {"id": "cuoi-ky", "nhan": "Tiền mặt cuối kỳ", "value": 13000000, "unit": "đ"},
+  {"id": "so-cai", "nhan": "Số lượng trên hóa đơn BH0001", "value": 60, "unit": "cái"},
+  {"id": "tien-hang", "nhan": "Tiền hàng trên hóa đơn BH0001", "value": 9000000, "unit": "đ"},
+  {"id": "da-tra", "nhan": "Khách đã trả", "value": 3000000, "unit": "đ"},
+  {"id": "khach-no", "nhan": "Khách mẫu Bình còn nợ", "value": 6000000, "unit": "đ"}
+ ],
+ "ca_sai": {
+  "tieu_de": "xem nhầm tháng",
+  "lam": "Trong **Sổ quỹ tiền mặt**, gõ ngày đầu `01/12/2026`, ngày cuối `31/12/2026` rồi bấm **Tìm kiếm**.",
+  "anh": "nham-thang",
+  "thay": "Sổ báo **Không tìm thấy bản ghi nào**, cả **Số tồn đầu kỳ** lẫn **Số tồn cuối kỳ** đều là 0. Tiền không mất, chỉ là bạn đang xem tháng cửa hàng chưa có phiếu nào. Thấy số 0 thì nhìn ô ngày trước, rồi chọn lại tháng 01/2027."
+ },
+ "tu_lam": {
+  "de": "Trong **Sổ quỹ tiền mặt** tháng 01/2027, đọc dòng **PC0001**. Trả lời: (1) phiếu này chi bao nhiêu, để làm gì; (2) nếu tuần sau Khách mẫu Bình trả thêm 2.000.000đ tiền mặt thì tiền mặt và khoản khách nợ thành bao nhiêu; (3) tổng hai số đó có đổi không?",
+  "dap_an": "(1) Chi 10.000.000đ, trả tiền nhà cung cấp. (2) Tiền mặt 15.000.000đ, khách còn nợ 4.000.000đ. (3) Không đổi, vẫn là 19.000.000đ. Tiền chỉ chuyển từ chỗ khách về két của bạn."
+ },
+ "giu_lai": "Tờ ghi chú hai mặt: mặt trước là từng con số kèm chứng từ, mặt sau là số nào nằm ở phần mềm nào. Dán cạnh máy tính.",
+ "dieu_kien_dat": [
+  "Hai số 13.000.000đ và 6.000.000đ đều có tên báo cáo, tháng và số chứng từ.",
+  "Bạn tự mở được hóa đơn BH0001 từ sổ quỹ.",
+  "Bạn nói được vì sao bán 9 triệu mà két chỉ thêm 3 triệu."
+ ],
+ "luu_y": [
+  "Sổ quỹ ở phiên bản này cộng tiền của mọi chi nhánh, dù bạn đang chọn AV01. Cửa hàng mẫu chỉ có một nơi có tiền nên số vẫn đúng. Bạn có nhiều chi nhánh thì hỏi người làm kế toán trước khi dùng.",
+  "Số trong phần mềm là số trên sổ. Muốn biết két có đủ thật không, bạn vẫn phải đếm.",
+  "Ba phần mềm trong khóa học chạy riêng. Đơn bán ở quầy không tự sang sổ kế toán."
+ ],
+ "lop_phu": [
+  {"hoi": "Tiền trong ngân hàng có nằm trong sổ này không?", "dap": "Không. Sổ quỹ tiền mặt chỉ có tiền mặt. Tiền gửi ngân hàng có sổ riêng trong phần Quỹ, và nên so với sao kê của ngân hàng."},
+  {"hoi": "Số trên Tổng quan khác số trong báo cáo thì tin số nào?", "dap": "Xem lại hai bên có cùng tháng và cùng chi nhánh không. Cùng rồi mà vẫn khác thì tin số mở ra được chứng từ, và đưa chỗ khác nhau cho người làm kế toán xem."},
+  {"hoi": "Dữ liệu này có thật sự là của tôi không?", "dap": "Hãy kiểm bằng việc làm được: bạn có tài khoản quản trị không, có tự lấy dữ liệu ra được không, có bản sao lưu cất ở nơi khác không. Ba câu đều có thì bạn đang giữ dữ liệu của mình."}
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

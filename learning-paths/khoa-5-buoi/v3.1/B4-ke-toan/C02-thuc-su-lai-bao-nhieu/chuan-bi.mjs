@@ -30,7 +30,7 @@ export async function chuanBi(goc, matKhau, viec = 'nap') {
   return k.totals.closing;
 }
 
-if (process.argv[1]?.replace(/\\/g, '/').endsWith('/chuan-bi.mjs')) {
+if (process.argv[1]?.replace(/\\/g, '/').endsWith('/C02-thuc-su-lai-bao-nhieu/chuan-bi.mjs')) {
   const [viec, goc = 'http://127.0.0.1:18088'] = process.argv.slice(2);
   if (!['nap', 'go'].includes(viec) || !process.env.KT_PASSWORD) { console.error("Dùng: KT_PASSWORD='...' node chuan-bi.mjs nap|go http://127.0.0.1:<cổng>"); process.exit(2); }
   const tien = await chuanBi(goc, process.env.KT_PASSWORD, viec), dung = viec === 'nap' ? 11000000 : 13000000;

@@ -18,7 +18,7 @@ const ra = co('--nhap') ? join(ROOT, 'nhap', ma) : join(d, 'evidence', run_id), 
 if (co('--nhap')) rmSync(ra, { recursive: true, force: true });
 for (const x of [ra, tho]) mkdirSync(x, { recursive: true });
 
-const br = await chromium.launch({ channel: existsSync('C:/Program Files/Google/Chrome/Application/chrome.exe') ? 'chrome' : undefined });
+const br = await chromium.launch({ args: ['--lang=vi'], channel: existsSync('C:/Program Files/Google/Chrome/Application/chrome.exe') ? 'chrome' : undefined });
 const run = { run_id, chapter_id: ma, kind: lamLai ? 'lam-lai' : 'chinh', curriculum_version: BAN, mode: b.mode, app: bai.app ? { ten: bai.app, commit: commit(bai.app), ban_goc: 'an-viet' } : null, fixture: bai.fixture, phieu_sha: existsSync(join(d, 'phieu.json')) ? bam(readFileSync(join(d, 'phieu.json'), 'utf8').replace(/\r/g, '')) : undefined, kich_ban_sha: bam(readFileSync(join(d, 'kich-ban.mjs'), 'utf8').replace(/\r/g, '')), started_at: bd.toISOString(), timezone: 'Asia/Ho_Chi_Minh', viewport: '1440x900', expected: bai.expected, actual: [], shots: [], ca_sai: [], vai: { bai: kb.vai ?? null, ca_sai: kb.vaiCaSai ?? null }, ghi_chu: [], result: 'FAIL' };
 const LO = /(eyJ[\w-]{20,}|Bearer\s+\S{12,}|postgres:\/\/|password\s*[:=]\s*\S+|[\w.]+@gmail\.com)/i;
 let stt = 0;
@@ -44,15 +44,15 @@ async function phien(ten, viec, vai) {
   const t = {
     page, goc: bai.app ? diaChi(bai.app, ban) : null, env: (k) => env(bai.app)[k], bai, lamLai,
     mo: async (r) => { await page.goto(t.goc + r); await page.waitForLoadState('networkidle', { timeout: 2500 }).catch(() => {}); },
-    /** Chụp màn hình thật; o = locator cần khoanh. Khung khoanh vẽ trên bản sao, ảnh gốc giữ ở LAB_ROOT/tho. */
+    /** Chụp màn hình thật; o = locator cần khoanh ([a, b] gộp một khung, [[a], [b]] hai khung riêng). Khung khoanh vẽ trên bản sao, ảnh gốc giữ ở LAB_ROOT/tho. */
     chup: async (ten, step, alt, o) => {
       await page.waitForTimeout(500);
       const chu = (await page.locator('body').innerText()) + (await page.locator('input:visible').evaluateAll((x) => x.map((i) => i.value).join(' ')));
       if (LO.test(chu)) throw new Error(`Ảnh ${ten}: màn hình có dấu hiệu lộ khoá hoặc dữ liệu riêng, không lưu`);
-      const box = o ? await vung([o].flat()) : null, q = box?.o ? -1 : 3, goc = await page.screenshot(), file = `${String(++stt).padStart(2, '0')}-${ten}.png`;
+      const box = o ? await Promise.all((Array.isArray(o) && Array.isArray(o[0]) ? o : [[o].flat()]).map(vung)) : null, goc = await page.screenshot(), file = `${String(++stt).padStart(2, '0')}-${ten}.png`;
       writeFileSync(join(tho, file), goc);
       let anh = goc;
-      if (box) { const p = await ctx.newPage(); await p.setContent(`<body style="margin:0"><img style="display:block" src="data:image/png;base64,${goc.toString('base64')}"><div style="position:absolute;left:${box.x - 3 - q}px;top:${box.y - 3 - q}px;width:${box.width + 2 * q}px;height:${box.height + 2 * q}px;border:3px solid #d0021b;border-radius:8px"></div>`); await p.waitForTimeout(150); anh = await p.screenshot(); await p.close(); }
+      if (box) { const p = await ctx.newPage(); await p.setContent(`<body style="margin:0"><img style="display:block" src="data:image/png;base64,${goc.toString('base64')}">${box.map((b) => { const q = b.o ? -1 : 3; return `<div style="position:absolute;left:${b.x - 3 - q}px;top:${b.y - 3 - q}px;width:${b.width + 2 * q}px;height:${b.height + 2 * q}px;border:3px solid #d0021b;border-radius:8px"></div>`; }).join('')}`); await p.waitForTimeout(150); anh = await p.screenshot(); await p.close(); }
       writeFileSync(join(ra, file), anh);
       run.shots.push({ id: `${run_id}/${file}`, step, file, sha256: bam(anh), raw_sha256: bam(goc), phien: ten0, khoanh: !!box, source_kind: t.laPhieu ? 'WORKSHEET' : 'APP_UI', scope: t.laPhieu ? 'SIMULATED' : 'LAB', route: t.laPhieu ? 'phieu' : new URL(page.url()).hash || new URL(page.url()).pathname, at: new Date().toISOString(), alt });
     },

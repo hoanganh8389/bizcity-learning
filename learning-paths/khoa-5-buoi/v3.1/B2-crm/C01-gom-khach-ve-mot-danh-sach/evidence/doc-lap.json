@@ -1,0 +1,42 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T14:41:56.923Z",
+  "ket_qua": {
+    "khach_dau": 2,
+    "khach_sau": 4,
+    "loc_tu_choi": 1,
+    "phieu": {
+      "du": 4,
+      "dang_hoi": 3,
+      "da_mua": 1,
+      "duoc_nhan": 1,
+      "phai_hoi": 2,
+      "khong_nhan": 1,
+      "ket_qua": "Danh sách dùng được"
+    },
+    "sai": {
+      "bao": "Số / email này đã là của một khách trong danh bạ, nên không tạo thêm.",
+      "nut_them_mo": true,
+      "mo_khach": "Chị Dung",
+      "van_con": 4
+    },
+    "tu_lam": {
+      "nut": "không bấm, để Chưa rõ",
+      "danh_ba": 5,
+      "da_mua": 2,
+      "duoc_nhan": 1,
+      "phai_hoi": 3
+    },
+    "excel": "Excel 16 thật, dấu thập phân là dấu chấm; không ô nào bị cắt chữ"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Nhỏ, đoán đúng ngay: phần Thử làm sai bảo bấm “Mở khách đó” rồi bấm “Huỷ”, nhưng mở khách xong hộp thoại đã đóng, không còn nút Huỷ. Phải tự bấm Danh bạ."
+  ],
+  "gop_y": [
+    "Cột “Biết shop từ đâu” lại điền “Sổ tay ở quầy”, “Điện thoại nhân viên”: đó là nơi đang giữ số, không phải nơi khách biết shop.",
+    "“Hai người này từng nhắn cho shop” đúng, nhưng phiếu ghi chị Hương là Bình luận Facebook; nên nói cả nhắn và bình luận."
+  ]
+}

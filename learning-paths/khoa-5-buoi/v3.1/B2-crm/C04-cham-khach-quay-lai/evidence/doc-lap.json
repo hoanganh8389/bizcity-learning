@@ -1,0 +1,41 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T14:41:56.923Z",
+  "ket_qua": {
+    "chua_mua_30_ngay": 0,
+    "mua_hom_nay": 2,
+    "khong_tu_choi": 1,
+    "loi_nhap": "Chào Cô Chi, cảm ơn bạn đã mua ở shop…",
+    "tin_da_gui": 0,
+    "phieu": {
+      "qua_moc": 4,
+      "cho_nhan": 2,
+      "bi_loai": 1,
+      "hoi_truoc": 1,
+      "ket_qua": "Danh sách chờ đã rõ"
+    },
+    "sai": {
+      "phan_mem": "Khách đã từ chối nhận tin chào hàng. Chỉ trả lời điều khách hỏi.",
+      "o_chao_hang_khoa": true,
+      "chi_ha": "Sai: khách đã từ chối",
+      "bi_loai": 0,
+      "ket_qua": "Phải bỏ người đã từ chối"
+    },
+    "tu_lam": {
+      "qua_moc": 2,
+      "cho_nhan": 1,
+      "hoi_truoc": 0,
+      "tin_nhan_nhanh": 2
+    },
+    "excel": "Excel 16 thật, dấu thập phân là dấu chấm; không ô nào bị cắt chữ"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [],
+  "gop_y": [
+    "Ô ngày theo ngôn ngữ trình duyệt: ảnh hiện 01/02/2027 cho ngày 2 tháng 1. Người gõ 02/01 sẽ thành 1 tháng 2. Nên bảo bấm hình lịch rồi chọn hôm nay.",
+    "Ảnh 06 chỉ khoanh dòng chữ, chưa khoanh ô Tin chào hàng bị mờ mà lời bảo bấm thử.",
+    "Ảnh 05 khoanh cả phiếu."
+  ]
+}
