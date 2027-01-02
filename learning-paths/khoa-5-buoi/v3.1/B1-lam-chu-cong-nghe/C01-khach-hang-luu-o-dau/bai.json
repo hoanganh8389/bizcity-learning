@@ -1,0 +1,39 @@
+{
+ "app": "cake", "fixture": "Shop Hoa Mai: 2 khách mẫu có sẵn", "FE": 3,
+ "tra_loi": "Hồ sơ khách nằm trong cơ sở dữ liệu của Open Cake, trên máy chủ đang chạy phần mềm của shop. Nó không nằm trong một chiếc điện thoại hay một cửa sổ trình duyệt, nên mở ở đâu, đăng nhập đúng tài khoản là thấy lại.",
+ "mo_ta": "Mở hồ sơ một khách trong CRM, ghi thêm điều shop biết, rồi mở lại từ trình duyệt khác để thấy khách được lưu ở đâu. Bài thực hành 15 phút.",
+ "cot_loi": ["lien-he", "tim-lai", "noi-khac"],
+ "mo_dau": "Chị Hương quay lại hỏi chiếc váy tuần trước, mà người từng tư vấn cho chị hôm nay nghỉ. Chị mặc size nào, shop đã báo giá bao nhiêu? Nếu câu trả lời nằm trong máy riêng của một nhân viên thì shop đang không giữ được khách.",
+ "claim": "Tôi chỉ ra được hồ sơ khách nằm ở đâu và tự tìm lại được.",
+ "ket_qua": "Bạn có hồ sơ của một khách với cỡ áo vừa ghi thêm, mở lại được từ một trình duyệt khác, và địa chỉ của đúng hồ sơ đó.",
+ "chuan_bi": [
+  "Mở **Open Cake** bản thử. Góc trên có chữ **Shop Hoa Mai** là đúng chỗ.",
+  "Chuẩn bị thêm một trình duyệt thứ hai trên cùng máy, ví dụ đang dùng Chrome thì mở thêm Edge. Chỉ có một trình duyệt thì mở cửa sổ ẩn danh.",
+  "Khách trong bản thử đều là giả. Đừng gõ khách thật vào."
+ ],
+ "steps": [
+  {"tieu_de": "Mở danh bạ của shop", "lam": "Ở cột biểu tượng bên trái, bấm **Danh bạ** (hình tấm thẻ).", "anh": "start", "thay": "Danh sách có **2 liên hệ**: Anh Khoa và Nguyễn Thu Hương. Đây là khách của shop, không phải danh bạ điện thoại của một người."},
+  {"tieu_de": "Xem hồ sơ một khách", "lam": "Bấm vào **Nguyễn Thu Hương**. Nhìn mục **Danh tính** bên trái và **Dòng thời gian** bên phải.", "anh": "ho-so", "thay": "Chị Hương từng bình luận ở Facebook rồi nhắn vào Fanpage. Hai nơi, một hồ sơ, **3 lần trao đổi** nằm chung một chỗ, có cả giá 390.000đ shop đã báo."},
+  {"tieu_de": "Ghi thêm điều shop biết", "lam": "Trong mục **Thông tin đã lưu**, bấm **Thêm thông tin**. Ô **Loại** chọn **Cỡ**, ô **Giá trị** gõ `M`, rồi bấm **Lưu**.\n\nBôi đen địa chỉ trên thanh trình duyệt, chép lại và dán tạm vào ghi chú. Đó là địa chỉ của riêng hồ sơ này.", "anh": "ghi-co", "thay": "Mục **Thông tin đã lưu** có dòng **Cỡ: M**, kèm giờ bạn vừa ghi.", "neu_sai": "Nút **Lưu** còn mờ là do ô **Giá trị** đang trống."},
+  {"tieu_de": "Rời đi rồi tìm lại", "lam": "Bấm **Danh bạ**. Gõ `huong` vào ô **Tên, số điện thoại…**, không cần gõ dấu.", "anh": "tim-lai", "thay": "Danh sách còn đúng **1 liên hệ** là Nguyễn Thu Hương. Lần sau khách quay lại, bạn tìm theo cách này."},
+  {"tieu_de": "Mở cùng hồ sơ ở trình duyệt khác", "lam": "Mở trình duyệt thứ hai, dán địa chỉ đã chép rồi nhấn **Enter**. Nếu phần mềm hỏi đăng nhập, dùng đúng tài khoản người phụ trách lớp đưa.", "anh": "check", "thay": "Vẫn là chị Hương, vẫn **Cỡ: M**. Trình duyệt này chưa từng mở hồ sơ, vậy thông tin không nằm trong trình duyệt. Nó nằm trên máy chủ chạy Open Cake."}
+ ],
+ "expected": [
+  {"id": "lien-he", "nhan": "Khách trong danh bạ", "value": 2, "unit": "khách"},
+  {"id": "noi-nhan", "nhan": "Số nơi chị Hương từng liên hệ", "value": 2, "unit": "nơi"},
+  {"id": "lan-cham", "nhan": "Số lần trao đổi trong hồ sơ", "value": 3, "unit": "lần"},
+  {"id": "tim-lai", "nhan": "Gõ “huong”, số khách tìm thấy", "value": 1, "unit": "khách"},
+  {"id": "noi-khac", "nhan": "Cỡ của chị Hương khi mở ở trình duyệt khác", "value": "M"}
+ ],
+ "ca_sai": {"tieu_de": "để quên bộ lọc rồi tưởng mất khách", "lam": "Ở **Danh bạ**, xóa chữ trong ô tìm, rồi bấm **Khách từ chối nhận tin** ở hàng trên.", "anh": "quen-bo-loc", "thay": "Danh sách trống trơn và ghi **Không có liên hệ khớp bộ lọc**. Khách không mất: bạn đang xem nhóm chưa có ai. Bấm lại **Khách từ chối nhận tin** cho hết màu xanh, đủ **2 liên hệ** trở về."},
+ "tu_lam": {"de": "Làm lại với **Anh Khoa - sỉ HN**, không nhìn hướng dẫn.\n\n1. Đọc hồ sơ: anh nhắn từ đâu, đang cần gì?\n2. Ghi thêm một thông tin: loại **Nhu cầu**, giá trị viết bằng lời của bạn.\n3. Chép địa chỉ, ra ngoài, tìm lại bằng ô tìm, rồi mở ở trình duyệt thứ hai.\n4. Nói thành lời: nếu chiếc máy tính bạn đang ngồi bị hỏng, hồ sơ này có mất không?", "dap_an": "Anh Khoa nhắn từ **Zalo cá nhân**, có **3 lần trao đổi**, cần báo giá sỉ cho 20 bộ. Nhu cầu có thể ghi `20 bộ, chờ bảng giá sỉ`.\n\nCòn câu 4: máy bạn đang ngồi chỉ để xem. Hồ sơ mất hay còn là tùy **máy chủ** chạy Open Cake và bản sao lưu của nó. Trong lớp, máy chủ có thể chính là máy bạn đang dùng, khi đó hỏng máy là mất cả hai. Với shop của bạn, câu phải hỏi là: máy chủ đặt ở đâu, ai sao lưu?"},
+ "giu_lai": "Lưu một ảnh chụp hồ sơ và địa chỉ của nó vào thư mục lớp. Với shop thật, ghi ba điều: phần mềm giữ khách tên gì, máy chủ đặt ở đâu, ai giữ tài khoản chủ.",
+ "dieu_kien_dat": ["Bạn tìm lại được đúng khách bằng ô tìm.", "Thông tin bạn ghi vẫn còn khi mở ở trình duyệt khác.", "Bạn nói được hồ sơ nằm trên máy chủ, không nằm trong trình duyệt hay điện thoại nhân viên."],
+ "luu_y": ["Tin nhắn gốc vẫn ở Facebook và Zalo. Open Cake giữ bản ghi của shop để tra cứu.", "Mở lại được hồ sơ chưa có nghĩa là đã có bản sao lưu. Máy chủ hỏng mà chưa sao lưu thì vẫn mất."],
+ "lop_phu": [
+  {"hoi": "Người lạ có địa chỉ hồ sơ thì xem được không?", "dap": "Phần mềm đòi đăng nhập trước khi đưa danh bạ ra. Bản thử của lớp tự đăng nhập sẵn cho tiện học, nên đừng dùng bản thử cho khách thật."},
+  {"hoi": "Khách mới có tự vào danh bạ không?", "dap": "Có, khi họ nhắn tới Zalo hoặc Fanpage đã nối với phần mềm. Khách gọi điện hay ghé quầy thì bấm **Thêm khách** để ghi vào. Bài 1 của buổi sau sẽ làm việc đó."},
+  {"hoi": "Ghi sai cỡ thì sửa thế nào?", "dap": "Bấm **Thêm thông tin**, chọn lại **Cỡ** và gõ giá trị đúng. Giá trị cũ không biến mất mà chuyển xuống phần **Lịch sử**, nên bạn vẫn biết trước đó ghi gì."}
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}
