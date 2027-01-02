@@ -12,7 +12,8 @@
  "chuan_bi": [
   "Mở phiếu bằng Excel hoặc Google Trang tính. Bài này làm trên phiếu, không cần mở phần mềm.",
   "Nhớ ba chỗ: **Open Cake** giữ khách và tin nhắn. **Open Kiot** giữ đơn bán và hàng ở quầy. **Open Kế Toán** giữ chứng từ và sổ tiền.",
-  "Gõ đúng tên phần mềm như trên. Cột **Đi bằng cách nào** chỉ gõ `Chép tay` hoặc `Tự chạy`."
+  "Gõ đúng tên phần mềm như trên. Cột **Đi bằng cách nào** chỉ gõ `Chép tay` hoặc `Tự chạy`.",
+  "Ô số chỉ gõ chữ số, viết liền, ví dụ `300000`; không gõ dấu chấm, chữ “phút” hay “đ”. Việc dưới một phút thì ghi 1."
  ],
  "steps": [
   {
@@ -37,7 +38,8 @@
    "tieu_de": "Tìm chỗ nhập lại tốn nhất",
    "lam": "Điền số ví dụ vào phần **Chỗ đang nhập lại**: chép khách `8` lần, `2` phút; chép tiền bán `1` lần, `20` phút; ghi lại đơn đã mua `8` lần, `1` phút.",
    "anh": "nhap-lai",
-   "thay": "Cộng lại là 44 phút mỗi ngày. **Tốn nhất** không phải việc làm nhiều lần nhất mà là chép tiền bán vào sổ, 20 phút. Nếu chỉ sửa được một chỗ, hãy bắt đầu từ đây."
+   "thay": "Cộng lại là 44 phút mỗi ngày. **Tốn nhất** không phải việc làm nhiều lần nhất mà là chép tiền bán vào sổ, 20 phút. Nếu chỉ sửa được một chỗ, hãy bắt đầu từ đây.",
+   "neu_sai": "Thấy báo **Chỉ gõ chữ số** thì có ô đang lẫn chữ hoặc dấu. Xóa ô đó, gõ lại số, ví dụ `20`."
   },
   {
    "tieu_de": "Dò lại một đơn đã chép",
@@ -63,7 +65,7 @@
   "thay": "Dòng đó báo **Bản thử chưa tự chạy**. **Số dòng bản đồ đúng** còn 3, **Số chỗ còn chép tay** còn 2, **Kết quả** chuyển thành **Xem lại bản đồ**. Tin nhầm chỗ này thì tiền bán cả ngày không vào sổ mà không ai biết. Gõ lại `Chép tay` để sửa."
  },
  "tu_lam": {
-  "de": "Hôm sau, đơn `HD-2027-0002` bán 450.000đ nhưng lúc chép sang sổ lại thành 540.000đ. Điền vào phần **Dò lại một đơn**. Đoán trước phiếu báo gì, chênh bao nhiêu, và bạn sửa ở đâu?\n\nSau đó thay số ví dụ ở phần **Chỗ đang nhập lại** bằng số của cửa hàng bạn. Mỗi ngày bạn mất bao nhiêu phút nhập lại, chỗ nào tốn nhất?",
+  "de": "Hôm sau, đơn `HD-2027-0002` bán 450.000đ nhưng lúc chép sang sổ lại thành 540.000đ. Điền vào phần **Dò lại một đơn**. Đoán trước phiếu báo gì, chênh bao nhiêu, và bạn sửa ở đâu?\n\nSau đó thay số ví dụ ở phần **Chỗ đang nhập lại** bằng số của cửa hàng bạn, chỉ gõ chữ số. Mỗi ngày bạn mất bao nhiêu phút nhập lại, chỗ nào tốn nhất?",
   "dap_an": "Phiếu báo **Lệch**, chênh −90.000đ, **Kết quả** ghi **Dò lại đơn bị lệch**. Đơn gốc ở Open Kiot là 450.000đ nên sửa bên sổ, không sửa đơn cho khớp sổ.\n\nSố phút là của riêng cửa hàng bạn. Chưa đo bao giờ thì cứ ước lượng hôm nay, mai bấm giờ thật một lần rồi sửa lại."
  },
  "giu_lai": "Bản đồ một trang, ghi ngày lập. Ba chỗ chép tay là danh sách việc để sau này bạn hỏi người làm phần mềm: nối chỗ nào trước, và nối xong thì kiểm ra sao.",

@@ -18,6 +18,7 @@ Bạn có bản đồ một trang với 4 đường đi của dữ liệu, chỉ
 - Mở phiếu bằng Excel hoặc Google Trang tính. Bài này làm trên phiếu, không cần mở phần mềm.
 - Nhớ ba chỗ: **Open Cake** giữ khách và tin nhắn. **Open Kiot** giữ đơn bán và hàng ở quầy. **Open Kế Toán** giữ chứng từ và sổ tiền.
 - Gõ đúng tên phần mềm như trên. Cột **Đi bằng cách nào** chỉ gõ `Chép tay` hoặc `Tự chạy`.
+- Ô số chỉ gõ chữ số, viết liền, ví dụ `300000`; không gõ dấu chấm, chữ “phút” hay “đ”. Việc dưới một phút thì ghi 1.
 - Tải phiếu: [phieu.xlsx](phieu.xlsx). Ô vàng để điền, ô xanh tự tính.
 
 ## Làm theo từng bước
@@ -26,7 +27,7 @@ Bạn có bản đồ một trang với 4 đường đi của dữ liệu, chỉ
 
 Khách nhắn tin nên tên và số điện thoại đang nằm ở Open Cake. Muốn bán thì Open Kiot phải có khách này. Ở dòng **Tên, số điện thoại khách hỏi mua**, gõ `Open Cake`, `Open Kiot`, `Chép tay`.
 
-![Dòng khách hỏi mua: từ Open Cake sang Open Kiot, đang chép tay, ô Kiểm báo Đúng](evidence/20270102T142256Z-chinh/01-start.png)
+![Dòng khách hỏi mua: từ Open Cake sang Open Kiot, đang chép tay, ô Kiểm báo Đúng](evidence/20270102T144932Z-chinh/01-start.png)
 
 **Bạn sẽ thấy:** Cột **Kiểm** báo **Đúng**. **Chỗ này đang chép tay:** người bán đọc số điện thoại bên Open Cake rồi tự gõ vào Open Kiot. Số điện thoại là thứ giúp bạn nhận ra cùng một khách ở hai nơi.
 
@@ -34,7 +35,7 @@ Khách nhắn tin nên tên và số điện thoại đang nằm ở Open Cake. 
 
 Bán xong thì kho phải trừ. Đơn và kho ở quầy cùng nằm trong một phần mềm. Dòng **Số hàng đã bán, để trừ kho**, gõ `Open Kiot`, `Open Kiot`, `Tự chạy`.
 
-![Dòng trừ kho: bán và kho cùng nằm trong Open Kiot nên tự chạy](evidence/20270102T142256Z-chinh/02-kho.png)
+![Dòng trừ kho: bán và kho cùng nằm trong Open Kiot nên tự chạy](evidence/20270102T144932Z-chinh/02-kho.png)
 
 **Bạn sẽ thấy:** Dòng này **Đúng**. **Chỗ này tự chạy:** đơn chốt xong là kho trừ luôn, không ai phải nhập lại. Bạn sẽ tự tay kiểm việc này ở buổi 3.
 
@@ -44,7 +45,7 @@ Dòng **Tiền bán trong ngày, để ghi sổ**: `Open Kiot`, `Open Kế Toán
 
 Dòng **Khách đã mua gì, để chăm lại**: `Open Kiot`, `Open Cake`, `Chép tay`.
 
-![Đủ bốn dòng bản đồ đúng, ba chỗ còn chép tay](evidence/20270102T142256Z-chinh/03-so-tien.png)
+![Đủ bốn dòng bản đồ đúng, ba chỗ còn chép tay](evidence/20270102T144932Z-chinh/03-so-tien.png)
 
 **Bạn sẽ thấy:** **Số dòng bản đồ đúng** là 4, **Số chỗ còn chép tay** là 3. **Cả hai chỗ vừa điền đều đang chép tay:** bán thêm một đơn ở bản thử Open Kiot, sổ bên Open Kế Toán không tự thay đổi.
 
@@ -52,15 +53,17 @@ Dòng **Khách đã mua gì, để chăm lại**: `Open Kiot`, `Open Cake`, `Ch�
 
 Điền số ví dụ vào phần **Chỗ đang nhập lại**: chép khách `8` lần, `2` phút; chép tiền bán `1` lần, `20` phút; ghi lại đơn đã mua `8` lần, `1` phút.
 
-![Cộng 44 phút nhập lại mỗi ngày, chép tiền bán sang Open Kế Toán tốn nhất](evidence/20270102T142256Z-chinh/04-nhap-lai.png)
+![Cộng 44 phút nhập lại mỗi ngày, chép tiền bán sang Open Kế Toán tốn nhất](evidence/20270102T144932Z-chinh/04-nhap-lai.png)
 
 **Bạn sẽ thấy:** Cộng lại là 44 phút mỗi ngày. **Tốn nhất** không phải việc làm nhiều lần nhất mà là chép tiền bán vào sổ, 20 phút. Nếu chỉ sửa được một chỗ, hãy bắt đầu từ đây.
+
+**Nếu chưa đúng:** Thấy báo **Chỉ gõ chữ số** thì có ô đang lẫn chữ hoặc dấu. Xóa ô đó, gõ lại số, ví dụ `20`.
 
 ### 5. Dò lại một đơn đã chép
 
 Còn chép tay thì phải dò. Phần **Dò lại một đơn**, gõ số đơn `HD-2027-0001` và tiền `300000` vào cả hai cột. Đây là số mẫu; ở cửa hàng thật, cột đầu đọc ở Open Kiot, cột sau đọc ở Open Kế Toán.
 
-![Dò lại một đơn: số đơn và tiền khớp, bản đồ đã xong](evidence/20270102T142256Z-chinh/05-result.png)
+![Dò lại một đơn: số đơn và tiền khớp, bản đồ đã xong](evidence/20270102T144932Z-chinh/05-result.png)
 
 **Bạn sẽ thấy:** Hai dòng báo **Khớp** và **Kết quả** ghi **Bản đồ đã xong**. Giữ nguyên số đơn khi chép sang sổ thì sau này mới lần ngược lại được.
 
@@ -82,7 +85,7 @@ Còn chép tay thì phải dò. Phần **Dò lại một đơn**, gõ số đơn
 
 Ở dòng **Tiền bán trong ngày, để ghi sổ**, đổi `Chép tay` thành `Tự chạy`.
 
-![Ghi Tự chạy ở dòng tiền bán: phiếu báo bản thử chưa tự chạy](evidence/20270102T142256Z-chinh/06-tuong-tu-chay.png)
+![Ghi Tự chạy ở dòng tiền bán: phiếu báo bản thử chưa tự chạy](evidence/20270102T144932Z-chinh/06-tuong-tu-chay.png)
 
 **Điều đúng phải xảy ra:** Dòng đó báo **Bản thử chưa tự chạy**. **Số dòng bản đồ đúng** còn 3, **Số chỗ còn chép tay** còn 2, **Kết quả** chuyển thành **Xem lại bản đồ**. Tin nhầm chỗ này thì tiền bán cả ngày không vào sổ mà không ai biết. Gõ lại `Chép tay` để sửa.
 
@@ -90,7 +93,7 @@ Còn chép tay thì phải dò. Phần **Dò lại một đơn**, gõ số đơn
 
 Hôm sau, đơn `HD-2027-0002` bán 450.000đ nhưng lúc chép sang sổ lại thành 540.000đ. Điền vào phần **Dò lại một đơn**. Đoán trước phiếu báo gì, chênh bao nhiêu, và bạn sửa ở đâu?
 
-Sau đó thay số ví dụ ở phần **Chỗ đang nhập lại** bằng số của cửa hàng bạn. Mỗi ngày bạn mất bao nhiêu phút nhập lại, chỗ nào tốn nhất?
+Sau đó thay số ví dụ ở phần **Chỗ đang nhập lại** bằng số của cửa hàng bạn, chỉ gõ chữ số. Mỗi ngày bạn mất bao nhiêu phút nhập lại, chỗ nào tốn nhất?
 
 <details><summary>Xem đáp án sau khi đã tự làm</summary>
 
