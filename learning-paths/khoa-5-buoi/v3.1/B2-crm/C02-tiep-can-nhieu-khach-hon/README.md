@@ -15,7 +15,7 @@ Bạn có 1 mẫu tin lưu trong phần mềm, 3 tin đang chờ bạn duyệt c
 
 ## Chuẩn bị
 
-- Mở **Open Cake** bản thử, bấm **Danh bạ** (tấm thẻ). Thấy đủ **5 liên hệ** là đúng. Mới có 2 khách thì nhờ người phụ trách máy chạy [tệp nạp khách mẫu](nap-khach.mjs): `node nap-khach.mjs http://127.0.0.1:18120`.
+- Mở **Open Cake** bản thử, bấm **Danh bạ** (tấm thẻ). Thấy đủ **5 liên hệ** là đúng. Mới có 2 khách thì báo người phụ trách lớp nạp thêm khách mẫu.
 - Lượt đầu, xem qua 5 bước trong khoảng 4 phút. Sau đó tự làm và bấm giờ ở phần **Đến lượt bạn**. Để sẵn đồng hồ trên điện thoại.
 - Bài này chỉ soạn, không gửi. Trong ô soạn tin, **Enter là gửi**, nên đừng bấm Enter và đừng bấm nút **Gửi**.
 - Chưa có bản thử? Nhờ người phụ trách máy làm theo [trang dựng bản thử](../../../v3/CHUAN-BI.md).
@@ -105,7 +105,7 @@ Trên phiếu, gõ thêm `Đ` vào cột **Cách mới** ở dòng Anh Bình, nh
 
 ## Đến lượt bạn (7 phút)
 
-Giờ bạn tự làm với đồng hồ của mình. Mở bản thử ở một thẻ trình duyệt mới để các ô soạn trống trở lại, và xóa các chữ `Đ` cùng hai số phút trên phiếu.
+Giờ bạn tự làm với đồng hồ của mình. Xóa chữ trong cả ba ô soạn, rồi xóa các chữ `Đ` cùng hai số phút trên phiếu.
 
 1. Nghĩ một lời nhắn ngắn theo giọng của bạn, hỏi khách có cần xem thêm ảnh thật không.
 2. Cách cũ: bấm giờ, gõ lời đó từ đầu cho chị An, chị Hương và Anh Khoa. Ghi số phút, rồi xóa ba ô soạn.
@@ -147,6 +147,6 @@ Giữ **Mẫu 1** trong **Tin nhắn nhanh** và lưu phiếu kèm ngày đo. L�
 
 ---
 
-[← Bài trước: Gom khách hàng về một danh sách của doanh nghiệp](../../B2-crm/C01-gom-khach-ve-mot-danh-sach/README.md) · [Mục lục](../../README.md) · [Bài sau →: Không bỏ sót tin nhắn, không quên lịch hẹn](../../B2-crm/C03-khong-bo-sot-tin-nhan/README.md)
+[Mục lục](../../README.md)
 
 <sub>V3.1.B2.C02 · chạy trên Open Cake bản [d0a34f13](https://github.com/hoanganh8389/open-cake/tree/d0a34f13022d60b3a2a4dbbcefee4dfac3aa58dd) · cập nhật 2027-01-02 · dữ liệu mẫu, không phải khách thật</sub>
