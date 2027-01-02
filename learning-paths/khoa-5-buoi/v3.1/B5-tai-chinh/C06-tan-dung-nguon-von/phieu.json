@@ -1,0 +1,253 @@
+{
+ "title": "Kế hoạch dùng vốn 30 ngày",
+ "dau": [
+  1,
+  7,
+  17,
+  21
+ ],
+ "nhap": [
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "B6",
+  "B8",
+  "C8",
+  "D8",
+  "E8",
+  "B9",
+  "C9",
+  "D9",
+  "E9",
+  "B10",
+  "C10",
+  "D10",
+  "E10",
+  "B11",
+  "C11",
+  "D11",
+  "E11",
+  "B12",
+  "C12",
+  "D12",
+  "E12",
+  "B13",
+  "C13",
+  "D13",
+  "E13",
+  "B18",
+  "C18",
+  "B19",
+  "C19",
+  "B20",
+  "C20",
+  "B24",
+  "C22",
+  "C23",
+  "C24"
+ ],
+ "tien": [
+  "B3",
+  "B4",
+  "B5",
+  "B24",
+  "C22",
+  "C23",
+  "C24"
+ ],
+ "rows": [
+  [
+   "Muốn làm gì, đang có gì",
+   "Điền vào đây",
+   "Ghi chú",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Dùng vốn vào việc gì",
+   "",
+   "Viết cụ thể món gì, bao nhiêu",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Tiền đang có (đ)",
+   "",
+   "Sổ quỹ tiền mặt, Số tồn cuối kỳ",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Khách đang nợ (đ)",
+   "",
+   "Tổng hợp công nợ phải thu khách hàng",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Khoản dự phòng phải giữ (đ)",
+   "",
+   "Số tiền bạn không muốn đụng tới",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Vốn huy động có phải trả lại không",
+   "",
+   "Gõ: có, hoặc: không",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Bốn tuần tới",
+   "Tuần 1 (đ)",
+   "Tuần 2 (đ)",
+   "Tuần 3 (đ)",
+   "Tuần 4 (đ)",
+   "Cả tháng (đ)"
+  ],
+  [
+   "Vào: bán hàng thu tiền ngay",
+   "",
+   "",
+   "",
+   "",
+   "=SUM(B8:E8)"
+  ],
+  [
+   "Vào: thu khách nợ cũ",
+   "",
+   "",
+   "",
+   "",
+   "=SUM(B9:E9)"
+  ],
+  [
+   "Vào: vốn huy động",
+   "",
+   "",
+   "",
+   "",
+   "=SUM(B10:E10)"
+  ],
+  [
+   "Ra: các khoản đã hẹn trước",
+   "",
+   "",
+   "",
+   "",
+   "=SUM(B11:E11)"
+  ],
+  [
+   "Ra: việc ở dòng 2",
+   "",
+   "",
+   "",
+   "",
+   "=SUM(B12:E12)"
+  ],
+  [
+   "Ra: trả gốc, lãi và phí",
+   "",
+   "",
+   "",
+   "",
+   "=SUM(B13:E13)"
+  ],
+  [
+   "Còn lại nếu đúng kế hoạch",
+   "=B3+B8+B9+B10-B11-B12-B13",
+   "=B14+C8+C9+C10-C11-C12-C13",
+   "=C14+D8+D9+D10-D11-D12-D13",
+   "=D14+E8+E9+E10-E11-E12-E13",
+   ""
+  ],
+  [
+   "Còn lại nếu khách chưa trả nợ",
+   "=B14-SUM(B9:B9)",
+   "=C14-SUM(B9:C9)",
+   "=D14-SUM(B9:D9)",
+   "=E14-SUM(B9:E9)",
+   ""
+  ],
+  [
+   "Kết luận",
+   "=IF(COUNTIF(B2:B6,\"\")+IF(F12=0,1,0)>0,\"Chưa điền đủ\",IF(F9>B4,\"Thu nhiều hơn số khách đang nợ\",IF(AND(B6=\"có\",F10>0,F13=0),\"Chưa ghi tiền phải trả cho vốn huy động\",IF(MIN(B14:E15)<0,\"Có tuần hết tiền, sửa lại kế hoạch\",IF(MIN(B14:E15)<B5,\"Đủ chi nhưng lẹm vào dự phòng\",\"Đủ chi và giữ được dự phòng\")))))",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Ai làm gì",
+   "Người lo",
+   "Hạn",
+   "Xong khi nào",
+   "",
+   ""
+  ],
+  [
+   "Thu khách nợ cũ",
+   "",
+   "",
+   "Sổ quỹ có dòng thu",
+   "",
+   ""
+  ],
+  [
+   "Huy động vốn",
+   "",
+   "",
+   "Đã đọc kỹ giấy tờ, tiền đã về",
+   "",
+   ""
+  ],
+  [
+   "Làm việc ở dòng 2",
+   "",
+   "",
+   "Hàng về, đếm đủ, có phiếu nhập",
+   "",
+   ""
+  ],
+  [
+   "Ngày thứ 30 nhìn lại",
+   "Kế hoạch (đ)",
+   "Thật sự (điền sau)",
+   "Xem ở đâu",
+   "",
+   ""
+  ],
+  [
+   "Tiền đang có",
+   "=E14",
+   "",
+   "Sổ quỹ tiền mặt",
+   "",
+   ""
+  ],
+  [
+   "Khách cũ còn nợ",
+   "=B4-F9",
+   "",
+   "Tổng hợp công nợ phải thu khách hàng",
+   "",
+   ""
+  ],
+  [
+   "Còn phải trả cho vốn huy động",
+   "",
+   "",
+   "Bảng trả nợ hoặc giấy góp vốn",
+   "",
+   ""
+  ]
+ ]
+}
