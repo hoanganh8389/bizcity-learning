@@ -1,0 +1,148 @@
+{
+  "run_id": "20270102T133834Z-lam-lai",
+  "chapter_id": "V3.1.B1.C05",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.1",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "cake",
+    "commit": "a4ee35f4eaf4c01142bc7c3fccafc042d9769b71",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "Shop Hoa Mai: 2 khách mẫu có sẵn; tên miền hoamai.example, máy chủ may-chu-1.example và tên người là giả",
+  "phieu_sha": "aa251a715608d746436f81589a33d9319534e1d4ee9bd8b8cd21ebbbb72f99dc",
+  "kich_ban_sha": "5809e51561a5969b73d02b7c8ad29ac8214cd39227f4263b5e0ad46371c0500a",
+  "started_at": "2027-01-02T13:38:34.330Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "nguoi-chu",
+      "nhan": "Người mang vai Chủ trên phần mềm",
+      "value": 1,
+      "unit": "người"
+    },
+    {
+      "id": "so-khach",
+      "nhan": "Khách trong danh bạ",
+      "value": 2,
+      "unit": "khách"
+    },
+    {
+      "id": "nut-xuat",
+      "nhan": "Nút xuất hoặc sao lưu ở màn Danh bạ",
+      "value": 0,
+      "unit": "nút"
+    },
+    {
+      "id": "cua-minh",
+      "nhan": "Thứ của mình, đã kiểm",
+      "value": 4,
+      "unit": "thứ"
+    },
+    {
+      "id": "nguoi-khac",
+      "nhan": "Thứ người khác đứng tên",
+      "value": 1,
+      "unit": "thứ"
+    },
+    {
+      "id": "con-cho",
+      "nhan": "Việc còn chờ kiểm",
+      "value": 2,
+      "unit": "việc"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Có tài sản đứng tên người khác"
+    }
+  ],
+  "actual": [
+    {
+      "id": "nguoi-chu",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "so-khach",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "nut-xuat",
+      "value": 0,
+      "khop": true
+    },
+    {
+      "id": "cua-minh",
+      "value": 4,
+      "khop": true
+    },
+    {
+      "id": "nguoi-khac",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "con-cho",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Có tài sản đứng tên người khác",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T133834Z-lam-lai/05-result.png",
+      "step": 5,
+      "file": "05-result.png",
+      "sha256": "02fc1ab5d311b81501670c667d035ececc90b854d5982c96d64deb219d834850",
+      "raw_sha256": "9dea6fa4915c96177cdbccaa3d4352a5c8d415554f6c277304b424cd1721db5e",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T13:38:55.899Z",
+      "alt": "Phiếu đủ 7 dòng: 4 thứ của mình, 1 thứ người khác đứng tên, 2 việc còn chờ"
+    },
+    {
+      "id": "20270102T133834Z-lam-lai/06-nghe-noi.png",
+      "step": "ca-sai",
+      "file": "06-nghe-noi.png",
+      "sha256": "8e8a39e15ca5d993b91f85bfaddab9588a5261fb006af219052d8ca89777bd2d",
+      "raw_sha256": "9c8da3149f0a737f4fbac8ef47f316f06d850b03d06bc9d174025bc49b5bcd96",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T13:39:07.199Z",
+      "alt": "Ghi Đã kiểm cho bản sao lưu khi chưa thấy tệp, phiếu báo Chưa có bằng chứng"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Nghe nói có sao lưu rồi ghi Đã kiểm",
+      "dat": true,
+      "thay": "Chưa có bằng chứng; Còn dòng phải điền"
+    },
+    {
+      "mo_ta": "Để Chờ mà không hẹn ngày hỏi",
+      "dat": true,
+      "thay": "Thiếu ngày hẹn"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T13:39:07.667Z",
+  "elapsed_sec": 33
+}
