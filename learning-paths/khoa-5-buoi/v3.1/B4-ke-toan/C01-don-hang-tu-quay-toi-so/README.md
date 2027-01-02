@@ -123,6 +123,6 @@ Phiếu đối chiếu đã điền. Khi cần kiểm một đơn bất kỳ, ch
 
 ---
 
-[Mục lục](../../README.md) · [Bài sau →: Bán nhiều nhưng thực sự lãi bao nhiêu?](../../B4-ke-toan/C02-thuc-su-lai-bao-nhieu/README.md)
+[← Bài trước: Chốt ca để biết hôm nay bán được bao nhiêu](../../B3-pos/C05-chot-ca/README.md) · [Mục lục](../../README.md) · [Bài sau →: Bán nhiều nhưng thực sự lãi bao nhiêu?](../../B4-ke-toan/C02-thuc-su-lai-bao-nhieu/README.md)
 
 <sub>V3.1.B4.C01 · chạy trên Open Kế Toán bản [7e652a00](https://github.com/hoanganh8389/open-ketoan/tree/7e652a00b6f3dcfb62a0f467922971ec601f045c) · cập nhật 2027-01-02 · dữ liệu mẫu, không phải khách thật</sub>

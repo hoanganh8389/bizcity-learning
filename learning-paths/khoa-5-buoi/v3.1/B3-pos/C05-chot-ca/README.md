@@ -129,6 +129,6 @@ Phiếu chốt ca và ảnh danh sách đơn. Ca nào lệch, ghi lại lệch b
 
 ---
 
-[← Bài trước: Không thất thoát tiền khi đổi trả](../../B3-pos/C04-khong-that-thoat-khi-doi-tra/README.md) · [Mục lục](../../README.md)
+[← Bài trước: Không thất thoát tiền khi đổi trả](../../B3-pos/C04-khong-that-thoat-khi-doi-tra/README.md) · [Mục lục](../../README.md) · [Bài sau →: Một đơn hàng đi từ quầy tới sổ sách thế nào?](../../B4-ke-toan/C01-don-hang-tu-quay-toi-so/README.md)
 
 <sub>V3.1.B3.C05 · chạy trên Open Kiot bản [60d4842c](https://github.com/hoanganh8389/open-kiot/tree/60d4842cf72cab2302deb26784cb4e38c6c237d5) · cập nhật 2027-01-02 · dữ liệu mẫu, không phải khách thật</sub>

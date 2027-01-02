@@ -117,6 +117,6 @@ Tờ ghi chú hai mặt: mặt trước là từng con số kèm chứng từ, m
 
 ---
 
-[Mục lục](../../README.md)
+[← Bài trước: Đơn hàng của tôi được quản ở đâu?](../../B1-lam-chu-cong-nghe/C02-don-hang-quan-o-dau/README.md) · [Mục lục](../../README.md) · [Bài sau →: Dữ liệu từ CRM đến POS và Kế toán liền mạch thế nào?](../../B1-lam-chu-cong-nghe/C04-du-lieu-lien-mach/README.md)
 
 <sub>V3.1.B1.C03 · chạy trên Open Kế Toán bản [7e652a00](https://github.com/hoanganh8389/open-ketoan/tree/7e652a00b6f3dcfb62a0f467922971ec601f045c) · cập nhật 2027-01-02 · dữ liệu mẫu, không phải khách thật</sub>

@@ -152,6 +152,6 @@ Phiếu bảy số, ghi rõ tháng 01/2027, ngày lập và người lập. Cấ
 
 ---
 
-[Mục lục](../../README.md) · [Bài sau →: Dòng tiền và vốn của tôi đang nằm ở đâu?](../../B5-tai-chinh/C02-dong-tien-va-von-o-dau/README.md)
+[← Bài trước: Mỗi ngày kiểm một lần, không đợi cuối tháng](../../B4-ke-toan/C05-kiem-moi-ngay/README.md) · [Mục lục](../../README.md) · [Bài sau →: Dòng tiền và vốn của tôi đang nằm ở đâu?](../../B5-tai-chinh/C02-dong-tien-va-von-o-dau/README.md)
 
 <sub>V3.1.B5.C01 · chạy trên Open Kế Toán bản [7e652a00](https://github.com/hoanganh8389/open-ketoan/tree/7e652a00b6f3dcfb62a0f467922971ec601f045c) · cập nhật 2027-01-02 · dữ liệu mẫu, không phải khách thật</sub>

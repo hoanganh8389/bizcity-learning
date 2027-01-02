@@ -45,6 +45,20 @@ KT_PASSWORD='...' node learning-paths/khoa-5-buoi/v3.1/B4-ke-toan/C02-thuc-su-la
 
 Tiền mặt còn 11.000.000đ là đúng. Dạy xong, chạy lại với `go` thay cho `nap` để hủy ba phiếu chi, tiền mặt về 13.000.000đ cho các bài buổi 5. Muốn dạy lại bài này sau khi đã gỡ thì trả bản thử về dữ liệu ban đầu trước, vì phiếu đã hủy vẫn để lại dòng ghi âm trong báo cáo chi phí.
 
+## Bài B4.C01, B4.C03 và B4.C05
+
+Trả Open Kế Toán về dữ liệu An Việt ban đầu trước mỗi bài. Bài B4.C04 cần **Tổng chi** bằng 0, nên đừng nạp dữ liệu của B4.C02 hay B4.C03 trước nó.
+
+```bash
+cd learning-paths/khoa-5-buoi/v3.1/B4-ke-toan
+# B4.C01: khai loại thuế cho hàng mẫu để duyệt được phiếu bán
+KT_PASSWORD='...' node C01-don-hang-tu-quay-toi-so/chuan-bi.mjs http://127.0.0.1:18088
+# B4.C03: các khoản chi mẫu; thay nap bằng go để hủy
+KT_PASSWORD='...' node C03-tien-lang-phi-o-dau/chuan-bi.mjs nap http://127.0.0.1:18088
+# B4.C05: chạy đúng ngày học
+KIOT_KEY='...' KT_PASSWORD='...' node C05-kiem-moi-ngay/chuan-bi.mjs http://127.0.0.1:8130 http://127.0.0.1:18088
+```
+
 ## Bài B5.C03: hai khách mẫu đang nợ trong Open Kế Toán
 
 Chạy sau khi đã nạp dữ liệu An Việt:

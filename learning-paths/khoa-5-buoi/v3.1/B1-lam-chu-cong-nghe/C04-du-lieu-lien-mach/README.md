@@ -122,6 +122,6 @@ Bản đồ một trang, ghi ngày lập. Ba chỗ chép tay là danh sách vi�
 
 ---
 
-[Mục lục](../../README.md) · [Bài sau →: Tôi có thực sự làm chủ công nghệ và dữ liệu?](../../B1-lam-chu-cong-nghe/C05-lam-chu-cong-nghe-va-du-lieu/README.md)
+[← Bài trước: Tiền và số liệu của tôi được quản ở đâu?](../../B1-lam-chu-cong-nghe/C03-tien-va-so-lieu-o-dau/README.md) · [Mục lục](../../README.md) · [Bài sau →: Tôi có thực sự làm chủ công nghệ và dữ liệu?](../../B1-lam-chu-cong-nghe/C05-lam-chu-cong-nghe-va-du-lieu/README.md)
 
 <sub>V3.1.B1.C04 · phiếu mẫu · cập nhật 2027-01-02 · dữ liệu mẫu, không phải khách thật</sub>
