@@ -7,9 +7,9 @@ Chỉ đếm bài có URL mở được không cần đăng nhập, đủ ảnh,
 
 | Chỉ số | Kết quả |
 |---|---:|
-| Chạy đúng và chạy lại đúng từ dữ liệu gốc | 0/26 |
-| Phiên AI độc lập làm theo trang và đạt | 0/26 |
-| Trang đủ điều kiện công khai | 0/26 |
+| Chạy đúng và chạy lại đúng từ dữ liệu gốc | 1/26 |
+| Phiên AI độc lập làm theo trang và đạt | 1/26 |
+| Trang đủ điều kiện công khai | 1/26 |
 | **Trang công khai đã kiểm URL** | **0/26** |
 | Lỗi đã đóng / đã ghi | 0/0 |
 | Video (Giai đoạn 2) | 0/26 |
@@ -21,7 +21,7 @@ Chỉ đếm bài có URL mở được không cần đăng nhập, đủ ảnh,
 |---|---:|---:|---:|
 | B1 Làm chủ công nghệ | 0 | 0 | 5 |
 | B2 CRM: X10 năng lực tiếp cận và chăm sóc khách hàng | 0 | 0 | 5 |
-| B3 POS: Tối đa hóa doanh số | 0 | 0 | 5 |
+| B3 POS: Tối đa hóa doanh số | 0 | 1 | 5 |
 | B4 Kế toán: Tối ưu chi phí, tự động hóa hệ thống | 0 | 0 | 5 |
 | B5 Tăng sức mạnh tài chính | 0 | 0 | 6 |
 
@@ -39,7 +39,7 @@ Chỉ đếm bài có URL mở được không cần đăng nhập, đủ ảnh,
 | B2.C03 Không bỏ sót tin nhắn, không quên lịch hẹn | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B2.C04 Chăm đúng khách, đúng lúc để họ quay lại | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B2.C05 Đo năng suất CRM và nhìn thấy cơ hội bán hàng | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
-| B3.C01 Tự bán được đơn hàng đầu tiên | A | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B3.C01 [Tự bán được đơn hàng đầu tiên](B3-pos/C01-ban-don-dau-tien/) | A | 3 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |
 | B3.C02 Biết hàng nào còn để không bỏ lỡ đơn | A | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B3.C03 Tăng giá trị mỗi đơn và tạo cơ hội khách quay lại | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B3.C04 Không thất thoát tiền khi đổi trả | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |

@@ -1,0 +1,121 @@
+{
+ "app": "kiot",
+ "fixture": "An Việt: SP-A giá 150.000đ, tồn 100, quầy Q1",
+ "FE": 3,
+ "mo_dau": "Khách đứng trước quầy, tay cầm tờ 500.000đ. Người hay bấm máy hôm nay nghỉ. Bạn có tự tính tiền, trả lại đúng và để lại một đơn tra cứu được không?",
+ "claim": "Tôi tự bán được một đơn.",
+ "ket_qua": "Bạn có một đơn 300.000đ với số đơn riêng, nhận 500.000đ và trả lại khách 200.000đ.",
+ "chuan_bi": [
+  "Mở bản thử Open Kiot, vào màn **Bán hàng**.",
+  "Hàng mẫu: **Sản phẩm A**, mã `SP-A`, giá 150.000đ, kho đang có 100 cái.",
+  "Tiền lẻ để sẵn trong két (số giả): 500.000đ."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Chọn quầy và mở ca",
+   "lam": "Nhìn lên góc trên, ô **Quầy** chọn **Quầy 1 (Q1)**. Bấm **Mở ca**, gõ `500000` vào **Tiền đầu ca**, rồi bấm **Mở ca** trong hộp vừa hiện.",
+   "anh": "start",
+   "thay": "Hộp mở ca ghi 500.000đ tiền đầu ca. Bấm xong, nút **Mở ca** ở góc trên đổi thành **Chốt ca**. Vậy là ca đang mở.",
+   "neu_sai": "Không thấy Q1 thì bản thử chưa nạp hàng mẫu. Nhờ người phụ trách máy trả dữ liệu về ban đầu."
+  },
+  {
+   "tieu_de": "Tìm hàng và đưa vào giỏ",
+   "lam": "Bấm ô **Tìm sản phẩm**, gõ `SP-A` rồi nhấn **Enter**. Làm lại lần nữa để có 2 cái.",
+   "anh": "gio-hang",
+   "thay": "Giỏ có Sản phẩm A, số lượng 2. **Tổng thanh toán** là 300.000."
+  },
+  {
+   "tieu_de": "Nhận tiền mặt",
+   "lam": "Nhấn phím **F7** (tiền mặt). Hộp **Thanh toán tiền mặt** hiện ra. Ở ô **Khách đưa**, gõ `500000`.",
+   "anh": "nhan-tien",
+   "thay": "Dòng **Tiền thối** màu xanh tự ra 200.000. Đó là tiền trả lại khách."
+  },
+  {
+   "tieu_de": "Xác nhận và xem số đơn",
+   "lam": "Bấm **Xác nhận (Enter)**.",
+   "anh": "result",
+   "thay": "Hộp **Đã chốt đơn** hiện số đơn bắt đầu bằng `HD-`, **Tổng** 300.000 và **Tiền thối** 200.000. Ghi số đơn ra giấy."
+  },
+  {
+   "tieu_de": "Mở lại đơn để kiểm",
+   "lam": "Đóng hộp vừa xong. Trên thanh đầu trang, bấm **Tổng quan**, chọn **Đơn hàng**, rồi bấm vào đúng số đơn vừa ghi.",
+   "anh": "check",
+   "thay": "Đơn còn nguyên: 2 cái Sản phẩm A, 300.000đ."
+  }
+ ],
+ "expected": [
+  {
+   "id": "so-luong",
+   "nhan": "Số lượng bán",
+   "value": 2,
+   "unit": "cái"
+  },
+  {
+   "id": "tong-don",
+   "nhan": "Tổng đơn",
+   "value": 300000,
+   "unit": "đ"
+  },
+  {
+   "id": "tien-tra",
+   "nhan": "Tiền trả lại khách",
+   "value": 200000,
+   "unit": "đ"
+  },
+  {
+   "id": "don-mo-lai",
+   "nhan": "Tổng đơn khi mở lại",
+   "value": 300000,
+   "unit": "đ"
+  }
+ ],
+ "ca_sai": {
+  "tieu_de": "khách đưa thiếu tiền",
+  "lam": "Đóng đơn, bấm **Bán hàng** rồi bán lại 2 cái, nhưng ở ô **Khách đưa** gõ `200000` rồi thử bấm **Xác nhận**. Xem xong bấm **Huỷ (Esc)**, bấm **Xóa giỏ** và xác nhận **Xoá giỏ** để bắt đầu lại.",
+  "anh": "khach-dua-thieu",
+  "thay": "Dòng đỏ báo **Còn thiếu** 100.000, nút **Xác nhận** mờ đi và danh sách không có đơn mới."
+ },
+ "tu_lam": {
+  "de": "Bán **3 cái** Sản phẩm A. Khách đưa 500.000đ. Trước khi bấm, tự tính xem đơn bao nhiêu tiền và phải trả lại bao nhiêu. Bán xong, mở lại đơn để kiểm.",
+  "dap_an": "Đơn 450.000đ, trả lại khách 50.000đ."
+ },
+ "giu_lai": "Số đơn bạn vừa tạo và một ảnh chụp hóa đơn. Bài sau dùng lại đơn này để xem kho còn bao nhiêu.",
+ "dieu_kien_dat": [
+  "Đơn có số riêng, mở lại được, đúng số lượng và đúng tiền.",
+  "Bạn tự tính đúng tiền trả lại trước khi nhìn màn hình.",
+  "Chưa đạt nếu phải nhờ người khác bấm hộ."
+ ],
+ "luu_y": [
+  "Đây là đơn trên dữ liệu thử. Không có tiền thật và không có khách thật."
+ ],
+ "ra_soat": {
+  "anh": true,
+  "loi_hua": true
+ },
+ "ke_thua": {
+  "tu": "V3.B3.C01",
+  "commit": "3da3de6beec6cabc6a9e7442b571c960e7047784",
+  "ly_do": "Thao tác, kịch bản, đáp án và bản phần mềm không đổi; chỉ viết lại lời dẫn."
+ },
+ "tra_loi": "Mở ca, chọn hàng, nhập số tiền khách đưa rồi bấm Xác nhận. Phần mềm tự tính tiền trả lại và cấp số đơn để bạn mở lại bất cứ lúc nào.",
+ "mo_ta": "Tự bán một đơn 300.000đ trên Open Kiot: mở ca, chọn hàng, nhận tiền mặt, trả lại đúng và mở lại đơn để kiểm. Có ảnh từng bước.",
+ "cot_loi": [
+  "tong-don",
+  "tien-tra",
+  "don-mo-lai"
+ ],
+ "lop_phu": [
+  {
+   "hoi": "Không thấy quầy Q1 thì sao?",
+   "dap": "Bản thử chưa nạp cửa hàng mẫu. Nhờ người phụ trách máy trả dữ liệu về ban đầu."
+  },
+  {
+   "hoi": "Lỡ thêm nhầm số lượng?",
+   "dap": "Sửa số ngay trên dòng hàng trong giỏ, hoặc bấm **Xóa giỏ** rồi làm lại. Đơn chưa bấm **Xác nhận** thì chưa được lưu."
+  },
+  {
+   "hoi": "Đơn này có tự chuyển sang phần mềm kế toán không?",
+   "dap": "Trong bản thử của bài này thì không. Mỗi phần mềm chạy riêng một bộ dữ liệu mẫu."
+  }
+ ]
+}

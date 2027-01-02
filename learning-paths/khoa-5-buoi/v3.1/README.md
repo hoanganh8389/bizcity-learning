@@ -1,13 +1,11 @@
 <!-- Sinh bằng tools/v3/sinh.mjs, không sửa tay. -->
-# Khóa 5 buổi: làm chủ phần mềm, khách hàng, doanh số và nguồn vốn
+# Khóa 5 buổi V3.1: làm chủ công nghệ để bán tốt hơn và giữ được tiền
 
 Dành cho chủ cửa hàng và chủ doanh nghiệp nhỏ. Không cần biết lập trình hay kế toán.
 
 5 buổi, 26 bài, mỗi bài 15 phút và mang về một kết quả tự tay làm được. Cả khóa 390 phút (6 giờ 30 phút).
 
-**Hệ sinh thái giúp nhiều doanh nghiệp Việt Nam nhất có khả năng tự làm chủ công nghệ.**
-
-Lần đầu học, nhờ người phụ trách máy [dựng bản thử](CHUAN-BI.md), rồi bắt đầu từ bài 1. Muốn bán thử ngay, mở [Bán đơn hàng đầu tiên](B3-ban-hang/C01-ban-don-dau-tien/README.md).
+Bản này đang được soạn. Muốn học đủ 26 bài ngay, mở [khóa V3.0](../v3/README.md).
 
 ## Buổi 1. Làm chủ công nghệ
 
@@ -33,7 +31,7 @@ Lần đầu học, nhờ người phụ trách máy [dựng bản thử](CHUAN-
 
 75 phút · Open Kiot
 
-1. Tự bán được đơn hàng đầu tiên (đang soạn)
+1. [Tự bán được đơn hàng đầu tiên](B3-pos/C01-ban-don-dau-tien/README.md)
 2. Biết hàng nào còn để không bỏ lỡ đơn (đang soạn)
 3. Tăng giá trị mỗi đơn và tạo cơ hội khách quay lại (đang soạn)
 4. Không thất thoát tiền khi đổi trả (đang soạn)

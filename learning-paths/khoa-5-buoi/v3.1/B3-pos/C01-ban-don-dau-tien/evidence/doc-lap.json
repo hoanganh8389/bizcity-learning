@@ -1,0 +1,38 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T09:20:43.487Z",
+  "ket_qua": {
+    "so_don": "HD-2027-0001",
+    "so_luong": 2,
+    "tong_don": 300000,
+    "khach_dua": 500000,
+    "tien_thoi": 200000,
+    "tong_khi_mo_lai": 300000,
+    "ca_sai_con_thieu": 100000,
+    "ca_sai_nut_xac_nhan_mo": true,
+    "tu_lam_so_don": "HD-2027-0002",
+    "tu_lam_so_luong": 3,
+    "tu_lam_tong": 450000,
+    "tu_lam_tien_thoi": 50000
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Bước 1: trang nói quầy báo ca đang mở, nhưng màn không có dòng nào ghi như vậy. Chỉ thấy nút góc trên đổi từ Mở ca thành Chốt ca và ô Ca làm việc hiện Chiều. Đoán đúng ngay.",
+    "Phần Thử làm sai không chỉ cách quay lại màn Bán hàng (đang ở Đơn hàng) và không chỉ cách thoát. Bấm Huỷ (Esc) thì giỏ vẫn còn 2 cái; sang Đến lượt bạn mà thêm 3 cái nữa sẽ thành 5 cái, 750.000đ. Phải tự nhìn ra."
+  ],
+  "gop_y": [
+    "Giữ lại nói bài sau dùng lại đơn này, nhưng Đến lượt bạn bán thêm 3 cái nên kho còn 95, không phải 98 như bài sau viết.",
+    "Ảnh 05 không có khung đỏ quanh Tổng 300.000, khác các ảnh còn lại.",
+    "Lời dùng Tiền thối (trên màn) và trả lại khách lẫn nhau, có giải thích ở bước 3 nên chấp nhận được."
+  ],
+  "tu_lam_khong_thay_dap_an": {
+    "by": "phiên AI khác, chỉ được đưa bản trang đã cắt đáp án",
+    "at": "2027-01-02",
+    "cach": "suy ra",
+    "ket_qua": "Suy ra: đơn 3 x 150.000 = 450.000đ; Tiền thối 50.000đ; mở lại đơn thấy 3 cái, 450.000đ, số đơn HD- mới.",
+    "khop_dap_an": true
+  },
+  "ke_thua_tu": "V3.B3.C01"
+}

@@ -1,0 +1,88 @@
+{
+ "landing": {
+  "ten": "Đào tạo",
+  "tieu_de": "Làm chủ công nghệ để bán tốt hơn và giữ được tiền",
+  "seo_title": "Khóa học CRM, bán hàng, kế toán cho chủ cửa hàng",
+  "mo_ta": "5 buổi, 26 bài thực hành 15 phút cho chủ cửa hàng: giữ khách, bán hàng, kiểm chi phí và dòng tiền trên phần mềm của mình. Không cần biết code hay kế toán.",
+  "dan": "Năm buổi, 26 bài ngắn. Mỗi bài bạn tự làm một việc thật trên dữ liệu mẫu và cầm về một kết quả dùng được. Không cần biết lập trình hay kế toán.",
+  "hop_voi": [
+   "Chủ cửa hàng, chủ doanh nghiệp nhỏ muốn tự nắm số liệu",
+   "Người phụ trách bán hàng, chăm khách, thu ngân",
+   "Kế toán muốn hiểu số đi từ quầy vào sổ"
+  ],
+  "can_co": [
+   "Máy tính có trình duyệt; điện thoại để xem hướng dẫn bên cạnh",
+   "Bản thử có dữ liệu mẫu, người phụ trách lớp dựng sẵn trước buổi học",
+   "Excel hoặc Google Trang tính cho các bài có phiếu"
+  ],
+  "cach_hoc": [
+   [
+    "Xem",
+    "4 phút",
+    "Đọc hướng dẫn có ảnh chụp từ phần mềm"
+   ],
+   [
+    "Tự làm",
+    "7 phút",
+    "Làm một đề mới, chưa nhìn đáp án"
+   ],
+   [
+    "Tự kiểm",
+    "3 phút",
+    "So kết quả với con số đúng rồi lưu lại"
+   ]
+  ]
+ },
+ "modules": {
+  "B1": {
+   "cau_hoi": "Khách, đơn hàng và tiền của bạn đang nằm trong phần mềm nào, ai đang giữ chìa khóa?",
+   "gia_tri": "Mở ba phần mềm, biết phần nào giữ dữ liệu gì và kiểm được mình đang thật sự sở hữu những gì.",
+   "thanh_tuu": [
+    "Mở và phân biệt được phần mềm khách hàng, bán hàng và kế toán",
+    "Bản đồ cho biết dữ liệu nào nằm ở đâu",
+    "Bảng kiểm tên miền, máy chủ, quyền quản trị và dữ liệu"
+   ],
+   "mo_ta": "5 bài để biết khách hàng, đơn hàng, tiền của cửa hàng nằm ở phần mềm nào và bạn đang thật sự sở hữu những gì."
+  },
+  "B2": {
+   "cau_hoi": "Hôm nay có bao nhiêu khách đang chờ bạn mà không ai để ý?",
+   "gia_tri": "Gom khách về một danh sách, soạn lời tiếp cận một lần dùng nhiều lần, và không bỏ quên người đã hẹn. X10 là đích để hướng tới: bạn tự bấm giờ và biết mình nhanh hơn bao nhiêu.",
+   "thanh_tuu": [
+    "Một danh sách khách có nguồn và phạm vi được phép liên hệ",
+    "Lời tiếp cận soạn sẵn cho từng nhóm khách",
+    "Bảng việc chăm sóc và bảng đo năng suất của chính bạn"
+   ],
+   "mo_ta": "5 bài CRM cho chủ cửa hàng: gom khách, soạn lời tiếp cận theo nhóm, không quên hẹn, chăm khách quay lại và tự đo năng suất."
+  },
+  "B3": {
+   "cau_hoi": "Cửa hàng đông, nhưng bạn có đang để lỡ đơn vì hết hàng hay quên gợi ý món đi kèm?",
+   "gia_tri": "Bán nhanh, biết hàng còn bao nhiêu, tăng giá trị mỗi đơn bằng gợi ý hợp lý và giữ được tiền khi đổi trả, chốt ca.",
+   "thanh_tuu": [
+    "Tự bán, kiểm tồn và xử lý một đơn đổi trả",
+    "Danh sách gợi ý mua kèm của cửa hàng",
+    "Bảng chốt ca: bán bao nhiêu, thu bao nhiêu, lệch ở đâu"
+   ],
+   "mo_ta": "5 bài bán hàng tại quầy: tạo đơn, kiểm tồn kho, tăng giá trị mỗi đơn, đổi trả không thất thoát và chốt ca đúng tiền."
+  },
+  "B4": {
+   "cau_hoi": "Bán nhiều hơn tháng trước, sao cuối tháng vẫn không thấy tiền?",
+   "gia_tri": "Đọc được lãi thật sau chi phí, tìm khoản chi cần xem lại và bớt những việc nhập đi nhập lại.",
+   "thanh_tuu": [
+    "Bảng doanh thu, giá vốn, chi phí và lợi nhuận",
+    "Cách đối chiếu một đơn hàng từ quầy tới sổ",
+    "Bảng kiểm cuối ngày, chỉ ra mục lệch và người xử lý"
+   ],
+   "mo_ta": "5 bài kế toán cho chủ cửa hàng: lãi thật sau chi phí, khoản chi cần xem lại, bớt nhập liệu lặp lại và bảng kiểm mỗi ngày."
+  },
+  "B5": {
+   "cau_hoi": "Nếu cần thêm vốn, bạn có biết tiền của mình đang nằm ở đâu không?",
+   "gia_tri": "Lập hồ sơ tài chính minh bạch, nhìn rõ dòng tiền, thu tiền của mình về trước rồi mới tính tới vốn bên ngoài.",
+   "thanh_tuu": [
+    "Hồ sơ 7 con số, mỗi số có nguồn",
+    "Bảng dòng tiền và kế hoạch thu hồi công nợ",
+    "Bảng so sánh cách huy động vốn và kế hoạch dùng vốn 30 ngày"
+   ],
+   "mo_ta": "6 bài về tiền cho chủ doanh nghiệp nhỏ: hồ sơ tài chính, dòng tiền, thu hồi công nợ, quay vòng vốn và so sánh cách huy động."
+  }
+ }
+}
