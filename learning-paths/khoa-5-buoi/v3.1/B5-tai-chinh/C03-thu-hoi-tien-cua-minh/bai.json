@@ -1,0 +1,170 @@
+{
+ "app": "ketoan",
+ "phieu": true,
+ "fixture": "An Việt: Khách mẫu Bình còn nợ 6.000.000đ của đơn BH0001; chuan-bi.mjs thêm Khách mẫu Lan nợ 1.000.000đ hạn 15/01/2027, Khách mẫu Hoa nợ 2.000.000đ hạn 15/02/2027",
+ "FE": 1,
+ "tra_loi": "Trước khi đi vay, hãy mở sổ nợ: tìm khoản đã đến hạn, hai bên không cãi nhau, rồi nhắc khoản lớn trước. Tiền thu về là tiền của bạn quay lại, không phải lãi mới và cũng không phải vốn mới.",
+ "mo_ta": "Cần tiền nhập hàng mà khách còn nợ 9 triệu? Làm theo ảnh thật: lọc khoản đến hạn, xếp thứ tự thu, soạn câu nhắc và ghi riêng tiền đã nhận.",
+ "mo_dau": "Kho sắp hết hàng, bạn cần thêm tiền và đang nhẩm xem vay ai. Khoan đã: trong sổ còn ba khách nợ bạn 9 triệu. Có khoản quá hẹn cả tháng, có khoản chưa tới ngày, và bạn cứ ngại mở lời. Bài này giúp bạn biết nên nhắc ai trước, nhắc bao nhiêu, và nói sao cho dễ nghe.",
+ "claim": "Tôi biết nên thu khoản nào trước, và nhắc khách thế nào.",
+ "ket_qua": "Bạn có danh sách ba khách nợ đã xếp việc cần làm, kế hoạch thu 4.000.000đ trong 9.000.000đ, một câu nhắc lịch sự, và cột riêng ghi tiền đã nhận thật.",
+ "cot_loi": [
+  "tong-no",
+  "ke-hoach",
+  "tang-them"
+ ],
+ "chuan_bi": [
+  "Mở bản thử Open Kế Toán, đăng nhập bằng thông tin lớp học mà người phụ trách lớp đưa cho bạn: **đơn vị**, **email** và **mật khẩu**.",
+  "Bài này dùng thêm hai khách mẫu do người phụ trách lớp nạp sẵn, thuộc cửa hàng thứ hai của An Việt. **Không cần chọn chi nhánh**: bài xem sổ nợ chung của cả hai cửa hàng.",
+  "Mở phiếu bằng Excel hoặc Google Trang tính, để sẵn bên cạnh. Số từ phần mềm sang phiếu là bạn tự gõ tay.",
+  "Cứ coi như hôm nay là **01/02/2027**. Kế hoạch thu tiền nằm trên phiếu, không có tin nhắn nào được gửi đi."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Mở sổ nợ, chỉ xem khách nợ mình",
+   "lam": "Ở trang **Tổng quan**, khung **Hôm nay** bên phải, bấm dòng **Khoản phải thu quá hạn**. Trang **Khoản công nợ và đối trừ** mở ra. Ở ô **Bên**, chọn **Ghi Nợ**.",
+   "anh": "start",
+   "thay": "Còn ba dòng: **Khách mẫu Bình** 6.000.000, **Khách mẫu Lan** 1.000.000, **Khách mẫu Hoa** 2.000.000. Dòng **Còn lại bên Nợ** ghi 9.000.000. Cột **Quá hạn (ngày)** tính theo ngày bạn mở máy nên có thể khác ảnh.",
+   "neu_sai": "Chưa chọn **Ghi Nợ** thì số quá hạn màu đỏ cộng nhầm cả 20.000.000 vốn chủ góp, đừng chép số đó. Chỉ thấy một khách thì báo người phụ trách lớp nạp thêm hai khách mẫu."
+  },
+  {
+   "tieu_de": "Chép sang phiếu: ai nợ, bao nhiêu, hẹn ngày nào",
+   "lam": "Sang phiếu, gõ ba dòng. Tên `Bình`, còn nợ `6000000`, hạn `01/01/2027`. Tên `Lan`, còn nợ `1000000`, hạn `15/01/2027`. Tên `Hoa`, còn nợ `2000000`, hạn `15/02/2027`.\n\nHạn trả nằm ở cột đầu tiên của phần mềm, **Hạn TT**.",
+   "anh": "chep-so",
+   "thay": "**Khách còn nợ mình** ở bảng dưới tự ra 9.000.000, đúng bằng phần mềm. Cột **Việc cần làm** còn ghi **Chưa điền đủ**."
+  },
+  {
+   "tieu_de": "Xếp khoản nào thu trước",
+   "lam": "Hôm nay là 01/02/2027, nên Bình và Lan **Đã đến hạn** gõ `có`, Hoa gõ `không`. Cột **Đang cãi nhau** gõ `không` cho cả ba.\n\nCột **Dự định thu**: Bình `3000000` (bạn đoán tháng này họ xoay được một nửa), Lan `1000000`, Hoa `2000000`.",
+   "anh": "xep-viec",
+   "thay": "**Việc cần làm**: Bình **Thu trước**, Lan **Thu tiếp**, Hoa **Chờ tới hẹn**. Ô **Tính vào kế hoạch** của Hoa là 0, vì chưa tới hẹn thì bạn chưa thể trông vào số tiền đó."
+  },
+  {
+   "tieu_de": "Xem tiền đổi chỗ thế nào",
+   "lam": "Gõ **Tiền mặt** `13000000` và **Hàng trong kho** `4000000` ở cột **Hôm nay**. Hai số này lấy từ phiếu của [bài trước](../C02-dong-tien-va-von-o-dau/README.md).",
+   "anh": "result",
+   "thay": "Cột **Theo kế hoạch**: tiền lên 17.000.000, khách còn nợ 5.000.000. **Cộng ba chỗ** vẫn 26.000.000 và **Tăng thêm** là 0. Bạn có thêm tiền để nhập hàng, nhưng không lãi thêm và vốn của bạn cũng không tăng."
+  },
+  {
+   "tieu_de": "Soạn câu nhắc dễ nghe",
+   "lam": "Gõ **Gọi khách là** `anh Bình`, **Số hoá đơn** `BH0001`, **Số tiền nhắc** `3 triệu`, **Hẹn trả** `thứ Sáu này`.",
+   "anh": "cau-nhac",
+   "thay": "Câu nhắc hiện đủ tên, số hoá đơn, số tiền và ngày hẹn. Đọc to một lần, thấy gượng thì sửa lại theo cách bạn vẫn nói với khách."
+  },
+  {
+   "tieu_de": "Khách trả thật mới ghi vào cột đã nhận",
+   "lam": "Giả sử thứ Sáu anh Bình mới đưa 1 triệu. Ở dòng Bình, gõ **Đã nhận thật** `1000000`.",
+   "anh": "check",
+   "thay": "Cột **Thật sự đã có**: tiền mặt 14.000.000, khách còn nợ 8.000.000. Cột kế hoạch vẫn là 17.000.000. Khi quyết định nhập hàng, nhìn cột thật, đừng nhìn cột kế hoạch."
+  }
+ ],
+ "expected": [
+  {
+   "id": "tong-no",
+   "nhan": "Ba khách đang nợ",
+   "value": 9000000,
+   "unit": "đ"
+  },
+  {
+   "id": "no-binh",
+   "nhan": "Khách mẫu Bình còn nợ",
+   "value": 6000000,
+   "unit": "đ"
+  },
+  {
+   "id": "han-binh",
+   "nhan": "Hạn trả của Khách mẫu Bình",
+   "value": "01/01/2027"
+  },
+  {
+   "id": "viec-binh",
+   "nhan": "Việc cần làm với Bình",
+   "value": "Thu trước"
+  },
+  {
+   "id": "viec-hoa",
+   "nhan": "Việc cần làm với Hoa",
+   "value": "Chờ tới hẹn"
+  },
+  {
+   "id": "ke-hoach",
+   "nhan": "Số tiền trong kế hoạch thu",
+   "value": 4000000,
+   "unit": "đ"
+  },
+  {
+   "id": "tien-kh",
+   "nhan": "Tiền mặt nếu thu đúng kế hoạch",
+   "value": 17000000,
+   "unit": "đ"
+  },
+  {
+   "id": "no-kh",
+   "nhan": "Khách còn nợ nếu thu đúng kế hoạch",
+   "value": 5000000,
+   "unit": "đ"
+  },
+  {
+   "id": "tang-them",
+   "nhan": "Tăng thêm khi thu nợ",
+   "value": 0,
+   "unit": "đ"
+  },
+  {
+   "id": "tien-that",
+   "nhan": "Tiền mặt thật sự đã có",
+   "value": 14000000,
+   "unit": "đ"
+  },
+  {
+   "id": "no-that",
+   "nhan": "Khách còn nợ thật sự",
+   "value": 8000000,
+   "unit": "đ"
+  }
+ ],
+ "ca_sai": {
+  "tieu_de": "trông vào khoản đang cãi nhau",
+  "lam": "Khách mẫu Bình bảo có vài cái hàng bị lỗi và chưa chịu trả. Ở dòng Bình, đổi **Đang cãi nhau** thành `có`.",
+  "anh": "cai-nhau",
+  "thay": "**Việc cần làm** đổi thành **Gỡ vướng trước**, phần của Bình trong kế hoạch về 0 và tiền mặt theo kế hoạch tụt từ 17.000.000 còn 14.000.000. Nhắc tiền lúc này chỉ làm khách bực thêm: xem lại hàng với họ trước đã. Gõ lại `không` để sửa."
+ },
+ "tu_lam": {
+  "de": "Một cửa hàng khác (số mẫu), hôm nay là 10/03/2027. Tiền mặt 9.000.000đ, hàng 6.000.000đ. Ba khách nợ: Mai 2.000.000đ hạn 01/03, không vướng gì, dự định thu đủ. Nam 5.000.000đ hạn 05/03, không vướng gì, dự định thu 3.000.000đ. Tú 4.000.000đ hạn 28/02, đang cãi nhau về hàng thiếu, dự định thu 4.000.000đ. Đoán trước, rồi điền vào một bản sao của phiếu: (1) nhắc ai trước; (2) thu đúng kế hoạch thì có bao nhiêu tiền, khách còn nợ bao nhiêu; (3) bạn định nhập lô hàng 15.000.000đ, có nên đặt ngay hôm nay không?",
+  "dap_an": "(1) Nam trước, rồi Mai; Tú thì gỡ vướng trước. (2) Kế hoạch thu 5.000.000đ: tiền mặt 14.000.000đ, khách còn nợ 6.000.000đ, cộng ba chỗ vẫn 26.000.000đ. (3) Không. Hôm nay bạn mới có 9.000.000đ thật, và kể cả thu đúng kế hoạch cũng chỉ được 14.000.000đ."
+ },
+ "giu_lai": "Phiếu kế hoạch thu tiền và câu nhắc. Mỗi tuần mở lại một lần: khách trả thì ghi cột đã nhận, tới hẹn thêm ai thì đổi `không` thành `có`.",
+ "dieu_kien_dat": [
+  "Ba khoản nợ đều đọc từ phần mềm, tổng đúng 9.000.000đ.",
+  "Bạn nói được vì sao nhắc Bình trước và chưa đòi Hoa.",
+  "Bạn chỉ ra được tiền đã nhận khác tiền dự định thu ở chỗ nào, và vì sao thu nợ không phải là lãi.",
+  "Câu nhắc có tên, số hoá đơn, số tiền, ngày hẹn, không có lời đe doạ."
+ ],
+ "luu_y": [
+  "Gõ tiền vào phiếu không làm sổ thay đổi. Khi khách trả thật, hãy lập phiếu thu trong phần mềm thì sổ nợ mới giảm.",
+  "Đừng gửi câu nhắc mẫu cho ai: ba khách trong bài không có thật. Với khách thật, xem lại hoá đơn và số nợ trước khi nhắn.",
+  "Nhắc riêng với người nợ, đừng đăng lên mạng hay nhắn cho người nhà của họ."
+ ],
+ "lop_phu": [
+  {
+   "hoi": "Thu được nợ thì vốn của tôi có tăng không?",
+   "dap": "Không. Trước khi thu, 4 triệu đó đã là của bạn, chỉ đang nằm ở chỗ khách. Thu về thì nó chuyển thành tiền mặt. Doanh thu và lãi đã tính từ lúc bán hàng."
+  },
+  {
+   "hoi": "Sao số quá hạn màu đỏ lúc đầu lớn vậy?",
+   "dap": "Ở bản 0.6.1, dòng quá hạn trên trang này cộng chung cả tiền chủ góp, nên hiện 26 triệu hoặc hơn. Chọn **Ghi Nợ** ở ô **Bên** thì chỉ còn tiền khách nợ bạn."
+  },
+  {
+   "hoi": "Khách chưa có hạn trả trong phần mềm thì sao?",
+   "dap": "Khi không đặt hạn, phần mềm lấy luôn ngày bán làm hạn trả. Nếu bạn đã hẹn miệng với khách ngày khác, hãy tính theo ngày đã hẹn và ghi lại cho rõ."
+  },
+  {
+   "hoi": "Nhắc nhiều lần khách vẫn không trả?",
+   "dap": "Thử chia nhỏ số tiền, hẹn từng đợt và nhờ khách xác nhận bằng tin nhắn. Khoản lớn hoặc để quá lâu thì hỏi người có chuyên môn pháp lý trước khi làm căng."
+  }
+ ],
+ "ra_soat": {
+  "anh": true,
+  "loi_hua": true
+ }
+}
