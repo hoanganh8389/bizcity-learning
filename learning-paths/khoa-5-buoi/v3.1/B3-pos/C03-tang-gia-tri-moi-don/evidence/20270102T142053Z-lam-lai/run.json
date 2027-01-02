@@ -1,0 +1,164 @@
+{
+  "run_id": "20270102T142053Z-lam-lai",
+  "chapter_id": "V3.1.B3.C03",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.1",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "60d4842cf72cab2302deb26784cb4e38c6c237d5",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: SP-A 150.000đ, SP-B 50.000đ, quầy Q1, chưa có khách nào",
+  "phieu_sha": "28e889eee43e0ef4a00c2137f1d03e2632777b2e2812e82d88b856a04e0436c1",
+  "kich_ban_sha": "e5b68bdbeac52bf9e3d7c46f07eb4074c9d2d39e6f58d7522e1ae08db6cda426",
+  "started_at": "2027-01-02T14:20:53.993Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "don-1",
+      "nhan": "Đơn không mời thêm",
+      "value": 150000,
+      "unit": "đ"
+    },
+    {
+      "id": "don-2",
+      "nhan": "Đơn có lấy thêm túi",
+      "value": 200000,
+      "unit": "đ"
+    },
+    {
+      "id": "khach-chi",
+      "nhan": "Khách Mẫu 01 đã mua hết",
+      "value": 200000,
+      "unit": "đ"
+    },
+    {
+      "id": "so-don",
+      "nhan": "Số đơn trên phần mềm",
+      "value": 2,
+      "unit": "đơn"
+    },
+    {
+      "id": "tong",
+      "nhan": "Tổng doanh thu trên phần mềm",
+      "value": 350000,
+      "unit": "đ"
+    },
+    {
+      "id": "trung-binh",
+      "nhan": "Trung bình mỗi đơn (phiếu)",
+      "value": 175000,
+      "unit": "đ"
+    },
+    {
+      "id": "tang-them",
+      "nhan": "Trung bình tăng thêm (phiếu)",
+      "value": 25000,
+      "unit": "đ"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Phiếu: kết quả các đơn",
+      "value": "Đơn trung bình tăng, chưa biết lãi"
+    },
+    {
+      "id": "khach-du",
+      "nhan": "Phiếu: kết quả phần khách",
+      "value": "Đủ để chăm lại khách"
+    }
+  ],
+  "actual": [
+    {
+      "id": "don-1",
+      "value": 150000,
+      "khop": true
+    },
+    {
+      "id": "don-2",
+      "value": 200000,
+      "khop": true
+    },
+    {
+      "id": "khach-chi",
+      "value": 200000,
+      "khop": true
+    },
+    {
+      "id": "so-don",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "tong",
+      "value": 350000,
+      "khop": true
+    },
+    {
+      "id": "trung-binh",
+      "value": 175000,
+      "khop": true
+    },
+    {
+      "id": "tang-them",
+      "value": 25000,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Đơn trung bình tăng, chưa biết lãi",
+      "khop": true
+    },
+    {
+      "id": "khach-du",
+      "value": "Đủ để chăm lại khách",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T142053Z-lam-lai/06-check.png",
+      "step": 6,
+      "file": "06-check.png",
+      "sha256": "1ad7f530c1691b275269b9c2f607e41a328ed9006ab2772b3265f8d22cfb2825",
+      "raw_sha256": "d6ae85b782eb805a00568d9b0a4d612648c2b7d78af3639ddbe69e30d2e5fe57",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:21:53.540Z",
+      "alt": "Phiếu: trung bình mỗi đơn 175.000 đồng, tăng thêm 25.000, phần khách đã đủ"
+    },
+    {
+      "id": "20270102T142053Z-lam-lai/07-bo-sot-don.png",
+      "step": "ca-sai",
+      "file": "07-bo-sot-don.png",
+      "sha256": "7cbf8777a76e437f857db44b07ddc6aba76d7f4d7388bba7c0caf76838326695",
+      "raw_sha256": "e691178654d1aca7c4fbb0cc2a3525a4057f86b54a06e8791bcb3f1f0e4cf57c",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:22:40.205Z",
+      "alt": "Phiếu chỉ còn đơn 200.000 đồng nên báo số đơn chưa khớp phần mềm"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Chỉ tính đơn có mua thêm, bỏ sót đơn còn lại",
+      "dat": true,
+      "thay": "trung bình ra 200000 nhưng phiếu báo: Số đơn chưa khớp phần mềm"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:22:40.600Z",
+  "elapsed_sec": 107
+}
