@@ -49,10 +49,10 @@ export default async (t) => {
   await t.chup('khach-no', 4, 'Khách mẫu Bình còn nợ 6.000.000 ở cột Số dư cuối kỳ', [ô(t, 'KH-BINH', 1), ô(t, 'KH-BINH', 7)]);
   await p.getByText('Sổ quỹ tiền mặt', { exact: true }).first().click(); await ô(t, 'BH0001', 2).click(); await p.getByText('Hoá đơn bán lẻ BH0001').waitFor(); await p.waitForTimeout(1000);
   const tong = p.getByText('Tổng tiền', { exact: true }).last().locator('..'); t.so('hoa-don', t.tien((await tong.innerText()).split('\n').filter((x) => x.trim()).at(-1)));
-  await t.chup('hoa-don', 5, 'Hoá đơn BH0001: 60 cái, tổng tiền 9.000.000, đã thanh toán 3.000.000', [p.getByText('Đã thanh toán', { exact: false }).last(), tong]);
+  await t.chup('hoa-don', 5, 'Hoá đơn BH0001: 60 cái, tổng tiền 9.000.000, đã thanh toán 3.000.000', [[p.getByText('Đã thanh toán', { exact: false }).last(), p.getByText('Đã thanh toán', { exact: false }).last().locator('xpath=following-sibling::*[1]')], [tong]]);
   await t.phieu(); await dien(t, { ...DU, B2: dt, B3: gv, B4: thu, B5: no, B6: ton, B7: minh, B8: tien, B14: nhap });
   t.so('lai-gop', await t.o('B17')); t.so('khop', (await Promise.all(['E10', 'E11', 'E12'].map((x) => t.o(x)))).filter((x) => x === 'Khớp').length); t.so('ket-luan', await t.o('B19'));
-  await t.chup('check', 6, 'Phiếu bảy số đã điền: ba phép kiểm báo Khớp, kết luận Số khớp, còn thiếu 1 giấy tờ', c(t, 'B19'));
+  await t.chup('check', 6, 'Phiếu bảy số đã điền: ba phép kiểm báo Khớp, kết luận Số khớp, còn thiếu 1 giấy tờ', [[c(t, 'B19')], [c(t, 'E17'), c(t, 'E19')]]);
 };
 export const caSai = async (t) => {
   await t.phieu(); await dien(t, { ...DU, B2: 12e6 }); await t.chup('to-hong', 'ca-sai', 'Sửa số bán được thành 12.000.000: dòng kiểm Khách còn nợ báo Lệch', c(t, 'E10'));

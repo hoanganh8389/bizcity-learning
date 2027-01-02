@@ -31,7 +31,7 @@ Bấm **Báo cáo** ở trên cùng, bấm vào ô **Tìm báo cáo theo tên ho
 
 Sang phiếu, gõ **Bán được** `9000000` và **Giá vốn** `6000000`.
 
-![Báo cáo Lãi gộp theo mặt hàng tháng 01/2027: doanh thu thuần 9.000.000, giá vốn 6.000.000](evidence/20270102T144026Z-chinh/01-start.png)
+![Báo cáo Lãi gộp theo mặt hàng tháng 01/2027: doanh thu thuần 9.000.000, giá vốn 6.000.000](evidence/20270102T145135Z-chinh/01-start.png)
 
 **Bạn sẽ thấy:** **Doanh thu thuần** 9.000.000 là tiền bán 60 cái. **Giá vốn** 6.000.000 là tiền đã bỏ ra mua 60 cái đó. Đừng lấy ô **Lợi nhuận** ở trang **Tổng quan**: trước ngày cuối tháng ô đó chưa trừ giá vốn nên cao hơn thật.
 
@@ -43,7 +43,7 @@ Bấm **Báo cáo**, gõ `sổ quỹ` vào ô tìm, bấm **Sổ quỹ tiền m�
 
 Sang phiếu, gõ **Tiền khách đã trả** `3000000` và **Tiền đang có** `13000000`.
 
-![Sổ quỹ tiền mặt tháng 01/2027: khách trả 3.000.000, số tồn cuối kỳ 13.000.000](evidence/20270102T144026Z-chinh/02-so-quy.png)
+![Sổ quỹ tiền mặt tháng 01/2027: khách trả 3.000.000, số tồn cuối kỳ 13.000.000](evidence/20270102T145135Z-chinh/02-so-quy.png)
 
 **Bạn sẽ thấy:** Dòng **BH0001**, cột **Thu**: 3.000.000 khách đã trả. Dòng **Số tồn cuối kỳ**: 13.000.000 đang có.
 
@@ -57,7 +57,7 @@ Bấm **Báo cáo**, gõ `tổng hợp tồn kho` vào ô tìm, bấm **Tổng h
 
 Sang phiếu, gõ **Hàng nhập trong tháng** `10000000` và **Hàng còn trong kho** `4000000`.
 
-![Tổng hợp tồn kho: Sản phẩm A nhập 10.000.000, cuối kỳ còn 40 cái, giá trị 4.000.000](evidence/20270102T144026Z-chinh/03-ton-kho.png)
+![Tổng hợp tồn kho: Sản phẩm A nhập 10.000.000, cuối kỳ còn 40 cái, giá trị 4.000.000](evidence/20270102T145135Z-chinh/03-ton-kho.png)
 
 **Bạn sẽ thấy:** Dòng **Sản phẩm A**: nhập 100 cái, giá trị 10.000.000; cuối kỳ còn 40 cái, giá trị 4.000.000.
 
@@ -71,7 +71,7 @@ Làm lại y như vậy với `công nợ phải trả`, báo cáo **Tổng hợ
 
 Sang phiếu, gõ **Khách còn nợ** `6000000` và **Mình nợ người khác** `0`.
 
-![Khách mẫu Bình còn nợ 6.000.000 ở cột Số dư cuối kỳ](evidence/20270102T144026Z-chinh/04-khach-no.png)
+![Khách mẫu Bình còn nợ 6.000.000 ở cột Số dư cuối kỳ](evidence/20270102T145135Z-chinh/04-khach-no.png)
 
 **Bạn sẽ thấy:** Dòng **Khách mẫu Bình**, cột **Số dư cuối kỳ**, ô **Nợ**: 6.000.000. Bên báo cáo nhà cung cấp, hai ô **Số dư cuối kỳ** để trống, nghĩa là không còn nợ: 0đ.
 
@@ -81,7 +81,7 @@ Sang phiếu, gõ **Khách còn nợ** `6000000` và **Mình nợ người khác
 
 Bấm lại thẻ **Sổ quỹ tiền mặt** ở hàng thẻ phía trên, rồi bấm vào dòng **BH0001**.
 
-![Hoá đơn BH0001: 60 cái, tổng tiền 9.000.000, đã thanh toán 3.000.000](evidence/20270102T144026Z-chinh/05-hoa-don.png)
+![Hoá đơn BH0001: 60 cái, tổng tiền 9.000.000, đã thanh toán 3.000.000](evidence/20270102T145135Z-chinh/05-hoa-don.png)
 
 **Bạn sẽ thấy:** Hoá đơn **BH0001** mở ra: bán 60 cái × 150.000, **Tổng tiền** 9.000.000, **Đã thanh toán** 3.000.000. Một tờ này chứng minh được ba số trên phiếu: bán được, khách đã trả, và 6.000.000 khách còn nợ. Xem xong bấm dấu **×** để đóng, đừng bấm nút nào khác.
 
@@ -93,7 +93,7 @@ Bài mẫu coi như sáu giấy tờ kia đã có đủ. Khi làm cho cửa hàn
 
 Cuối phiếu, gõ **Hồ sơ của tháng** `01/2027`, **Ngày lập** là hôm nay và **Người lập** là tên bạn.
 
-![Phiếu bảy số đã điền: ba phép kiểm báo Khớp, kết luận Số khớp, còn thiếu 1 giấy tờ](evidence/20270102T144026Z-chinh/06-check.png)
+![Phiếu bảy số đã điền: ba phép kiểm báo Khớp, kết luận Số khớp, còn thiếu 1 giấy tờ](evidence/20270102T145135Z-chinh/06-check.png)
 
 **Bạn sẽ thấy:** Ba dòng kiểm đều báo **Khớp**. **Lãi gộp** ra 3.000.000. Kết luận: **Số khớp, còn thiếu 1 giấy tờ**. Việc tiếp theo của bạn là nhờ khách nhắn một câu xác nhận số nợ.
 
@@ -118,7 +118,7 @@ Cuối phiếu, gõ **Hồ sơ của tháng** `01/2027`, **Ngày lập** là hô
 
 Trên phiếu, đổi **Bán được** thành `12000000`, như thể muốn khoe tháng này bán tốt hơn.
 
-![Sửa số bán được thành 12.000.000: dòng kiểm Khách còn nợ báo Lệch](evidence/20270102T144026Z-chinh/07-to-hong.png)
+![Sửa số bán được thành 12.000.000: dòng kiểm Khách còn nợ báo Lệch](evidence/20270102T145135Z-chinh/07-to-hong.png)
 
 **Điều đúng phải xảy ra:** Dòng kiểm **Khách còn nợ** báo **Lệch** ngay: bán 12 triệu, thu 3 triệu thì khách phải nợ 9 triệu, trong khi sổ nợ chỉ có 6 triệu. Kết luận đổi thành **Có chỗ lệch, tìm nguyên nhân**. Người đọc kỹ cũng tìm ra chỗ này bằng đúng phép trừ đó. Gõ lại `9000000` để sửa.
 
