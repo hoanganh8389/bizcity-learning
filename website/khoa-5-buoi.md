@@ -1,6 +1,6 @@
 # Trang khóa 5 buổi (bản thảo, chờ chủ dự án duyệt)
 
-Chưa xuất bản. Số liệu và trạng thái lấy từ [khóa 5 buổi](../learning-paths/khoa-5-buoi/README.md) và [bảng tiến độ](../governance/SCOREBOARD.md).
+Bản thảo cũ cho khóa 20 giờ, đã được [khóa 26 bài](../learning-paths/khoa-5-buoi/v3/README.md) thay từ ngày 2027-01-02. Chưa xuất bản. Số liệu và trạng thái lấy từ [khóa 5 buổi](../learning-paths/khoa-5-buoi/README.md) và [bảng tiến độ](../governance/SCOREBOARD.md).
 
 ---
 

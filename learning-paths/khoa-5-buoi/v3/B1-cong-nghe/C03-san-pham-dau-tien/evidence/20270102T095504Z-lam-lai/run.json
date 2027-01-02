@@ -1,0 +1,108 @@
+{
+  "run_id": "20270102T095504Z-lam-lai",
+  "chapter_id": "V3.B1.C03",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "Cửa hàng An Việt (mẫu): mới có SP-A Sản phẩm A, chưa có nhóm hàng và bảng giá",
+  "phieu_sha": "3835d044ae7ece59c92701b637fef16387bc8d0d955ea849d689550e4e95c815",
+  "kich_ban_sha": "3ff2f4baa92e40f1c286b72dbf52dacc184a724d77982c051934e4b5e047df3c",
+  "started_at": "2027-01-02T09:55:04.953Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "ma-tu-sinh",
+      "nhan": "Mã hàng phần mềm tự cấp",
+      "value": "100011001"
+    },
+    {
+      "id": "ma-mo-lai",
+      "nhan": "Mã và tên khi mở lại",
+      "value": "100011001 — Túi giấy mẫu C"
+    },
+    {
+      "id": "gia-mo-lai",
+      "nhan": "Giá bán khi mở lại",
+      "value": 30000,
+      "unit": "đ"
+    },
+    {
+      "id": "the-hang",
+      "nhan": "Kết quả thẻ hàng",
+      "value": "Thẻ hàng đủ thông tin"
+    }
+  ],
+  "actual": [
+    {
+      "id": "ma-tu-sinh",
+      "value": "100011001",
+      "khop": true
+    },
+    {
+      "id": "ma-mo-lai",
+      "value": "100011001 — Túi giấy mẫu C",
+      "khop": true
+    },
+    {
+      "id": "gia-mo-lai",
+      "value": 30000,
+      "khop": true
+    },
+    {
+      "id": "the-hang",
+      "value": "Thẻ hàng đủ thông tin",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T095504Z-lam-lai/06-result.png",
+      "step": 6,
+      "file": "06-result.png",
+      "sha256": "1c1421934363f4084c97e3deb338ed5e7dd2a449d4597bfcceba6b2fd6a93f99",
+      "raw_sha256": "7b2a1dab97d57220c9ebf888952d3dedf24ba54f1631cf3e12ae0ad765140431",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:55:42.263Z",
+      "alt": "Thẻ hàng đã điền đủ mã, tên, đơn vị, giá, kho và người được sửa giá"
+    },
+    {
+      "id": "20270102T095504Z-lam-lai/07-trung-ten.png",
+      "step": "ca-sai",
+      "file": "07-trung-ten.png",
+      "sha256": "987070d2689f2840bff162c60afcab08d319f800ad9bdfc0da7b916b5989f759",
+      "raw_sha256": "de75786ee003c6957ce01b1e916a2aee3bbd1a2e832935afc6f8f57a604e48f3",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/danh-muc/phan-loai-hang",
+      "at": "2027-01-02T09:56:02.180Z",
+      "alt": "Gõ tên Sản phẩm A đã có: phần mềm báo trùng với mã SP-A và không cho sang bước sau"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Đặt tên trùng món đã có",
+      "dat": true,
+      "thay": "Tên hàng trùng với mã SP-A. (ITEM-BLOCK-005) Không sang bước sau; danh sách có 1 món tên Sản phẩm A"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:56:05.827Z",
+  "elapsed_sec": 61
+}

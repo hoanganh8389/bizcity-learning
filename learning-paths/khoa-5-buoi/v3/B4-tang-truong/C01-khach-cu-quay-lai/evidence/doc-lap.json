@@ -1,0 +1,38 @@
+{
+ "result": "PASS",
+ "by": "phiên AI độc lập",
+ "at": "2027-01-02T09:21:35.997Z",
+ "ket_qua": {
+  "qua_30_ngay": 2,
+  "duoc_moi": 2,
+  "bi_loai": 1,
+  "ty_le": 50,
+  "ket_qua_phieu": "Danh sách và mục tiêu đã rõ",
+  "nhan_moi_quay_lai": 1,
+  "loi_moi": 1,
+  "ca_sai": "Sai: khách đã từ chối; xóa x còn mời 1",
+  "tu_lam": "mốc 15: 3 quá mốc, mời 2, loại 1, 100%"
+ },
+ "ca_sai": true,
+ "tu_lam": true,
+ "ket": [
+  "Bấm Cài đặt xong không thấy ô Nhãn / Tin nhắn nhanh ở màn 1366x768: phải kéo xuống mục \"Danh mục nhỏ (lớp dữ liệu mềm)\", trang không nhắc."
+ ],
+ "gop_y": [
+  "Ví dụ trái nhau: trên phần mềm anh Khoa vừa nhắn hôm nay hỏi 20 bộ và shop còn nợ bảng giá, nhưng bài xếp anh vào nhóm lâu không quay lại và viết \"lâu rồi shop chưa gặp bạn\".",
+  "Sau bước 1 ô Kết quả ghi \"Xem lại cột Mời\", trang không nói đó là bình thường.",
+  "Phiếu được nhắc tải hai lần trong Chuẩn bị."
+ ],
+ "gioi_han": [
+  "Trang được đọc trọn một lượt nên phần đáp án đã lọt vào mắt trước khi làm \"Đến lượt bạn\"; kết quả vẫn được làm thật trên phần mềm và phiếu rồi mới đối chiếu, nhưng không phải đoán mù.",
+  "Phiếu tính lại bằng tinhPhieu từ công thức trong phieu.xlsx, chưa mở bằng Excel thật.",
+  "Người làm là AI điều khiển trình duyệt bằng Playwright, màn 1366x768, không phải chủ cửa hàng."
+ ],
+ "tu_lam_khong_thay_dap_an": {
+  "by": "phiên AI khác, chỉ được đưa bản trang đã cắt đáp án",
+  "at": "2027-01-02",
+  "cach": "excel",
+  "ket_qua": "Excel: Số khách quá mốc ngày = 3 (anh Khoa 42, anh Bình 18, cô Chi 65); Số khách được mời = 2; Số khách bị loại = 1 (anh Bình); Tỷ lệ = 100%; Kết quả = Danh sách và mục tiêu đã rõ. Đếm lại sau 7 ngày.",
+  "khop_dap_an": true
+ }
+}

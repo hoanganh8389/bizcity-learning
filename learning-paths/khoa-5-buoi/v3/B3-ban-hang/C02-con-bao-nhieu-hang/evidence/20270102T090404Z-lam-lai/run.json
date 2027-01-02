@@ -1,0 +1,110 @@
+{
+  "run_id": "20270102T090404Z-lam-lai",
+  "chapter_id": "V3.B3.C02",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.0",
+  "mode": "APP_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "eddc26a5c2913b447e62a91cc75995603c2c21df",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: SP-A tồn 100, SP-B tồn 100, quầy Q1",
+  "kich_ban_sha": "7e1f03308092d30acdd0f7ba1db157fd59cef207398a2d2a3b36e0851cb10261",
+  "started_at": "2027-01-02T09:04:04.166Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "ton-truoc",
+      "nhan": "Sản phẩm A trước khi bán",
+      "value": 100,
+      "unit": "cái"
+    },
+    {
+      "id": "ton-sau",
+      "nhan": "Sản phẩm A sau khi bán",
+      "value": 98,
+      "unit": "cái"
+    },
+    {
+      "id": "ton-b",
+      "nhan": "Túi đựng mẫu B, không bán",
+      "value": 100,
+      "unit": "cái"
+    },
+    {
+      "id": "xuat-ban",
+      "nhan": "Số xuất ghi theo đúng đơn vừa bán",
+      "value": 2,
+      "unit": "cái"
+    }
+  ],
+  "actual": [
+    {
+      "id": "ton-truoc",
+      "value": 100,
+      "khop": true
+    },
+    {
+      "id": "ton-sau",
+      "value": 98,
+      "khop": true
+    },
+    {
+      "id": "ton-b",
+      "value": 100,
+      "khop": true
+    },
+    {
+      "id": "xuat-ban",
+      "value": 2,
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T090404Z-lam-lai/04-check.png",
+      "step": 4,
+      "file": "04-check.png",
+      "sha256": "313edd9666fa8fd1920e9dff5237d908cbe05c8f10c014965cc966606755fa81",
+      "raw_sha256": "38df7cabbfdcd0fefd99589ac29cd7dd59901714571c3a170364e0dfc212bd31",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/kho/the?ma=SP-A",
+      "at": "2027-01-02T09:04:50.821Z",
+      "alt": "Thẻ kho của Sản phẩm A có dòng xuất 2 cái, ghi đúng số đơn vừa bán"
+    },
+    {
+      "id": "20270102T090404Z-lam-lai/05-ban-qua-ton.png",
+      "step": "ca-sai",
+      "file": "05-ban-qua-ton.png",
+      "sha256": "aecd0e3c7c6cd991192c5f7446f305163eee0baf704a35883bcd0f8378f7762e",
+      "raw_sha256": "75528b1deee312ea2d576d4a7ae4fead2f4a642bf3f920e4d6c63c2085d030d0",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:05:27.529Z",
+      "alt": "Gõ bán 99 khi chỉ còn 98: phần mềm dừng lại và báo tồn chỉ còn 98"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Bán 99 khi kho còn 98",
+      "dat": true,
+      "thay": "Số lượng 99 → 98 Cái (tồn chỉ còn 98); vẫn 1 đơn, tồn 98"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:05:30.592Z",
+  "elapsed_sec": 86
+}

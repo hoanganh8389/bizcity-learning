@@ -1,0 +1,108 @@
+{
+ "title": "Giữ hàng hay bán một nửa",
+ "dau": [
+  1,
+  6
+ ],
+ "nhap": [
+  "B2",
+  "B3",
+  "B4",
+  "C7",
+  "C8",
+  "C10",
+  "C16"
+ ],
+ "rows": [
+  [
+   "Số đang có",
+   "Số",
+   ""
+  ],
+  [
+   "Tiền mặt đang có",
+   "",
+   ""
+  ],
+  [
+   "Hàng trong kho (giá vốn)",
+   "",
+   ""
+  ],
+  [
+   "Số cái đang có",
+   "",
+   ""
+  ],
+  [
+   "Giá vốn một cái",
+   "=IF(B4=0,0,B3/B4)",
+   ""
+  ],
+  [
+   "Tính thử",
+   "Nếu giữ hàng",
+   "Nếu bán"
+  ],
+  [
+   "Số cái bán",
+   0,
+   ""
+  ],
+  [
+   "Giá bán một cái",
+   "",
+   ""
+  ],
+  [
+   "Tiền bán hàng",
+   "=B7*B8",
+   "=C7*C8"
+  ],
+  [
+   "Khách trả ngay",
+   0,
+   ""
+  ],
+  [
+   "Tiền mặt sau đó",
+   "=B2+B10",
+   "=B2+C10"
+  ],
+  [
+   "Hàng còn lại",
+   "=B3-B7*B5",
+   "=B3-C7*B5"
+  ],
+  [
+   "Khách nợ thêm",
+   "=B9-B10",
+   "=C9-C10"
+  ],
+  [
+   "Vốn lấy về từ kho",
+   "=B7*B5",
+   "=C7*B5"
+  ],
+  [
+   "Lãi gộp (chưa trừ chi phí khác)",
+   "=B9-B14",
+   "=C9-C14"
+  ],
+  [
+   "Dự định bán trong mấy ngày",
+   "",
+   ""
+  ],
+  [
+   "Mỗi ngày cần bán (cái)",
+   "",
+   "=IF(C16=0,0,C7/C16)"
+  ],
+  [
+   "Kết luận",
+   "Hàng vẫn nằm trong kho",
+   "=IF(C7=0,\"Chưa điền\",IF(C7>B4,\"Không đủ hàng để bán\",IF(C15<0,\"Tiền về nhưng lỗ, xem lại giá\",IF(C15=0,\"Hòa vốn, chưa có lãi\",IF(C10<C9,\"Có lãi nhưng khách còn nợ thêm\",\"Tiền về và có lãi gộp\")))))"
+  ]
+ ]
+}

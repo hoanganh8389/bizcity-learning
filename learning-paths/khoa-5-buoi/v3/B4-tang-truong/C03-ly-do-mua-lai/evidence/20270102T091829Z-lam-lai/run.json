@@ -1,0 +1,164 @@
+{
+  "run_id": "20270102T091829Z-lam-lai",
+  "chapter_id": "V3.B4.C03",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "eddc26a5c2913b447e62a91cc75995603c2c21df",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: SP-A 150.000đ, quầy Q1; đăng nhập tài khoản chủ mẫu; khách mẫu không có thật",
+  "kich_ban_sha": "5ec2d9c661323e1cb6ddef0282790b6a1644cfc45a576c8b7e3577f48b4b6530",
+  "started_at": "2027-01-02T09:18:29.111Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "tong-don",
+      "nhan": "Tổng đơn trên phần mềm",
+      "value": 300000,
+      "unit": "đ"
+    },
+    {
+      "id": "diem-pm-ban",
+      "nhan": "Phần mềm: điểm sau khi bán",
+      "value": 3,
+      "unit": "điểm"
+    },
+    {
+      "id": "tien-tra",
+      "nhan": "Phần mềm: tiền trả khách",
+      "value": 150000,
+      "unit": "đ"
+    },
+    {
+      "id": "diem-pm-tra",
+      "nhan": "Phần mềm: điểm sau khi trả hàng",
+      "value": 2,
+      "unit": "điểm"
+    },
+    {
+      "id": "diem-ban",
+      "nhan": "Luật trên phiếu: điểm được cộng",
+      "value": 3,
+      "unit": "điểm"
+    },
+    {
+      "id": "diem-tru",
+      "nhan": "Luật trên phiếu: điểm của dòng trả",
+      "value": -2,
+      "unit": "điểm"
+    },
+    {
+      "id": "diem-con",
+      "nhan": "Luật trên phiếu: điểm còn lại",
+      "value": 1,
+      "unit": "điểm"
+    },
+    {
+      "id": "chenh",
+      "nhan": "Phần mềm chênh so với luật",
+      "value": 1,
+      "unit": "điểm"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Sổ điểm dùng được"
+    }
+  ],
+  "actual": [
+    {
+      "id": "tong-don",
+      "value": 300000,
+      "khop": true
+    },
+    {
+      "id": "diem-pm-ban",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "tien-tra",
+      "value": 150000,
+      "khop": true
+    },
+    {
+      "id": "diem-pm-tra",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "diem-ban",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "diem-tru",
+      "value": -2,
+      "khop": true
+    },
+    {
+      "id": "diem-con",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Sổ điểm dùng được",
+      "khop": true
+    },
+    {
+      "id": "chenh",
+      "value": 1,
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T091829Z-lam-lai/06-result.png",
+      "step": 6,
+      "file": "06-result.png",
+      "sha256": "d76c0b4f2d8d2896043342dc1e6b67f115b0d78697b3a371ade06f143cfea8ff",
+      "raw_sha256": "f80deae7b6ea4c94171cfbdaf4fe2294ec8186e071d66c4141bdbb775a277b9d",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:19:46.045Z",
+      "alt": "Phần mềm ghi 2 điểm, luật trên phiếu còn 1 điểm, chênh 1"
+    },
+    {
+      "id": "20270102T091829Z-lam-lai/07-ghi-hai-lan.png",
+      "step": "ca-sai",
+      "file": "07-ghi-hai-lan.png",
+      "sha256": "5a7affb6a3319c9898f8909ccb7a7c9e845a760013ce9d866dbecc44bf6de5c5",
+      "raw_sha256": "842b1ca24442f6c16d8cd1367ab45f8e255555d8aee8107b7264130d6b6f4183",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:20:31.895Z",
+      "alt": "Ghi lại cùng số đơn lần hai: dòng thứ hai 0 điểm và báo Đơn này tính rồi"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Ghi một đơn hai lần để cộng điểm hai lần",
+      "dat": true,
+      "thay": "phần mềm tải lại 2 lần vẫn 1 đơn, 3 điểm; phiếu: dòng ghi lại 0 điểm, Đơn này tính rồi, khách vẫn 3 điểm"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:20:32.588Z",
+  "elapsed_sec": 123
+}

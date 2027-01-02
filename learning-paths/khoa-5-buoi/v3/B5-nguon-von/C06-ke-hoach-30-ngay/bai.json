@@ -1,0 +1,27 @@
+{
+ "app": null, "phieu": true, "fixture": "Phiếu kế hoạch cần 5.000.000đ, bảy số mẫu của buổi 5 bài 1", "FE": "N/A",
+ "mo_dau": "Bạn cần thêm 5 triệu để nhập hàng. Lấy từ đâu, ai đi lo, hạn ngày nào, và lỡ tiền về chậm thì sao? Bài cuối gom mọi thứ bạn đã làm trong khóa thành một kế hoạch 30 ngày.",
+ "claim": "Tôi có kế hoạch rõ ràng để quản lý và tiếp tục gia tăng nguồn vốn.",
+ "ket_qua": "Bạn có một trang kế hoạch: cần bao nhiêu, lấy từ đâu, ai lo, hạn nào, tiền còn lại bao nhiêu và đang giữ những gì để chứng minh.",
+ "chuan_bi": ["Mở phiếu bằng Excel hoặc Google Trang tính. Các ô vàng đang trống.", "Lấy bảy số ở [bài 1](../C01-ban-va-con-tien/README.md) và hai cách đã chọn ở [bài 5](../C05-huy-dong-von/README.md) của buổi này.", "Tên người, ngày và số tiền trong bài là mẫu."],
+ "steps": [
+  {"tieu_de": "Chép bảy số đang có", "lam": "Thứ tự ở phiếu này khác bài 1, hãy chép theo tên dòng: **Doanh thu** `9000000`, **Tiền khách đã trả** (bài 1 ghi là Tiền thực thu từ khách) `3000000`, **Khách còn nợ** `6000000`, **Giá vốn hàng đã bán** `6000000`, **Lãi gộp** `3000000`, **Hàng còn trong kho** `4000000`, **Tiền đang có** `13000000`.", "anh": "start", "thay": "Hai ô **Kiểm** báo **Khớp**. Bán 9 triệu, khách mới trả 3 triệu, nên còn nợ 6 triệu.", "neu_sai": "Báo **Lệch** thì mở lại bài 1, chép lại số. Đừng sửa số cho khớp."},
+  {"tieu_de": "Ghi hai việc để có 5 triệu", "lam": "**Cần thêm** `5000000`. **Thu khách nợ** `3000000`, Lan lo, hạn 15/01/2027. **Cách bên ngoài**, ở đây là đối tác góp thêm, `2000000`, Hoa lo, hạn 25/01/2027.", "anh": "hai-viec", "thay": "Một việc trong nhà và một cách bên ngoài cộng lại đủ 5.000.000. Mỗi việc có người lo, có hạn và có câu phải kiểm trước."},
+  {"tieu_de": "Kiểm tiền có đủ chi không", "lam": "**Tiền đã hẹn phải chi** gõ `11000000`: lương, tiền thuê, nhập hàng thường. **Tiền phải trả cho vốn bên ngoài** gõ `0`, vì tháng này chưa phải trả cho người góp.", "anh": "dong-tien", "thay": "Nếu tiền góp chưa về, bạn còn 0đ: vừa đủ, không dư. Nếu mọi việc đúng hạn, còn 2.000.000đ. Cả hai số này tính là Lan thu đủ 3.000.000. Nếu khách chưa trả và vốn ngoài cũng chưa về, bạn thiếu 3.000.000: hãy lùi việc nhập hàng."},
+  {"tieu_de": "Gắn bốn thứ đã làm", "lam": "Bốn dòng cuối, gõ `x` nếu đã có. Ghi **Ai được xem**, **Cất ở đâu** và **Chỗ còn thiếu**. Ví dụ sổ khách hàng: `chỉ tôi`, `Open Cake`, `Hỏi lại đồng ý`. Ba dòng còn lại ghi theo thực tế của bạn, hoặc chép theo ảnh. Kết luận chỉ cần đủ bốn dấu `x`.", "anh": "mang-theo", "thay": "Người góp vốn hỏi gì, bạn biết lấy ở đâu ra và phần nào chỉ mình bạn được xem."},
+  {"tieu_de": "Đọc kết luận và chốt con số ngày 30", "lam": "Nhìn dòng **Ngày 30, khách còn nợ nhiều nhất** và dòng **Kết luận**. Ghi ngày xem lại vào lịch của bạn.", "anh": "result", "thay": "Nếu thu đủ 3.000.000 và không bán chịu thêm, ngày 30 khách còn nợ nhiều nhất 3.000.000đ. Kết luận: **Bắt đầu được, nhớ xác minh vốn ngoài**."}
+ ],
+ "expected": [
+  {"id": "von-gom", "nhan": "Thu khách nợ cộng với góp thêm (tự cộng hai dòng)", "value": 5000000, "unit": "đ"},
+  {"id": "chua-ve", "nhan": "Còn lại nếu vốn bên ngoài chưa về", "value": 0, "unit": "đ"},
+  {"id": "dung-han", "nhan": "Còn lại nếu mọi việc đúng hạn", "value": 2000000, "unit": "đ"},
+  {"id": "no-d30", "nhan": "Ngày 30, khách còn nợ nhiều nhất", "value": 3000000, "unit": "đ"},
+  {"id": "ket-luan", "nhan": "Kết luận của phiếu", "value": "Bắt đầu được, nhớ xác minh vốn ngoài"}
+ ],
+ "ca_sai": {"tieu_de": "có tiền vào nhưng quên tiền phải trả", "lam": "Giả sử cách bên ngoài là vay ngắn ngày và phải trả ngay trong tháng. Đổi **Tiền phải trả cho vốn bên ngoài** thành `2200000`, gồm 2.000.000 gốc và 200.000 lãi, phí.", "anh": "tien-am", "thay": "Dòng **Còn lại nếu mọi việc đúng hạn** thành -200.000. Kết luận báo **Tiền sẽ âm, sửa lại kế hoạch**. Cách làm đúng: giảm số hàng nhập, lùi khoản chi hoặc tìm cách khác, trước khi ký. Đặt lại `0` để sửa."},
+ "tu_lam": {"de": "Lưu phiếu thành một bản mới trước khi đổi số. Đổi kế hoạch: cần `6000000`, thu khách nợ `4000000`, **Cách bên ngoài** đổi thành vay `2000000`, trong tháng phải trả `500000`. Người lo và hạn giữ nguyên. Tiền đã hẹn phải chi giảm còn `10000000`. Đoán trước số tiền ở hai dòng **Còn lại nếu…** và số khách còn nợ ngày 30, rồi điền để kiểm.", "dap_an": "Nếu vốn bên ngoài chưa về: còn 1.000.000đ. Nếu mọi việc đúng hạn: còn 2.500.000đ. Ngày 30, khách còn nợ nhiều nhất 2.000.000đ. Kết luận vẫn là bắt đầu được, nhớ xác minh vốn ngoài."},
+ "giu_lai": "Phiếu kế hoạch 30 ngày, kèm nơi cất bốn thứ từ buổi 1 đến buổi 4. Đây là hồ sơ của riêng bạn để xem lại mỗi tháng.",
+ "dieu_kien_dat": ["Bảy số khớp với bài 1.", "Mỗi việc có số tiền, người lo, hạn và một câu phải kiểm trước.", "Tiền còn lại không âm, kể cả khi vốn bên ngoài chưa về.", "Bạn nói được phần nào cho người khác xem, phần nào không."],
+ "luu_y": ["Kế hoạch chưa phải là đã có vốn. Khoản góp hay khoản vay chỉ tính khi đã xác minh và ký xong.", "Trước khi ký, hãy hỏi người có chuyên môn về điều khoản, khả năng trả và thuế.", "Khi đưa cho người khác xem, bỏ tên và số điện thoại khách hàng ra."],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

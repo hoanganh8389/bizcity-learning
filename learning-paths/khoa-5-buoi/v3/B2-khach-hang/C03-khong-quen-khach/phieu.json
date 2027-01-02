@@ -1,0 +1,14 @@
+{
+ "title": "Phiếu việc: khách đang chờ trả lời",
+ "dau": [1],
+ "nhap": ["A2","B2","C2","D2","E2","F2","A3","B3","C3","D3","E3","F3","A4","B4","C4","D4","E4","F4"],
+ "rows": [
+  ["Khách","Cần trả lời gì","Ai lo","Hạn","Thông tin lấy từ đâu","Đã đọc lại (x)","Kiểm"],
+  ["","","","","","","=IF(A2=0,\"\",IF(B2=0,\"Thiếu việc\",IF(C2=0,\"Thiếu người lo\",IF(D2=0,\"Thiếu hạn\",IF(E2=0,\"Thiếu nguồn\",IF(F2=\"x\",\"Đủ\",\"Chưa đọc lại\"))))))"],
+  ["","","","","","","=IF(A3=0,\"\",IF(B3=0,\"Thiếu việc\",IF(C3=0,\"Thiếu người lo\",IF(D3=0,\"Thiếu hạn\",IF(E3=0,\"Thiếu nguồn\",IF(F3=\"x\",\"Đủ\",\"Chưa đọc lại\"))))))"],
+  ["","","","","","","=IF(A4=0,\"\",IF(B4=0,\"Thiếu việc\",IF(C4=0,\"Thiếu người lo\",IF(D4=0,\"Thiếu hạn\",IF(E4=0,\"Thiếu nguồn\",IF(F4=\"x\",\"Đủ\",\"Chưa đọc lại\"))))))"],
+  ["","","","","","",""],
+  ["Số việc đủ","=COUNTIF(G2:G4,\"Đủ\")","","","","",""],
+  ["Kết quả","=IF(COUNTIF(G2:G4,\"\")+COUNTIF(G2:G4,\"Đủ\")<3,\"Còn việc chưa đủ\",IF(B6=0,\"Chưa có việc nào\",\"Việc nào cũng có người lo và có hạn\"))","","","","",""]
+ ]
+}

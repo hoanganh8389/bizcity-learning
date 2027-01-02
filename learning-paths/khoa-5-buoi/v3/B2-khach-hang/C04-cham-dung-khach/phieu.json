@@ -1,0 +1,18 @@
+{
+ "title": "Ai nhận lời nhắn nào?",
+ "dau": [1],
+ "nhap": ["D2","E2","D3","E3","D4","E4","D5","E5","D6","E6"],
+ "rows": [
+  ["Mã","Khách","Nhóm","Cho phép nhắn tin?","Gửi lời số","Kiểm"],
+  ["KH01","Anh Khoa - sỉ HN","Đang hỏi","Đồng ý","","=IF(D2=\"Từ chối\",IF(E2=0,\"Loại, không nhắn\",\"Sai: khách đã từ chối\"),IF(E2=0,\"Chưa chọn\",IF(OR(AND(C2=\"Đang hỏi\",E2=1),AND(C2=\"Đã mua\",E2=2)),\"Đúng\",\"Sai lời nhắn\")))"],
+  ["KH02","Nguyễn Thu Hương","Đang hỏi","Đồng ý","","=IF(D3=\"Từ chối\",IF(E3=0,\"Loại, không nhắn\",\"Sai: khách đã từ chối\"),IF(E3=0,\"Chưa chọn\",IF(OR(AND(C3=\"Đang hỏi\",E3=1),AND(C3=\"Đã mua\",E3=2)),\"Đúng\",\"Sai lời nhắn\")))"],
+  ["KH03","Chị An","Đã mua","Đồng ý","","=IF(D4=\"Từ chối\",IF(E4=0,\"Loại, không nhắn\",\"Sai: khách đã từ chối\"),IF(E4=0,\"Chưa chọn\",IF(OR(AND(C4=\"Đang hỏi\",E4=1),AND(C4=\"Đã mua\",E4=2)),\"Đúng\",\"Sai lời nhắn\")))"],
+  ["KH04","Anh Bình","Đã mua","Từ chối","","=IF(D5=\"Từ chối\",IF(E5=0,\"Loại, không nhắn\",\"Sai: khách đã từ chối\"),IF(E5=0,\"Chưa chọn\",IF(OR(AND(C5=\"Đang hỏi\",E5=1),AND(C5=\"Đã mua\",E5=2)),\"Đúng\",\"Sai lời nhắn\")))"],
+  ["KH05","Cô Chi","Đã mua","Đồng ý","","=IF(D6=\"Từ chối\",IF(E6=0,\"Loại, không nhắn\",\"Sai: khách đã từ chối\"),IF(E6=0,\"Chưa chọn\",IF(OR(AND(C6=\"Đang hỏi\",E6=1),AND(C6=\"Đã mua\",E6=2)),\"Đúng\",\"Sai lời nhắn\")))"],
+  ["","","","","",""],
+  ["Khách đang hỏi, nhận lời 1","=COUNTIF(E2:E6,1)","","","",""],
+  ["Khách đã mua, nhận lời 2","=COUNTIF(E2:E6,2)","","","",""],
+  ["Khách bị loại","=COUNTIF(F2:F6,\"Loại, không nhắn\")","","","",""],
+  ["Kết quả","=IF(COUNTIF(F2:F6,\"Sai: khách đã từ chối\")>0,\"Phải bỏ người đã từ chối\",IF(COUNTIF(F2:F6,\"Đúng\")+B10=5,\"Đúng người, đúng lời nhắn\",\"Còn dòng phải sửa\"))","","","",""]
+ ]
+}

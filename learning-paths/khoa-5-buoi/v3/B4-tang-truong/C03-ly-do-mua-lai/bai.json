@@ -1,0 +1,130 @@
+{
+ "app": "kiot",
+ "phieu": true,
+ "fixture": "An Việt: SP-A 150.000đ, quầy Q1; đăng nhập tài khoản chủ mẫu; khách mẫu không có thật",
+ "FE": 2,
+ "mo_dau": "“Mua nhiều thì được gì?” Khách hỏi câu đó mà mỗi nhân viên trả lời một kiểu thì khách mất tin. Bài này đặt một luật tích điểm đủ rõ để ai tính cũng ra cùng một số.",
+ "claim": "Tôi biết xây quyền lợi khách có thể kiểm.",
+ "ket_qua": "Bạn có một luật tích điểm chạy trên phần mềm, cùng sổ điểm trên phiếu để tự kiểm: mua 300.000đ được 3 điểm, trả lại 150.000đ thì theo luật còn 1 điểm.",
+ "chuan_bi": [
+  "Mở bản thử Open Kiot, đăng nhập bằng **tài khoản chủ** người dẫn lớp đưa.",
+  "Khách mẫu không có thật: **Khách mẫu Hoa**, số điện thoại `0900000001`.",
+  "Luật của bài: cứ đủ 100.000đ được 1 điểm, phần lẻ bỏ đi. Khách trả hàng thì tính lại điểm trên số tiền còn lại."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Bật tích điểm trên phần mềm",
+   "lam": "Trên thanh đầu trang, bấm **Thiết lập**, chọn **Cài đặt**, rồi bấm **Tích điểm**. Ô **Tích điểm khi bán ở quầy** phải có dấu chọn, rồi bấm **Lưu cài đặt và hạng**. Bấm **Lập chương trình điểm**, gõ mã `DIEM100`, tên `100.000đ được 1 điểm`, **Cứ đủ bao nhiêu tiền** `100000`, rồi bấm **Lưu**.",
+   "anh": "start",
+   "thay": "Màn hình báo **Đã lưu chương trình DIEM100**. Bảng chương trình ghi **Đang chạy**."
+  },
+  {
+   "tieu_de": "Bán đơn 300.000đ cho một khách",
+   "lam": "Vào **Bán hàng**, mở ca với `500000`. Bấm **+ Thêm khách**, gõ số điện thoại và tên khách mẫu, bấm **Lưu khách**. Thêm 2 cái `SP-A`, nhấn **F7**, **Khách đưa** `300000`, bấm **Xác nhận (Enter)**.",
+   "anh": "don-hang",
+   "thay": "Trước khi thu tiền, khối **Khách hàng** ghi **đơn này +3**. Chốt xong, chép số đơn bắt đầu bằng `HD-` rồi bấm **Bán đơn mới (Enter)**."
+  },
+  {
+   "tieu_de": "Xem điểm trong hồ sơ khách",
+   "lam": "Bấm **Tổng quan**, chọn **Khách hàng**, rồi bấm vào **Khách mẫu Hoa**. Nhấn **F5** để tải lại trang và bấm vào khách lần nữa.",
+   "anh": "ho-so",
+   "thay": "**Điểm hiện có** là 3. Tải lại bao nhiêu lần vẫn là 3."
+  },
+  {
+   "tieu_de": "Khách trả lại một món",
+   "lam": "Ở dòng đơn của khách, bấm **Hoàn hàng**. Ô **Hoàn lần này** gõ `1`, **Lý do** gõ `khách đổi ý`, bấm **Xác nhận hoàn**. Đóng hộp, bấm **Tổng quan**, chọn **Khách hàng**, rồi bấm lại **Khách mẫu Hoa**.",
+   "anh": "sau-tra",
+   "thay": "Trả khách 150.000đ. Phần mềm ghi khách còn **2** điểm. Nhớ số này để bước cuối so lại."
+  },
+  {
+   "tieu_de": "Tự tính lại theo luật của mình",
+   "lam": "Mở phiếu, điền luật: `100000`, `có`, `10`, `1 túi đựng`. Dòng 8 ghi số đơn, `bán`, `300000`. Dòng 9 ghi lại đúng số đơn đó, `trả`, `150000`.",
+   "anh": "check",
+   "thay": "Bán được 3 điểm. Trả xong, đơn còn 150.000đ, chỉ đủ 1 điểm, nên trừ 2. **Điểm khách đang có** là 1.",
+   "neu_sai": "Phiếu báo **Trả quá tiền đơn** nghĩa là số đơn ở hai dòng chưa giống nhau."
+  },
+  {
+   "tieu_de": "So phiếu với phần mềm",
+   "lam": "Gõ `2` vào ô **Điểm phần mềm đang ghi**.",
+   "anh": "result",
+   "thay": "Phiếu báo chênh 1 điểm. Phần mềm chia 3 điểm theo phần tiền trả rồi bỏ số lẻ, nên chỉ trừ 1. Luật của bạn thì tính lại trên tiền còn lại. Chủ phải chọn một cách rồi nói rõ với khách."
+  }
+ ],
+ "expected": [
+  {
+   "id": "tong-don",
+   "nhan": "Tổng đơn trên phần mềm",
+   "value": 300000,
+   "unit": "đ"
+  },
+  {
+   "id": "diem-pm-ban",
+   "nhan": "Phần mềm: điểm sau khi bán",
+   "value": 3,
+   "unit": "điểm"
+  },
+  {
+   "id": "tien-tra",
+   "nhan": "Phần mềm: tiền trả khách",
+   "value": 150000,
+   "unit": "đ"
+  },
+  {
+   "id": "diem-pm-tra",
+   "nhan": "Phần mềm: điểm sau khi trả hàng",
+   "value": 2,
+   "unit": "điểm"
+  },
+  {
+   "id": "diem-ban",
+   "nhan": "Luật trên phiếu: điểm được cộng",
+   "value": 3,
+   "unit": "điểm"
+  },
+  {
+   "id": "diem-tru",
+   "nhan": "Luật trên phiếu: điểm của dòng trả",
+   "value": -2,
+   "unit": "điểm"
+  },
+  {
+   "id": "diem-con",
+   "nhan": "Luật trên phiếu: điểm còn lại",
+   "value": 1,
+   "unit": "điểm"
+  },
+  {
+   "id": "chenh",
+   "nhan": "Phần mềm chênh so với luật",
+   "value": 1,
+   "unit": "điểm"
+  },
+  {
+   "id": "ket-qua",
+   "nhan": "Kết quả của phiếu",
+   "value": "Sổ điểm dùng được"
+  }
+ ],
+ "ca_sai": {
+  "tieu_de": "ghi một đơn hai lần",
+  "lam": "Trên phiếu mới, điền lại luật. Dòng 8 ghi đơn 300.000đ. Dòng 9 ghi y hệt: cùng số đơn, `bán`, `300000`.",
+  "anh": "ghi-hai-lan",
+  "thay": "Dòng 9 báo **Đơn này tính rồi** và cộng 0 điểm. Khách vẫn có 3 điểm, không thành 6. Mỗi số đơn chỉ được tính một lần."
+ },
+ "tu_lam": {
+  "de": "Ở màn **Bán hàng**, gõ `0900000001` vào ô **Khách hàng** rồi chọn **Khách mẫu Hoa**. Bán một đơn mới gồm 3 cái Sản phẩm A, rồi cho khách trả lại 1 cái. Xóa dòng 8 và 9 trên phiếu để ghi đơn này, và để trống ô **Điểm phần mềm đang ghi** vì hồ sơ còn cộng cả điểm của đơn trước. Đoán trước: đơn được mấy điểm, trả xong đơn còn mấy điểm? Rồi xem phần mềm cộng, trừ mấy điểm.",
+  "dap_an": "Đơn 450.000đ được 4 điểm, 50.000đ lẻ không tính. Trả 150.000đ thì đơn còn 300.000đ, trừ 1 điểm, còn 3 điểm. Lần này phần mềm cũng cộng 4 rồi trừ 1: hồ sơ khách từ 2 điểm lên 6, rồi xuống 5."
+ },
+ "giu_lai": "Phiếu có luật tích điểm và sổ điểm mẫu. In phần luật ra một tờ để ở quầy.",
+ "dieu_kien_dat": [
+  "Luật ghi đủ bốn ý: mua bao nhiêu được 1 điểm, đủ mấy điểm thì có quà, quà gì, khách đã đồng ý.",
+  "Bạn tính tay ra đúng số điểm trước khi nhìn màn hình.",
+  "Bạn giải thích được vì sao phần mềm và phiếu chênh nhau 1 điểm."
+ ],
+ "luu_y": [
+  "Bài này chưa bật đổi điểm trên phần mềm. Quà trao theo sổ trên phiếu, tới khi bạn chốt được một cách tính chung.",
+  "Trước khi áp dụng thật, hãy tính quà tốn bao nhiêu và báo trước cho khách nếu đổi luật.",
+  "Chỉ lưu số điện thoại khi khách đồng ý."
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

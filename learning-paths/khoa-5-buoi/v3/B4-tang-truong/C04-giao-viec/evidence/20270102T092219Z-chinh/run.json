@@ -1,0 +1,187 @@
+{
+  "run_id": "20270102T092219Z-chinh",
+  "chapter_id": "V3.B4.C04",
+  "kind": "chinh",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "eddc26a5c2913b447e62a91cc75995603c2c21df",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: SP-A 150.000đ, tồn 100, quầy Q1; đăng nhập bằng tài khoản thu ngân mẫu",
+  "phieu_sha": "fb8eb5b28e8e999150b3f4ea4e814f0758f52b1a46cf8c11d83b705e00419e55",
+  "kich_ban_sha": "7dde44d58756a975c3d1b22ba14f5b3c9fedcfb3e9fc1e89afa2146eb3f6bd52",
+  "started_at": "2027-01-02T09:22:19.822Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "tong-don",
+      "nhan": "Việc 1: tổng đơn",
+      "value": 300000,
+      "unit": "đ"
+    },
+    {
+      "id": "ton",
+      "nhan": "Việc 2: Sản phẩm A còn lại",
+      "value": 98,
+      "unit": "cái"
+    },
+    {
+      "id": "ket",
+      "nhan": "Việc 3: tiền đếm được trong két",
+      "value": 800000,
+      "unit": "đ"
+    },
+    {
+      "id": "chot",
+      "nhan": "Việc 3: màn hình báo",
+      "value": "Khớp két"
+    },
+    {
+      "id": "viec-dung",
+      "nhan": "Số việc làm đúng (phiếu)",
+      "value": 3,
+      "unit": "việc"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Bàn giao được"
+    }
+  ],
+  "actual": [
+    {
+      "id": "tong-don",
+      "value": 300000,
+      "khop": true
+    },
+    {
+      "id": "ton",
+      "value": 98,
+      "khop": true
+    },
+    {
+      "id": "ket",
+      "value": 800000,
+      "khop": true
+    },
+    {
+      "id": "chot",
+      "value": "Khớp két",
+      "khop": true
+    },
+    {
+      "id": "viec-dung",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Bàn giao được",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T092219Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "a40c22c378cb53677ae0385a3d9194a7123ffc56dcdf4d1f920545f1e7602242",
+      "raw_sha256": "a3288458af54a2e02ff34a0189a72a365dc398b5b3d8a0c147675e5383006753",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:23:11.332Z",
+      "alt": "Việc thứ nhất: hóa đơn vừa bán, tổng 300.000 đồng"
+    },
+    {
+      "id": "20270102T092219Z-chinh/02-ton-kho.png",
+      "step": 2,
+      "file": "02-ton-kho.png",
+      "sha256": "fa4e7ccf302afe27bda8d4affa04e0b4f00ecff972fc27bff97866ebe13e03f6",
+      "raw_sha256": "e116226b384f0c1182410495a7c658e72b86c00ad12b59bcfb6cf8cc207006c1",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/kho/ton",
+      "at": "2027-01-02T09:23:14.299Z",
+      "alt": "Việc thứ hai: báo cáo tồn kho, Sản phẩm A còn 98 cái"
+    },
+    {
+      "id": "20270102T092219Z-chinh/03-check.png",
+      "step": 3,
+      "file": "03-check.png",
+      "sha256": "aadbef728f6a809fa82087742d3259deabaae56e529f1b262851d6c0b6742f80",
+      "raw_sha256": "7d639f827b1fa9594d536d65ce9ab8eb9f1937fdcfd0112f2074e5da9d4c785d",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:23:16.465Z",
+      "alt": "Việc thứ ba: ca đã chốt, khớp két"
+    },
+    {
+      "id": "20270102T092219Z-chinh/04-to-viec.png",
+      "step": 4,
+      "file": "04-to-viec.png",
+      "sha256": "ec9e69de4a76581d2f245cda033c99797d6ac255b61a7805e37a8407e62655d0",
+      "raw_sha256": "a57e1961c48f71844b0bfe47eb3362b30a92af8e18ce3ed9be976074a3116733",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:23:19.780Z",
+      "alt": "Tờ giao việc đã có người làm, giờ làm, số phải thấy và người kiểm lại"
+    },
+    {
+      "id": "20270102T092219Z-chinh/05-result.png",
+      "step": 5,
+      "file": "05-result.png",
+      "sha256": "2c6214a5302184f869c534f5e73cff0b096ddc5d2532eb52f3acc393e4b69cf8",
+      "raw_sha256": "dcd7aa8744134a65c2576d5ad98422d2dce536a4f3fb608a339a6a3ec49772c9",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:23:22.035Z",
+      "alt": "Người làm thử ra đúng cả 3 việc, phiếu báo Bàn giao được"
+    },
+    {
+      "id": "20270102T092219Z-chinh/06-khong-co-quyen.png",
+      "step": "ca-sai",
+      "file": "06-khong-co-quyen.png",
+      "sha256": "1e6616d22e19a72e4e66cb5598ead1bdabbbe445b197a1e8911d94fa5532d6ce",
+      "raw_sha256": "8f0daf311dd486f6e95115bfde280e2cebb69f99f52daaa2147683d89f52e1e0",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/hoan-hang?don=HD-2027-0001",
+      "at": "2027-01-02T09:24:20.184Z",
+      "alt": "Tài khoản thu ngân mở hộp hoàn hàng: phần mềm báo không lập được phiếu hoàn, nhờ quản lý"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Thu ngân tự hoàn tiền cho khách",
+      "dat": true,
+      "thay": "thu ngân bán được đơn HD-2027-0001 nhưng hộp hoàn báo: Tài khoản này không lập được phiếu hoàn, nhờ quản lý. Nút Xác nhận hoàn bị khoá; quản lý mở cùng đơn không bị chặn"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:24:28.404Z",
+  "elapsed_sec": 129
+}

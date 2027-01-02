@@ -1,0 +1,29 @@
+{
+ "app": "cake", "phieu": true, "fixture": "Shop Hoa Mai: 2 hội thoại đang chờ trả lời", "FE": 2,
+ "mo_dau": "Khách hỏi “còn size M không shop?”. Ai cũng tưởng người khác đã trả lời. Bài này biến một câu hỏi bị bỏ lửng thành một việc có người lo, có hạn và có sẵn lời đáp.",
+ "claim": "Tôi không để khách bị bỏ quên.",
+ "ket_qua": "Bạn có một việc chăm khách đủ bốn thứ: trả lời gì, ai lo, hạn lúc nào và một bản nháp đã tự đọc lại.",
+ "chuan_bi": ["Mở bản thử Open Cake. Góc trên bên trái màn hình ghi **Open CRM**, vậy là đúng chỗ.", "Bài này chỉ **soạn nháp**. Không bấm **Gửi**, cũng không nhấn phím **Enter** trong ô soạn tin, vì Enter là gửi luôn."],
+ "steps": [
+  {"tieu_de": "Tìm khách chờ lâu nhất", "lam": "Ở cột biểu tượng bên trái, bấm **Hộp thư** (hình bong bóng chat). Bấm **Chờ trả lời**, rồi bấm vào dòng **Nguyễn Thu Hương**.", "anh": "start", "thay": "Có 2 khách đang chờ, kèm số phút hoặc số giờ đã chờ. Người chờ lâu nhất nằm trên cùng."},
+  {"tieu_de": "Giao cho một người", "lam": "Bấm **Chưa ai giữ** ở góc trên. Trong hộp **Giao hội thoại**, bấm **Chủ shop (dev)**.", "anh": "giao-viec", "thay": "Hộp đóng lại. Nút đổi thành **Giữ: Chủ shop (dev)**."},
+  {"tieu_de": "Ghi việc và hạn", "lam": "Bấm **Ghi chú nội bộ**, bấm vào ô trống bên dưới, rồi gõ `Việc: báo chị Hương còn size M không. Hạn: 16 giờ 30 hôm nay.` Bấm **Lưu ghi chú**.", "anh": "ghi-chu", "thay": "Khung vàng hiện trong hội thoại. Chỉ người trong shop thấy."},
+  {"tieu_de": "Soạn nháp, chưa gửi", "lam": "Bấm **Trả lời khách**, bấm vào ô **Nhập tin**, rồi gõ `Dạ chị Hương ơi, váy hoa giá 390.000đ ạ. Size M em xem kho rồi báo chị trước 16 giờ 30 hôm nay nhé!` rồi **dừng lại**. Bạn có thể nhờ trợ lý AI viết hộ, nhưng phải tự đọc lại: giá 390.000đ lấy từ bình luận cũ của shop, còn size M thì chưa biết nên không hứa.", "anh": "ban-nhap", "thay": "Lời nhắn nằm trong ô soạn, chưa hiện thành bong bóng chat.", "neu_sai": "Nếu chữ biến thành bong bóng bên phải là tin đã gửi đi. Bản thử không có khách thật, nhưng lần sau nhớ đừng nhấn Enter."},
+  {"tieu_de": "Kiểm lại: việc đã nhận, tin chưa gửi", "lam": "Bấm **Của tôi**, rồi bấm vào chị Hương: bản nháp vẫn còn. Sau đó bấm biểu tượng hình người ở góc trên (**Mở Contact 360**).", "anh": "check", "thay": "**Dòng thời gian** chỉ có một dòng **→ ra** là bình luận cũ báo giá 390.000đ. Không có tin nhắn nào vừa gửi."},
+  {"tieu_de": "Điền phiếu việc", "lam": "Mở phiếu, dòng 2 gõ lần lượt: `KH02 Chị Hương`, `Còn size M không?`, `Chủ shop`, `16 giờ 30 hôm nay`, `Giá trong bình luận`. Đọc lại bản nháp một lần rồi gõ `x`.", "anh": "result", "thay": "Cột **Kiểm** báo **Đủ**. Ô kết quả ghi việc nào cũng có người lo và có hạn."}
+ ],
+ "expected": [
+  {"id": "dang-cho", "nhan": "Hội thoại đang chờ trả lời", "value": 2, "unit": "hội thoại"},
+  {"id": "nguoi-lo", "nhan": "Người giữ hội thoại của chị Hương", "value": "Chủ shop (dev)"},
+  {"id": "con-nhap", "nhan": "Bản nháp khi mở lại", "value": "Còn nguyên"},
+  {"id": "tin-da-gui", "nhan": "Tin nhắn shop đã gửi cho chị Hương", "value": 0, "unit": "tin"},
+  {"id": "viec-du", "nhan": "Việc ghi đủ trên phiếu", "value": 1, "unit": "việc"},
+  {"id": "ket-qua", "nhan": "Kết quả của phiếu", "value": "Việc nào cũng có người lo và có hạn"}
+ ],
+ "ca_sai": {"tieu_de": "giao việc mà quên ghi hạn", "lam": "Trên phiếu, xóa ô **Hạn** của chị Hương.", "anh": "thieu-han", "thay": "Phiếu báo **Thiếu hạn** và nhắc còn việc chưa đủ. Việc không có hạn thường là việc bị quên. Gõ lại `16 giờ 30 hôm nay` để sửa."},
+ "tu_lam": {"de": "Bấm **Hộp thư** để quay lại. Làm lại cho **Anh Khoa - sỉ HN**, người đang chờ bảng giá sỉ cho 20 bộ. Giao hội thoại cho mình, ghi chú việc với hạn **17 giờ hôm nay** (hoặc một giờ còn kịp trong ngày), soạn nháp một câu báo lúc nào sẽ gửi bảng giá. Đừng tự bịa giá sỉ. Điền đủ 6 ô ở dòng 3 của phiếu; cột **Thông tin lấy từ đâu** ghi `Tin nhắn của khách`. Đoán trước: tab **Của tôi** có mấy hội thoại, phiếu có mấy việc đủ?", "dap_an": "Tab **Của tôi** có **2 hội thoại**, phiếu có **2 việc đủ**. Lời nháp ví dụ: “Dạ anh Khoa, em gửi bảng giá sỉ cho 20 bộ trước 17 giờ hôm nay ạ.” Không có con số giá nào vì shop chưa chốt giá sỉ."},
+ "giu_lai": "Phiếu việc. Cuối mỗi ngày mở tab **Chờ trả lời** và phiếu này, việc nào chưa xong thì gọi đúng tên người lo.",
+ "dieu_kien_dat": ["Việc có đủ: trả lời gì, ai lo, hạn lúc nào.", "Bản nháp chỉ nói điều bạn có căn cứ, chưa chắc thì nói sẽ kiểm lại.", "Không có tin nào bị gửi đi."],
+ "luu_y": ["Ở bản này, phần mềm chưa nhắc khi tới hạn. Hạn nằm trong ghi chú và trên phiếu, bạn phải tự mở ra xem.", "Đóng trang là bản nháp mất. Nếu chưa gửi ngay, chép lời nháp vào **Ghi chú nội bộ** hoặc vào phiếu để giữ lại."],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

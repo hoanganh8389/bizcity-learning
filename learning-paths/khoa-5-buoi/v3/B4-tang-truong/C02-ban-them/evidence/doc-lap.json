@@ -1,0 +1,42 @@
+{
+ "result": "PASS",
+ "by": "phiên AI độc lập",
+ "at": "2027-01-02T09:41:32.444Z",
+ "ket_qua": {
+  "don_1": 150000,
+  "don_2": 200000,
+  "so_don": 2,
+  "tong_doanh_thu": 350000,
+  "tb_theo_kenh": 175000,
+  "phieu_tb": 175000,
+  "phieu_tang": 25000,
+  "phieu_ket_qua": "Đơn trung bình tăng, chưa biết lãi",
+  "ca_sai_tb": 200000,
+  "ca_sai_ket_qua": "Số đơn chưa khớp phần mềm",
+  "tu_lam_so_don": 4,
+  "tu_lam_tong": 850000,
+  "tu_lam_tb": 212500,
+  "tu_lam_tang": 62500
+ },
+ "ca_sai": true,
+ "tu_lam": true,
+ "ket": [
+  "Thử làm sai: lời chỉ bảo gõ 200.000 và số đơn 2, nhưng ảnh còn có 150.000 ở \"Một đơn khi chưa mời thêm\" và x. Làm đúng lời thì \"Trung bình tăng thêm\" ra 200.000, ảnh ghi 50.000.",
+  "Thử làm sai: \"phiếu trống\" không nói lấy ở đâu, trong khi phiếu đang mở đã điền và phần Đến lượt bạn cần điền tiếp vào chính phiếu đó."
+ ],
+ "gop_y": [
+  "Người chấm đọc cả tệp README một lần nên đáp án đã hiện ra trước khi tự tính; số tự tính từ đề khớp đáp án và khớp phần mềm, nhưng không phải đoán khi chưa thấy đáp án. Vì vậy tu_lam ghi false.",
+  "Phiếu tính lại bằng tinhPhieu, không mở bằng Excel thật.",
+  "Bước 5: ô Kết quả lúc này báo \"Viết câu mời khách\", lời không nhắc; nên nói trước là sẽ điền ở bước 6.",
+  "Bước 5: khối Theo kênh nằm dưới biểu đồ, màn 1366×768 phải cuộn xuống mới thấy.",
+  "Ảnh bước 6 ghi câu \"Lấy thêm túi đựng 50.000đ nhé?\", lời bước 2 là \"Anh chị lấy thêm túi đựng 50.000đ nhé?\"."
+ ],
+ "tu_lam_ghi_chu": "Phiên thứ nhất đã thấy đáp án nên không tính; kết quả lấy từ phiên tự làm không thấy đáp án.",
+ "tu_lam_khong_thay_dap_an": {
+  "by": "phiên AI khác, chỉ được đưa bản trang đã cắt đáp án",
+  "at": "2027-01-02",
+  "cach": "Dự đoán trước: (150.000 + 200.000 + 350.000 + 150.000) / 4 = 212.500. Bán đủ 4 đơn trong một ca, xem Tổng quan, điền phiếu.",
+  "ket_qua": "4 đơn, tổng doanh thu 850.000đ, trung bình 212500đ mỗi đơn (Tổng quan ghi TB 212.500), tăng thêm 62500đ. Phiếu: Đơn trung bình tăng, chưa biết lãi.",
+  "khop_dap_an": true
+ }
+}

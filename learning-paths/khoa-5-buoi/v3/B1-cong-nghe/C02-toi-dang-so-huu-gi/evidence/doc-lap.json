@@ -1,0 +1,25 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T09:38:19.115Z",
+  "ket_qua": {
+    "he_thu": "bản 4",
+    "chu_sua_gia": "Được sửa (ô giá gõ được, nút bấm được; đã Huỷ, không lưu)",
+    "da_kiem": 1,
+    "con_cho": 3,
+    "phieu": "Đủ 4 quyền, còn 3 việc chờ",
+    "ca_sai": "thu ngân dán địa chỉ sửa giá bị đưa về màn Bán hàng; Thiết lập chỉ có Cài đặt, Cấu hình QR, không có Giá bán",
+    "tu_lam": "tính trước 2 đã kiểm, 2 chờ; phiếu: Đủ 4 quyền, còn 2 việc chờ"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Thử làm sai: sau khi bấm Huỷ người học đang ở trang Quản trị cửa hàng (không có tên ở góc phải), trang không nói cách về màn Bán hàng; phải tự bấm Bán hàng ở cột trái.",
+    "Bước 2 bảo chép địa chỉ ra giấy nháp nhưng phần Thử làm sai lại bảo dán địa chỉ; địa chỉ trên giấy không dán được."
+  ],
+  "gop_y": [
+    "Danh sách Giá bán chỉ hiện mã nội bộ dài (item_id), không có tên hàng; nên nói dòng 50.000,0000 là Túi đựng mẫu B và dấu phẩy sau là phần lẻ.",
+    "Nút mở trang sửa và nút lưu cùng tên Sửa giá bán; nên dặn rõ đừng bấm nút xanh ở cuối trang.",
+    "Ảnh 05 chỉ cho thấy menu Thiết lập của thu ngân, không cho thấy địa chỉ đã dán nên chưa tự chứng minh việc bị đưa về."
+  ]
+}

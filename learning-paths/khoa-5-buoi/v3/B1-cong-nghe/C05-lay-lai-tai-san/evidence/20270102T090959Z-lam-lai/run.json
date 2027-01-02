@@ -1,0 +1,124 @@
+{
+  "run_id": "20270102T090959Z-lam-lai",
+  "chapter_id": "V3.B1.C05",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "eddc26a5c2913b447e62a91cc75995603c2c21df",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: SP-A giá 150.000đ, SP-B giá 50.000đ, quầy Q1, chưa có đơn nào",
+  "kich_ban_sha": "abf2a17f024748a0e5ed860ce1dce85118bfdc6d6da966b63bcbd85bf3418006",
+  "started_at": "2027-01-02T09:09:59.254Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "don-man-hinh",
+      "nhan": "Số đơn trên màn hình",
+      "value": 2,
+      "unit": "đơn"
+    },
+    {
+      "id": "tien-man-hinh",
+      "nhan": "Tổng tiền trên màn hình",
+      "value": 350000,
+      "unit": "đ"
+    },
+    {
+      "id": "don-trong-tep",
+      "nhan": "Số dòng đơn trong tệp Excel",
+      "value": 2,
+      "unit": "đơn"
+    },
+    {
+      "id": "tien-trong-tep",
+      "nhan": "Tổng tiền các đơn trong tệp Excel",
+      "value": 350000,
+      "unit": "đ"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Bản sao đã kiểm, có người giữ"
+    }
+  ],
+  "actual": [
+    {
+      "id": "don-man-hinh",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "tien-man-hinh",
+      "value": 350000,
+      "khop": true
+    },
+    {
+      "id": "don-trong-tep",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "tien-trong-tep",
+      "value": 350000,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Bản sao đã kiểm, có người giữ",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T090959Z-lam-lai/06-result.png",
+      "step": 6,
+      "file": "06-result.png",
+      "sha256": "c407399b1df48f606fb4af07205293bbf0b86d6d3399ae5580cab0044524caa7",
+      "raw_sha256": "64d8e9e8f5f42c69a16fa34a7ff718caa60f9435495db135991078c35c870fc9",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:10:50.635Z",
+      "alt": "Phiếu giữ bản sao đủ hai nơi cất, người giữ và người giúp"
+    },
+    {
+      "id": "20270102T090959Z-lam-lai/07-tep-thieu.png",
+      "step": "ca-sai",
+      "file": "07-tep-thieu.png",
+      "sha256": "281ecdfe85741cea6d805f42675821773b9e4feeacaa64086a6c86cc289115e2",
+      "raw_sha256": "6d3b913b483b16c1aac99aa06a5610b243bac83305ca97cda382367ceb5da6df",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:11:42.293Z",
+      "alt": "Tệp xuất khi còn bộ lọc chỉ có 1 đơn: phiếu báo Lệch và nhắc xuất lại"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Quên bỏ bộ lọc trước khi xuất",
+      "dat": true,
+      "thay": "tệp có 1 đơn, 300000; phiếu: Tệp chưa khớp, xuất lại; bỏ lọc rồi xuất lại được 2 đơn, 350000"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [
+    "Tệp don-hang-2027-01-02-2027-01-02-20270102-1610.xlsx sha256 e373d5ec532309b1583458812a990025d8592466174a058b43b34cf271a3c55e: HD-2027-0002, HD-2027-0001; tổng 350000",
+    "Tệp don-hang-2027-01-02-2027-01-02-20270102-1611.xlsx sha256 4a7363ec4d28ec17d1739f29f74bc24f927044daac93158ba78165560b6ac33c: HD-2027-0001; tổng 300000",
+    "Tệp don-hang-2027-01-02-2027-01-02-20270102-1611.xlsx sha256 ffdc9132d92708c5744d3f88683150658d8c8988243a56723161369911da96d3: HD-2027-0002, HD-2027-0001; tổng 350000"
+  ],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:11:42.564Z",
+  "elapsed_sec": 103
+}

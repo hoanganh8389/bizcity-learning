@@ -1,0 +1,192 @@
+{
+  "run_id": "20270102T090444Z-chinh",
+  "chapter_id": "V3.B2.C04",
+  "kind": "chinh",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "cake",
+    "commit": "d0a34f13022d60b3a2a4dbbcefee4dfac3aa58dd",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "Shop Hoa Mai: 2 khách mẫu trên phần mềm, 5 khách trên phiếu",
+  "kich_ban_sha": "974fbfe907cc323b2d980bce085f7f17dd87b46cb73ef78e1607ffe896a1d75d",
+  "started_at": "2027-01-02T09:04:44.131Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "loc-dang-hoi",
+      "nhan": "Khách mang nhãn Đang hỏi trên phần mềm",
+      "value": 2,
+      "unit": "khách"
+    },
+    {
+      "id": "loi-nhan",
+      "nhan": "Lời nhắn đã lưu",
+      "value": 2,
+      "unit": "lời"
+    },
+    {
+      "id": "nhan-loi-1",
+      "nhan": "Khách đang hỏi, nhận lời 1",
+      "value": 2,
+      "unit": "khách"
+    },
+    {
+      "id": "nhan-loi-2",
+      "nhan": "Khách đã mua, nhận lời 2",
+      "value": 2,
+      "unit": "khách"
+    },
+    {
+      "id": "bi-loai",
+      "nhan": "Khách bị loại vì từ chối",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Đúng người, đúng lời nhắn"
+    }
+  ],
+  "actual": [
+    {
+      "id": "loc-dang-hoi",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "loi-nhan",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "nhan-loi-1",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "nhan-loi-2",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "bi-loai",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Đúng người, đúng lời nhắn",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T090444Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "17bc5f601b7391b4683a5cdb8f75bbb6fe1c35f3b1c76a3e23daf553ef2d749a",
+      "raw_sha256": "29443243be3804a25c9fe94ed21a2480ead9b33d3648677e5c4449f37a3dcb0f",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/records/cake.label",
+      "at": "2027-01-02T09:04:57.871Z",
+      "alt": "Danh mục Nhãn đã có nhãn Đang hỏi do shop tự tạo"
+    },
+    {
+      "id": "20270102T090444Z-chinh/02-gan-nhan.png",
+      "step": 2,
+      "file": "02-gan-nhan.png",
+      "sha256": "fc214e6f4d616a474d5fd18da5630c613eec38ab525812ada0448c0815174684",
+      "raw_sha256": "edd3f76840cd18a87154da5ba515c55a14b9e159bf9c2503a31461d3da83fbf2",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/inbox?conv=01MBAR9QYRCJH8AMNZ0YJCAYZS",
+      "at": "2027-01-02T09:05:01.991Z",
+      "alt": "Hai hội thoại của Anh Khoa và Nguyễn Thu Hương đều có nhãn Đang hỏi"
+    },
+    {
+      "id": "20270102T090444Z-chinh/03-loc-nhom.png",
+      "step": 3,
+      "file": "03-loc-nhom.png",
+      "sha256": "63120d950d38f5b04c992612c38601f9b55d4f24683367ccd54cccfcafb46b91",
+      "raw_sha256": "ce046e39d659a2de490d65e4119a0ca7d01e5622c79bea3d71c2c0b9dfd3f429",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/contacts?tag=%C4%90ang+h%E1%BB%8Fi",
+      "at": "2027-01-02T09:05:05.172Z",
+      "alt": "Danh bạ lọc theo nhãn Đang hỏi còn 2 liên hệ"
+    },
+    {
+      "id": "20270102T090444Z-chinh/04-loi-nhan.png",
+      "step": 4,
+      "file": "04-loi-nhan.png",
+      "sha256": "e894769fbbbd4843aa5b9d9cbf7ae9c860037764b0258b99ed10ac0378066cc9",
+      "raw_sha256": "eb70003fc701a0ffbb6a996cff886973dbe7edad90e0ea2a923c84fdf20d02f5",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/records/cake.quick_reply",
+      "at": "2027-01-02T09:05:09.244Z",
+      "alt": "Danh mục Tin nhắn nhanh có hai lời nhắn: một cho khách đang hỏi, một cho khách đã mua"
+    },
+    {
+      "id": "20270102T090444Z-chinh/05-result.png",
+      "step": 5,
+      "file": "05-result.png",
+      "sha256": "697f589ffddd2dc6b1e5a4da25f2500d27c2c5c8d5401e3055f9f4affd074303",
+      "raw_sha256": "a68ba5ddb602e8f9d500575fe83a7c6b3636d83e38ff52180db9148cedc58ed0",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:05:10.778Z",
+      "alt": "Phiếu chọn lời nhắn cho 5 khách, Anh Bình từ chối nên bị loại"
+    },
+    {
+      "id": "20270102T090444Z-chinh/06-nhan-nguoi-tu-choi.png",
+      "step": "ca-sai",
+      "file": "06-nhan-nguoi-tu-choi.png",
+      "sha256": "cd582ce32dab6c7523672732b65e2197c9abd50997b17ac54edc7a87cca3cf23",
+      "raw_sha256": "b8264cbbf2ec549bd303701d14023cb45d4932dd3af4b38410044f1ab4a4b89d",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:05:17.858Z",
+      "alt": "Chọn lời 2 cho Anh Bình đã từ chối, phiếu báo Sai"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Nhắn cho người đã từ chối",
+      "dat": true,
+      "thay": "Sai: khách đã từ chối; Phải bỏ người đã từ chối"
+    },
+    {
+      "mo_ta": "Gửi lời cảm ơn mua hàng cho khách mới hỏi",
+      "dat": true,
+      "thay": "Sai lời nhắn"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:05:18.421Z",
+  "elapsed_sec": 34
+}

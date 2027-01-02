@@ -1,0 +1,37 @@
+{
+ "result": "PASS",
+ "by": "phiên AI độc lập",
+ "at": "2027-01-02T09:18:59.032Z",
+ "ket_qua": {
+  "cong_cu": "Excel 16 thật (COM), script nhập từng ô theo trang",
+  "tb_quay1": 175000,
+  "tb_quay2": 200000,
+  "lech_quay1": 0,
+  "lech_quay2": 2,
+  "viec_san_sang": 2,
+  "ket_luan": "Chưa mở thêm: còn 1 việc chưa xong",
+  "ca_sai": "Còn việc chưa có người lo (3 việc có)",
+  "tu_lam": {
+   "tb_quay2": 240000,
+   "lech_quay2": 1,
+   "ket_luan_dung_chu": "Còn việc chưa có người lo",
+   "ket_luan_sau_khi_go_lai_Minh": "Đủ điều kiện để mở thử"
+  }
+ },
+ "ca_sai": true,
+ "tu_lam": true,
+ "ket": [
+  "Phần Thử làm sai xóa tên Minh mà không bảo gõ lại; làm tiếp Đến lượt bạn đúng chữ thì kết luận ra \"Còn việc chưa có người lo\", khác đáp án. Phải tự đoán gõ lại Minh."
+ ],
+ "gop_y": [
+  "Ô vàng trong Excel hiện 14000000, ảnh hiện 14.000.000.",
+  "Trang để đáp án trong cùng tệp README nên phiên AI đã thấy đáp án khi đọc trang; số \"tự làm\" do Excel thật tính ra, không chép từ đáp án."
+ ],
+ "tu_lam_khong_thay_dap_an": {
+  "by": "phiên AI khác, chỉ được đưa bản trang đã cắt đáp án",
+  "at": "2027-01-02",
+  "cach": "excel",
+  "ket_qua": "Excel: Quầy 2 trung bình mỗi đơn = 240.000; Quầy 2 còn lệch = 1 ca; Quầy 1 = 175.000, 0 ca lệch; Số việc đã sẵn sàng = 3; Kết luận = Đủ điều kiện để mở thử. Chọn Quầy 1 làm mẫu vì 14/14 ca khớp két.",
+  "khop_dap_an": true
+ }
+}

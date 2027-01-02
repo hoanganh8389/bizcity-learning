@@ -1,0 +1,148 @@
+{
+ "title": "Mở thêm điểm bán: đã sẵn sàng chưa?",
+ "dau": [
+  1,
+  8,
+  12
+ ],
+ "nhap": [
+  "B2",
+  "B3",
+  "C2",
+  "C3",
+  "B5",
+  "B6",
+  "C5",
+  "C6",
+  "B9",
+  "B10",
+  "B11",
+  "C9",
+  "C10",
+  "C11",
+  "B13",
+  "B14",
+  "B15",
+  "C13",
+  "C14",
+  "C15",
+  "B16",
+  "B17"
+ ],
+ "rows": [
+  [
+   "Số liệu một tuần",
+   "Quầy 1",
+   "Quầy 2",
+   ""
+  ],
+  [
+   "Doanh số (đ)",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Số đơn",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Trung bình mỗi đơn (đ)",
+   "=IF(B3=0,0,B2/B3)",
+   "=IF(C3=0,0,C2/C3)",
+   ""
+  ],
+  [
+   "Số ca đã bán",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Số ca chốt khớp két",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Số ca còn lệch",
+   "=B5-B6",
+   "=C5-C6",
+   ""
+  ],
+  [
+   "Ba việc phải sẵn sàng",
+   "Xong chưa? (có / chưa)",
+   "Ai lo",
+   "Xong khi"
+  ],
+  [
+   "Hàng",
+   "",
+   "",
+   "Đủ hàng bán 7 ngày"
+  ],
+  [
+   "Nhân sự",
+   "",
+   "",
+   "Người mới làm đúng tờ giao việc ở bài 4"
+  ],
+  [
+   "Kiểm tiền",
+   "",
+   "",
+   "Quầy làm mẫu 7 ngày liền khớp két"
+  ],
+  [
+   "Thử một việc tuần tới",
+   "Chọn (x)",
+   "Ai lo",
+   "Theo dõi số nào"
+  ],
+  [
+   "Mời khách cũ quay lại (bài 1)",
+   "",
+   "",
+   "Số khách cũ mua lại"
+  ],
+  [
+   "Mời thêm một món (bài 2)",
+   "",
+   "",
+   "Trung bình mỗi đơn"
+  ],
+  [
+   "Tích điểm (bài 3)",
+   "",
+   "",
+   "Số khách quay lại dùng điểm"
+  ],
+  [
+   "Con số đó đang là",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Tuần tới muốn đạt",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Số việc đã sẵn sàng",
+   "=COUNTIF(B9:B11,\"có\")",
+   "",
+   ""
+  ],
+  [
+   "Kết luận",
+   "=IF(COUNTIF(C9:C11,\"\")>0,\"Còn việc chưa có người lo\",IF(COUNTIF(B13:B15,\"x\")<>1,\"Chọn đúng 1 việc để thử\",IF(COUNTIF(C13:C15,\"\")>2,\"Việc thử chưa có người lo\",IF(B17=0,\"Ghi số muốn đạt tuần tới\",IF(B18<3,\"Chưa mở thêm: còn \"&(3-B18)&\" việc chưa xong\",IF(B7>0,\"Chưa mở thêm: quầy mẫu còn ca lệch\",\"Đủ điều kiện để mở thử\"))))))",
+   "",
+   ""
+  ]
+ ]
+}

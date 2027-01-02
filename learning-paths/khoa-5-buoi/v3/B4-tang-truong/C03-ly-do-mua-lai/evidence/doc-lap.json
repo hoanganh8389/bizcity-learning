@@ -1,0 +1,31 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T09:33:47.576Z",
+  "ket_qua": {
+    "he_thu": "bản 4, tài khoản chủ",
+    "tong_don": 300000,
+    "diem_sau_ban": 3,
+    "tien_tra": 150000,
+    "diem_sau_tra": 2,
+    "phieu_cong": 3,
+    "phieu_tra": -2,
+    "phieu_con": 1,
+    "chenh": 1,
+    "ket_qua_phieu": "Sổ điểm dùng được",
+    "ca_sai": "dòng 9 Đơn này tính rồi, 0 điểm, khách vẫn 3",
+    "tu_lam": "đoán trước 4 điểm, trả xong còn 3; phần mềm +4 rồi -1 (2 → 6 → 5); phiếu 4, -1, còn 3"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Bước 4: sau khi Xác nhận hoàn và Đóng hộp, màn hình đang ở thẻ Hoàn hàng chứ không phải hồ sơ khách; trang chỉ nói mở lại hồ sơ khách, phải tự làm lại Tổng quan › Khách hàng › bấm tên.",
+    "Đến lượt bạn: Khách mẫu Hoa đã có trong máy, trang không nói cách gọi lại khách cũ ở màn bán (gõ số 0900000001 vào ô Khách hàng rồi chọn)."
+  ],
+  "gop_y": [
+    "Đến lượt bạn không dặn bỏ trống hoặc hiểu ô Điểm phần mềm đang ghi: hồ sơ ghi 5 (gồm 2 điểm của đơn trước), nếu gõ 5 thì phiếu báo chênh 2 dù đơn này không chênh.",
+    "Bản thử đã đánh dấu sẵn Tích điểm khi bán ở quầy; câu Đánh dấu có thể khiến người học bấm làm tắt mất. Nên viết: ô này phải có dấu chọn.",
+    "Sau khi trả hàng, hồ sơ khách vẫn ghi Tổng chi 300.000; người học dễ thắc mắc, nên có một câu giải thích.",
+    "Phiếu vẫn báo Sổ điểm dùng được khi phần mềm chênh 1 điểm; chủ cửa hàng dễ hiểu là hai bên đã khớp."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+ "app": "kiot", "fixture": "An Việt: SP-A giá 150.000đ, tồn 100, quầy Q1, chưa có ca nào", "FE": 3,
+ "mo_dau": "Cuối buổi mở két ra đếm, số tiền có đúng như đã bán không? Bài này mở một ca, bán một đơn, đếm tiền và chốt ca. Bạn sẽ thử cả lúc đếm thiếu để biết phần mềm báo thế nào.",
+ "claim": "Tôi kiểm được tiền của một ca bán.",
+ "ket_qua": "Bạn có một ca đã chốt: két phải có 800.000đ, đếm được 800.000đ, và danh sách đơn để đối chiếu.",
+ "chuan_bi": ["Mở bản thử Open Kiot, màn **Bán hàng**, ô **Quầy** chọn **Quầy 1 (Q1)**.", "Bắt đầu bằng **ca mới**. Nút góc trên ghi **Chốt ca** nghĩa là ca trước còn mở: đếm tiền, chốt ca đó rồi bấm **Mở ca mới**.", "Tiền lẻ để sẵn trong két (số mẫu): 500.000đ."],
+ "steps": [
+  {"tieu_de": "Mở ca, khai tiền có sẵn", "lam": "Bấm **Mở ca**, gõ `500000` vào **Tiền đầu ca**, rồi bấm **Mở ca** trong hộp.", "anh": "start", "thay": "Ô **Tiền đầu ca** ghi 500.000. Đây là tiền lẻ để thối cho khách, không phải tiền bán được."},
+  {"tieu_de": "Bán một đơn tiền mặt", "lam": "Đưa 2 cái `SP-A` vào giỏ. Nhấn **F7**, ô **Khách đưa** gõ `300000`, bấm **Xác nhận (Enter)**.", "anh": "ban-hang", "thay": "Hộp **Đã chốt đơn** ghi **Tổng** 300.000. Bấm **Bán đơn mới (Enter)** để đóng."},
+  {"tieu_de": "Xem két phải có bao nhiêu", "lam": "Tự tính trước: tiền đầu ca cộng tiền mặt bán được. Rồi bấm **Chốt ca** ở góc trên.", "anh": "phai-co", "thay": "**Két phải có** là 800.000, gồm 500.000 đầu ca và 300.000 tiền mặt bán. Vậy ca này thực thu 300.000đ tiền mặt; 800.000đ là tiền nằm trong két, gồm cả tiền bạn để sẵn."},
+  {"tieu_de": "Đếm sót để xem phần mềm báo gì", "lam": "Ở dòng mệnh giá 500.000, gõ `1` vào cột **Số tờ**. Khoan bấm chốt.", "anh": "dem-thieu", "thay": "Dòng báo **Thiếu 300.000**. Gặp cảnh này, hãy đếm lại và xem lại đơn trước khi chốt."},
+  {"tieu_de": "Đếm đủ rồi chốt", "lam": "Gõ thêm `1` tờ 200.000 và `1` tờ 100.000. Khi thấy **Khớp két**, bấm **Chốt ca** ở cuối hộp.", "anh": "result", "thay": "Hộp báo **Đã chốt ca** và **Khớp két**. Bạn có thể bấm **In phiếu chốt ca** để giữ lại."},
+  {"tieu_de": "So với danh sách đơn", "lam": "Đóng hộp bằng nút **✕**. Bấm **Tổng quan**, chọn **Đơn hàng**.", "anh": "check", "thay": "Có đơn 300.000đ vừa bán, trả bằng tiền mặt. Nếu trong ngày có ca khác, danh sách sẽ có thêm đơn của ca đó."}
+ ],
+ "expected": [
+  {"id": "ket-phai-co", "nhan": "Két phải có", "value": 800000, "unit": "đ"},
+  {"id": "lech-lan-1", "nhan": "Lệch khi mới đếm 500.000đ", "value": -300000, "unit": "đ"},
+  {"id": "dem-duoc", "nhan": "Tiền đếm đủ", "value": 800000, "unit": "đ"},
+  {"id": "lech-lan-2", "nhan": "Lệch sau khi đếm đủ", "value": 0, "unit": "đ"},
+  {"id": "so-don", "nhan": "Số đơn của ca", "value": 1, "unit": "đơn"},
+  {"id": "tong-don", "nhan": "Tổng tiền đơn", "value": 300000, "unit": "đ"}
+ ],
+ "ca_sai": {"tieu_de": "chốt ca khi chưa đếm tiền", "lam": "Mở ca tiếp theo với `500000`, bán 2 cái `SP-A` rồi mở hộp **Chốt ca**. Để trống hết cột **Số tờ** và bấm **Chốt ca**.", "anh": "chua-dem", "thay": "Phần mềm báo phải đếm tiền trước, ca vẫn mở. Bạn không thể chốt cho xong chuyện mà không đếm."},
+ "tu_lam": {"de": "Đếm đủ và chốt ca vừa thử, rồi bấm **Mở ca mới** với tiền đầu ca **200.000đ**. Bán một đơn gồm **1 cái** `SP-A` và **1 cái** `SP-B` (50.000đ), khách trả tiền mặt vừa đủ. Giả sử bạn đếm được **350.000đ**: 1 tờ 200.000, 1 tờ 100.000, 1 tờ 50.000. Két phải có bao nhiêu, đang thiếu hay thừa bao nhiêu?", "dap_an": "Két phải có 400.000đ. Đếm được 350.000đ là thiếu 50.000đ."},
+ "giu_lai": "Phiếu chốt ca và ảnh danh sách đơn. Ca nào lệch, ghi lại lệch bao nhiêu và vì sao.",
+ "dieu_kien_dat": ["Bạn tự tính được số tiền két phải có trước khi mở hộp chốt ca.", "Bạn giải thích được vì sao lệch 300.000đ ở lần đếm đầu.", "Ca đã chốt và khớp két."],
+ "luu_y": ["Tiền trong két của một ca không phải doanh thu hay tiền lãi của cả cửa hàng. Nó còn lẫn tiền đầu ca, và chưa tính đơn chuyển khoản hay các quầy khác.", "Tiền trong bài là số mẫu."],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

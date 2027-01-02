@@ -1,0 +1,38 @@
+{
+ "result": "PASS",
+ "by": "phiên AI độc lập",
+ "at": "2027-01-02T16:47:25+07:00",
+ "ket_qua": {
+  "so_cai": 40,
+  "hang": 4000000,
+  "gia_von_mot_cai": 100000,
+  "tien_ban": 3000000,
+  "tien_sau": 16000000,
+  "hang_con_lai": 2000000,
+  "von_lay_ve": 2000000,
+  "lai_gop": 1000000,
+  "moi_ngay": 2,
+  "ca_sai": {
+   "tien": 14800000,
+   "lai_gop": -200000,
+   "ket_luan": "Tiền về nhưng lỗ, xem lại giá"
+  },
+  "tu_lam": {
+   "tien": 14400000,
+   "hang": 3000000,
+   "lai_gop": 400000,
+   "moi_ngay": 2
+  }
+ },
+ "ca_sai": true,
+ "tu_lam": true,
+ "ket": [],
+ "gop_y": [
+  "Phiếu: bán đúng giá vốn 100.000đ thì lãi gộp = 0 nhưng Kết luận vẫn báo “Tiền về nhưng lỗ, xem lại giá”, trái với bước 2 “Bán dưới giá này là lỗ”. Nên thêm nhánh C15=0: “Hòa vốn, chưa có lãi”.",
+  "Tên bài “tạo thêm lợi nhuận” mạnh hơn nội dung: bài chỉ tính lãi gộp chưa trừ chi phí. Nên đổi “lợi nhuận” thành “lãi gộp”.",
+  "Ảnh 04: lời nói hai dòng (Vốn lấy về từ kho và Lãi gộp) nhưng chỉ khoanh một ô 2.000.000.",
+  "Ảnh 06: ô Dự định bán trong mấy ngày trống và Mỗi ngày cần bán là 0, còn người học vừa gõ 10 ở bước 5 sẽ thấy 2; nên chụp lại với số 10.",
+  "Ảnh 01: viền khoanh đè sát số 40; lời yêu cầu đọc cả Số lượng 40 và Giá trị, nên khoanh cả hai ô."
+ ],
+ "sau_phien": "Sau phiên này công thức phiếu được sửa theo góp ý và chạy lại hai lượt đạt; số của bài không đổi."
+}

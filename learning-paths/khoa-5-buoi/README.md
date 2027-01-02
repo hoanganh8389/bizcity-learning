@@ -1,5 +1,7 @@
 # Khóa 5 buổi: làm chủ doanh nghiệp trong kỷ nguyên AI
 
+> **Khóa đang dùng là [bản 26 bài, mỗi bài 15 phút](v3/README.md)**, chủ chương trình chốt ngày 02/01/2027. Trang này giữ lại bản 20 giờ trước đó để tra cứu và làm tài liệu nâng cao cho người dẫn lớp.
+
 _Hệ sinh thái giúp nhiều doanh nghiệp Việt Nam nhất có khả năng tự làm chủ công nghệ._
 
 Năm buổi, mỗi buổi bốn giờ, cho chủ cửa hàng và người khởi nghiệp không biết lập trình. Buổi 1 học riêng được. Buổi 2 đến 5 dành cho người muốn đi tiếp.

@@ -1,0 +1,29 @@
+{
+ "app": "cake", "phieu": true, "fixture": "Shop Hoa Mai: 2 khách mẫu trên phần mềm, 4 khách trên phiếu", "FE": 2,
+ "mo_dau": "Khách nhắn hỏi giá rồi trôi mất giữa hàng chục tin khác. Bài này giúp bạn ghi lại từng khách đang muốn mua gì, và nói thẳng “chưa biết” khi chưa có căn cứ.",
+ "claim": "Tôi biết ai đang cần mua.",
+ "ket_qua": "Bạn có một khách đã ghi rõ nhu cầu trên phần mềm, và một phiếu 4 khách: 1 mới, 2 đang hỏi, 1 đã mua.",
+ "chuan_bi": ["Mở bản thử Open Cake. Góc trên bên trái màn hình ghi **Open CRM**, vậy là đúng chỗ.", "Phần mềm có sẵn 2 khách mẫu: **Anh Khoa - sỉ HN** và **Nguyễn Thu Hương**. Chị An và Anh Bình chỉ có trên phiếu.", "Ba bước dùng trong bài: **Mới** là vừa có tên, **Đang hỏi** là đã hỏi một món cụ thể, **Đã mua** là có hóa đơn, kể cả khi khách đang hỏi thêm món khác."],
+ "steps": [
+  {"tieu_de": "Đọc lại lời khách đã nhắn", "lam": "Ở cột biểu tượng bên trái, bấm **Danh bạ** (hình tấm thẻ). Bấm vào **Anh Khoa - sỉ HN**.", "anh": "start", "thay": "Trang riêng của anh Khoa. Khung **Dòng thời gian** bên phải có câu “Anh lấy 20 bộ, báo giá sỉ giúp anh nha”. Mục **Thông tin đã lưu** còn trống."},
+  {"tieu_de": "Gõ nhu cầu của khách", "lam": "Bấm **Thêm thông tin**. Ô **Loại** chọn **Nhu cầu**. Ô **Giá trị** gõ `20 bộ, hỏi giá sỉ`.", "anh": "them-nhu-cau", "thay": "Nút **Lưu** sáng lên khi bạn đã gõ xong."},
+  {"tieu_de": "Lưu lại", "lam": "Bấm **Lưu**.", "anh": "da-luu", "thay": "Mục **Thông tin đã lưu** có dòng **Nhu cầu**: 20 bộ, hỏi giá sỉ. Bên dưới ghi “nhập tay” kèm ngày giờ.", "neu_sai": "Gõ nhầm thì bấm **Bỏ** ở cuối dòng rồi thêm lại. Dòng cũ vẫn xem được trong **Lịch sử**."},
+  {"tieu_de": "Gắn nhãn để dễ tìm", "lam": "Bấm **Nhắn tin** ở góc phải. Trong hội thoại, bấm nhãn **Chờ phản hồi** ở hàng nhãn phía dưới. Không gõ gì vào ô nhập tin.", "anh": "gan-nhan", "thay": "Nhãn **Chờ phản hồi** hiện ngay dưới tên anh Khoa.", "neu_sai": "Bấm nhầm nhãn khác thì bấm lại nhãn đó một lần nữa để gỡ. Không thấy nhãn **Chờ phản hồi** là do bản thử đã có nhãn tự tạo của bài khác: nhờ người phụ trách máy trả dữ liệu về ban đầu."},
+  {"tieu_de": "Điền phiếu cho cả 4 khách", "lam": "Mở phiếu. Cột **Nhu cầu** và **Đang ở bước** gõ lần lượt: anh Khoa `20 bộ, giá sỉ`, `Đang hỏi`. Chị Hương `Váy hoa size M`, `Đang hỏi`. Chị An `Kẹp tóc`, `Đã mua`. Anh Bình `Chưa biết`, `Mới`.", "anh": "result", "thay": "Cả 4 dòng báo **Đủ**. Phiếu đếm 1 mới, 2 đang hỏi, 1 đã mua và 1 khách chưa biết nhu cầu.", "neu_sai": "Dòng báo **Chọn lại bước** là do gõ sai chữ. Gõ đúng `Mới`, `Đang hỏi` hoặc `Đã mua`."}
+ ],
+ "expected": [
+  {"id": "nhu-cau", "nhan": "Nhu cầu đã lưu của anh Khoa", "value": "20 bộ, hỏi giá sỉ"},
+  {"id": "nhan", "nhan": "Nhãn của anh Khoa", "value": "Chờ phản hồi"},
+  {"id": "moi", "nhan": "Khách mới", "value": 1, "unit": "khách"},
+  {"id": "dang-hoi", "nhan": "Khách đang hỏi", "value": 2, "unit": "khách"},
+  {"id": "da-mua", "nhan": "Khách đã mua", "value": 1, "unit": "khách"},
+  {"id": "chua-biet", "nhan": "Khách chưa biết nhu cầu", "value": 1, "unit": "khách"},
+  {"id": "ket-qua", "nhan": "Kết quả của phiếu", "value": "Đã rõ cả 4 khách"}
+ ],
+ "ca_sai": {"tieu_de": "đoán nhu cầu của khách chỉ có tên", "lam": "Anh Bình mới chỉ có cái tên. Thử gõ nhu cầu của anh là `Áo khoác`, bước `Đang hỏi`.", "anh": "doan-nhu-cau", "thay": "Phiếu báo **Chưa có căn cứ, ghi Chưa biết**. Đoán sai thì lần sau bạn mời nhầm món. Sửa lại thành `Chưa biết`, bước `Mới`."},
+ "tu_lam": {"de": "1. Trên phần mềm, mở **Nguyễn Thu Hương**, đọc tin nhắn rồi tự ghi **Nhu cầu** và gắn nhãn **Chờ phản hồi** cho tin “Còn size M không shop?”. Giữ nguyên nhãn của anh Khoa ở bước 4. Về **Danh bạ**, bấm nhãn **Chờ phản hồi** ở hàng trên: danh sách có mấy khách?\n\n2. Trên phiếu, anh Bình vừa nhắn. Sửa ô **Đang có gì về khách** thành `Hỏi áo khoác nam`, rồi sửa nhu cầu và bước cho đúng. Đoán trước: mấy khách đang hỏi?", "dap_an": "1. Nhu cầu: váy hoa size M. Danh bạ còn **2 liên hệ** mang nhãn Chờ phản hồi.\n\n2. Nhu cầu `Áo khoác nam`, bước `Đang hỏi`. Phiếu đếm **3 đang hỏi**, 1 đã mua, 0 mới, 0 chưa biết."},
+ "giu_lai": "Phiếu 4 khách và dòng **Nhu cầu** trên trang của từng khách. Bài sau dùng chính hai khách này để không ai bị quên trả lời.",
+ "dieu_kien_dat": ["Mỗi nhu cầu bạn ghi đều chỉ ra được nó đến từ câu nhắn hay hóa đơn nào.", "Khách chưa có thông tin được ghi là “Chưa biết”, không đoán.", "Bạn ghi đúng khách, không ghi nhầm nhu cầu của người này sang người kia."],
+ "luu_y": ["Khách trong bài là khách giả. Đừng gõ tên, số điện thoại của khách thật vào bản thử.", "Nhãn có sẵn trên phần mềm chưa có chữ “Đang hỏi”, nên bài này dùng **Chờ phản hồi**. Bài 4 của buổi này sẽ tự tạo nhãn riêng."],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

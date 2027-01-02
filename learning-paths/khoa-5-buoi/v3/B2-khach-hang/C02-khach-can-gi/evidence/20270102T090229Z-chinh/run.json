@@ -1,0 +1,201 @@
+{
+  "run_id": "20270102T090229Z-chinh",
+  "chapter_id": "V3.B2.C02",
+  "kind": "chinh",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "cake",
+    "commit": "d0a34f13022d60b3a2a4dbbcefee4dfac3aa58dd",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "Shop Hoa Mai: 2 khách mẫu trên phần mềm, 4 khách trên phiếu",
+  "kich_ban_sha": "fe99cb0a25e001af50db3d4ffb0cde38d46fddf71f88b4eae567fcd79f32e3b4",
+  "started_at": "2027-01-02T09:02:29.098Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "nhu-cau",
+      "nhan": "Nhu cầu đã lưu của anh Khoa",
+      "value": "20 bộ, hỏi giá sỉ"
+    },
+    {
+      "id": "nhan",
+      "nhan": "Nhãn của anh Khoa",
+      "value": "Chờ phản hồi"
+    },
+    {
+      "id": "moi",
+      "nhan": "Khách mới",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "dang-hoi",
+      "nhan": "Khách đang hỏi",
+      "value": 2,
+      "unit": "khách"
+    },
+    {
+      "id": "da-mua",
+      "nhan": "Khách đã mua",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "chua-biet",
+      "nhan": "Khách chưa biết nhu cầu",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Đã rõ cả 4 khách"
+    }
+  ],
+  "actual": [
+    {
+      "id": "nhu-cau",
+      "value": "20 bộ, hỏi giá sỉ",
+      "khop": true
+    },
+    {
+      "id": "nhan",
+      "value": "Chờ phản hồi",
+      "khop": true
+    },
+    {
+      "id": "moi",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "dang-hoi",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "da-mua",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "chua-biet",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Đã rõ cả 4 khách",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T090229Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "2eeaa33b2141ed74f5d3e7f307f3feb4afb6cb571c218686adbe157dcac59b41",
+      "raw_sha256": "d66659ef262d3a53d2194a131f9e82ebb49b1a0a4ba6bb3e8e1a3e39b46fc17a",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/contacts/01MBAR9QYMSXD548WCKAT4D9HZ",
+      "at": "2027-01-02T09:02:40.276Z",
+      "alt": "Trang của Anh Khoa trên phần mềm, bên phải là tin nhắn hỏi 20 bộ và giá sỉ"
+    },
+    {
+      "id": "20270102T090229Z-chinh/02-them-nhu-cau.png",
+      "step": 2,
+      "file": "02-them-nhu-cau.png",
+      "sha256": "2d1074ac58aeb315cb1fc5501405c830f4ec0bd737e0234e61822b14f8a15076",
+      "raw_sha256": "2381d6aa45e4fddd49387ea656914296f394823c5441aaa4c70339732938b3e4",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/contacts/01MBAR9QYMSXD548WCKAT4D9HZ",
+      "at": "2027-01-02T09:02:41.440Z",
+      "alt": "Hộp Thêm thông tin, Loại là Nhu cầu, Giá trị là 20 bộ, hỏi giá sỉ"
+    },
+    {
+      "id": "20270102T090229Z-chinh/03-da-luu.png",
+      "step": 3,
+      "file": "03-da-luu.png",
+      "sha256": "78862d39ffa373df0ebcfd608d403225fbd21d15b93d8a691182d1abe052419f",
+      "raw_sha256": "6e5991aac57efb5525e6e99e62a3c454db089827df83035b8abb6dff4fc5d858",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/contacts/01MBAR9QYMSXD548WCKAT4D9HZ",
+      "at": "2027-01-02T09:02:43.567Z",
+      "alt": "Mục Thông tin đã lưu của Anh Khoa có dòng Nhu cầu"
+    },
+    {
+      "id": "20270102T090229Z-chinh/04-gan-nhan.png",
+      "step": 4,
+      "file": "04-gan-nhan.png",
+      "sha256": "41e5041ca68ed8c78dbc6e65f71d14338dc05e23f01bab06704b494d48340c59",
+      "raw_sha256": "63babfb3f4f91dfb19cea7234211fa717596db43385ca3e1c3d2d7920bffe1df",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/inbox?conv=01MBAR9QYRCJH8AMNZ0YJCAYZS",
+      "at": "2027-01-02T09:02:45.691Z",
+      "alt": "Hội thoại của Anh Khoa đã có nhãn Chờ phản hồi dưới tên"
+    },
+    {
+      "id": "20270102T090229Z-chinh/05-result.png",
+      "step": 5,
+      "file": "05-result.png",
+      "sha256": "da9b3fe598494c8022aba57cada2b8ed37db1c0d05b3381f7f4439f75465db45",
+      "raw_sha256": "f59bb7b3d9f6f11cc6c6cf8a9490b789d8c530a35875f40e2ddd9c1b96fc8d6c",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:02:48.037Z",
+      "alt": "Phiếu bốn khách: hai đang hỏi, một đã mua, một mới và chưa biết nhu cầu"
+    },
+    {
+      "id": "20270102T090229Z-chinh/06-doan-nhu-cau.png",
+      "step": "ca-sai",
+      "file": "06-doan-nhu-cau.png",
+      "sha256": "743dd2d8d28591ed1ace924def2c34bab076837fbf271c19821dbaed9584c513",
+      "raw_sha256": "4c05008ff903ae9e6de0d08cd7a657a8db1c4b7321c82ec56a81399e9de1e3ae",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:03:00.265Z",
+      "alt": "Dòng Anh Bình chỉ có tên mà ghi nhu cầu Áo khoác, phiếu báo chưa có căn cứ"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Để trống nhu cầu trên phần mềm",
+      "dat": true,
+      "thay": "nút Lưu bị khoá khi ô Giá trị trống"
+    },
+    {
+      "mo_ta": "Đoán nhu cầu của khách chỉ có tên",
+      "dat": true,
+      "thay": "Chưa có căn cứ, ghi Chưa biết; Còn dòng phải sửa"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:03:00.644Z",
+  "elapsed_sec": 32
+}

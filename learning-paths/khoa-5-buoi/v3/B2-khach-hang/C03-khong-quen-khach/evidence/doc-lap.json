@@ -1,0 +1,37 @@
+{
+ "result": "PASS",
+ "by": "phiên AI độc lập",
+ "at": "2027-01-02T09:21:35.992Z",
+ "ket_qua": {
+  "cho_tra_loi": 2,
+  "nguoi_giu": "Chủ shop (dev)",
+  "ban_nhap": "còn nguyên",
+  "tin_da_gui": 0,
+  "viec_du": 1,
+  "ket_qua_phieu": "Việc nào cũng có người lo và có hạn",
+  "ca_sai": "Thiếu hạn; Còn việc chưa đủ",
+  "tu_lam": "Của tôi 2 hội thoại; 2 việc đủ"
+ },
+ "ca_sai": true,
+ "tu_lam": true,
+ "ket": [
+  "Làm đúng chữ \"bấm Ghi chú nội bộ … Gõ\" thì chữ không vào ô: con trỏ vẫn ở nút. Phải tự bấm vào ô trống rồi mới gõ. Bước 4 (Trả lời khách) cũng vậy."
+ ],
+ "gop_y": [
+  "Cần dặn cách quay lại từ trang Contact 360 về Hộp thư trước khi làm phần tự làm.",
+  "Hạn 16 giờ 30 / 17 giờ \"hôm nay\" vô lý nếu người học làm bài buổi tối.",
+  "Dòng thời gian hiện chữ \"assign\" (phần mềm chưa dịch)."
+ ],
+ "gioi_han": [
+  "Trang được đọc trọn một lượt nên phần đáp án đã lọt vào mắt trước khi làm \"Đến lượt bạn\"; kết quả vẫn được làm thật trên phần mềm và phiếu rồi mới đối chiếu, nhưng không phải đoán mù.",
+  "Phiếu tính lại bằng tinhPhieu từ công thức trong phieu.xlsx, chưa mở bằng Excel thật.",
+  "Người làm là AI điều khiển trình duyệt bằng Playwright, màn 1366x768, không phải chủ cửa hàng."
+ ],
+ "tu_lam_khong_thay_dap_an": {
+  "by": "phiên AI khác, chỉ được đưa bản trang đã cắt đáp án",
+  "at": "2027-01-02",
+  "cach": "cả hai",
+  "ket_qua": "Excel: dòng 3 = Đủ; Số việc đủ = 2; Kết quả = Việc nào cũng có người lo và có hạn. Suy ra trên phần mềm: tab Của tôi có 2 hội thoại, 0 tin gửi đi. Nháp: \"Dạ anh Khoa, em gửi bảng giá sỉ 20 bộ cho anh trước 17 giờ hôm nay ạ.\"",
+  "khop_dap_an": true
+ }
+}

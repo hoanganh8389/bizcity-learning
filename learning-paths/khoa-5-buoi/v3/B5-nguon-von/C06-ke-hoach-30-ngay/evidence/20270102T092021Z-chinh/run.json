@@ -1,0 +1,172 @@
+{
+  "run_id": "20270102T092021Z-chinh",
+  "chapter_id": "V3.B5.C06",
+  "kind": "chinh",
+  "curriculum_version": "V3.0",
+  "mode": "SIMULATED_WORKSHEET",
+  "app": null,
+  "fixture": "Phiếu kế hoạch cần 5.000.000đ, bảy số mẫu của buổi 5 bài 1",
+  "kich_ban_sha": "df86932cc51a5aa5e16c4bf9a139ff0f300479f48e6bc9cfddbe3da78fe44825",
+  "started_at": "2027-01-02T09:20:21.887Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "von-gom",
+      "nhan": "Thu khách nợ cộng với góp thêm (tự cộng hai dòng)",
+      "value": 5000000,
+      "unit": "đ"
+    },
+    {
+      "id": "chua-ve",
+      "nhan": "Còn lại nếu vốn bên ngoài chưa về",
+      "value": 0,
+      "unit": "đ"
+    },
+    {
+      "id": "dung-han",
+      "nhan": "Còn lại nếu mọi việc đúng hạn",
+      "value": 2000000,
+      "unit": "đ"
+    },
+    {
+      "id": "no-d30",
+      "nhan": "Ngày 30, khách còn nợ nhiều nhất",
+      "value": 3000000,
+      "unit": "đ"
+    },
+    {
+      "id": "ket-luan",
+      "nhan": "Kết luận của phiếu",
+      "value": "Bắt đầu được, nhớ xác minh vốn ngoài"
+    }
+  ],
+  "actual": [
+    {
+      "id": "von-gom",
+      "value": 5000000,
+      "khop": true
+    },
+    {
+      "id": "chua-ve",
+      "value": 0,
+      "khop": true
+    },
+    {
+      "id": "dung-han",
+      "value": 2000000,
+      "khop": true
+    },
+    {
+      "id": "no-d30",
+      "value": 3000000,
+      "khop": true
+    },
+    {
+      "id": "ket-luan",
+      "value": "Bắt đầu được, nhớ xác minh vốn ngoài",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T092021Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "aaba4f052a9c0c8ecc728dcf55e2a0438ef7148b9032675f51c35db156a25dda",
+      "raw_sha256": "4d8b347c2d5e8cf0e4d2642282f3c26fe81d75783e6e90fc7540232e08b61b3b",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:20:25.481Z",
+      "alt": "Bảy số từ buổi 5 bài 1, hai ô Kiểm đều báo Khớp"
+    },
+    {
+      "id": "20270102T092021Z-chinh/02-hai-viec.png",
+      "step": 2,
+      "file": "02-hai-viec.png",
+      "sha256": "9e0d7fb68a31c478979213db429c6e25809775067ae5ca31d4e5d284b99a18b5",
+      "raw_sha256": "f87f3e19c664d4edc34536e04ef8e404ce9ab9579c697e8f1344c87deba5d17c",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:20:27.441Z",
+      "alt": "Hai việc để có 5.000.000: thu khách nợ 3.000.000 và góp thêm 2.000.000, đều có người lo và hạn"
+    },
+    {
+      "id": "20270102T092021Z-chinh/03-dong-tien.png",
+      "step": 3,
+      "file": "03-dong-tien.png",
+      "sha256": "81fb6dc050979f2d4050545b65cefc76184ee6c740556d0b3e32147570f34b7f",
+      "raw_sha256": "5729363934b13cdb08062a8e7019ef1b39edaa0db1dcf98fac4dcf24717d271e",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:20:28.753Z",
+      "alt": "Còn lại 0 đồng nếu vốn bên ngoài chưa về, 2.000.000 nếu mọi việc đúng hạn"
+    },
+    {
+      "id": "20270102T092021Z-chinh/04-mang-theo.png",
+      "step": 4,
+      "file": "04-mang-theo.png",
+      "sha256": "551482620ef452f9893479b057418aa8256e714939eb6301488993104ded25f2",
+      "raw_sha256": "f009500c7cd907f02d1dea15be86c986cb7957784d8ed29be89170f43f94a4bd",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:20:32.192Z",
+      "alt": "Bốn thứ mang theo từ buổi 1 đến buổi 4, có người được xem, nơi cất và chỗ còn thiếu"
+    },
+    {
+      "id": "20270102T092021Z-chinh/05-result.png",
+      "step": 5,
+      "file": "05-result.png",
+      "sha256": "cf5989bdc12eaee5da45720dee8d0f4a42a0354cb116d715f84edf9d7b7ddd2f",
+      "raw_sha256": "f009500c7cd907f02d1dea15be86c986cb7957784d8ed29be89170f43f94a4bd",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:20:33.275Z",
+      "alt": "Kết luận của phiếu: bắt đầu được, nhớ xác minh vốn ngoài"
+    },
+    {
+      "id": "20270102T092021Z-chinh/06-tien-am.png",
+      "step": "ca-sai",
+      "file": "06-tien-am.png",
+      "sha256": "daa141cdf5ff26c4f8f80fb19e169f2a2e965ab0d5b328a53fecf1dfc71493c5",
+      "raw_sha256": "5a39b6da71b727ed67b06eb37872bb0c13dd4be18f055ef44023721458581e59",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:20:41.859Z",
+      "alt": "Phải trả 3.000.000 cho vốn bên ngoài trong 30 ngày: tiền còn lại âm 1.000.000"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Vay ngắn ngày mà phải trả ngay trong tháng",
+      "dat": true,
+      "thay": "còn lại -1000000; Tiền sẽ âm, sửa lại kế hoạch"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:20:42.162Z",
+  "elapsed_sec": 20
+}

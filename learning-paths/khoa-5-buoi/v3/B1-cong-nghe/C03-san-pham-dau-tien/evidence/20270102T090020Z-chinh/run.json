@@ -1,0 +1,174 @@
+{
+  "run_id": "20270102T090020Z-chinh",
+  "chapter_id": "V3.B1.C03",
+  "kind": "chinh",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "eddc26a5c2913b447e62a91cc75995603c2c21df",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: SP-B Túi đựng mẫu B giá 50.000đ, kho KHO1 tồn 100",
+  "kich_ban_sha": "3c2baa077c74b2a6cbd89c5af4cb5a327fc75b1e3a8849297a7c86e800ed48e7",
+  "started_at": "2027-01-02T09:00:20.151Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "ma-hang",
+      "nhan": "Mã món hàng lúc mở đầu",
+      "value": "SP-B"
+    },
+    {
+      "id": "gia-danh-sach",
+      "nhan": "Giá trong danh sách sau khi lưu",
+      "value": 55000,
+      "unit": "đ"
+    },
+    {
+      "id": "gia-o-quay",
+      "nhan": "Đơn giá ở quầy bán",
+      "value": 55000,
+      "unit": "đ"
+    },
+    {
+      "id": "ma-o-quay",
+      "nhan": "Mã món hàng khi xem lại ở quầy",
+      "value": "SP-B"
+    },
+    {
+      "id": "the-hang",
+      "nhan": "Kết quả thẻ hàng",
+      "value": "Đủ thẻ hàng, giao người phụ trách máy"
+    }
+  ],
+  "actual": [
+    {
+      "id": "ma-hang",
+      "value": "SP-B",
+      "khop": true
+    },
+    {
+      "id": "gia-danh-sach",
+      "value": 55000,
+      "khop": true
+    },
+    {
+      "id": "gia-o-quay",
+      "value": 55000,
+      "khop": true
+    },
+    {
+      "id": "ma-o-quay",
+      "value": "SP-B",
+      "khop": true
+    },
+    {
+      "id": "the-hang",
+      "value": "Đủ thẻ hàng, giao người phụ trách máy",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T090020Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "b5b38e4d0418c05b3d0dfef3eeda438970c28529d12355afbfcb2a0de8580a61",
+      "raw_sha256": "682d1578fd0ba5e2154766e9f1959b40d131a4512486d29019a52f2f66be007e",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/catalog.item/detail/01MBARC57BTH3JMJSMXGM4GT5J",
+      "at": "2027-01-02T09:01:12.010Z",
+      "alt": "Trang của món hàng mã SP-B, tên Túi đựng mẫu B"
+    },
+    {
+      "id": "20270102T090020Z-chinh/02-sua-gia.png",
+      "step": 2,
+      "file": "02-sua-gia.png",
+      "sha256": "516733562467bac4de972934d4b86ba25ca3ad8524f5be74b711d282d1cb8e7c",
+      "raw_sha256": "f5cf5f9a6fe94057332d582bbf9e9fc4c381caa76d794e68a9fb5ae98c6b201a",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/kiot.gia/form/2",
+      "at": "2027-01-02T09:01:13.883Z",
+      "alt": "Ô giá bán đã gõ 55000, viết liền không dấu chấm"
+    },
+    {
+      "id": "20270102T090020Z-chinh/03-gia-moi.png",
+      "step": 3,
+      "file": "03-gia-moi.png",
+      "sha256": "a888db42165f060a7ad527857a62cc07e059c5366127dec0c192213b2d444691",
+      "raw_sha256": "53b7584e78edb3f335ae0e9eca4dd77a3b4a9056c25bb409103db9f871234b96",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/kiot.gia/list",
+      "at": "2027-01-02T09:01:16.501Z",
+      "alt": "Danh sách giá bán có dòng giá mới 55.000"
+    },
+    {
+      "id": "20270102T090020Z-chinh/04-check.png",
+      "step": 4,
+      "file": "04-check.png",
+      "sha256": "dddb84c580e5e7ffffa942b2adf2df2107d96555f1c367faee30e88787a20a0a",
+      "raw_sha256": "e8d42c2fc6d976fa5b3981e2a616eecd45d5731c2c7de8f794ef212cf3142415",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:01:19.033Z",
+      "alt": "Tìm SP-B ở quầy bán: tồn 100, đơn giá 55.000"
+    },
+    {
+      "id": "20270102T090020Z-chinh/05-result.png",
+      "step": 5,
+      "file": "05-result.png",
+      "sha256": "2927c0b8752f364fd5cb7bc5881ea1d04fe738b88634a61eb7ffb5a17272a705",
+      "raw_sha256": "d14d20cc9f475a92d0ea50f9c60196ab4fe10f8eba3fc189233757f611e83bf9",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:01:21.850Z",
+      "alt": "Thẻ hàng đã điền đủ, ba dòng kiểm đều đạt"
+    },
+    {
+      "id": "20270102T090020Z-chinh/06-gia-co-dau-cham.png",
+      "step": "ca-sai",
+      "file": "06-gia-co-dau-cham.png",
+      "sha256": "2212538187ddd019a3cee23c7fd09e0c81f73ea0e3f2b289fc20709849f4064b",
+      "raw_sha256": "1595f441e0f8e4a5d3b0dc7dd9f23b2605c9138f86f4440ce6796505f5ca1f10",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:01:50.536Z",
+      "alt": "Gõ giá 55.000 có dấu chấm: quầy bán hiện đơn giá chỉ còn 55 đồng"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Gõ giá 55.000 có dấu chấm",
+      "dat": true,
+      "thay": "phần mềm cho lưu, quầy hiện đơn giá 55; sửa lại 55000 thì quầy hiện 55000"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:01:54.149Z",
+  "elapsed_sec": 94
+}

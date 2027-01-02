@@ -1,0 +1,29 @@
+{
+ "app": "cake", "phieu": true, "fixture": "Shop Hoa Mai: 2 khách mẫu trên phần mềm, 3 khách trên phiếu", "FE": 2,
+ "mo_dau": "Mỗi tối, bạn muốn nhìn một bảng mà biết ngay: ai đang hỏi, ai đã mua, ai mình còn nợ một việc. Sáng mai làm gì trước cũng nằm luôn ở đó.",
+ "claim": "Tôi nhìn thấy cơ hội không bị bỏ sót.",
+ "ket_qua": "Bạn có bảng 3 khách: 1 đang hỏi, 1 đã mua, 1 cần chăm, kèm đúng 1 việc ưu tiên cho ngày mai.",
+ "chuan_bi": ["Mở bản thử Open Cake. Góc trên bên trái màn hình ghi **Open CRM**, vậy là đúng chỗ.", "Anh Khoa và chị Hương có trên phần mềm. Chị An đã mua, chỉ có trên phiếu.", "Cách xếp: **Đang hỏi** là khách vừa hỏi hàng. **Cần chăm** là khách mình đã hứa mà chưa làm. **Đã mua** là có hóa đơn. Mỗi khách chỉ đứng ở một cột: khách đã mua mà shop còn nợ một việc thì xếp vào **Cần chăm**."],
+ "steps": [
+  {"tieu_de": "Tạo hai nhãn", "lam": "Ở cột biểu tượng bên trái, bấm **Cài đặt** (bánh răng), kéo xuống mục **Danh mục nhỏ**, rồi bấm ô **Nhãn**. Bấm **Thêm**, gõ **Tên nhãn** `Đang hỏi`, **Màu** chọn **pri** (xanh dương), bấm **Lưu**. Thêm nhãn thứ hai `Cần chăm`, màu **warn** (cam).", "anh": "start", "thay": "Danh sách có 2 dòng: **Đang hỏi** và **Cần chăm**.", "neu_sai": "Nhãn nào đã có từ bài trước thì không cần tạo lại."},
+  {"tieu_de": "Đọc tin rồi gắn nhãn", "lam": "Bấm **Hộp thư** (bong bóng chat).\n\n- Chị **Nguyễn Thu Hương** hỏi “Còn size M không shop?”: bấm vào tin đó, bấm nhãn **Đang hỏi**.\n- **Anh Khoa - sỉ HN**: shop đã hứa gửi bảng giá, anh nhắn “Ok em, gửi luôn nhé” mà chưa ai gửi. Bấm nhãn **Cần chăm**.", "anh": "gan-nhan", "thay": "Mỗi khách có một nhãn ngay dưới tên trong danh sách.", "neu_sai": "Trước đó khách đã mang nhãn khác thì bấm nhãn cũ một lần để gỡ."},
+  {"tieu_de": "Đếm trên phần mềm", "lam": "Bấm **Danh bạ** (tấm thẻ). Bấm nhãn **Đang hỏi** ở hàng trên, đọc số liên hệ. Rồi bấm **Cần chăm**.", "anh": "loc-nhan", "thay": "Mỗi lần bấm đều còn **1 liên hệ**: chị Hương đang hỏi, anh Khoa cần chăm."},
+  {"tieu_de": "Xếp ba khách lên bảng", "lam": "Mở phiếu. Hai cột **Đang ở cột** và **Việc tiếp theo** gõ: anh Khoa `Cần chăm`, `Gửi bảng giá 20 bộ`. Chị Hương `Đang hỏi`, `Xem kho size M`. Chị An `Đã mua`, `Hỏi thăm sau 3 ngày`.", "anh": "xep-cot", "thay": "Cả 3 dòng báo **Đủ**. Phiếu đếm 1 đang hỏi, 1 đã mua, 1 cần chăm. Ô kết quả còn nhắc chọn 1 việc ưu tiên, bước 5 sẽ làm."},
+  {"tieu_de": "Chọn một việc cho sáng mai", "lam": "Gõ `x` vào cột **Ưu tiên** của **đúng một** khách. Bài mẫu chọn anh Khoa vì shop đã hứa với anh.", "anh": "result", "thay": "Ô kết quả báo **Đủ 3 khách, 1 việc ưu tiên**."}
+ ],
+ "expected": [
+  {"id": "app-dang-hoi", "nhan": "Khách mang nhãn Đang hỏi trên phần mềm", "value": 1, "unit": "khách"},
+  {"id": "app-can-cham", "nhan": "Khách mang nhãn Cần chăm trên phần mềm", "value": 1, "unit": "khách"},
+  {"id": "dang-hoi", "nhan": "Đang hỏi trên bảng", "value": 1, "unit": "khách"},
+  {"id": "da-mua", "nhan": "Đã mua trên bảng", "value": 1, "unit": "khách"},
+  {"id": "can-cham", "nhan": "Cần chăm trên bảng", "value": 1, "unit": "khách"},
+  {"id": "uu-tien", "nhan": "Việc ưu tiên ngày mai", "value": 1, "unit": "việc"},
+  {"id": "ket-qua", "nhan": "Kết quả của phiếu", "value": "Đủ 3 khách, 1 việc ưu tiên"}
+ ],
+ "ca_sai": {"tieu_de": "việc nào cũng ưu tiên", "lam": "Gõ `x` cho cả 3 khách.", "anh": "viec-nao-cung-gap", "thay": "Phiếu nhắc **Chỉ chọn đúng 1 việc ưu tiên**. Việc nào cũng gấp thì sáng mai không biết bắt đầu từ đâu. Xóa bớt, chỉ giữ một dấu `x`."},
+ "tu_lam": {"de": "Sang chiều hôm sau: anh Khoa đã nhận bảng giá và chốt mua. Chị Hương cũng mua váy size M. Còn chị An nhắn váy bị tuột chỉ, shop hứa sửa mà chưa làm.\n\nTrên phần mềm, tạo thêm nhãn `Đã mua` (màu **ok**, xanh lá), gỡ nhãn cũ rồi gắn lại cho anh Khoa và chị Hương. Trên phiếu, xếp lại 3 khách, sửa **Chuyện đang có** và **Việc tiếp theo** của từng người rồi chọn lại việc ưu tiên. Đoán trước: mỗi cột còn mấy khách?", "dap_an": "Phần mềm: lọc **Đã mua** ra **2 liên hệ**. Lọc **Đang hỏi** hoặc **Cần chăm** thì không còn ai.\n\nPhiếu: Đang hỏi **0**, Đã mua **2**, Cần chăm **1**. Việc ưu tiên: sửa váy cho chị An."},
+ "giu_lai": "Bảng cơ hội. Mỗi tối dành vài phút xếp lại cột và chọn một việc cho sáng mai.",
+ "dieu_kien_dat": ["Khách nào cũng đứng ở đúng một cột và có việc tiếp theo.", "Chỉ có một việc ưu tiên, và bạn nói được vì sao chọn nó.", "Số khách trên bảng đếm ra đúng bằng số người thật sự có."],
+ "luu_y": ["Bảng này đếm khách, không đoán doanh thu. Đang hỏi chưa phải là đã bán.", "Nhãn trên phần mềm và bảng trên phiếu là hai nơi riêng. Đổi một bên thì nhớ đổi bên kia."],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

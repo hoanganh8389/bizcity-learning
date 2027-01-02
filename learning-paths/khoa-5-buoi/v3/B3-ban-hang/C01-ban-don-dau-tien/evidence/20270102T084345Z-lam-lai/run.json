@@ -1,0 +1,106 @@
+{
+  "run_id": "20270102T084345Z-lam-lai",
+  "chapter_id": "V3.B3.C01",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.0",
+  "mode": "APP_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "eddc26a5c2913b447e62a91cc75995603c2c21df",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: SP-A giá 150.000đ, tồn 100, quầy Q1",
+  "kich_ban_sha": "4bb6860e331ae86712791994cb909e200c4ae881e0b5420060197403d3829405",
+  "started_at": "2027-01-02T08:43:45.831Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "so-luong",
+      "nhan": "Số lượng bán",
+      "value": 2,
+      "unit": "cái"
+    },
+    {
+      "id": "tong-don",
+      "nhan": "Tổng đơn",
+      "value": 300000,
+      "unit": "đ"
+    },
+    {
+      "id": "tien-tra",
+      "nhan": "Tiền trả lại khách",
+      "value": 200000,
+      "unit": "đ"
+    },
+    {
+      "id": "don-mo-lai",
+      "nhan": "Tổng đơn khi mở lại",
+      "value": 300000,
+      "unit": "đ"
+    }
+  ],
+  "actual": [
+    {
+      "id": "so-luong",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "tong-don",
+      "value": 300000,
+      "khop": true
+    },
+    {
+      "id": "tien-tra",
+      "value": 200000,
+      "khop": true
+    },
+    {
+      "id": "don-mo-lai",
+      "value": 300000,
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T084345Z-lam-lai/05-check.png",
+      "step": 5,
+      "file": "05-check.png",
+      "sha256": "19cbf3ee86efdf46bdfe62d9dd71cfa1a14622c8f8a4f8f0c4bf0457eda2ccd0",
+      "raw_sha256": "19cbf3ee86efdf46bdfe62d9dd71cfa1a14622c8f8a4f8f0c4bf0457eda2ccd0",
+      "phien": "bài",
+      "khoanh": false,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/don-hang/kiot.sale%3A01MBAS4BET8ED24VZC8ZA2X2WY",
+      "at": "2027-01-02T08:44:20.744Z",
+      "alt": "Mở lại đơn vừa bán trong danh sách đơn hàng, tổng 300.000 đồng"
+    },
+    {
+      "id": "20270102T084345Z-lam-lai/06-khach-dua-thieu.png",
+      "step": "ca-sai",
+      "file": "06-khach-dua-thieu.png",
+      "sha256": "49ff40a4c2123163765018f743dac37e3f4d144244a0bb32de1e5b311c77528c",
+      "raw_sha256": "5554eb7fdf980f247240e7a09b28bd1f3d2cdc4f141cf97eef3559e2580fac96",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T08:44:44.646Z",
+      "alt": "Khách đưa 200.000 cho đơn 300.000: phần mềm không cho xác nhận"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Khách đưa thiếu tiền",
+      "dat": true,
+      "thay": "nút Xác nhận bị khoá; danh sách đơn không có đơn mới"
+    }
+  ],
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T08:44:46.605Z",
+  "elapsed_sec": 61
+}

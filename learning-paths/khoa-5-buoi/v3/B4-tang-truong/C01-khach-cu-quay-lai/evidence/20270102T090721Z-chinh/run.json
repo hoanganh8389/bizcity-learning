@@ -1,0 +1,217 @@
+{
+  "run_id": "20270102T090721Z-chinh",
+  "chapter_id": "V3.B4.C01",
+  "kind": "chinh",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "cake",
+    "commit": "d0a34f13022d60b3a2a4dbbcefee4dfac3aa58dd",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "Phiếu 5 khách cũ, số ngày giả; 2 khách mẫu trên phần mềm",
+  "kich_ban_sha": "16b4f807574ec896bd66cb8046d821cd9cfadbb2ad9d70fe3f10b3e9004842bd",
+  "started_at": "2027-01-02T09:07:21.881Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "qua-moc",
+      "nhan": "Khách quá 30 ngày chưa mua (trong 5 khách)",
+      "value": 2,
+      "unit": "khách"
+    },
+    {
+      "id": "duoc-moi",
+      "nhan": "Khách được mời",
+      "value": 2,
+      "unit": "khách"
+    },
+    {
+      "id": "bi-loai",
+      "nhan": "Khách bị loại vì từ chối",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "ty-le",
+      "nhan": "Tỷ lệ quay lại mong muốn",
+      "value": 50,
+      "unit": "%"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Danh sách và mục tiêu đã rõ"
+    },
+    {
+      "id": "nhan-app",
+      "nhan": "Khách mang nhãn Mời quay lại trên phần mềm",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "loi-moi",
+      "nhan": "Lời mời đã lưu",
+      "value": 1,
+      "unit": "lời"
+    }
+  ],
+  "actual": [
+    {
+      "id": "qua-moc",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "duoc-moi",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "bi-loai",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "ty-le",
+      "value": 50,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Danh sách và mục tiêu đã rõ",
+      "khop": true
+    },
+    {
+      "id": "nhan-app",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "loi-moi",
+      "value": 1,
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T090721Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "a95c3e0521e73256218b2fb6fd4b43ffd53fa3e4550c859779c0883f46f62595",
+      "raw_sha256": "4b38d6ff62bea4cb4b3fd56edf5c1191e51fabd355739b1b1decacd2fbc90321",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:07:30.791Z",
+      "alt": "Phiếu 5 khách, mốc 30 ngày, có 2 khách lâu chưa mua"
+    },
+    {
+      "id": "20270102T090721Z-chinh/02-chon-moi.png",
+      "step": 2,
+      "file": "02-chon-moi.png",
+      "sha256": "c0256c1a59c13e7defe1494ea8b302aaf5faaeedc14d2f07c4f4796e7f0389a7",
+      "raw_sha256": "ce94dddd1534d3a9d1b289049591ae8ff5b0a9a3d84c1e68c22ff5464122dde0",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:07:32.054Z",
+      "alt": "Đánh dấu mời Anh Khoa và Cô Chi, Anh Bình từ chối nên bị loại"
+    },
+    {
+      "id": "20270102T090721Z-chinh/03-result.png",
+      "step": 3,
+      "file": "03-result.png",
+      "sha256": "caf2add7a2ff3afb0b5b35ace5f67afff51083797b81623b9bca65109959651b",
+      "raw_sha256": "17efa8b31724e4359874823767d80e479d9c140720ef93f3a72b0509bb8676b0",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:07:33.376Z",
+      "alt": "Mục tiêu 1 trong 2 khách quay lại, tức 50%, đếm lại sau 14 ngày"
+    },
+    {
+      "id": "20270102T090721Z-chinh/04-loc-nhan.png",
+      "step": 4,
+      "file": "04-loc-nhan.png",
+      "sha256": "fe19f21c6177835045e8b74bfadbeecb57789a483494d6bca3a65a9802266796",
+      "raw_sha256": "87340875f98a2937b3dfda92e5308f1eb36f6bd8289cc0f901ca0c2139a98201",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/contacts?tag=M%E1%BB%9Di+quay+l%E1%BA%A1i",
+      "at": "2027-01-02T09:07:44.150Z",
+      "alt": "Danh bạ lọc nhãn Mời quay lại còn 1 liên hệ là Anh Khoa"
+    },
+    {
+      "id": "20270102T090721Z-chinh/05-loi-moi.png",
+      "step": 5,
+      "file": "05-loi-moi.png",
+      "sha256": "5baa9a60e6f1a05aafaed0aa1dbeceb85197f105645bd58a41afcc2d74e9b45d",
+      "raw_sha256": "0bb9d103b559662e43a383181a1e7be221539d38e933780d4fac516efdbe911a",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/records/cake.quick_reply",
+      "at": "2027-01-02T09:07:46.807Z",
+      "alt": "Lời mời khách cũ quay lại đang soạn trong Tin nhắn nhanh"
+    },
+    {
+      "id": "20270102T090721Z-chinh/06-check.png",
+      "step": 6,
+      "file": "06-check.png",
+      "sha256": "1529c2b81219e67cf662cb2612760196d077e342c657c28d3958cecf66c68590",
+      "raw_sha256": "6833ff5d67a50ae022d92c941a52a8606e2eb77a826f055a3f09d9ad412d4673",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/records/cake.quick_reply",
+      "at": "2027-01-02T09:07:48.609Z",
+      "alt": "Lời mời đã lưu trong danh mục Tin nhắn nhanh, chưa gửi cho ai"
+    },
+    {
+      "id": "20270102T090721Z-chinh/07-moi-nguoi-tu-choi.png",
+      "step": "ca-sai",
+      "file": "07-moi-nguoi-tu-choi.png",
+      "sha256": "bad5d549453cf2c739eef95ac64e26f501b3ea2b4659470f0a4a80464630adc1",
+      "raw_sha256": "f100a05aeb9f4c2983ca1564782c682d5765ea727f1ce9a67c92fc6830400a9e",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:07:58.172Z",
+      "alt": "Cô Chi đổi sang từ chối mà vẫn còn dấu mời, phiếu báo Sai"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Mời người đã từ chối",
+      "dat": true,
+      "thay": "Sai: khách đã từ chối; Phải bỏ người đã từ chối"
+    },
+    {
+      "mo_ta": "Bỏ dấu mời thì danh sách giảm",
+      "dat": true,
+      "thay": "còn 1 khách được mời"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:07:58.787Z",
+  "elapsed_sec": 37
+}

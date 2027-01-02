@@ -1,0 +1,144 @@
+{
+  "run_id": "20270102T094035Z-lam-lai",
+  "chapter_id": "V3.B3.C03",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "eddc26a5c2913b447e62a91cc75995603c2c21df",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: SP-A giá 150.000đ, tồn 100, quầy Q1, chưa có khách nào",
+  "phieu_sha": "a55f25fa570a542ae1ef85fae1cc2fab7dbde9ad35a0f7dd7890797da036018a",
+  "kich_ban_sha": "0f0ea542bee52869dc72e65d9d545934c67f7c20c4b80a46938d2e66ae0a2351",
+  "started_at": "2027-01-02T09:40:35.972Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "so-don",
+      "nhan": "Số đơn của khách",
+      "value": 1,
+      "unit": "đơn"
+    },
+    {
+      "id": "tong-chi",
+      "nhan": "Khách đã mua hết",
+      "value": 300000,
+      "unit": "đ"
+    },
+    {
+      "id": "khach-tren-don",
+      "nhan": "Tên khách trên đơn",
+      "value": "Khách Mẫu 01",
+      "unit": ""
+    },
+    {
+      "id": "so-luong",
+      "nhan": "Số Sản phẩm A đã mua",
+      "value": 2,
+      "unit": "cái"
+    },
+    {
+      "id": "nguon",
+      "nhan": "Đơn đến từ đâu",
+      "value": "Giới thiệu",
+      "unit": ""
+    },
+    {
+      "id": "kiem-tien",
+      "nhan": "Phiếu: kiểm tiền",
+      "value": "Khớp",
+      "unit": ""
+    },
+    {
+      "id": "du-phieu",
+      "nhan": "Phiếu: kiểm phần đã điền",
+      "value": "Đủ",
+      "unit": ""
+    }
+  ],
+  "actual": [
+    {
+      "id": "so-don",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "tong-chi",
+      "value": 300000,
+      "khop": true
+    },
+    {
+      "id": "khach-tren-don",
+      "value": "Khách Mẫu 01",
+      "khop": true
+    },
+    {
+      "id": "nguon",
+      "value": "Giới thiệu",
+      "khop": true
+    },
+    {
+      "id": "so-luong",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "kiem-tien",
+      "value": "Khớp",
+      "khop": true
+    },
+    {
+      "id": "du-phieu",
+      "value": "Đủ",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T094035Z-lam-lai/06-check.png",
+      "step": 6,
+      "file": "06-check.png",
+      "sha256": "70c1a810590a1a6708531023d60f4f47f4f052e8f218dd777836f90b04f56eba",
+      "raw_sha256": "ebfd51783ded1d7a34ebea344b261e58b8d629173826ab689ce939ac76ee9de4",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:41:14.922Z",
+      "alt": "Phiếu đã điền đủ: kiểm tiền Khớp, có ghi khách đồng ý việc gì"
+    },
+    {
+      "id": "20270102T094035Z-lam-lai/07-quen-gan-khach.png",
+      "step": "ca-sai",
+      "file": "07-quen-gan-khach.png",
+      "sha256": "19a2a741aa7a0a14b255f9071287adb7f27aa7b789b856c4830fe0a7788b06ae",
+      "raw_sha256": "024939b10fd014e2aa5ce92716adcfeb99f1037467b38873a2296d25c65dcf61",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/don-hang",
+      "at": "2027-01-02T09:41:48.831Z",
+      "alt": "Danh sách đơn: đơn 150.000 ghi Khách lẻ, không thuộc về Khách Mẫu 01"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Bán mà quên gắn khách",
+      "dat": true,
+      "thay": "khách vẫn 1 đơn, tổng chi 300000; đơn 150.000 nằm ở Khách lẻ"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:41:49.085Z",
+  "elapsed_sec": 73
+}

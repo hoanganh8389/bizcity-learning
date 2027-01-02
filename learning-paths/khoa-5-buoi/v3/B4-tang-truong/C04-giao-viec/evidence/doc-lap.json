@@ -1,0 +1,22 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T09:45:05Z",
+  "ket_qua": {
+    "tong_don": 300000, "sp_a_con": 98, "tien_dem_duoc": 800000, "man_hinh": "Khớp két", "so_viec_dung": 3, "phieu": "Bàn giao được",
+    "xem_lai_ca_ket_phai_co": 800000,
+    "ca_sai": "Tài khoản này không lập được phiếu hoàn, nhờ quản lý; Xác nhận hoàn bị khóa; quản lý mở được cùng đơn, nút sáng",
+    "tu_lam": { "doan_truoc": [200000, 97, 500000], "phan_mem": [200000, 97, 500000], "man_hinh": "Khớp két", "phieu": "Bàn giao được" }
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Nhỏ: hết phần Thử làm sai, hộp Hoàn hàng còn mở và che màn; trang không nhắc đóng trước khi về màn Bán hàng. Đoán được ngay.",
+    "Nhỏ: phần tự làm chỉ ghi 'sửa lại phiếu', không nói cột nào. Chỉ sửa cột Phải thấy thì cả 3 dòng báo Lệch; đáp án mới nói phải sửa cả hai cột."
+  ],
+  "gop_y": [
+    "Bước 5: màn Ca bán hiện ô Tiền đầu ca và nút Mở ca ở trên cùng; nên nhắc không bấm Mở ca.",
+    "Phần tự làm 'gõ số tờ cho đủ số tiền bạn đoán' nghe trái với bước 3 'Đừng gõ số cho vừa'; nên nói rõ vì lớp không có két thật.",
+    "Phiếu tính lại bằng tinhPhieu, chưa mở bằng Excel thật."
+  ]
+}

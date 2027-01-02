@@ -1,0 +1,28 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T09:36:32.940Z",
+  "ket_qua": {
+    "he_thu": "bản 4, tài khoản quản lý",
+    "tra_khach": 150000,
+    "nhap_lai": 1,
+    "kho_sau": 99,
+    "ket_truoc": 800000,
+    "ket_sau": 650000,
+    "phieu": "Đúng cả ba",
+    "ca_sai": "gõ 2 tự hạ về 1, 150.000, không có câu báo, vẫn 1 phiếu hoàn",
+    "tu_lam": "tính trước: trả 100.000, kho SP-B 99, còn trả thêm 1; phần mềm: 100.000, 99, gõ 3 bị hạ về 1",
+    "thu_ngan": "Đúng như trang nói: màn hiện Tài khoản này không lập được phiếu hoàn, nhờ quản lý; ô số lượng, Xác nhận hoàn và Đổi hàng đều tắt (chỉ kiểm trên màn hình, không thử gọi thẳng máy chủ)"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Bước 1 bảo ghi kho 98 và két 800.000 vào phiếu nhưng không chỉ xem ở đâu; phải tự tìm Tổng quan › Ca bán và Kho › Thẻ kho chi tiết (hai màn này tới bước 4, 5 mới được nhắc).",
+    "Quay lại thẻ Đơn hàng thì hộp Chi tiết đơn cũ vẫn mở: ở Đến lượt bạn hộp đơn cũ che danh sách, phải tự bấm Đóng mới chọn được đơn SP-B."
+  ],
+  "gop_y": [
+    "Hộp hoàn hàng ghi hạn đổi trả 05/01/2027 nhưng bill của cùng đơn in Quý khách vui lòng không đổi / trả; ảnh 01 và 03 cho thấy hai thông tin trái nhau.",
+    "Trong Chi tiết đơn sau khi hoàn, dòng Đã hoàn −150.000 nhưng Tổng vẫn 300.000; người học có thể thắc mắc.",
+    "Thuật ngữ két phải có nên giải thích ngay lần đầu: tiền đầu ca cộng tiền mặt bán."
+  ]
+}

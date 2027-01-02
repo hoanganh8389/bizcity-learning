@@ -1,0 +1,86 @@
+{
+ "app": "kiot",
+ "phieu": true,
+ "fixture": "An Việt: giá SP-B 50.000đ; tài khoản chủ và tài khoản thu ngân mẫu",
+ "FE": 2,
+ "mo_dau": "Vào được phần mềm chưa chắc phần mềm là của bạn. Nếu mai người làm web nghỉ, bạn còn giữ được tên miền, máy chủ và dữ liệu không? Bài này lập một trang ghi rõ ai đang giữ gì.",
+ "claim": "Tôi biết ai đang giữ tài sản và quyền.",
+ "ket_qua": "Bạn có phiếu 4 quyền đã điền đủ tên người giữ: 1 quyền tự tay kiểm, 3 quyền còn chờ kèm người phải hỏi và ngày hẹn.",
+ "chuan_bi": [
+  "Mở bản thử Open Kiot có màn đăng nhập.",
+  "Xin người dẫn lớp hai tài khoản mẫu: **chủ cửa hàng** và **thu ngân**.",
+  "**Đứng tên** là tài sản thuộc về ai. **Vào được** là ai có chìa khóa. Hai việc này có thể là hai người khác nhau."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Đăng nhập bằng tài khoản chủ",
+   "lam": "Gõ **Email** và **Mật khẩu** của chủ cửa hàng, bấm **Đăng nhập**. Trên thanh đầu trang, bấm **Thiết lập**.",
+   "anh": "start",
+   "thay": "Góc phải, dưới chữ **Nhân viên phụ trách**, ghi **Chủ quán An (mẫu)**. Trong **Thiết lập** có cột **Danh mục** với mục **Giá bán**."
+  },
+  {
+   "tieu_de": "Kiểm thật quyền sửa giá",
+   "lam": "Chọn **Giá bán**, bấm dòng **50.000,0000**, rồi bấm **Sửa giá bán**. Chưa đổi gì cả, và đừng bấm nút xanh cuối trang. Sao chép địa chỉ trang trên trình duyệt, dán tạm vào một ghi chú, rồi bấm **Huỷ**.",
+   "anh": "quyen-chu",
+   "thay": "Ô giá gõ được và nút xanh **Sửa giá bán** bấm được. Đây là quyền bạn vừa tự kiểm."
+  },
+  {
+   "tieu_de": "Ghi tên miền và máy chủ",
+   "lam": "Mở phiếu. Dòng **Tên miền**: Đứng tên `Anh Thành làm web`, Vào được `Anh Thành làm web`, Trạng thái `Chờ`, Hỏi ai, ngày nào `Anh Thành, 09/01`. Dòng **Máy chủ**: Đứng tên `Chủ cửa hàng`, Vào được `Anh Nam giữ máy`, Trạng thái `Chờ`, Hỏi ai, ngày nào `Anh Nam, 09/01`.",
+   "anh": "ten-mien",
+   "thay": "Cột **Kiểm** của hai dòng báo **Chờ**. Tên miền đang đứng tên người khác, đây là việc phải hỏi sớm."
+  },
+  {
+   "tieu_de": "Ghi quản trị và dữ liệu",
+   "lam": "Dòng **Quản trị phần mềm**: Đứng tên `Chủ cửa hàng`, Vào được `Chủ cửa hàng`, Trạng thái `Đã kiểm`. Dòng **Dữ liệu**: Đứng tên `Chủ cửa hàng`, Vào được `Anh Nam giữ máy`, Trạng thái `Chờ`, Hỏi ai, ngày nào `Anh Nam, 09/01`.",
+   "anh": "result",
+   "thay": "**Số quyền đã kiểm** là 1, **Số quyền còn chờ** là 3. Kết quả ghi **Đủ 4 quyền, còn 3 việc chờ**."
+  }
+ ],
+ "expected": [
+  {
+   "id": "vai-chu",
+   "nhan": "Tài khoản chủ mở trang sửa giá",
+   "value": "Được sửa"
+  },
+  {
+   "id": "da-kiem",
+   "nhan": "Số quyền đã kiểm",
+   "value": 1,
+   "unit": "quyền"
+  },
+  {
+   "id": "con-cho",
+   "nhan": "Số quyền còn chờ",
+   "value": 3,
+   "unit": "quyền"
+  },
+  {
+   "id": "ket-qua",
+   "nhan": "Kết quả của phiếu",
+   "value": "Đủ 4 quyền, còn 3 việc chờ"
+  }
+ ],
+ "ca_sai": {
+  "tieu_de": "thu ngân thử vào sửa giá",
+  "lam": "Bấm **Bán hàng** ở cột trái để về màn bán. Bấm tên ở góc phải rồi **Đăng xuất**. Đăng nhập lại bằng tài khoản **thu ngân**. Dán địa chỉ trang sửa giá đã chép vào trình duyệt, nhấn **Enter**. Sau đó bấm **Thiết lập**.",
+  "anh": "thu-ngan-bi-chan",
+  "thay": "Phần mềm đưa thu ngân về lại màn **Bán hàng**, không mở trang sửa giá. Trong **Thiết lập** cũng không có mục **Giá bán**. Biết địa chỉ trang không có nghĩa là có quyền."
+ },
+ "tu_lam": {
+  "de": "Giả sử anh Thành đã cho bạn xem trang quản lý tên miền, và trên đó ghi tên chủ cửa hàng. Sửa dòng **Tên miền**: Đứng tên `Chủ cửa hàng`, Vào được `Chủ cửa hàng`, Trạng thái `Đã kiểm`. Đoán trước: còn mấy quyền đã kiểm, mấy quyền chờ?",
+  "dap_an": "Đã kiểm 2, còn chờ 2. Kết quả ghi **Đủ 4 quyền, còn 2 việc chờ**."
+ },
+ "giu_lai": "Phiếu 4 quyền, cất ở nơi chỉ bạn mở được. Đến ngày hẹn thì hỏi và sửa từng dòng **Chờ** thành **Đã kiểm**.",
+ "dieu_kien_dat": [
+  "Cả 4 dòng đều có tên người đứng tên và người vào được.",
+  "Bạn chỉ ghi **Đã kiểm** khi chính mắt bạn thấy.",
+  "Mỗi dòng **Chờ** có người phải hỏi và ngày hẹn.",
+  "Bạn nói được vì sao vào được phần mềm chưa phải là sở hữu."
+ ],
+ "luu_y": [
+  "Không ghi mật khẩu vào phiếu này, kể cả khi chỉ mình bạn xem.",
+  "Tên người và ngày hẹn trong bài là mẫu. Khi làm phiếu riêng, hãy thay bằng người thật của cửa hàng bạn."
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

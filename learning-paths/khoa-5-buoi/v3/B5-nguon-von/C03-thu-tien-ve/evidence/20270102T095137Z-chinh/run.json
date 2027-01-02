@@ -1,0 +1,209 @@
+{
+  "run_id": "20270102T095137Z-chinh",
+  "chapter_id": "V3.B5.C03",
+  "kind": "chinh",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt tháng 01/2027: Khách mẫu Bình còn nợ 6.000.000đ của đơn BH0001; kế hoạch thu 4.000.000đ trên phiếu",
+  "phieu_sha": "32be1da583e0949c15f62ed3a09c9240cd64eea0edac273cbb0afcb400c73c1c",
+  "kich_ban_sha": "37c71f0c82e6d1735ffeb867d663d49659984d73abe5a9d78ce2c75766200ce8",
+  "started_at": "2027-01-02T09:51:37.319Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "khach-no",
+      "nhan": "Khách đang nợ (đọc trên phần mềm)",
+      "value": 6000000,
+      "unit": "đ"
+    },
+    {
+      "id": "han",
+      "nhan": "Hạn trả của đơn BH0001",
+      "value": "01/01/2027"
+    },
+    {
+      "id": "duoc-tinh",
+      "nhan": "Tiền được tính vào kế hoạch",
+      "value": 4000000,
+      "unit": "đ"
+    },
+    {
+      "id": "tien-sau",
+      "nhan": "Tiền sau khi thu",
+      "value": 17000000,
+      "unit": "đ"
+    },
+    {
+      "id": "no-sau",
+      "nhan": "Khách còn nợ sau khi thu",
+      "value": 2000000,
+      "unit": "đ"
+    },
+    {
+      "id": "tong-sau",
+      "nhan": "Cộng sau khi thu",
+      "value": 23000000,
+      "unit": "đ"
+    },
+    {
+      "id": "tang-them",
+      "nhan": "Tăng thêm (không có lãi mới)",
+      "value": 0,
+      "unit": "đ"
+    }
+  ],
+  "actual": [
+    {
+      "id": "khach-no",
+      "value": 6000000,
+      "khop": true
+    },
+    {
+      "id": "han",
+      "value": "01/01/2027",
+      "khop": true
+    },
+    {
+      "id": "duoc-tinh",
+      "value": 4000000,
+      "khop": true
+    },
+    {
+      "id": "tien-sau",
+      "value": 17000000,
+      "khop": true
+    },
+    {
+      "id": "no-sau",
+      "value": 2000000,
+      "khop": true
+    },
+    {
+      "id": "tong-sau",
+      "value": 23000000,
+      "khop": true
+    },
+    {
+      "id": "tang-them",
+      "value": 0,
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T095137Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "673557f54a1d35f743028c3977ef206d4ba946a51c9c9fefc5573d683aeafbae",
+      "raw_sha256": "267cb451d369fc39eb0e88ec9b477615288bce08dfcdb67ffb2633befff15932",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/",
+      "at": "2027-01-02T09:51:48.672Z",
+      "alt": "Trang Tổng quan, khung Hôm nay có dòng Khoản phải thu quá hạn 6.000.000"
+    },
+    {
+      "id": "20270102T095137Z-chinh/02-khoan-no.png",
+      "step": 2,
+      "file": "02-khoan-no.png",
+      "sha256": "3665ad5ebbab4a2ae1b805dd462c57dfa76f55da813217f42aafcc33c1588d52",
+      "raw_sha256": "d07c400dbd278ab05d5dc69081b4cd90e635953ff2d57b82d558e4d4fab1805a",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/cong-no/khoan-cong-no",
+      "at": "2027-01-02T09:51:52.762Z",
+      "alt": "Đơn BH0001 của Khách mẫu Bình, hạn 01/01/2027, còn lại 6.000.000"
+    },
+    {
+      "id": "20270102T095137Z-chinh/03-xet-khoan.png",
+      "step": 3,
+      "file": "03-xet-khoan.png",
+      "sha256": "0deaab562830cc04c47f241951e425916502d3c86d285ff05e1c5afff34e693f",
+      "raw_sha256": "ccaafdade234ff70eb975ebfa3f129eb23f412aa2ca696423f6c92f015b56077",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:51:54.252Z",
+      "alt": "Khoản đã đến hạn, không tranh chấp: được tính 4.000.000"
+    },
+    {
+      "id": "20270102T095137Z-chinh/04-result.png",
+      "step": 4,
+      "file": "04-result.png",
+      "sha256": "b9850f9c12eabbf77a7e3af8f9e50286e8f43c4c45c580ac86ea8a3a9aa3f8d1",
+      "raw_sha256": "a5f23d092ca8a62a67f9d2e1595d74313a7f59b244aba70a6e65a956f0919d22",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:51:55.394Z",
+      "alt": "Sau khi thu: tiền 17.000.000, khách nợ 2.000.000, cộng vẫn 23.000.000"
+    },
+    {
+      "id": "20270102T095137Z-chinh/05-check.png",
+      "step": 5,
+      "file": "05-check.png",
+      "sha256": "228a80e760dfd3daa13631ec9b6d3df04a3ecc9e2939fad12b944db7b1954e66",
+      "raw_sha256": "2463e72ecd42cdbe102230d42ea3815aafd7fddd4f1aa4e51d93586f49c16e8d",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:51:56.831Z",
+      "alt": "Câu nhắc lịch sự đủ tên khách, số đơn, số tiền và ngày hẹn"
+    },
+    {
+      "id": "20270102T095137Z-chinh/06-chua-den-han.png",
+      "step": "ca-sai",
+      "file": "06-chua-den-han.png",
+      "sha256": "e6145ca3d487699043d320ec575dfea2fe5a0c6a3286ac0ad333f1c9375f4d9b",
+      "raw_sha256": "6035ff5f3ed0620186632e9734b0b8ab87aa4b608e120964c9b3df38f3d64f0d",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:52:07.942Z",
+      "alt": "Khoản chưa đến hạn: được tính 0, tiền vẫn 13.000.000"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Khoản đang tranh chấp",
+      "dat": true,
+      "thay": "được tính 0, tiền 13000000"
+    },
+    {
+      "mo_ta": "Khoản chưa đến hạn",
+      "dat": true,
+      "thay": "được tính 0, tiền 13000000"
+    },
+    {
+      "mo_ta": "Khoản chưa đến hạn thì không soạn câu nhắc",
+      "dat": true,
+      "thay": "Chưa có khoản nào được nhắc: khoản nợ chưa đến hạn hoặc còn tranh chấp"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:52:08.246Z",
+  "elapsed_sec": 31
+}

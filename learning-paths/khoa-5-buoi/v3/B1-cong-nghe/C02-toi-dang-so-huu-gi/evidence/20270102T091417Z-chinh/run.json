@@ -1,0 +1,150 @@
+{
+  "run_id": "20270102T091417Z-chinh",
+  "chapter_id": "V3.B1.C02",
+  "kind": "chinh",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "eddc26a5c2913b447e62a91cc75995603c2c21df",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: giá SP-B 50.000đ; tài khoản chủ và tài khoản thu ngân mẫu",
+  "kich_ban_sha": "2259faa794e947a9f38b6fa8b252d4efa703a38163cdc2fff5d76aabd0a7c62e",
+  "started_at": "2027-01-02T09:14:17.012Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "vai-chu",
+      "nhan": "Tài khoản chủ mở trang sửa giá",
+      "value": "Được sửa"
+    },
+    {
+      "id": "da-kiem",
+      "nhan": "Số quyền đã kiểm",
+      "value": 1,
+      "unit": "quyền"
+    },
+    {
+      "id": "con-cho",
+      "nhan": "Số quyền còn chờ",
+      "value": 3,
+      "unit": "quyền"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Đủ 4 quyền, còn 3 việc chờ"
+    }
+  ],
+  "actual": [
+    {
+      "id": "vai-chu",
+      "value": "Được sửa",
+      "khop": true
+    },
+    {
+      "id": "da-kiem",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "con-cho",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Đủ 4 quyền, còn 3 việc chờ",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T091417Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "f68e36066efc8e1b413ceb48eff3b799adccac1a413ab08bf0a9c75e2fc02dcd",
+      "raw_sha256": "1e52f3bcccff719c41e997acd53cc00a3430cf4dce0fd5cde1275d52a696aa81",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:14:41.340Z",
+      "alt": "Tài khoản chủ mở Thiết lập và thấy mục Giá bán trong cột Danh mục"
+    },
+    {
+      "id": "20270102T091417Z-chinh/02-quyen-chu.png",
+      "step": 2,
+      "file": "02-quyen-chu.png",
+      "sha256": "7f94e3d0384ea664e21212900b68776ee188fe0fa68beb2d2563cfc752763034",
+      "raw_sha256": "67a482b3219be59d271170c9e628eeda86fef3fcb9038962f14805d31b7d59d9",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/kiot.gia/form/2",
+      "at": "2027-01-02T09:14:42.996Z",
+      "alt": "Trang sửa giá của tài khoản chủ: ô giá gõ được, nút Sửa giá bán bấm được"
+    },
+    {
+      "id": "20270102T091417Z-chinh/03-ten-mien.png",
+      "step": 3,
+      "file": "03-ten-mien.png",
+      "sha256": "186e90f64d5635dd52a1d8eaaa8eace417cb42f6dfc09f411f481b5bed692dad",
+      "raw_sha256": "5cf214ab03e6a788b36ba6556b1d3a4cbd8bc4bc6e019aa56eb42fdc1f4472d8",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:14:45.541Z",
+      "alt": "Phiếu đã ghi tên miền và máy chủ, cả hai đang chờ kiểm"
+    },
+    {
+      "id": "20270102T091417Z-chinh/04-result.png",
+      "step": 4,
+      "file": "04-result.png",
+      "sha256": "148e1ea65b417fe8bc098c3abc23865c9fc84dec802efca27e8a1aa368b5cd70",
+      "raw_sha256": "95e078094e02a7e8d2d6fd49df9501fe1296219294bb115a66630e6ccc72c74d",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:14:47.409Z",
+      "alt": "Phiếu 4 quyền đầy đủ: 1 quyền đã kiểm, 3 việc còn chờ"
+    },
+    {
+      "id": "20270102T091417Z-chinh/05-thu-ngan-bi-chan.png",
+      "step": "ca-sai",
+      "file": "05-thu-ngan-bi-chan.png",
+      "sha256": "e18dc964ed34f46daf4315b32b6ba8d4988ae90fb50ebb8850712c31f34fed8e",
+      "raw_sha256": "0cae20ab3440d13ec1278050b2ad2c24b283cb15604280fd9bb8fd3b5e0463b0",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:15:22.189Z",
+      "alt": "Tài khoản thu ngân bị đưa về màn Bán hàng, Thiết lập không có mục Giá bán"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Thu ngân thử vào sửa giá",
+      "dat": true,
+      "thay": "Thu ngân Chi (mẫu): bị đưa về màn Bán hàng; trang sửa giá không mở; Thiết lập không có mục Giá bán"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:15:22.406Z",
+  "elapsed_sec": 65
+}

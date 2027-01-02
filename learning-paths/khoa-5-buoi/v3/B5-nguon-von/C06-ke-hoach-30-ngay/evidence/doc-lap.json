@@ -1,0 +1,36 @@
+{
+ "result": "PASS",
+ "by": "phiên AI độc lập",
+ "at": "2027-01-02T09:26:44Z",
+ "ket_qua": {
+  "thu_no_cong_gop_them": 5000000,
+  "con_lai_neu_von_ngoai_chua_ve": 0,
+  "con_lai_neu_dung_han": 2000000,
+  "ngay_30_khach_con_no": 3000000,
+  "ket_luan": "Bắt đầu được, nhớ xác minh vốn ngoài",
+  "ca_sai": "Còn lại nếu mọi việc đúng hạn -1.000.000; Tiền sẽ âm, sửa lại kế hoạch; đặt lại 0 thì hết",
+  "den_luot_ban": "1.000.000 / 2.500.000 / 2.000.000; Bắt đầu được, nhớ xác minh vốn ngoài"
+ },
+ "ca_sai": true,
+ "tu_lam": true,
+ "ket": [
+  "Bước 1 bảo chép theo tên dòng, nhưng phiếu ghi 'Tiền khách đã trả' còn bài 1 ghi 'Tiền thực thu từ khách'. Đoán được ngay nhờ số 3.000.000."
+ ],
+ "gop_y": [
+  "tu_lam ghi false: phần Đến lượt bạn đã làm trong Excel và số khớp, nhưng người làm đã thấy đáp án khi đọc cả trang một lượt, nên không phải đoán trước.",
+  "Phiếu trống đã báo 'Khớp' ở hai ô Kiểm C4 và C6, nên người chưa điền tưởng đã đúng. Nên báo 'Chưa điền đủ' như phiếu bài 5.",
+  "Ca sai vay 2.000.000 mà trả 3.000.000 trong tháng: ví dụ khó tin. Trả 2.200.000 vẫn ra âm (-200.000).",
+  "Mở bài hỏi lỡ tiền về chậm thì sao, nhưng phiếu chỉ xét vốn ngoài về chậm. Nếu 3.000.000 khách nợ không về thì thiếu 3.000.000 khi vốn ngoài cũng chưa về, mà phiếu vẫn báo Bắt đầu được.",
+  "'Khách chỉ còn nợ nhiều nhất 3.000.000đ' chỉ đúng khi thu đủ và tháng này không bán chịu thêm; trang chưa nói.",
+  "Kết luận vẫn báo Bắt đầu được khi để trống Ai được xem, Cất ở đâu; trang có nói trước nên không kẹt.",
+  "Đến lượt bạn gõ đè lên kế hoạch mẫu, chưa nhắc lưu bản riêng."
+ ],
+ "tu_lam_ghi_chu": "Phiên thứ nhất đã thấy đáp án nên không tính; kết quả lấy từ phiên tự làm không thấy đáp án.",
+ "tu_lam_khong_thay_dap_an": {
+  "by": "phiên AI khác, chỉ được đưa bản trang đã cắt đáp án",
+  "at": "2027-01-02",
+  "cach": "excel",
+  "ket_qua": "Excel: Còn lại nếu vốn bên ngoài chưa về = 1.000.000đ; Còn lại nếu mọi việc đúng hạn = 2.500.000đ; Ngày 30 khách còn nợ nhiều nhất = 2.000.000đ; Kết luận = Bắt đầu được, nhớ xác minh vốn ngoài.",
+  "khop_dap_an": true
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T09:27:15.333Z",
+  "ket_qua": {
+    "tien_dau_ca": 500000,
+    "tien_mat_ban": 300000,
+    "ket_phai_co": 800000,
+    "dem_lan_dau": 500000,
+    "bao_lan_dau": "Thiếu 300.000",
+    "dem_du": 800000,
+    "bao_khi_du": "Khớp két",
+    "so_don": 1,
+    "tong_tien_don": 300000,
+    "ca_sai": "Đếm tiền trong két theo mệnh giá (két trống thì ghi 0 ở Tiền lẻ khác). Ca vẫn mở",
+    "tu_lam_ket_phai_co": 400000,
+    "tu_lam_dem_duoc": 350000,
+    "tu_lam_lech": "Thiếu 50.000"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Hết phần Thử làm sai thì ca thử còn mở. Đến lượt bạn bảo Mở ca mới nhưng không nói phải đếm đủ 800.000 và chốt ca thử trước. Đoán được nhờ gạch đầu dòng ở Chuẩn bị."
+  ],
+  "gop_y": [
+    "Tiêu đề hỏi hôm nay tôi thực thu bao nhiêu, nhưng trong bài không câu nào trả lời thẳng: tiền mặt bán được là 300.000đ, còn 800.000đ là tiền trong két gồm cả 500.000đ đầu ca.",
+    "Thử làm sai không ghi tiền đầu ca và bán món gì.",
+    "Đến lượt bạn không nói 350.000đ gõ bằng tờ nào, và không nói có bấm Chốt ca khi đang thiếu hay không.",
+    "Khung đỏ ảnh 06-check tràn ra ngoài mép phải."
+  ]
+}

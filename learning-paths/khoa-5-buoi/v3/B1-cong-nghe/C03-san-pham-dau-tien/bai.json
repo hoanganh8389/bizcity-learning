@@ -1,0 +1,27 @@
+{
+ "app": "ketoan", "phieu": true, "fixture": "Cửa hàng An Việt (mẫu): mới có SP-A Sản phẩm A, chưa có nhóm hàng và bảng giá", "FE": 2,
+ "mo_dau": "Một món hàng của bạn đã có tên, mã và giá trong máy chưa, hay vẫn nằm trong đầu? Bài này bạn tự đưa món đầu tiên vào phần mềm, để máy tự cấp mã.",
+ "claim": "Tôi có sản phẩm mình quản lý.",
+ "ket_qua": "Bạn có món Túi giấy mẫu C, mã 100011001 do phần mềm tự cấp, giá 30.000đ. Mở lại vẫn còn nguyên.",
+ "chuan_bi": ["Mở bản thử Open Kế Toán và đăng nhập như ở bài 1.", "Mỗi món nằm trong ba lớp, từ rộng đến hẹp: **Ngành** › **Nhãn** › **Nhóm**. Bài mẫu dùng **Bao bì** › **Túi giấy** › **Túi cỡ nhỏ**.", "Giá mẫu: 30.000đ một cái, đã gồm thuế."],
+ "steps": [
+  {"tieu_de": "Tạo ngành hàng", "lam": "Ở cột trái, bấm **Danh mục**, chọn **Danh mục hàng hoá, dịch vụ**. Bấm **Thêm ngành hàng**. Ở ô **Tên ngành**, xóa tên máy gợi ý, gõ `Bao bì`. Ô **Mã hoá** để nguyên `10`.", "anh": "start", "thay": "Hộp **Thêm nhóm cấp 1** có tên Bao bì và mã 10. Bấm **Ghi** để lưu."},
+  {"tieu_de": "Tạo nhãn và nhóm", "lam": "Bấm **Tạo nhãn mới trong ngành này**, gõ tên `Túi giấy`, bấm **Ghi**. Bấm tiếp **Tạo nhóm mới trong nhãn này**, gõ tên `Túi cỡ nhỏ`, bấm **Ghi**. Các mã máy gợi ý để nguyên.", "anh": "nhom", "thay": "Ba cột lần lượt có **Bao bì**, **Túi giấy**, **Túi cỡ nhỏ**.", "neu_sai": "Nút tạo nhãn đang mờ thì bấm vào dòng **Bao bì** trước."},
+  {"tieu_de": "Đặt tên món hàng", "lam": "Bấm **Thêm mặt hàng** ở phía trên. Ở ô **Tên hàng**, gõ `Túi giấy mẫu C`. Ô **Thuế suất GTGT (%)**, bài mẫu chọn `8%`.", "anh": "ma-tu-sinh", "thay": "Ô **Mã hàng** đã có sẵn `100011001`, kèm dòng **tự sinh theo nhóm**. Bạn không phải nghĩ mã."},
+  {"tieu_de": "Khai đơn vị và giá bán", "lam": "Bấm **Tiếp tục ›**. Ô **Tên ĐVT** gõ `Cái`, nhấn **Enter**. Bấm **Tiếp tục ›** hai lần để qua phần giá mua. Bấm **Tạo bảng giá công ty**, rồi ở dòng **Bảng giá công ty**, cột **Cái**, gõ `30000`.", "anh": "gia-ban", "thay": "Ô giá ghi 30.000. Giá này đã gồm thuế."},
+  {"tieu_de": "Ghi rồi mở lại để kiểm", "lam": "Bấm **Tiếp tục ›**, đọc lại một lượt, bấm **Ghi mặt hàng**. Trong bảng **Mặt hàng** phía dưới, bấm đúp dòng **Túi giấy mẫu C**, rồi bấm thẻ **Giá bán**.", "anh": "check", "thay": "Đầu hộp ghi **100011001 — Túi giấy mẫu C**, giá 30.000. Bấm **Thoát** để đóng."},
+  {"tieu_de": "Viết thẻ hàng để dán ở kho", "lam": "Mở phiếu, cột **Món của tôi** gõ lần lượt: `Mã 100011001`, `Túi giấy mẫu C`, `Cái`, `30000`, `Kho cửa hàng 1`, `Chủ cửa hàng`.", "anh": "result", "thay": "**Kết quả** báo **Thẻ hàng đủ thông tin**."}
+ ],
+ "expected": [
+  {"id": "ma-tu-sinh", "nhan": "Mã hàng phần mềm tự cấp", "value": "100011001"},
+  {"id": "ma-mo-lai", "nhan": "Mã và tên khi mở lại", "value": "100011001 — Túi giấy mẫu C"},
+  {"id": "gia-mo-lai", "nhan": "Giá bán khi mở lại", "value": 30000, "unit": "đ"},
+  {"id": "the-hang", "nhan": "Kết quả thẻ hàng", "value": "Thẻ hàng đủ thông tin"}
+ ],
+ "ca_sai": {"tieu_de": "đặt tên trùng món đã có", "lam": "Bấm **Thêm mặt hàng** lần nữa. Ở ô **Tên hàng**, gõ `Sản phẩm A`, là món đã có sẵn trong máy. Chờ dòng đỏ hiện dưới ô tên, rồi bấm **Tiếp tục ›**.", "anh": "trung-ten", "thay": "Dòng đỏ báo **Tên hàng trùng với mã SP-A** và phần mềm không cho sang bước sau. Nhờ vậy ở quầy và ở kho không ai chọn nhầm. Bấm **Huỷ bỏ**, máy hỏi **Bỏ mặt hàng đang nhập?** thì bấm **OK**."},
+ "tu_lam": {"de": "Thêm món thứ hai vào đúng nhóm **Túi cỡ nhỏ**: tên `Túi giấy mẫu D`, thuế suất `8%`, đơn vị `Cái`, giá 45.000đ. Lần này bảng giá đã có sẵn, bạn gõ giá luôn. Trước khi bấm, đoán xem máy cấp mã nào. Ghi xong, mở lại để kiểm.", "dap_an": "Mã là 100011002, tức số tiếp theo trong cùng nhóm. Giá mở lại là 45.000đ."},
+ "giu_lai": "Mã 100011001 và thẻ hàng đã điền. Từ nay gọi món này bằng đúng mã và tên đó ở mọi nơi.",
+ "dieu_kien_dat": ["Món hàng có mã do phần mềm cấp, mở lại đúng tên và đúng giá.", "Bạn tự đoán được mã của món tiếp theo.", "Bạn nói được vì sao không nên đặt hai món cùng một tên.", "Chưa đạt nếu mới điền mà chưa bấm Ghi mặt hàng."],
+ "luu_y": ["Tên, giá và thuế suất ở đây là mẫu. Món thật chịu thuế bao nhiêu, hãy hỏi kế toán của bạn.", "Món này nằm trong bản thử Open Kế Toán. Bản thử bán hàng ở các bài sau dùng danh sách hàng riêng.", "Tạo món hàng chưa làm kho có hàng. Số lượng chỉ tăng khi bạn nhập kho."],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

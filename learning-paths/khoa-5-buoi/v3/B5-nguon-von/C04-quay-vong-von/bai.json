@@ -1,0 +1,126 @@
+{
+ "app": "ketoan",
+ "phieu": true,
+ "fixture": "An Việt tháng 01/2027: còn 40 cái Sản phẩm A, giá vốn 4.000.000đ; kịch bản bán 20 cái trên phiếu",
+ "FE": 1,
+ "mo_dau": "Trên kệ An Việt còn 40 cái hàng, tức là 4 triệu đang nằm im. Nếu bán được một nửa thì tiền về bao nhiêu, và trong đó có bao nhiêu là lãi?",
+ "claim": "Tôi hiểu tăng dòng tiền và tăng giá trị qua kinh doanh.",
+ "ket_qua": "Bạn có bảng so sánh giữ hàng và bán một nửa: tiền từ 13 lên 16 triệu, hàng từ 4 xuống 2 triệu, lãi gộp thêm 1 triệu.",
+ "chuan_bi": [
+  "Mở bản thử Open Kế Toán và đăng nhập như ở bài [Mở phần mềm mang tên doanh nghiệp mình](../../B1-cong-nghe/C01-mo-phan-mem/README.md).",
+  "Bấm nút vàng trên cùng, chọn **An Việt - Cửa hàng 1**.",
+  "Mở phiếu bằng Excel hoặc Google Trang tính.",
+  "Số hàng đọc trên phần mềm. Việc bán một nửa là **tính thử trên phiếu**, chưa có đơn nào được tạo."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Xem hàng đang giữ bao nhiêu vốn",
+   "lam": "Bấm **Báo cáo**, gõ `tổng hợp tồn kho`, bấm **Tổng hợp tồn kho**. Gõ `01/01/2027` vào ô ngày đầu, `31/01/2027` vào ô ngày cuối, rồi bấm **Tìm kiếm**. Giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải, tới cột **Cuối kỳ**.",
+   "anh": "start",
+   "thay": "Dòng **Sản phẩm A**, cột **Cuối kỳ**: **Số lượng** 40, **Giá trị** 4.000.000.",
+   "neu_sai": "Bảng trống thì kiểm lại hai ô ngày và nút chi nhánh trên cùng."
+  },
+  {
+   "tieu_de": "Chép số sang phiếu",
+   "lam": "Ở phiếu, gõ **Tiền mặt đang có** `13000000` (đọc ở bài 1 của buổi này), **Hàng trong kho** `4000000`, **Số cái đang có** `40`.",
+   "anh": "so-goc",
+   "thay": "Ô **Giá vốn một cái** tự ra 100.000. Bán dưới giá này là lỗ."
+  },
+  {
+   "tieu_de": "Tính thử bán một nửa",
+   "lam": "Ở cột **Nếu bán**: **Số cái bán** `20`, **Giá bán một cái** `150000`, **Khách trả ngay** `3000000`.",
+   "anh": "result",
+   "thay": "**Tiền mặt sau đó** 16.000.000, **Hàng còn lại** 2.000.000, **Lãi gộp** 1.000.000. Kết luận: **Tiền về và có lãi gộp**."
+  },
+  {
+   "tieu_de": "Tách 3 triệu thu về làm hai phần",
+   "lam": "Nhìn hai dòng **Vốn lấy về từ kho** và **Lãi gộp**, rồi so với cột **Nếu giữ hàng**.",
+   "anh": "tach-lai",
+   "thay": "3 triệu thu về gồm 2 triệu vốn cũ và 1 triệu lãi gộp. Giữ hàng thì tiền vẫn 13.000.000 và không có thêm lãi."
+  },
+  {
+   "tieu_de": "Đặt số để theo dõi mỗi ngày",
+   "lam": "Gõ **Dự định bán trong mấy ngày** `10`.",
+   "anh": "check",
+   "thay": "**Mỗi ngày cần bán** ra 2 cái. Đây là con số để nhìn cuối ngày: đủ 2 cái là đúng nhịp."
+  }
+ ],
+ "expected": [
+  {
+   "id": "so-cai",
+   "nhan": "Số cái đang tồn (đọc trên phần mềm)",
+   "value": 40,
+   "unit": "cái"
+  },
+  {
+   "id": "ton",
+   "nhan": "Hàng trong kho (đọc trên phần mềm)",
+   "value": 4000000,
+   "unit": "đ"
+  },
+  {
+   "id": "gia-von-1",
+   "nhan": "Giá vốn một cái",
+   "value": 100000,
+   "unit": "đ"
+  },
+  {
+   "id": "doanh-thu",
+   "nhan": "Tiền bán 20 cái",
+   "value": 3000000,
+   "unit": "đ"
+  },
+  {
+   "id": "tien-sau",
+   "nhan": "Tiền mặt sau khi bán",
+   "value": 16000000,
+   "unit": "đ"
+  },
+  {
+   "id": "ton-sau",
+   "nhan": "Hàng còn lại",
+   "value": 2000000,
+   "unit": "đ"
+  },
+  {
+   "id": "von-ve",
+   "nhan": "Vốn lấy về từ kho",
+   "value": 2000000,
+   "unit": "đ"
+  },
+  {
+   "id": "lai-gop",
+   "nhan": "Lãi gộp của lần bán",
+   "value": 1000000,
+   "unit": "đ"
+  },
+  {
+   "id": "moi-ngay",
+   "nhan": "Mỗi ngày cần bán",
+   "value": 2,
+   "unit": "cái"
+  }
+ ],
+ "ca_sai": {
+  "tieu_de": "bán rẻ bằng mọi giá",
+  "lam": "Đổi **Giá bán một cái** thành `90000` và **Khách trả ngay** thành `1800000`.",
+  "anh": "ban-lo",
+  "thay": "Tiền vẫn tăng lên 14.800.000, nhưng **Lãi gộp** là −200.000 và kết luận báo **Tiền về nhưng lỗ, xem lại giá**. Thấy tiền vào két chưa chắc đã có lời."
+ },
+ "tu_lam": {
+  "de": "Thử cách thận trọng hơn: chỉ bán **10 cái**, giảm giá còn **140.000đ**, khách trả đủ ngay, bán trong **5 ngày**. Đoán trước tiền sau đó, hàng còn lại và lãi gộp. Rồi điền vào phiếu.",
+  "dap_an": "Tiền 14.400.000đ, hàng còn lại 3.000.000đ, lãi gộp 400.000đ, mỗi ngày cần bán 2 cái."
+ },
+ "giu_lai": "Phiếu so sánh, kèm danh sách chi phí bạn phải kiểm trước khi bán: giao hàng, hoa hồng, quà tặng, tiền đăng tin.",
+ "dieu_kien_dat": [
+  "Số hàng tồn đọc từ phần mềm, đúng tháng 01/2027.",
+  "Bạn tách được phần vốn cũ quay về và phần lãi gộp.",
+  "Bạn nêu được ít nhất một chi phí còn phải trừ và một số sẽ theo dõi mỗi ngày."
+ ],
+ "luu_y": [
+  "Đây là tính thử. Hàng chỉ thành tiền khi có người mua đúng giá đó.",
+  "Tình huống này tách riêng với bài thu tiền khách nợ. Đừng cộng 16 triệu ở đây với 17 triệu ở bài trước.",
+  "Lãi gộp chưa trừ tiền thuê, lương, vận chuyển và thuế."
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

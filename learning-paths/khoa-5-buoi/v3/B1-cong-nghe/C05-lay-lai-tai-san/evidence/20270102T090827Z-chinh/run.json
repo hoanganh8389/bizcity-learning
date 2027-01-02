@@ -1,0 +1,194 @@
+{
+  "run_id": "20270102T090827Z-chinh",
+  "chapter_id": "V3.B1.C05",
+  "kind": "chinh",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "eddc26a5c2913b447e62a91cc75995603c2c21df",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: SP-A giá 150.000đ, SP-B giá 50.000đ, quầy Q1, chưa có đơn nào",
+  "kich_ban_sha": "abf2a17f024748a0e5ed860ce1dce85118bfdc6d6da966b63bcbd85bf3418006",
+  "started_at": "2027-01-02T09:08:27.665Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "don-man-hinh",
+      "nhan": "Số đơn trên màn hình",
+      "value": 2,
+      "unit": "đơn"
+    },
+    {
+      "id": "tien-man-hinh",
+      "nhan": "Tổng tiền trên màn hình",
+      "value": 350000,
+      "unit": "đ"
+    },
+    {
+      "id": "don-trong-tep",
+      "nhan": "Số dòng đơn trong tệp Excel",
+      "value": 2,
+      "unit": "đơn"
+    },
+    {
+      "id": "tien-trong-tep",
+      "nhan": "Tổng tiền các đơn trong tệp Excel",
+      "value": 350000,
+      "unit": "đ"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Bản sao đã kiểm, có người giữ"
+    }
+  ],
+  "actual": [
+    {
+      "id": "don-man-hinh",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "tien-man-hinh",
+      "value": 350000,
+      "khop": true
+    },
+    {
+      "id": "don-trong-tep",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "tien-trong-tep",
+      "value": 350000,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Bản sao đã kiểm, có người giữ",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T090827Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "a81d922ec38674b7c31a59dc42d0cf2b1d1a72eac75789a81a766b6a6114296e",
+      "raw_sha256": "dbdd5fe363c475c98185cdd2993132438c87653c0ed9ba9229623b47aea35af9",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:09:03.940Z",
+      "alt": "Đơn mẫu thứ nhất đã chốt, tổng 300.000 đồng"
+    },
+    {
+      "id": "20270102T090827Z-chinh/02-don-hai.png",
+      "step": 2,
+      "file": "02-don-hai.png",
+      "sha256": "4de2e40667dcda525d5be868f97f1481debfac70b0ce73d54ba3724c273fa75b",
+      "raw_sha256": "2faa2be4b70ee7997c921a1dceb731eb2dc7a6aa1502b1f19ebb8bcaa0be4618",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:09:07.677Z",
+      "alt": "Đơn mẫu thứ hai đã chốt, tổng 50.000 đồng"
+    },
+    {
+      "id": "20270102T090827Z-chinh/03-man-hinh.png",
+      "step": 3,
+      "file": "03-man-hinh.png",
+      "sha256": "bde460c7bdcedaf9bbed36f0a0f79330d02ac9d9c19fe66838e9c2f004df10fe",
+      "raw_sha256": "67546677f19749b6f97c5d1f9a4a57d6fe33b4b585d022c5635bdceca8f0b45e",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/don-hang",
+      "at": "2027-01-02T09:09:09.855Z",
+      "alt": "Danh sách đơn hàng, dòng Tổng cộng ghi 2 đơn và 350.000"
+    },
+    {
+      "id": "20270102T090827Z-chinh/04-xuat.png",
+      "step": 4,
+      "file": "04-xuat.png",
+      "sha256": "daba4bd359dc79953e83387bedb20feeecec8b3bd79170213ce8e587691e233c",
+      "raw_sha256": "9779c0224bda8cb3cbc5800d63aecc1ee26a4a288118e0ad67c498828fa2581f",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/don-hang",
+      "at": "2027-01-02T09:09:12.762Z",
+      "alt": "Nút Xuất Excel ở màn Đơn hàng"
+    },
+    {
+      "id": "20270102T090827Z-chinh/05-check.png",
+      "step": 5,
+      "file": "05-check.png",
+      "sha256": "f76b63e4487cf21648aedf0be9df5c26a39a773269e4b58b8d1132be3ee3a2bd",
+      "raw_sha256": "b1cf1af49afec53ccb3c2aa88a88e914ea77965f6f24d8d6f2db533f9964e747",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:09:14.294Z",
+      "alt": "Số đơn và tổng tiền trong tệp khớp với màn hình"
+    },
+    {
+      "id": "20270102T090827Z-chinh/06-result.png",
+      "step": 6,
+      "file": "06-result.png",
+      "sha256": "c407399b1df48f606fb4af07205293bbf0b86d6d3399ae5580cab0044524caa7",
+      "raw_sha256": "64d8e9e8f5f42c69a16fa34a7ff718caa60f9435495db135991078c35c870fc9",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:09:16.305Z",
+      "alt": "Phiếu giữ bản sao đủ hai nơi cất, người giữ và người giúp"
+    },
+    {
+      "id": "20270102T090827Z-chinh/07-tep-thieu.png",
+      "step": "ca-sai",
+      "file": "07-tep-thieu.png",
+      "sha256": "281ecdfe85741cea6d805f42675821773b9e4feeacaa64086a6c86cc289115e2",
+      "raw_sha256": "6d3b913b483b16c1aac99aa06a5610b243bac83305ca97cda382367ceb5da6df",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:09:57.483Z",
+      "alt": "Tệp xuất khi còn bộ lọc chỉ có 1 đơn: phiếu báo Lệch và nhắc xuất lại"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Quên bỏ bộ lọc trước khi xuất",
+      "dat": true,
+      "thay": "tệp có 1 đơn, 300000; phiếu: Tệp chưa khớp, xuất lại; bỏ lọc rồi xuất lại được 2 đơn, 350000"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [
+    "Tệp don-hang-2027-01-02-2027-01-02-20270102-1609.xlsx sha256 7025996d1f7415a4850a4ed8e5c37592e4713cf938a962e462861beb3d59c66d: HD-2027-0002, HD-2027-0001; tổng 350000",
+    "Tệp don-hang-2027-01-02-2027-01-02-20270102-1609.xlsx sha256 5fcf4d07e2731b946bc67e01f2c1dd9e0f4cf5e5c73b0190ee3aae8fd1e805e7: HD-2027-0001; tổng 300000",
+    "Tệp don-hang-2027-01-02-2027-01-02-20270102-1609.xlsx sha256 7025996d1f7415a4850a4ed8e5c37592e4713cf938a962e462861beb3d59c66d: HD-2027-0002, HD-2027-0001; tổng 350000"
+  ],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:09:57.839Z",
+  "elapsed_sec": 90
+}

@@ -1,0 +1,27 @@
+{
+ "app": "cake", "phieu": true, "fixture": "Shop Hoa Mai: 2 khách mẫu trên phần mềm, khách thứ ba trên phiếu", "FE": 2,
+ "mo_dau": "Số điện thoại nằm trong máy nhân viên, khách quen nằm trong Zalo, khách cũ nằm trong cuốn vở. Nếu ngày mai phải kể tên khách của mình, bạn kể được bao nhiêu người?",
+ "claim": "Tôi có danh sách khách do mình quản lý.",
+ "ket_qua": "Bạn có một cuốn sổ 3 khách. Mỗi khách có mã riêng, biết đến từ đâu và đã được hỏi có cho shop nhắn tin không.",
+ "chuan_bi": ["Mở bản thử Open Cake. Góc trên bên trái màn hình ghi **Open CRM**, vậy là đúng chỗ.", "Phần mềm có sẵn 2 khách mẫu. Khách thứ ba, chị An, chỉ ghi trên phiếu.", "Câu đồng ý nhận tin trong bài là giả định. Với khách thật, hãy hỏi: “Khi có mẫu mới, shop nhắn cho mình được không ạ?” rồi ghi đúng câu trả lời.", "Dùng tên giả trong bài này. Đừng gõ tên hay số điện thoại khách thật vào bản thử."],
+ "steps": [
+  {"tieu_de": "Đếm khách đang có trên phần mềm", "lam": "Ở cột biểu tượng bên trái, bấm **Danh bạ** (hình tấm thẻ). Nhìn dòng đếm dưới danh sách.", "anh": "start", "thay": "Danh sách có **Anh Khoa - sỉ HN** và **Nguyễn Thu Hương**. Dòng đếm ghi **2 liên hệ**."},
+  {"tieu_de": "Xem khách nhắn từ đâu", "lam": "Bấm vào **Anh Khoa - sỉ HN**.", "anh": "mot-khach", "thay": "Mục **Danh tính** ghi **Zalo cá nhân**. Đó là nơi anh Khoa nhắn cho shop.", "neu_sai": "Mở nhầm người thì bấm mũi tên cạnh ảnh để về danh bạ."},
+  {"tieu_de": "Ghi mã, nguồn và câu trả lời của khách", "lam": "Bấm **Nhắn tin**, rồi bấm nút **Ghi chú nội bộ** ở phía dưới. Bấm vào ô trống bên dưới nút đó, rồi gõ `KH01. Biết shop từ: bạn giới thiệu. Đồng ý nhận tin, hỏi ngày 2/1/2027.` Bấm **Lưu ghi chú**.", "anh": "ghi-chu", "thay": "Một khung vàng **Ghi chú nội bộ** hiện trong hội thoại. Chỉ người trong shop thấy, khách không nhận được.", "neu_sai": "Nếu nút bên phải ghi **Gửi** thì bạn đang ở ô trả lời khách. Bấm lại **Ghi chú nội bộ** trước khi gõ. Nếu hội thoại biến mất và chữ nằm ở ô tìm kiếm thì bạn chưa bấm vào ô ghi chú: xóa chữ ở ô tìm rồi làm lại."},
+  {"tieu_de": "Chép hai khách vào sổ", "lam": "Mở phiếu. Dòng 2 gõ `KH01`, `Anh Khoa`, `Bạn giới thiệu`, `Đồng ý`. Dòng 3 gõ `KH02`, `Nguyễn Thu Hương`, `Facebook`, `Đồng ý`.", "anh": "hai-khach", "thay": "Cột **Kiểm** của cả hai dòng báo **Đủ**. Ô kết quả vẫn nhắc chưa đủ 3 khách."},
+  {"tieu_de": "Thêm khách thứ ba", "lam": "Dòng 4 gõ `KH03`, `Chị An`, `Ghé cửa hàng`, `Đồng ý`.", "anh": "result", "thay": "Sổ báo 3 khách ghi đủ, 3 khách cho phép nhắn tin và **Sổ đã đủ từ 3 khách**.", "neu_sai": "Báo **Chưa hỏi khách** là do cột cuối chưa gõ đúng `Đồng ý` hoặc `Từ chối`."}
+ ],
+ "expected": [
+  {"id": "tren-phan-mem", "nhan": "Khách đang có trên phần mềm", "value": 2, "unit": "khách"},
+  {"id": "ghi-chu", "nhan": "Câu trả lời ghi cho anh Khoa", "value": "Đồng ý nhận tin"},
+  {"id": "ghi-du", "nhan": "Khách ghi đủ trong sổ", "value": 3, "unit": "khách"},
+  {"id": "cho-nhan", "nhan": "Khách cho phép nhắn tin", "value": 3, "unit": "khách"},
+  {"id": "ket-qua", "nhan": "Kết quả của phiếu", "value": "Sổ đã đủ từ 3 khách"}
+ ],
+ "ca_sai": {"tieu_de": "hai khách dùng chung một mã", "lam": "Ở dòng chị An, đổi mã `KH03` thành `KH02`.", "anh": "trung-ma", "thay": "Cả hai dòng báo **Trùng mã** và ô kết quả nhắc sửa lại. Hai người chung một mã thì sau này đơn của người này dễ ghi nhầm cho người kia. Đổi lại `KH03` để sửa."},
+ "tu_lam": {"de": "1. Trên phần mềm, làm tương tự cho **Nguyễn Thu Hương**, tin “Còn size M không shop?”: lưu một ghi chú nội bộ có mã `KH02`, nguồn Facebook và câu đồng ý nhận tin.\n\n2. Trên phiếu, thêm khách thứ tư, mã `KH04`: anh Bình, biết shop qua Facebook, **không muốn nhận tin** (cột cuối gõ `Từ chối`). Đoán trước: sổ có mấy khách, được nhắn tin cho mấy khách?", "dap_an": "1. Khung vàng có `KH02` hiện trong hội thoại của chị Hương.\n\n2. Dòng 5: `KH04`, `Anh Bình`, `Facebook`, `Từ chối`. Sổ có **4 khách ghi đủ**, chỉ **3 khách** được nhắn tin. Khách từ chối vẫn ở trong sổ để không ai nhắn nhầm."},
+ "giu_lai": "Phiếu sổ khách với mã của từng người. Các bài sau dùng lại đúng mã KH01, KH02, KH03.",
+ "dieu_kien_dat": ["Mỗi khách có một mã, không trùng ai.", "Khách nào cũng ghi được biết shop từ đâu và đã được hỏi có cho nhắn tin không.", "Bạn chỉ ra được khách nào nằm trên phần mềm, khách nào mới nằm trên phiếu."],
+ "luu_y": ["Ở bản này, khách tự vào **Danh bạ** khi họ nhắn tới Zalo hoặc Fanpage đã nối với shop. Khách ghé trực tiếp như chị An thì ghi trên phiếu.", "Phiếu và phần mềm là hai nơi riêng. Sửa một bên thì nhớ sửa bên kia."],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

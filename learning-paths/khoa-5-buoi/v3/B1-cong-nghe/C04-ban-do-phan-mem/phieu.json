@@ -1,0 +1,27 @@
+{
+ "title": "Bản đồ phần mềm của tôi",
+ "dau": [1, 8, 11],
+ "nhap": ["B2", "B3", "B4", "B5", "B6", "B9", "B13", "B14", "B15"],
+ "rows": [
+  ["Tôi cần xem gì?", "Mở phần mềm nào", "Kiểm", "Ba lựa chọn"],
+  ["Cuộc trò chuyện với khách", "", "=IF(B2=\"Open Cake\",\"Đúng chỗ\",\"Xem lại\")", "Open Cake"],
+  ["Đơn đã bán hôm nay", "", "=IF(B3=\"Open Kiot\",\"Đúng chỗ\",\"Xem lại\")", "Open Kiot"],
+  ["Hàng còn ở quầy", "", "=IF(B4=\"Open Kiot\",\"Đúng chỗ\",\"Xem lại\")", "Open Kế Toán"],
+  ["Chứng từ thu, chi tiền", "", "=IF(B5=\"Open Kế Toán\",\"Đúng chỗ\",\"Xem lại\")", ""],
+  ["Lãi gộp trong tháng", "", "=IF(B6=\"Open Kế Toán\",\"Đúng chỗ\",\"Xem lại\")", ""],
+  ["", "", "", ""],
+  ["Ba phần mềm với nhau", "Trả lời", "Kiểm", ""],
+  ["Ba bản thử có tự gửi số cho nhau không? (Có / Chưa)", "", "=IF(B9=\"Chưa\",\"Đúng\",IF(B9=\"Có\",\"Sai, ba bản thử tách riêng\",\"Chưa trả lời\"))", ""],
+  ["", "", "", ""],
+  ["Hỏi AI rồi kiểm lại", "Nội dung", "Kiểm", ""],
+  ["Câu hỏi mẫu", "Hôm nay cửa hàng bán được bao nhiêu tiền?", "", ""],
+  ["Số trong câu trả lời mẫu của AI", 350000, "", ""],
+  ["Mở đâu để kiểm", "", "=IF(B14=\"Open Kiot\",\"Đúng chỗ\",\"Xem lại\")", ""],
+  ["Số thấy trong phần mềm", "", "", ""],
+  ["", "", "", ""],
+  ["Số dòng đúng chỗ", "=COUNTIF(C2:C6,\"Đúng chỗ\")", "", ""],
+  ["Kiểm câu trả lời", "=IF(B15=0,\"Chưa kiểm\",IF(B13=B15,\"Khớp\",\"Lệch\"))", "", ""],
+  ["Chênh bao nhiêu", "=IF(B15=0,0,B13-B15)", "", ""],
+  ["Kết quả", "=IF(AND(B17=5,C9=\"Đúng\",C14=\"Đúng chỗ\",B18=\"Khớp\"),\"Bản đồ đã xong\",\"Xem lại các dòng chưa đúng\")", "", ""]
+ ]
+}

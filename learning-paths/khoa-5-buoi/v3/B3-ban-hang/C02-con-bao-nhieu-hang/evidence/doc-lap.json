@@ -1,0 +1,34 @@
+{
+ "result": "PASS",
+ "by": "phiên AI độc lập",
+ "at": "2027-01-02T09:41:32.444Z",
+ "ket_qua": {
+  "sp_a_truoc": 100,
+  "sp_a_sau": 98,
+  "sp_b_khong_ban": 100,
+  "the_kho_xuat": 2,
+  "the_kho_ton_luy_ke": 98,
+  "don": "HD-2027-0001",
+  "ban_qua_ton": "99 → 98 Cái (tồn chỉ còn 98)",
+  "kho_sau_ca_sai": 98,
+  "tu_lam_ton_sp_b": 97,
+  "tu_lam_qua_ton": "98 → 97 Cái (tồn chỉ còn 97)",
+  "kho_sau_tu_lam": 97
+ },
+ "ca_sai": true,
+ "tu_lam": true,
+ "ket": [],
+ "gop_y": [
+  "Người chấm đọc cả tệp README một lần nên đáp án đã hiện ra trước khi tự tính; số tự tính từ đề khớp đáp án và khớp phần mềm, nhưng không phải đoán khi chưa thấy đáp án. Vì vậy tu_lam ghi false.",
+  "Phần Đến lượt bạn không nói gõ Khách đưa bao nhiêu; nên thêm số 150000.",
+  "Chuẩn bị chỉ có lối đi cho SP-A khi kho ít hơn 100; phần Đến lượt bạn nên nói cả trường hợp SP-B không còn 100."
+ ],
+ "tu_lam_ghi_chu": "Phiên thứ nhất đã thấy đáp án nên không tính; kết quả lấy từ phiên tự làm không thấy đáp án.",
+ "tu_lam_khong_thay_dap_an": {
+  "by": "phiên AI khác, chỉ được đưa bản trang đã cắt đáp án",
+  "at": "2027-01-02",
+  "cach": "Dự đoán trước: 100 - 3 = 97. Bán 3 SP-B trên Kiot bản 3, khách đưa 150.000, mở Báo cáo tồn kho; sau đó thêm SP-B, sửa số lượng 98, Enter, F7.",
+  "ket_qua": "SP-B còn 97 cái (bán 3 cái = 150.000đ, tiền thối 0). Gõ 98: hộp thanh toán không mở, phần mềm báo 98 → 97 Cái (tồn chỉ còn 97) và hạ số lượng trong giỏ xuống 97.",
+  "khop_dap_an": true
+ }
+}

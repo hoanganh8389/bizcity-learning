@@ -1,0 +1,143 @@
+{
+  "run_id": "20270102T093228Z-lam-lai",
+  "chapter_id": "V3.B4.C02",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "eddc26a5c2913b447e62a91cc75995603c2c21df",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: SP-A 150.000đ, SP-B 50.000đ, quầy Q1",
+  "phieu_sha": "960ae8a8692a803fc026250dd2c8e5700887c04679783ce80b63ee36bb64a128",
+  "kich_ban_sha": "0cbd83f3e729ab4f858b2b39da29b7ff9ddec71534944c6d48af8ea076fc2e52",
+  "started_at": "2027-01-02T09:32:28.147Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "don-1",
+      "nhan": "Đơn không mời thêm",
+      "value": 150000,
+      "unit": "đ"
+    },
+    {
+      "id": "don-2",
+      "nhan": "Đơn có lấy thêm túi",
+      "value": 200000,
+      "unit": "đ"
+    },
+    {
+      "id": "so-don",
+      "nhan": "Số đơn trên phần mềm",
+      "value": 2,
+      "unit": "đơn"
+    },
+    {
+      "id": "tong",
+      "nhan": "Tổng doanh thu trên phần mềm",
+      "value": 350000,
+      "unit": "đ"
+    },
+    {
+      "id": "trung-binh",
+      "nhan": "Trung bình mỗi đơn (phiếu)",
+      "value": 175000,
+      "unit": "đ"
+    },
+    {
+      "id": "tang-them",
+      "nhan": "Trung bình tăng thêm (phiếu)",
+      "value": 25000,
+      "unit": "đ"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Đơn trung bình tăng, chưa biết lãi"
+    }
+  ],
+  "actual": [
+    {
+      "id": "don-1",
+      "value": 150000,
+      "khop": true
+    },
+    {
+      "id": "don-2",
+      "value": 200000,
+      "khop": true
+    },
+    {
+      "id": "so-don",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "tong",
+      "value": 350000,
+      "khop": true
+    },
+    {
+      "id": "trung-binh",
+      "value": 175000,
+      "khop": true
+    },
+    {
+      "id": "tang-them",
+      "value": 25000,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Đơn trung bình tăng, chưa biết lãi",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T093228Z-lam-lai/06-check.png",
+      "step": 6,
+      "file": "06-check.png",
+      "sha256": "0a917d4be0a69e50a02d70fc18e9b3557a339bf2a6cce2a17736552f2fb4846b",
+      "raw_sha256": "881c0d272fe4ca69bb68daee3a5cbe09fe07ac494f117339805ac7164f69def4",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:33:25.666Z",
+      "alt": "Phiếu có câu mời khách, giá vốn ghi chưa biết và ô kết quả nhắc chưa biết lãi"
+    },
+    {
+      "id": "20270102T093228Z-lam-lai/07-bo-sot-don.png",
+      "step": "ca-sai",
+      "file": "07-bo-sot-don.png",
+      "sha256": "b689bed75786189aa25d8130e29f095f909045a436322d9293216579e27fcf1f",
+      "raw_sha256": "70b31db2acf5dd3d3945809f37e970aef2a67c58612bcb66a0b903668e30c839",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:33:58.109Z",
+      "alt": "Phiếu chỉ ghi đơn 200.000 đồng nên ô kết quả báo số đơn chưa khớp phần mềm"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Chỉ tính đơn có mua thêm, bỏ sót đơn còn lại",
+      "dat": true,
+      "thay": "trung bình ra 200000 nhưng phiếu báo: Số đơn chưa khớp phần mềm"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:33:58.431Z",
+  "elapsed_sec": 90
+}

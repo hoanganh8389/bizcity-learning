@@ -1,0 +1,205 @@
+{
+ "title": "Kế hoạch tăng vốn 30 ngày",
+ "dau": [
+  1,
+  9,
+  18
+ ],
+ "nhap": [
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "B6",
+  "B7",
+  "B8",
+  "B10",
+  "B11",
+  "B12",
+  "B13",
+  "B14",
+  "C11",
+  "C12",
+  "D11",
+  "D12",
+  "B19",
+  "B20",
+  "B21",
+  "B22",
+  "C19",
+  "C20",
+  "C21",
+  "C22",
+  "D19",
+  "D20",
+  "D21",
+  "D22",
+  "E19",
+  "E20",
+  "E21",
+  "E22"
+ ],
+ "rows": [
+  [
+   "Bảy số từ buổi 5, bài 1",
+   "Số tiền (đ)",
+   "Kiểm",
+   "",
+   ""
+  ],
+  [
+   "Doanh thu",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Tiền khách đã trả",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Khách còn nợ",
+   "",
+   "=IF(COUNTIF(B2:B4,\"\")>0,\"Chưa điền đủ\",IF(B2-B3=B4,\"Khớp\",\"Lệch\"))",
+   "",
+   ""
+  ],
+  [
+   "Giá vốn hàng đã bán",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Lãi gộp",
+   "",
+   "=IF(COUNTIF(B2:B6,\"\")>0,\"Chưa điền đủ\",IF(B2-B5=B6,\"Khớp\",\"Lệch\"))",
+   "",
+   ""
+  ],
+  [
+   "Hàng còn trong kho",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Tiền đang có",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Kế hoạch 30 ngày",
+   "Số tiền (đ)",
+   "Ai lo",
+   "Hạn",
+   "Phải kiểm trước"
+  ],
+  [
+   "Cần thêm để nhập hàng",
+   "",
+   "",
+   "",
+   "Nhập món nào, bao lâu bán hết?"
+  ],
+  [
+   "Việc trong nhà: thu khách nợ đến hạn",
+   "",
+   "",
+   "",
+   "Khoản nào đã đến hạn và không tranh chấp?"
+  ],
+  [
+   "Cách bên ngoài: góp thêm hoặc vay",
+   "",
+   "",
+   "",
+   "Người góp được quyền gì? Vay thì trả ra sao?"
+  ],
+  [
+   "Tiền đã hẹn phải chi",
+   "",
+   "",
+   "",
+   "Lương, thuê, nhập hàng thường"
+  ],
+  [
+   "Tiền phải trả cho vốn bên ngoài",
+   "",
+   "",
+   "",
+   "Gốc, lãi, chia lời trong 30 ngày"
+  ],
+  [
+   "Còn lại nếu vốn bên ngoài chưa về",
+   "=B8+B11-B13-B10",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Còn lại nếu mọi việc đúng hạn",
+   "=B15+B12-B14",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Ngày 30, khách còn nợ nhiều nhất",
+   "=B4-B11",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Mang theo từ bốn buổi trước",
+   "Có chưa? (x)",
+   "Ai được xem",
+   "Cất ở đâu",
+   "Chỗ còn thiếu"
+  ],
+  [
+   "Buổi 1: phiếu tài sản và quyền",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Buổi 2: sổ khách hàng",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Buổi 3: ca bán đã đối chiếu",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Buổi 4: phiếu mở điểm bán",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Kết luận",
+   "=IF(COUNTIF(C4:C6,\"Khớp\")<2,\"Bảy số chưa khớp\",IF(B11>B4,\"Thu nhiều hơn số khách đang nợ\",IF(B11+B12<B10,\"Chưa đủ số vốn cần\",IF(COUNTIF(C11:D12,\"\")>0,\"Còn việc thiếu người hoặc hạn\",IF(MIN(B15:B16)<0,\"Tiền sẽ âm, sửa lại kế hoạch\",IF(COUNTIF(B19:B22,\"x\")<4,\"Chưa mang đủ 4 thứ\",\"Bắt đầu được, nhớ xác minh vốn ngoài\"))))))",
+   "",
+   "",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "title": "Phiếu giữ bản sao",
+ "dau": [1, 5],
+ "nhap": ["B2", "C2", "B3", "C3", "B6", "C6", "B7", "C7", "B8", "C8", "B9"],
+ "rows": [
+  ["Kiểm bản sao", "Trên màn hình", "Trong tệp", "Kiểm"],
+  ["Số đơn", "", "", "=IF(B2=0,\"Chưa điền\",IF(B2=C2,\"Khớp\",\"Lệch\"))"],
+  ["Tổng tiền các đơn", "", "", "=IF(B3=0,\"Chưa điền\",IF(B3=C3,\"Khớp\",\"Lệch\"))"],
+  ["", "", "", ""],
+  ["Giữ bản sao", "Bản 1", "Bản 2", "Kiểm"],
+  ["Để ở đâu", "", "", "=IF(COUNTIF(B6:C6,\"\")>0,\"Còn trống\",IF(B6=C6,\"Phải ở hai nơi khác nhau\",\"Hai nơi\"))"],
+  ["Ai giữ", "", "", "=IF(COUNTIF(B7:C7,\"\")>0,\"Còn trống\",\"Có người giữ\")"],
+  ["Ngày lưu", "", "", "=IF(COUNTIF(B8:C8,\"\")>0,\"Còn trống\",\"Có ngày\")"],
+  ["Khi cần lấy lại, gọi ai", "", "", "=IF(COUNTIF(B9:B9,\"\")>0,\"Còn trống\",\"Có người giúp\")"],
+  ["", "", "", ""],
+  ["Tệp này dùng để làm gì", "Xem lại danh sách đơn đã bán", "", ""],
+  ["Tệp này chưa làm được gì", "Chưa thay được bản sao lưu cả phần mềm", "", ""],
+  ["Kết quả", "=IF(COUNTIF(D2:D3,\"Khớp\")<2,\"Tệp chưa khớp, xuất lại\",IF(AND(D6=\"Hai nơi\",D7=\"Có người giữ\",D8=\"Có ngày\",D9=\"Có người giúp\"),\"Bản sao đã kiểm, có người giữ\",\"Điền nốt phần giữ bản sao\"))", "", ""]
+ ]
+}
