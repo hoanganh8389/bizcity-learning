@@ -1,0 +1,92 @@
+{
+ "app": "kiot",
+ "fixture": "An Việt: SP-A giá 150.000đ, SP-B giá 50.000đ, mỗi thứ tồn 100, quầy Q1, chưa có ca nào",
+ "FE": 3,
+ "tra_loi": "Bấm Chốt ca là thấy ngay bán được bao nhiêu, bao nhiêu tiền mặt, bao nhiêu chuyển khoản. Rồi đếm két và so: két phải bằng tiền đầu ca cộng tiền mặt bán được, trừ tiền mặt đã trả lại khách.",
+ "mo_ta": "Chốt một ca bán có cả tiền mặt và chuyển khoản: xem bán được bao nhiêu, đếm két từng tờ, tìm ra chỗ thiếu rồi chốt khớp. Bài 15 phút, có ảnh thật.",
+ "cot_loi": ["doanh-thu", "ket-phai-co", "lech-lan-2"],
+ "mo_dau": "Tối kéo cửa, két có 800.000đ. Người đứng quầy bảo hôm nay bán được 350.000đ. Hai số chẳng giống nhau, mà cũng chưa ai làm sai. Bạn phải xem gì để biết tiền có đủ không?",
+ "claim": "Tôi chốt được một ca và biết hôm nay bán được bao nhiêu.",
+ "ket_qua": "Bạn có một ca đã chốt: bán được 350.000đ, trong đó 300.000đ tiền mặt và 50.000đ chuyển khoản, két đếm đủ 800.000đ.",
+ "chuan_bi": [
+  "Mở bản thử Open Kiot, màn **Bán hàng**, ô **Quầy** chọn **Quầy 1 (Q1)**.",
+  "Bắt đầu bằng **ca mới**. Nút góc trên ghi **Chốt ca** nghĩa là ca trước còn mở: đếm tiền, chốt ca đó rồi bấm **Mở ca mới**.",
+  "Hàng mẫu: **Sản phẩm A** (`SP-A`) giá 150.000đ, **Túi đựng mẫu B** (`SP-B`) giá 50.000đ. Tiền lẻ để sẵn trong két (số mẫu): 500.000đ."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Mở ca, bán một đơn tiền mặt",
+   "lam": "Bấm **Mở ca**, gõ `500000` vào **Tiền đầu ca**, bấm **Mở ca** trong hộp. Đưa 2 cái `SP-A` vào giỏ, nhấn **F7**, ô **Khách đưa** gõ `300000`, bấm **Xác nhận (Enter)**.",
+   "anh": "start",
+   "thay": "Hộp **Đã chốt đơn** ghi **Tổng** 300.000. Bấm **Bán đơn mới (Enter)** để đóng."
+  },
+  {
+   "tieu_de": "Bán một đơn chuyển khoản",
+   "lam": "Đưa 1 cái `SP-B` vào giỏ rồi nhấn **F8**. Dòng **Chuyển khoản** đã được chọn sẵn 50.000. Bấm **Xác nhận (Enter)**, rồi bấm **Bán đơn mới (Enter)**.",
+   "anh": "chuyen-khoan",
+   "thay": "Dưới hộp có câu **Chỉ xác nhận khi tiền đã về**. Ở đây là tiền mẫu nên bạn cứ bấm. Ở cửa hàng thật, xem tài khoản ngân hàng trước đã."
+  },
+  {
+   "tieu_de": "Xem hôm nay bán được bao nhiêu",
+   "lam": "Lấy giấy tự tính trước: tổng hai đơn là bao nhiêu, két phải có bao nhiêu? Rồi bấm **Chốt ca** ở góc trên.",
+   "anh": "phai-co",
+   "thay": "**Doanh thu** 350.000, gồm **Tiền mặt** 300.000 và **Chuyển khoản** 50.000. **Két phải có** 800.000, là 500.000 đầu ca cộng 300.000 tiền mặt. 50.000đ chuyển khoản nằm ở ngân hàng, không có trong két."
+  },
+  {
+   "tieu_de": "Đếm sót để xem phần mềm báo gì",
+   "lam": "Ở dòng mệnh giá 500.000, gõ `1` vào cột **Số tờ**. Khoan bấm chốt.",
+   "anh": "dem-thieu",
+   "thay": "Dòng báo **Thiếu 300.000**. Gặp cảnh này, đếm lại tiền và xem lại đơn trước khi chốt, đừng vội trách ai."
+  },
+  {
+   "tieu_de": "Đếm đủ rồi chốt",
+   "lam": "Gõ thêm `1` tờ 200.000 và `1` tờ 100.000. Khi thấy **Khớp két**, bấm **Chốt ca** ở cuối hộp.",
+   "anh": "result",
+   "thay": "Hộp báo **Đã chốt ca** và **Khớp két**. Bạn có thể bấm **In phiếu chốt ca** để giữ lại."
+  },
+  {
+   "tieu_de": "So với danh sách đơn",
+   "lam": "Đóng hộp bằng nút **✕**. Bấm **Tổng quan**, chọn **Đơn hàng**.",
+   "anh": "check",
+   "thay": "Dòng **Tổng cộng** ghi 2 đơn, 350.000, đúng bằng **Doanh thu** lúc chốt. Cột **Thanh toán** cho biết đơn nào tiền mặt, đơn nào chuyển khoản. Nếu trong ngày có ca khác, danh sách sẽ có thêm đơn của ca đó."
+  }
+ ],
+ "expected": [
+  {"id": "doanh-thu", "nhan": "Ca này bán được", "value": 350000, "unit": "đ"},
+  {"id": "tien-mat", "nhan": "Trong đó tiền mặt", "value": 300000, "unit": "đ"},
+  {"id": "chuyen-khoan", "nhan": "Trong đó chuyển khoản", "value": 50000, "unit": "đ"},
+  {"id": "ket-phai-co", "nhan": "Két phải có", "value": 800000, "unit": "đ"},
+  {"id": "lech-lan-1", "nhan": "Lệch khi mới đếm 500.000đ", "value": -300000, "unit": "đ"},
+  {"id": "dem-duoc", "nhan": "Tiền đếm đủ", "value": 800000, "unit": "đ"},
+  {"id": "lech-lan-2", "nhan": "Lệch sau khi đếm đủ", "value": 0, "unit": "đ"},
+  {"id": "so-don", "nhan": "Số đơn trong danh sách", "value": 2, "unit": "đơn"},
+  {"id": "tong-don", "nhan": "Tổng tiền trong danh sách đơn", "value": 350000, "unit": "đ"}
+ ],
+ "ca_sai": {
+  "tieu_de": "chốt ca khi chưa đếm tiền",
+  "lam": "Mở ca tiếp theo với `500000`, bán 2 cái `SP-A` trả tiền mặt rồi mở hộp **Chốt ca**. Để trống hết cột **Số tờ** và bấm **Chốt ca**.",
+  "anh": "chua-dem",
+  "thay": "Phần mềm báo phải đếm tiền trước, ca vẫn mở. Bạn không thể chốt cho xong chuyện mà không đếm."
+ },
+ "tu_lam": {
+  "de": "Đếm đủ và chốt ca vừa thử, rồi bấm **Mở ca mới** với tiền đầu ca **200.000đ**. Bán hai đơn:\n\n1. 1 cái `SP-A` và 1 cái `SP-B`, khách trả tiền mặt vừa đủ.\n2. 1 cái `SP-A`, khách chuyển khoản.\n\nMở hộp **Chốt ca**. Giả sử bạn đếm được **350.000đ**: 1 tờ 200.000, 1 tờ 100.000, 1 tờ 50.000. Ca này bán được bao nhiêu, két phải có bao nhiêu, đang thiếu hay thừa? Tính ra giấy trước rồi mới nhìn màn hình.",
+  "dap_an": "Bán được 200.000 + 150.000 = **350.000đ**. Két phải có 200.000 đầu ca + 200.000 tiền mặt = **400.000đ**. Đếm được 350.000đ nên **thiếu 50.000đ**. Số đếm được trùng với doanh thu chỉ là tình cờ, két vẫn thiếu."
+ },
+ "giu_lai": "Phiếu chốt ca và ảnh danh sách đơn. Ca nào lệch, ghi lại lệch bao nhiêu và vì sao.",
+ "dieu_kien_dat": [
+  "Bạn tự tính được doanh thu và số tiền két phải có trước khi mở hộp chốt ca.",
+  "Bạn giải thích được vì sao tiền chuyển khoản không nằm trong két.",
+  "Ca đã chốt và khớp két."
+ ],
+ "luu_y": [
+  "Doanh thu chưa phải tiền lãi: chưa trừ tiền mua hàng và các khoản chi.",
+  "Chốt ca là kiểm tiền ở quầy. Sổ kế toán của cửa hàng vẫn phải làm riêng.",
+  "Đơn và tiền trong bài là số mẫu."
+ ],
+ "lop_phu": [
+  {"hoi": "Khách trả hàng trong ca thì số nào đổi?", "dap": "**Tiền mặt hoàn** tăng và **Két phải có** giảm theo. Ô **Doanh thu** ở hộp chốt ca vẫn là tiền các đơn đã bán, chưa trừ phần trả lại. Muốn xem số đã trừ, mở **Tổng quan**, dòng **Tổng doanh thu**."},
+  {"hoi": "Đếm mãi vẫn thiếu thì làm gì?", "dap": "Chốt với số đếm được thật, ghi lý do vào ô **Ghi chú**. Đừng bỏ tiền túi vào cho khớp: làm vậy là mất dấu vết của chỗ sai."},
+  {"hoi": "Cửa hàng có hai quầy thì xem cả ngày ở đâu?", "dap": "Mỗi quầy chốt ca riêng. Chốt xong từng quầy rồi cộng lại, tiền mặt theo tiền mặt, chuyển khoản theo chuyển khoản."}
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

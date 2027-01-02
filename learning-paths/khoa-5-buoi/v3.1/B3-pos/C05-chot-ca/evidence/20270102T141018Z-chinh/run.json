@@ -1,0 +1,235 @@
+{
+  "run_id": "20270102T141018Z-chinh",
+  "chapter_id": "V3.1.B3.C05",
+  "kind": "chinh",
+  "curriculum_version": "V3.1",
+  "mode": "APP_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "60d4842cf72cab2302deb26784cb4e38c6c237d5",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: SP-A giá 150.000đ, SP-B giá 50.000đ, mỗi thứ tồn 100, quầy Q1, chưa có ca nào",
+  "kich_ban_sha": "ca7301065a26bf60751d9fce10e5fe33b4a79932b6b99b5a3725ced3a46b4e42",
+  "started_at": "2027-01-02T14:10:18.230Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "doanh-thu",
+      "nhan": "Ca này bán được",
+      "value": 350000,
+      "unit": "đ"
+    },
+    {
+      "id": "tien-mat",
+      "nhan": "Trong đó tiền mặt",
+      "value": 300000,
+      "unit": "đ"
+    },
+    {
+      "id": "chuyen-khoan",
+      "nhan": "Trong đó chuyển khoản",
+      "value": 50000,
+      "unit": "đ"
+    },
+    {
+      "id": "ket-phai-co",
+      "nhan": "Két phải có",
+      "value": 800000,
+      "unit": "đ"
+    },
+    {
+      "id": "lech-lan-1",
+      "nhan": "Lệch khi mới đếm 500.000đ",
+      "value": -300000,
+      "unit": "đ"
+    },
+    {
+      "id": "dem-duoc",
+      "nhan": "Tiền đếm đủ",
+      "value": 800000,
+      "unit": "đ"
+    },
+    {
+      "id": "lech-lan-2",
+      "nhan": "Lệch sau khi đếm đủ",
+      "value": 0,
+      "unit": "đ"
+    },
+    {
+      "id": "so-don",
+      "nhan": "Số đơn trong danh sách",
+      "value": 2,
+      "unit": "đơn"
+    },
+    {
+      "id": "tong-don",
+      "nhan": "Tổng tiền trong danh sách đơn",
+      "value": 350000,
+      "unit": "đ"
+    }
+  ],
+  "actual": [
+    {
+      "id": "doanh-thu",
+      "value": 350000,
+      "khop": true
+    },
+    {
+      "id": "tien-mat",
+      "value": 300000,
+      "khop": true
+    },
+    {
+      "id": "chuyen-khoan",
+      "value": 50000,
+      "khop": true
+    },
+    {
+      "id": "ket-phai-co",
+      "value": 800000,
+      "khop": true
+    },
+    {
+      "id": "lech-lan-1",
+      "value": -300000,
+      "khop": true
+    },
+    {
+      "id": "dem-duoc",
+      "value": 800000,
+      "khop": true
+    },
+    {
+      "id": "lech-lan-2",
+      "value": 0,
+      "khop": true
+    },
+    {
+      "id": "so-don",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "tong-don",
+      "value": 350000,
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T141018Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "0e4b86908f08b9cbe1f288288d309e9aa04dae47610b3ce93f0c52d5b49b280d",
+      "raw_sha256": "03e1d2f33db727913f9e6430e0fc14ed5f4ad057af3bd2099bc155366df56792",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T14:11:02.839Z",
+      "alt": "Đơn 300.000 đồng trả bằng tiền mặt đã chốt"
+    },
+    {
+      "id": "20270102T141018Z-chinh/02-chuyen-khoan.png",
+      "step": 2,
+      "file": "02-chuyen-khoan.png",
+      "sha256": "624615cb0d8477bb71d30e19ac0b46aae3992499d57fbc0a6f4f31ae040369b5",
+      "raw_sha256": "245b39b2cbb9235163c4f977ab2619f8d38834ad524cbba9bf79f88cea9da2b3",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T14:11:05.464Z",
+      "alt": "Hộp thanh toán: dòng Chuyển khoản được chọn với 50.000 đồng"
+    },
+    {
+      "id": "20270102T141018Z-chinh/03-phai-co.png",
+      "step": 3,
+      "file": "03-phai-co.png",
+      "sha256": "67db39af2840ad45b08dfd8132f675f9e8bd445d99746bdcad21811d26f62989",
+      "raw_sha256": "dbb1bb0854818a126e9fa2c7f7ee7d0460c745dbb3d1fa2618ca7f3c78adc45d",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T14:11:07.978Z",
+      "alt": "Hộp chốt ca: doanh thu 350.000, tiền mặt 300.000, chuyển khoản 50.000, két phải có 800.000"
+    },
+    {
+      "id": "20270102T141018Z-chinh/04-dem-thieu.png",
+      "step": 4,
+      "file": "04-dem-thieu.png",
+      "sha256": "2ed785c42e5c771177aaa58e60d7aade8ad1a8dfd925f6aac15874f69b15eccf",
+      "raw_sha256": "d6dd73816c51a10b062605fdb6cfc3dd14c1783b6a8c7c0cabb5f25201aaf56b",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T14:11:09.236Z",
+      "alt": "Mới đếm 500.000 đồng: phần mềm báo thiếu 300.000"
+    },
+    {
+      "id": "20270102T141018Z-chinh/05-result.png",
+      "step": 5,
+      "file": "05-result.png",
+      "sha256": "49b7dd3f21205cbdc7a756bb82050f742c34898011a3488702034c0bb3ccdb2e",
+      "raw_sha256": "2c6df1db1cdad37292a17bf2e5e237d8f65d349cea0f24677b7e1d7131bb520c",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T14:11:10.808Z",
+      "alt": "Ca đã chốt và khớp két"
+    },
+    {
+      "id": "20270102T141018Z-chinh/06-check.png",
+      "step": 6,
+      "file": "06-check.png",
+      "sha256": "751cb3f0acc39e8478dffb8850253ba56d18642757614ba9aab9b788c3c145ba",
+      "raw_sha256": "63f6be3bc3322f17b34e445580e0d5246bbf84047bd65014681959cc1172eca6",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/don-hang",
+      "at": "2027-01-02T14:11:13.447Z",
+      "alt": "Danh sách đơn có hai đơn, tổng cộng 350.000 đồng"
+    },
+    {
+      "id": "20270102T141018Z-chinh/07-chua-dem.png",
+      "step": "ca-sai",
+      "file": "07-chua-dem.png",
+      "sha256": "23a1cd5216cd2d29c4d1977b50b5e61ffe32e7273d54be9a65db64c69d7c4a33",
+      "raw_sha256": "ba87347093872cad77207d3bbe5cb56975b03a19f1337403dba9e8bb22b36eb4",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T14:11:50.791Z",
+      "alt": "Bấm Chốt ca khi chưa đếm tiền: phần mềm báo phải đếm trước"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Chốt ca khi chưa đếm tiền",
+      "dat": true,
+      "thay": "Đếm tiền trong két theo mệnh giá (két trống thì ghi 0 ở Tiền lẻ khác).; ca vẫn đang mở"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:11:51.442Z",
+  "elapsed_sec": 93
+}
