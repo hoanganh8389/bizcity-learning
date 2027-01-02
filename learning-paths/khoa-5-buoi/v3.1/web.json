@@ -31,16 +31,64 @@
     "3 phút",
     "So kết quả với con số đúng rồi lưu lại"
    ]
-  ]
+  ],
+  "goi": {
+   "ten": "Gói Làm chủ doanh nghiệp BizCity",
+   "dan": "Một bộ phần mềm của riêng bạn, kèm lộ trình để bạn tự dùng được. Bạn giữ mã nguồn, máy chủ và dữ liệu.",
+   "gom": [
+    [
+     "Học",
+     "26 bài thực hành",
+     "Năm buổi, 6 giờ 30 phút. Có phiếu, số để tự kiểm và kết quả mang về cửa hàng.",
+     "Đang hoàn thiện"
+    ],
+    [
+     "Phần mềm",
+     "Một bộ trên Open Backend",
+     "Open Cake giữ khách, Open Kiot bán hàng, Open Kế Toán giữ sổ và tiền. Mã nguồn mở, cài trên máy chủ của bạn.",
+     "Mã nguồn đã công khai, bộ cài chung đang làm"
+    ],
+    [
+     "Trợ lý AI",
+     "Hỏi trên số liệu của chính bạn",
+     "Câu lệnh mẫu cho 21 bài từ buổi 2 tới buổi 5. Trợ lý đọc và đề xuất, bạn là người quyết định.",
+     "Đã dùng được với Open Kế Toán"
+    ],
+    [
+     "Cập nhật",
+     "Nhận bản mới của gói",
+     "Phần mềm, bài học và câu lệnh mẫu được cập nhật kèm hướng dẫn nâng cấp.",
+     "Điều kiện công bố khi mở nhận gói"
+    ]
+   ],
+   "ngoai": [
+    "Máy chủ, tên miền và phí dùng trợ lý AI: bạn trả trực tiếp cho nhà cung cấp",
+    "Dữ liệu thật của cửa hàng: bạn tự nhập và tự giữ"
+   ],
+   "hoi": [
+    [
+     "Có phải mua gói mới được học không?",
+     "Không. Bài học mở công khai, đọc không cần đăng nhập. Gói dành cho người muốn nhận trọn bộ và cập nhật về sau."
+    ],
+    [
+     "Giá bao nhiêu?",
+     "Giá và điều kiện sẽ gửi qua email khi mở nhận gói. Để lại thông tin lúc này không mất phí và không phải đặt cọc."
+    ],
+    [
+     "Học mà không dùng AI được không?",
+     "Được. Mỗi bài đều làm tay được từ đầu tới cuối, trợ lý AI là phần thêm."
+    ]
+   ]
+  }
  },
  "modules": {
   "B1": {
    "cau_hoi": "Khách, đơn hàng và tiền của bạn đang nằm trong phần mềm nào, ai đang giữ chìa khóa?",
-   "gia_tri": "Mở ba phần mềm, biết phần nào giữ dữ liệu gì và kiểm được mình đang thật sự sở hữu những gì.",
+   "gia_tri": "Mở bộ phần mềm của doanh nghiệp trên Open Backend, biết phần nào giữ khách, phần nào giữ đơn, phần nào giữ tiền, và kiểm được mình đang thật sự sở hữu những gì.",
    "thanh_tuu": [
-    "Mở và phân biệt được phần mềm khách hàng, bán hàng và kế toán",
+    "Mở và phân biệt được ba phần: khách hàng, bán hàng và kế toán",
     "Bản đồ cho biết dữ liệu nào nằm ở đâu",
-    "Bảng kiểm tên miền, máy chủ, quyền quản trị và dữ liệu"
+    "Bảng kiểm mã nguồn, tên miền, máy chủ, quyền quản trị và dữ liệu"
    ],
    "mo_ta": "5 bài để biết khách hàng, đơn hàng, tiền của cửa hàng nằm ở phần mềm nào và bạn đang thật sự sở hữu những gì."
   },

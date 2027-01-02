@@ -25,6 +25,22 @@ Chỉ đếm bài có URL mở được không cần đăng nhập, đủ ảnh,
 | B4 Kế toán: Tối ưu chi phí, tự động hóa hệ thống | 0 | 1 | 5 |
 | B5 Tăng sức mạnh tài chính | 0 | 1 | 6 |
 
+## Trợ lý AI và gói (đếm riêng, không cộng vào 26 bài)
+
+| Chỉ số | Kết quả |
+|---|---:|
+| Công thức AI đã soạn | 21/21 |
+| Trợ lý thật chạy đúng trên bản đã phát hành | 2/21 |
+| Chạy đúng trên nhánh, chờ phát hành | 2/21 |
+| Chưa thử | 17/21 |
+| App đọc được qua MCP ở bản thử | 3/3 |
+| App đọc được qua MCP ở bản đã phát hành | 1/3 |
+| Chuỗi khách → bán → kế toán → tài chính | 0/1 |
+| Cổng của gói thương mại | 1/7 |
+| Đo năng suất B2, thao tác B4 trên người thật | 0/2 |
+
+Chi tiết: [trợ lý AI](AI.md) · [gói](GOI.md).
+
 ## 26 bài
 
 | Bài | Kiểu | FE | VR /10 | Chạy | Chạy lại | Làm độc lập | G01–05, G07 | Trạng thái | URL | Việc tiếp |
@@ -32,7 +48,7 @@ Chỉ đếm bài có URL mở được không cần đăng nhập, đủ ảnh,
 | B1.C01 Khách hàng của tôi được lưu ở đâu? | A | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B1.C02 Đơn hàng của tôi được quản ở đâu? | A | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B1.C03 Tiền và số liệu của tôi được quản ở đâu? | A | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
-| B1.C04 Ba phần mềm phối hợp với nhau thế nào? | C | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B1.C04 Dữ liệu từ CRM đến POS và Kế toán liền mạch thế nào? | C | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B1.C05 Tôi có thực sự làm chủ công nghệ và dữ liệu? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B2.C01 Gom khách hàng về một danh sách của doanh nghiệp | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B2.C02 [Tiếp cận nhiều khách hơn mà không phải làm từng việc từ đầu](B2-crm/C02-tiep-can-nhieu-khach-hon/) | B | 2 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |

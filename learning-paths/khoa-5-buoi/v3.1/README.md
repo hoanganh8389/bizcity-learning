@@ -9,12 +9,12 @@ Bản này đang được soạn. Muốn học đủ 26 bài ngay, mở [khóa V
 
 ## Buổi 1. Làm chủ công nghệ
 
-75 phút · Open Cake, Open Kiot, Open Kế Toán
+75 phút · Open Backend: Open Cake, Open Kiot, Open Kế Toán
 
 1. Khách hàng của tôi được lưu ở đâu? (đang soạn)
 2. Đơn hàng của tôi được quản ở đâu? (đang soạn)
 3. Tiền và số liệu của tôi được quản ở đâu? (đang soạn)
-4. Ba phần mềm phối hợp với nhau thế nào? (đang soạn)
+4. Dữ liệu từ CRM đến POS và Kế toán liền mạch thế nào? (đang soạn)
 5. Tôi có thực sự làm chủ công nghệ và dữ liệu? (đang soạn)
 
 ## Buổi 2. CRM: X10 năng lực tiếp cận và chăm sóc khách hàng
@@ -60,4 +60,4 @@ Bản này đang được soạn. Muốn học đủ 26 bài ngay, mở [khóa V
 
 ---
 
-<sub>Cho người biên soạn: [tiến độ](SCOREBOARD.md) · [ánh xạ từ V3.0](ANH-XA.md) · [khung chương trình V3.1](curriculum.md) · [cách chấm](../v3/CACH-CHAM.md) · [sổ lỗi](SO-LOI.md)</sub>
+<sub>Cho người biên soạn: [tiến độ](SCOREBOARD.md) · [trợ lý AI](AI.md) · [gói](GOI.md) · [ánh xạ từ V3.0](ANH-XA.md) · [khung chương trình V3.1](curriculum.md) · [cách chấm](../v3/CACH-CHAM.md) · [sổ lỗi](SO-LOI.md)</sub>

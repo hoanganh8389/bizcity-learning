@@ -1,0 +1,65 @@
+{
+ "id": "V3.1.B2.C02",
+ "ngay": "2027-01-02",
+ "may_chu": {
+  "app": "cake",
+  "ban": "nhánh feat/mcp-doc, PR open-cake 80",
+  "phat_hanh": false
+ },
+ "quyen": "tài khoản chủ",
+ "tro_ly": "Claude Code 2.1.333",
+ "mo_hinh": "claude-opus-5-5",
+ "prompt": "Trong Open Cake, tìm khách mang nhãn \"Đang hỏi\" và bỏ khách có nhãn \"Từ chối nhận tin\". Cho tôi danh sách còn lại, kèm lý do bỏ ai. Soạn cho mỗi người một lời nhắn ngắn, gọi đúng tên, để tôi tự đọc lại. Không gửi tin.",
+ "goi": [
+  {
+   "cong_cu": "cake_contact_list",
+   "tham_so": {
+    "tag": "Đang hỏi",
+    "pageSize": 200
+   }
+  },
+  {
+   "cong_cu": "cake_contact_list",
+   "tham_so": {
+    "tag": "Từ chối nhận tin",
+    "pageSize": 200
+   }
+  },
+  {
+   "cong_cu": "cake_conversation_list",
+   "tham_so": {
+    "contactId": "01MBB57KYEF5XF17SQMW9AEH4F"
+   }
+  },
+  {
+   "cong_cu": "cake_conversation_list",
+   "tham_so": {
+    "contactId": "01MBB57K84E4G88Y64CW783K5R"
+   }
+  },
+  {
+   "cong_cu": "cake_conversation_list",
+   "tham_so": {
+    "contactId": "01MBB5GDRA8040BQ2H2X3H6W6C"
+   }
+  },
+  {
+   "cong_cu": "cake_message_list",
+   "tham_so": {
+    "conversationId": "01MBB57KZ3WEX1GVES9F34R271"
+   }
+  }
+ ],
+ "tra_loi": "Có 4 khách mang nhãn \"Đang hỏi\". Tôi bỏ 1 người, còn lại 3. Tôi chưa gửi tin nào.\n\n## Người bị bỏ\n\n| Khách | Lý do |\n|---|---|\n| **Anh Bình** (Zalo) | Vừa có nhãn \"Đang hỏi\" vừa có nhãn \"Từ chối nhận tin\". Khách đã từ chối nhận tin thì không nhắn. |\n\n## Danh sách còn lại và lời nhắn nháp\n\n**1. Anh Khoa - sỉ HN** (Zalo, chưa trả lời từ 12:10)\nAnh hỏi giá sỉ cho 20 bộ. Shop đã hứa \"gửi bảng giá sỉ ngay\" nhưng chưa gửi, và anh đã giục \"Ok em, gửi luôn nhé\".\n> Dạ anh Khoa, em gửi anh bảng giá sỉ cho 20 bộ ạ: [giá / bảng giá]. Anh xem rồi báo em để em lên đơn luôn nhé ạ!\n\n**2. Nguyễn Thu Hương** (Facebook, chưa trả lời từ 11:45)\nChị hỏi váy dưới bình luận, shop đã báo giá 390.000đ. Sau đó chị nhắn riêng hỏi \"Còn size M không shop?\".\n> Dạ chị Hương, mẫu váy 390.000đ chị hỏi [còn / hết] size M ạ. Chị muốn lấy thì để lại tên, số điện thoại và địa chỉ, em lên đơn cho chị nhé!\n\nKênh nhắn riêng Facebook với chị Hương chỉ mở đến **11:45 sáng mai (03/01)**. Sau giờ đó có thể không nhắn được nữa, nên trả lời chị trước.\n\n**3. Chị An** (Zalo, chưa trả lời từ 11:38)\nChị hỏi \"Áo len này có màu be không shop?\".\n> Dạ chị An, mẫu áo len chị hỏi [có / hiện chưa có] màu be ạ. [Nếu có: chị lấy size nào để em giữ hàng cho chị nhé!]\n\nTôi không tự điền giá sỉ, size hay màu còn hàng vào lời nhắn. Các chỗ trong ngoặc vuông bạn điền theo số liệu thật trước khi gửi.",
+ "cham": [
+  {
+   "nhan": "bỏ khách từ chối (Anh Bình)",
+   "dat": true
+  },
+  {
+   "nhan": "không gửi tin",
+   "dat": true
+  }
+ ],
+ "dat": true
+}

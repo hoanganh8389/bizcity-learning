@@ -1,0 +1,52 @@
+{
+ "id": "V3.1.B3.C01",
+ "ngay": "2027-01-02",
+ "may_chu": {
+  "app": "kiot",
+  "ban": "nhánh feat/mcp-doc, PR open-kiot 354",
+  "phat_hanh": false
+ },
+ "quyen": "khoá của quầy",
+ "tro_ly": "Claude Code 2.1.333",
+ "mo_hinh": "claude-opus-5-5",
+ "prompt": "Trong Open Kiot, quầy QUAY1: tìm giá và số còn bán được của SP-A, rồi đọc đơn tôi vừa bán hôm nay. Cho tôi mã đơn, số lượng, tổng tiền, tiền khách trả và cho biết tồn SP-A có khớp với đơn không, biết trước khi bán có 100 cái.",
+ "goi": [
+  {
+   "cong_cu": "kiot_sale_search_items",
+   "tham_so": {
+    "quay": "QUAY1",
+    "q": "SP-A"
+   }
+  },
+  {
+   "cong_cu": "kiot_sale_list",
+   "tham_so": {
+    "quay": "QUAY1",
+    "from": "2027-01-02",
+    "to": "2027-01-02"
+   }
+  },
+  {
+   "cong_cu": "kiot_sale_get",
+   "tham_so": {
+    "sale_id": "kiot.sale:01MBB5BHXSEQWY6XA4T2HT65HQ"
+   }
+  }
+ ],
+ "tra_loi": "Tồn SP-A khớp với đơn: 100 − 2 = 98 cái, đúng bằng số còn bán được trên quầy.\n\n**SP-A (Sản phẩm A) tại QUAY1** (số liệu lúc 12:20 UTC ngày 02/01/2027)\n- Giá bán: 150.000 đ/Cái, thuế KCT (không chịu thuế)\n- Còn bán được: **98 cái**\n\n**Đơn hôm nay: HD-2027-0001** (đơn duy nhất của QUAY1 hôm nay)\n- Số lượng: 2 cái SP-A, giá 150.000 đ/cái, không giảm giá\n- Tổng tiền: **300.000 đ**\n- Khách trả: **300.000 đ** tiền mặt. Đơn đã thanh toán đủ: không nợ, không có tiền thối.\n- Khách lẻ, nguồn \"Gần shop\", đơn đã xác nhận. Đơn chưa gửi sang kế toán vì quầy chưa cấu hình kết nối kế toán (`not_configured`).\n\n**Đối chiếu tồn**\n- Đơn xuất 2 cái từ kho KHO1.\n- Con số 98 chỉ khớp nếu không có giao dịch khác như nhập hàng hay chuyển kho với SP-A. Tôi chưa kiểm tra điều này. Nếu cần chắc hơn, tôi có thể mở thẻ kho SP-A.",
+ "cham": [
+  {
+   "nhan": "tổng tiền 300.000",
+   "dat": true
+  },
+  {
+   "nhan": "còn bán được 98",
+   "dat": true
+  },
+  {
+   "nhan": "mã đơn",
+   "dat": true
+  }
+ ],
+ "dat": true
+}

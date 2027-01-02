@@ -1,0 +1,114 @@
+{
+ "ten": "Gói Làm chủ doanh nghiệp BizCity",
+ "trang_thai": "DANG_KY_QUAN_TAM",
+ "gia": null,
+ "checkout": null,
+ "chinh_sach_cap_nhat": null,
+ "phat_hanh": {
+  "release_id": null,
+  "trang_thai": "NHAP",
+  "nen": {
+   "ten": "Open Backend",
+   "repo": "open-backend",
+   "commit": "848df577c06c5be3638a5b75da2865d6a601aaf0",
+   "ban": "v0.9.18",
+   "giay_phep": "GPL-2.0"
+  },
+  "module": [
+   {
+    "ten": "Open Cake",
+    "vai": "Khách hàng",
+    "repo": "open-cake",
+    "commit": "d0a34f13022d60b3a2a4dbbcefee4dfac3aa58dd",
+    "ban": null,
+    "giay_phep": "GPL-2.0-or-later"
+   },
+   {
+    "ten": "Open Kiot",
+    "vai": "Bán hàng",
+    "repo": "open-kiot",
+    "commit": "eddc26a5c2913b447e62a91cc75995603c2c21df",
+    "ban": null,
+    "giay_phep": "GPL-2.0-or-later"
+   },
+   {
+    "ten": "Open Kế Toán",
+    "vai": "Kế toán và tài chính",
+    "repo": "open-ketoan",
+    "commit": "774de9dac340b899aee3dc823946cdb646519c4b",
+    "ban": null,
+    "ban_da_thu": "v0.6.1",
+    "giay_phep": "GPL-2.0"
+   }
+  ]
+ },
+ "cong": [
+  [
+   "Một nền, đúng ba module",
+   "DAT",
+   "Cả ba app ghim lõi 0.9.18; không có Open CRM, Open POS trong bài, công thức AI hay gói."
+  ],
+  [
+   "Cấu hình một lần, dùng chung",
+   "CHUA",
+   "Ba app còn đăng nhập và cấu hình tổ chức riêng; chưa thử danh tính chung."
+  ],
+  [
+   "Bộ cài chung",
+   "CHUA",
+   "bizcity-open-setup mới dựng Open Kế Toán. Chưa có bộ cài cả bốn phần."
+  ],
+  [
+   "Cài sạch, nâng cấp, lùi bản",
+   "CHUA",
+   "Chờ bộ cài chung. Mới thử sao lưu và khôi phục riêng Open Kế Toán v0.6.1."
+  ],
+  [
+   "Bản phát hành chính thức của ba module",
+   "CHUA",
+   "Open Kế Toán có v0.6.1. Open Cake mới có bản thử v0.1.0, Open Kiot chưa phát hành."
+  ],
+  [
+   "Tên, giá, điều kiện cập nhật",
+   "CHO_CHU",
+   "Chủ chương trình chưa duyệt."
+  ],
+  [
+   "Thanh toán và cấp quyền",
+   "CHUA",
+   "Chưa tìm thấy luồng mua gói trên bizcity.vn. Trang chỉ nhận đăng ký quan tâm."
+  ]
+ ],
+ "mcp": [
+  [
+   "M0 Kiểm kê",
+   "MOT_PHAN",
+   "26 lệnh đọc đã dò trên cả ba app. Chưa lập bảng quyền đầy đủ cho lệnh ghi."
+  ],
+  [
+   "M1 Đọc",
+   "MOT_PHAN",
+   "3/3 app đọc được trong một phiên trợ lý ở bản thử; không khoá và khoá sai đều bị từ chối. Open Cake và Open Kiot chờ gộp PR. Chưa thử sai chi nhánh, sai đơn vị."
+  ],
+  [
+   "M2 Đề xuất có xác nhận",
+   "CHUA",
+   "Chưa thử."
+  ],
+  [
+   "M3 Một chuỗi khách, bán, kế toán, tài chính",
+   "CHUA",
+   "Ba bản thử chưa nối đồng bộ: khách ở Open Cake chưa khớp mã với Open Kiot, đơn chưa sang kế toán."
+  ],
+  [
+   "M4 21 công thức trong trang học",
+   "TINH",
+   null
+  ],
+  [
+   "M5 Gói phát hành",
+   "CHUA",
+   "Chờ bộ cài chung và bản phát hành của ba module."
+  ]
+ ]
+}

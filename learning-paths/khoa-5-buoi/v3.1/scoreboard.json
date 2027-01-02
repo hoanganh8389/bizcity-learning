@@ -68,9 +68,9 @@
   },
   {
    "id": "V3.1.B1.C04",
-   "title": "Ba phần mềm phối hợp với nhau thế nào?",
+   "title": "Dữ liệu từ CRM đến POS và Kế toán liền mạch thế nào?",
    "mode": "SIMULATED_WORKSHEET",
-   "dir": "B1-lam-chu-cong-nghe/C04-ba-phan-mem-phoi-hop",
+   "dir": "B1-lam-chu-cong-nghe/C04-du-lieu-lien-mach",
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
@@ -85,7 +85,7 @@
    ],
    "gates": {},
    "next_action": "Soạn bài và chạy thử",
-   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B1-lam-chu-cong-nghe/C04-ba-phan-mem-phoi-hop/README.md"
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B1-lam-chu-cong-nghe/C04-du-lieu-lien-mach/README.md"
   },
   {
    "id": "V3.1.B1.C05",

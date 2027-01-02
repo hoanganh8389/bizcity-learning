@@ -1,6 +1,7 @@
 // Kiểm khóa V3: 26 mã, 390 phút, khuôn bài, ảnh và băm, không khai đạt khi thiếu bằng chứng, không lộ khoá.
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { CO_AI, kiemAI } from './ai.mjs';
 import { GOC, MA, V3, bam, danhMuc, docJson, luotChay, thuMuc, tinhPhieu } from './chung.mjs';
 import { trangThai } from './sinh.mjs';
 
@@ -28,6 +29,7 @@ export function kiemV3(goc = GOC) {
     for (const f of ['bai.json', 'kich-ban.mjs', 'phieu.json', 'README.md', 'evidence/doc-lap.json']) if (existsSync(join(d, f))) ok(!LO.test(readFileSync(join(d, f), 'utf8')), T(`${f} có dấu hiệu lộ khoá`));
   }
   ok(!LO.test(readFileSync(join(goc, V3, 'curriculum.md'), 'utf8')), 'V3: curriculum.md còn liên kết riêng');
+  if (CO_AI) loi.push(...kiemAI(goc));
   return loi;
 }
 if (process.argv[1]?.replace(/\\/g, '/').endsWith('/v3/kiem.mjs')) { const l = kiemV3(); if (l.length) { console.error(l.join('\n')); process.exit(1); } console.log('V3 đạt: 26 bài, 390 phút, ảnh và số khớp bằng chứng.'); }

@@ -1,0 +1,50 @@
+{
+ "id": "V3.1.B4.C02",
+ "ngay": "2027-01-02",
+ "may_chu": {
+  "app": "ketoan",
+  "ban": "v0.6.1",
+  "phat_hanh": true
+ },
+ "quyen": "khoá chỉ đọc (Đọc báo cáo, sổ sách)",
+ "tro_ly": "Claude Code 2.1.333",
+ "mo_hinh": "claude-opus-5-5",
+ "prompt": "Đọc báo cáo kết quả kinh doanh từ ngày 01/01/2027 đến 31/01/2027 trong Open Kế Toán. Cho tôi doanh thu, giá vốn, lãi gộp, từng khoản chi phí, tổng chi phí và lợi nhuận trước thuế. Ghi rõ số lấy từ báo cáo nào. Bán 100.000đ thì lãi trước thuế bao nhiêu?",
+ "goi": [
+  {
+   "cong_cu": "accounting_report_income_statement",
+   "tham_so": {
+    "from": "2027-01-01",
+    "to": "2027-01-31"
+   }
+  }
+ ],
+ "tra_loi": "# Kết quả kinh doanh 01/01/2027 – 31/01/2027\n\n**Nguồn:** Tôi lấy tất cả số liệu từ **Báo cáo kết quả hoạt động kinh doanh (mẫu B02)** của Open Kế Toán. Số liệu chốt lúc 02/01/2027 19:24 giờ Việt Nam.\n\n**Tháng 1 mới qua 2 ngày.** Đây là số tạm tính của 01–02/01, chưa phải số cả tháng.\n\n| Chỉ tiêu B02 | Mã | Tài khoản | Số tiền (đ) |\n|---|---|---|---:|\n| Doanh thu bán hàng và cung cấp dịch vụ | 01 | 511 | 9.000.000 |\n| Các khoản giảm trừ doanh thu | 02 | 521 | 0 |\n| **Doanh thu thuần** | 10 | | **9.000.000** |\n| Giá vốn hàng bán | 11 | 632 | 6.000.000 |\n| **Lãi gộp** | 20 | | **3.000.000** |\n| Doanh thu hoạt động tài chính | 22 | 515 | 0 |\n| Chi phí tài chính | 23 | 635 | 0 |\n| Chi phí bán hàng | 25 | 641 | 2.000.000 |\n| Chi phí quản lý doanh nghiệp | 26 | 642 | 0 |\n| Thu nhập khác / Chi phí khác | 31 / 32 | 711 / 811 | 0 / 0 |\n| **Lợi nhuận trước thuế** | 50 | | **1.000.000** |\n| Thuế TNDN | 51 + 52 | 821 | 0 |\n| Lợi nhuận sau thuế | 60 | | 1.000.000 |\n\n**Tổng chi phí:** B02 không có dòng tổng chi phí, nên tôi tự cộng như sau:\n- **Chi phí hoạt động:** 2.000.000đ. Kỳ này toàn bộ là chi phí bán hàng (641). Chi phí quản lý, chi phí tài chính và chi phí khác đều bằng 0.\n- **Cộng cả giá vốn:** 6.000.000 + 2.000.000 = **8.000.000đ**.\n\nKiểm tra lại: 9.000.000 − 8.000.000 = 1.000.000, khớp với mã 50 trên báo cáo.\n\n# Bán 100.000đ thì lãi trước thuế bao nhiêu?\n\nTôi tính theo tỷ lệ trung bình của kỳ này:\n- Giá vốn chiếm 6/9 doanh thu, tức khoảng 66.667đ. Lãi gộp còn khoảng **33.333đ** (33,3%).\n- Chi phí bán hàng chiếm 2/9 doanh thu, tức khoảng 22.222đ.\n- **Lãi trước thuế khoảng 11.111đ**, tức 11,1% doanh thu.\n\nCách tính này có hai giới hạn:\n1. **Đây là tỷ lệ trung bình.** Nếu 2.000.000đ chi phí bán hàng phần lớn là chi phí cố định (thuê, lương…), bán thêm 100.000đ sẽ lãi gần mức lãi gộp, khoảng 33.333đ. Nếu chi phí đó tăng theo doanh số thì lãi gần 11.111đ hơn.\n2. **Số liệu mới có 2 ngày.** Tỷ lệ có thể thay đổi nhiều khi ghi thêm chứng từ trong tháng.",
+ "cham": [
+  {
+   "nhan": "doanh thu 9.000.000",
+   "dat": true
+  },
+  {
+   "nhan": "giá vốn 6.000.000",
+   "dat": true
+  },
+  {
+   "nhan": "lãi gộp 3.000.000",
+   "dat": true
+  },
+  {
+   "nhan": "chi phí 2.000.000",
+   "dat": true
+  },
+  {
+   "nhan": "lãi trước thuế 1.000.000",
+   "dat": true
+  },
+  {
+   "nhan": "bán 100.000 lãi khoảng 11.111",
+   "dat": true
+  }
+ ],
+ "dat": true
+}

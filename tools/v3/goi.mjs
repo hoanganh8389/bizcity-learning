@@ -5,6 +5,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { chromium } from 'playwright-core';
+import { aiChoTrang } from './ai.mjs';
 import { BAN, GOC, V3, bam, danhMuc, docJson, luotChay, thuMuc } from './chung.mjs';
 import { trangThai } from './sinh.mjs';
 
@@ -31,7 +32,7 @@ for (const b of R.bai) {
   }
   if (x.phieu) ghi(`phieu-${b.slug}.xlsx`, readFileSync(join(d, 'phieu.xlsx')));
   const { fixture, FE, ra_soat, ke_thua, app, phieu, ...chu } = x;
-  bai.push({ id: b.id, module: b.id.split('.')[2], so: Number(b.id.slice(-2)), slug: b.slug, title: b.title, seo_title: b.seo_title, mode: b.mode, minutes: b.minutes, app: app ?? null, commit_app: run.app?.commit ?? null, ngay: run.started_at.slice(0, 10), stage: t.stage, phieu: x.phieu ? `phieu-${b.slug}.xlsx` : null, video_url: x.video_url ?? null, anh, ...chu });
+  bai.push({ id: b.id, module: b.id.split('.')[2], so: Number(b.id.slice(-2)), slug: b.slug, title: b.title, seo_title: b.seo_title, mode: b.mode, minutes: b.minutes, app: app ?? null, commit_app: run.app?.commit ?? null, ngay: run.started_at.slice(0, 10), stage: t.stage, phieu: x.phieu ? `phieu-${b.slug}.xlsx` : null, video_url: x.video_url ?? null, ai: aiChoTrang(b.id), anh, ...chu });
 }
 await br.close();
 const goi = { schema: 'bizcity_learning_pack@1', curriculum_version: BAN, source_commit: git('rev-parse', 'HEAD'), sach: !ban, xem_thu: thu, approved_by_owner: duyet, tong: R.bai.length, landing: W.landing,

@@ -1,0 +1,447 @@
+{
+ "tro_ly_da_chay": "Claude Code",
+ "ket_noi": {
+  "ketoan": [
+   "Chủ sở hữu mở màn HT02 Khoá API trong Open Kế Toán, bấm Tạo khoá và chỉ tích “Đọc báo cáo, sổ sách”.",
+   "Người phụ trách máy khai khoá đó vào trợ lý AI theo trang chuẩn bị. Khoá không dán vào câu lệnh, không gửi qua tin nhắn.",
+   "Mở phiên trò chuyện mới, dán câu lệnh ở trên."
+  ]
+ },
+ "loi": [
+  [
+   "Trợ lý nói không có công cụ",
+   "Mở lại phiên mới. Vẫn không có thì nhờ người phụ trách kiểm đường nối."
+  ],
+  [
+   "Báo không có quyền hoặc khoá bị từ chối",
+   "Khoá đã thu hồi hoặc chưa tích đúng phạm vi. Tạo khoá mới, đừng mở thêm quyền ghi."
+  ],
+  [
+   "Số khác với màn hình",
+   "Kiểm lại kỳ báo cáo và cửa hàng đang chọn. Tin màn hình, ghi lại chỗ lệch."
+  ]
+ ],
+ "cong_cu": {
+  "cake.contact.list": {
+   "app": "cake",
+   "doc_duoc": true
+  },
+  "cake.contact.get": {
+   "app": "cake",
+   "doc_duoc": true
+  },
+  "cake.contact.timeline": {
+   "app": "cake",
+   "doc_duoc": true
+  },
+  "cake.contact.facts": {
+   "app": "cake",
+   "doc_duoc": true
+  },
+  "cake.conversation.list": {
+   "app": "cake",
+   "doc_duoc": true
+  },
+  "cake.message.list": {
+   "app": "cake",
+   "doc_duoc": true
+  },
+  "cake.order.list": {
+   "app": "cake",
+   "doc_duoc": true
+  },
+  "kiot.sale.search_items": {
+   "app": "kiot",
+   "doc_duoc": true
+  },
+  "kiot.sale.items_now": {
+   "app": "kiot",
+   "doc_duoc": true
+  },
+  "kiot.sale.list": {
+   "app": "kiot",
+   "doc_duoc": true
+  },
+  "kiot.sale.get": {
+   "app": "kiot",
+   "doc_duoc": true
+  },
+  "kiot.return.list": {
+   "app": "kiot",
+   "doc_duoc": true
+  },
+  "kiot.ca.current": {
+   "app": "kiot",
+   "doc_duoc": true
+  },
+  "kiot.ke_toan.get": {
+   "app": "kiot",
+   "doc_duoc": true
+  },
+  "kiot.ke_toan.hang_doi": {
+   "app": "kiot",
+   "doc_duoc": true
+  },
+  "accounting.report.income_statement": {
+   "app": "ketoan",
+   "doc_duoc": true
+  },
+  "accounting.report.trial_balance": {
+   "app": "ketoan",
+   "doc_duoc": true
+  },
+  "accounting.cash.balances": {
+   "app": "ketoan",
+   "doc_duoc": true
+  },
+  "accounting.debts.partner_balances": {
+   "app": "ketoan",
+   "doc_duoc": true
+  },
+  "accounting.balance.get": {
+   "app": "ketoan",
+   "doc_duoc": true
+  },
+  "core.conformance.latest": {
+   "app": "ketoan",
+   "doc_duoc": true
+  },
+  "core.queue.summary": {
+   "app": "ketoan",
+   "doc_duoc": true
+  },
+  "core.intake.list": {
+   "app": "ketoan",
+   "doc_duoc": true
+  },
+  "phieu_ban.doc.list": {
+   "app": "ketoan",
+   "doc_duoc": true
+  }
+ },
+ "bai": [
+  {
+   "id": "V3.1.B2.C01",
+   "che_do": "doc",
+   "prompt": "Liệt kê khách mẫu trong Open Cake theo nguồn. Với mỗi khách cho tôi biết đã có căn cứ được phép liên hệ hay chưa rõ. Không gộp khách trùng, chỉ nêu cặp nghi trùng để tôi kiểm.",
+   "cong_cu": [
+    "cake.contact.list",
+    "cake.contact.timeline"
+   ],
+   "lam_gi": "Đọc danh sách khách, chia theo nguồn, đánh dấu người chưa rõ quyền liên hệ.",
+   "tu_kiem": "Mở màn Danh bạ, đếm lại số khách và mở thử một hồ sơ.",
+   "thay": [],
+   "ghi_chu": null,
+   "con_thieu": null
+  },
+  {
+   "id": "V3.1.B2.C02",
+   "che_do": "de_xuat",
+   "prompt": "Trong Open Cake, tìm khách mang nhãn \"Đang hỏi\" và bỏ khách có nhãn \"Từ chối nhận tin\". Cho tôi danh sách còn lại, kèm lý do bỏ ai. Soạn cho mỗi người một lời nhắn ngắn, gọi đúng tên, để tôi tự đọc lại. Không gửi tin.",
+   "cong_cu": [
+    "cake.contact.list",
+    "cake.conversation.list",
+    "cake.message.list"
+   ],
+   "lam_gi": "Lọc khách theo nhãn, bỏ người từ chối nhận tin, soạn lời nhắn nháp cho từng người.",
+   "tu_kiem": "Mở màn Danh bạ, lọc nhãn “Đang hỏi”: bốn người, trừ một người từ chối còn ba. Hộp thư không có tin nào mới gửi đi.",
+   "thay": [
+    "Bốn khách đang hỏi, bỏ một người từ chối nhận tin, còn ba",
+    "Ba lời nhắn nháp, không tin nào được gửi"
+   ],
+   "ghi_chu": null,
+   "con_thieu": null
+  },
+  {
+   "id": "V3.1.B2.C03",
+   "che_do": "doc",
+   "prompt": "Trong Open Cake, khách nào đang chờ trả lời? Xếp người chờ lâu nhất lên đầu, tóm tắt họ hỏi gì và đề xuất việc cần làm. Không gửi tin, không giao việc thay tôi.",
+   "cong_cu": [
+    "cake.conversation.list",
+    "cake.message.list"
+   ],
+   "lam_gi": "Đọc hội thoại chưa trả lời, xếp theo thời gian chờ.",
+   "tu_kiem": "Mở Hộp thư, lọc chưa trả lời, so số người và mở người đứng đầu.",
+   "thay": [],
+   "ghi_chu": null,
+   "con_thieu": "Việc chăm sóc có hạn và người phụ trách chưa có trong phần mềm."
+  },
+  {
+   "id": "V3.1.B2.C04",
+   "che_do": "de_xuat",
+   "prompt": "Tìm khách cũ trong Open Cake đã từng mua mà chưa quay lại. Bỏ người từ chối nhận tin. Soạn cho mỗi người một lời hỏi thăm để tôi duyệt. Ai không đủ dữ liệu thì ghi “chưa rõ”. Không gửi tin.",
+   "cong_cu": [
+    "cake.contact.list",
+    "cake.order.list",
+    "cake.contact.timeline"
+   ],
+   "lam_gi": "Đọc khách và đơn đã mua, soạn lời hỏi thăm nháp.",
+   "tu_kiem": "Mở hồ sơ từng khách, kiểm lần mua cuối trước khi dùng lời nhắn.",
+   "thay": [],
+   "ghi_chu": null,
+   "con_thieu": "Chưa nối được khách ở Open Cake với đơn bán ở Open Kiot."
+  },
+  {
+   "id": "V3.1.B2.C05",
+   "che_do": "doc",
+   "prompt": "Đếm trong Open Cake hôm nay: bao nhiêu khách, bao nhiêu hội thoại đang chờ trả lời, khách nào đang hỏi mua. Chỉ dùng số đọc được. Tôi sẽ tự điền thời gian làm tay và thời gian làm với bạn vào phiếu.",
+   "cong_cu": [
+    "cake.contact.list",
+    "cake.conversation.list"
+   ],
+   "lam_gi": "Đếm khách, hội thoại chờ và cơ hội đang hỏi mua.",
+   "tu_kiem": "So số đếm với màn Danh bạ và Hộp thư, rồi mới điền phiếu đo.",
+   "thay": [],
+   "ghi_chu": null,
+   "con_thieu": null
+  },
+  {
+   "id": "V3.1.B3.C01",
+   "che_do": "doc",
+   "prompt": "Trong Open Kiot, quầy QUAY1: tìm giá và số còn bán được của SP-A, rồi đọc đơn tôi vừa bán hôm nay. Cho tôi mã đơn, số lượng, tổng tiền, tiền khách trả và cho biết tồn SP-A có khớp với đơn không, biết trước khi bán có 100 cái.",
+   "cong_cu": [
+    "kiot.sale.search_items",
+    "kiot.sale.list",
+    "kiot.sale.get"
+   ],
+   "lam_gi": "Đọc giá, số còn bán được và đơn bạn vừa bán; đối chiếu tồn với đơn.",
+   "tu_kiem": "Mở danh sách đơn ở quầy, tìm đúng mã đơn: 2 cái, 300.000đ. Ô tồn SP-A còn 98.",
+   "thay": [
+    "Đơn 2 cái, tổng 300.000đ",
+    "SP-A còn bán được 98, khớp 100 trừ 2"
+   ],
+   "ghi_chu": "Bạn bán đơn trên màn hình trước, rồi mới hỏi trợ lý.",
+   "con_thieu": null
+  },
+  {
+   "id": "V3.1.B3.C02",
+   "che_do": "doc",
+   "prompt": "Trong Open Kiot, quầy QUAY1: liệt kê mặt hàng còn bao nhiêu, mặt hàng nào sắp hết. Đọc đơn vừa bán và giải thích tồn thay đổi vì đơn nào. Không sửa kho.",
+   "cong_cu": [
+    "kiot.sale.search_items",
+    "kiot.sale.items_now",
+    "kiot.sale.list",
+    "kiot.sale.get"
+   ],
+   "lam_gi": "Đọc số còn bán được và nối với đơn vừa lập.",
+   "tu_kiem": "So số còn lại với màn bán hàng, trước và sau đơn.",
+   "thay": [],
+   "ghi_chu": null,
+   "con_thieu": null
+  },
+  {
+   "id": "V3.1.B3.C03",
+   "che_do": "doc",
+   "prompt": "Khách ở quầy QUAY1 đang mua SP-A. Trong Open Kiot, tìm mặt hàng còn bán được để gợi ý mua kèm, so tổng tiền giỏ có và không có món kèm. Không thêm vào giỏ, không hứa lãi nếu không có giá vốn.",
+   "cong_cu": [
+    "kiot.sale.search_items",
+    "kiot.sale.items_now"
+   ],
+   "lam_gi": "Đọc giá và tồn, so giá trị hai giỏ hàng.",
+   "tu_kiem": "Tự cộng lại hai giỏ trên phiếu, rồi quyết định có gợi ý hay không.",
+   "thay": [],
+   "ghi_chu": null,
+   "con_thieu": null
+  },
+  {
+   "id": "V3.1.B3.C04",
+   "che_do": "doc",
+   "prompt": "Trong Open Kiot, đọc đơn gốc và phiếu trả hàng trong hôm nay. Đối chiếu số lượng trả với số đã bán, số tiền trả lại khách và chỉ ra chỗ lệch. Không lập phiếu trả.",
+   "cong_cu": [
+    "kiot.sale.list",
+    "kiot.sale.get",
+    "kiot.return.list"
+   ],
+   "lam_gi": "Đọc đơn và phiếu trả, tìm chỗ lệch.",
+   "tu_kiem": "Mở phiếu trả trên màn hình, so mã đơn, số lượng và tiền.",
+   "thay": [],
+   "ghi_chu": null,
+   "con_thieu": null
+  },
+  {
+   "id": "V3.1.B3.C05",
+   "che_do": "doc",
+   "prompt": "Đọc ca đang mở của quầy QUAY1 trong Open Kiot: đầu ca bao nhiêu, bán bao nhiêu, theo từng hình thức thanh toán, két phải có bao nhiêu. Liệt kê việc tôi cần kiểm trước khi chốt. Không chốt ca.",
+   "cong_cu": [
+    "kiot.ca.current",
+    "kiot.sale.list"
+   ],
+   "lam_gi": "Đọc ca đang mở, tính tiền két phải có.",
+   "tu_kiem": "Đếm tiền thật trong két, so với số trợ lý nêu, rồi tự bấm chốt ca.",
+   "thay": [],
+   "ghi_chu": null,
+   "con_thieu": null
+  },
+  {
+   "id": "V3.1.B4.C01",
+   "che_do": "doc",
+   "prompt": "Đơn vừa bán ở Open Kiot đã sang Open Kế Toán chưa? Cho tôi mã đơn, mã chứng từ và trạng thái ở mỗi bên. Không tạo lại đơn, không lập chứng từ.",
+   "cong_cu": [
+    "kiot.sale.get",
+    "kiot.ke_toan.get",
+    "kiot.ke_toan.hang_doi",
+    "phieu_ban.doc.list"
+   ],
+   "lam_gi": "Đọc đơn ở quầy, hàng chờ gửi và chứng từ ở kế toán.",
+   "tu_kiem": "Mở đơn ở quầy và tìm đúng mã đó bên kế toán.",
+   "thay": [],
+   "ghi_chu": null,
+   "con_thieu": "Hai bản thử chưa nối đồng bộ: trợ lý mới đọc được trạng thái “chưa nối”."
+  },
+  {
+   "id": "V3.1.B4.C02",
+   "che_do": "doc",
+   "prompt": "Đọc báo cáo kết quả kinh doanh từ ngày 01/01/2027 đến 31/01/2027 trong Open Kế Toán. Cho tôi doanh thu, giá vốn, lãi gộp, từng khoản chi phí, tổng chi phí và lợi nhuận trước thuế. Ghi rõ số lấy từ báo cáo nào. Bán 100.000đ thì lãi trước thuế bao nhiêu?",
+   "cong_cu": [
+    "accounting.report.income_statement"
+   ],
+   "lam_gi": "Đọc báo cáo kết quả kinh doanh và tính lãi trên mỗi 100.000đ bán ra.",
+   "tu_kiem": "Mở báo cáo Kết quả kinh doanh cùng kỳ, so năm số.",
+   "thay": [
+    "Doanh thu 9.000.000đ, giá vốn 6.000.000đ, lãi gộp 3.000.000đ",
+    "Chi phí bán hàng 2.000.000đ, lãi trước thuế 1.000.000đ",
+    "Bán 100.000đ lãi trước thuế khoảng 11.111đ"
+   ],
+   "ghi_chu": "Báo cáo này cộng chung chi phí bán hàng. Muốn xem từng khoản, bạn mở sổ chi tiết như phần làm tay.",
+   "con_thieu": null
+  },
+  {
+   "id": "V3.1.B4.C03",
+   "che_do": "doc",
+   "prompt": "Đọc chi phí kỳ 01/01/2027 đến 31/01/2027 trong Open Kế Toán, xếp từ lớn tới nhỏ, so với mức bình thường tôi ghi ở phiếu. Chỉ ra một khoản cần xem lại và chứng từ nên mở. Không sửa, không hủy chứng từ nào.",
+   "cong_cu": [
+    "accounting.report.income_statement",
+    "accounting.report.trial_balance",
+    "accounting.balance.get"
+   ],
+   "lam_gi": "Đọc số phát sinh theo tài khoản chi phí, so với mức bạn đặt.",
+   "tu_kiem": "Mở chứng từ gốc của khoản bị nêu, đọc nội dung và người lập.",
+   "thay": [],
+   "ghi_chu": null,
+   "con_thieu": null
+  },
+  {
+   "id": "V3.1.B4.C04",
+   "che_do": "doc",
+   "prompt": "Trong Open Kế Toán, chứng từ nào đang chờ hoặc bị giữ lại, vì sao? So với danh sách đơn tôi dán bên dưới, đơn nào chưa có chứng từ? Đề xuất cách tránh nhập hai lần. Không lập chứng từ.",
+   "cong_cu": [
+    "core.queue.summary",
+    "phieu_ban.doc.list",
+    "kiot.ke_toan.hang_doi"
+   ],
+   "lam_gi": "Đọc hàng chờ hai bên, tìm đơn thiếu chứng từ.",
+   "tu_kiem": "Chọn một đơn bị báo thiếu, tìm mã đó ở cả hai màn hình.",
+   "thay": [],
+   "ghi_chu": null,
+   "con_thieu": "Lập chứng từ nháp có xác nhận chưa chạy thử; hai bản thử chưa nối đồng bộ."
+  },
+  {
+   "id": "V3.1.B4.C05",
+   "che_do": "doc",
+   "prompt": "Lập bảng kiểm cuối ngày: tiền và đơn ở Open Kiot, tiền và chứng từ ở Open Kế Toán. Mỗi dòng ghi hai số, chênh lệch và ai cần xử lý. Không chốt ca, không khóa sổ.",
+   "cong_cu": [
+    "kiot.ca.current",
+    "kiot.sale.list",
+    "accounting.cash.balances",
+    "core.queue.summary",
+    "core.conformance.latest"
+   ],
+   "lam_gi": "Đọc số hai bên cùng ngày, chỉ ra dòng lệch.",
+   "tu_kiem": "Tự mở hai màn hình cho một dòng lệch trước khi giao người xử lý.",
+   "thay": [],
+   "ghi_chu": null,
+   "con_thieu": null
+  },
+  {
+   "id": "V3.1.B5.C01",
+   "che_do": "doc",
+   "prompt": "Từ Open Kế Toán, kỳ 01/01/2027 đến 31/01/2027, lập bảng 7 số: bán hàng, tiền, hàng tồn, khách nợ, mình nợ, giá vốn, lợi nhuận. Ghi nguồn từng số, chỗ nào thiếu thì ghi thiếu. Không chấm điểm tín dụng.",
+   "cong_cu": [
+    "accounting.report.income_statement",
+    "accounting.cash.balances",
+    "accounting.balance.get",
+    "accounting.debts.partner_balances"
+   ],
+   "lam_gi": "Đọc 7 số cùng kỳ, ghi nguồn từng số.",
+   "tu_kiem": "Mở ba báo cáo nguồn, so ít nhất ba số.",
+   "thay": [],
+   "ghi_chu": null,
+   "con_thieu": null
+  },
+  {
+   "id": "V3.1.B5.C02",
+   "che_do": "doc",
+   "prompt": "Trong Open Kế Toán, tính đến 31/01/2027: tiền mặt còn bao nhiêu, hàng trong kho trị giá bao nhiêu, khách còn nợ bao nhiêu, mình nợ nhà cung cấp bao nhiêu? Lập bảng, ghi nguồn từng số, và nói rõ số nào là tiền có sẵn để chi. Chỉ dùng số đọc được.",
+   "cong_cu": [
+    "accounting.cash.balances",
+    "accounting.balance.get"
+   ],
+   "lam_gi": "Đọc tiền, hàng tồn, khách nợ, mình nợ và chỉ ra đâu là tiền chi được ngay.",
+   "tu_kiem": "Mở báo cáo quỹ và công nợ cùng ngày, so bốn số.",
+   "thay": [
+    "Tiền mặt 13.000.000đ: đây là tiền chi được ngay",
+    "Hàng trong kho 4.000.000đ, khách nợ 6.000.000đ: chưa phải tiền",
+    "Không nợ nhà cung cấp"
+   ],
+   "ghi_chu": null,
+   "con_thieu": null
+  },
+  {
+   "id": "V3.1.B5.C03",
+   "che_do": "de_xuat",
+   "prompt": "Trong Open Kế Toán, khách nào đang nợ, bao nhiêu? Xếp theo thứ tự nên thu trước và nói lý do. Soạn một lời nhắc lịch sự cho người đầu danh sách để tôi duyệt. Không gửi, không ghi là đã thu.",
+   "cong_cu": [
+    "accounting.debts.partner_balances"
+   ],
+   "lam_gi": "Đọc công nợ theo khách, soạn lời nhắc nháp.",
+   "tu_kiem": "Mở sổ công nợ của khách đầu danh sách, so số tiền.",
+   "thay": [],
+   "ghi_chu": null,
+   "con_thieu": null
+  },
+  {
+   "id": "V3.1.B5.C04",
+   "che_do": "doc",
+   "prompt": "Đọc giá trị hàng tồn, khách nợ, mình nợ và giá vốn kỳ này trong Open Kế Toán. Tính số ngày vốn nằm trong hàng và trong nợ, rồi so hai tình huống tôi ghi ở phiếu. Nêu rõ giả định.",
+   "cong_cu": [
+    "accounting.report.income_statement",
+    "accounting.balance.get"
+   ],
+   "lam_gi": "Đọc bốn số đầu vào, tính hai tình huống.",
+   "tu_kiem": "Nhập lại bốn số vào phiếu, so kết quả phiếu tự tính.",
+   "thay": [],
+   "ghi_chu": null,
+   "con_thieu": null
+  },
+  {
+   "id": "V3.1.B5.C05",
+   "che_do": "doc",
+   "prompt": "Từ hồ sơ 7 số đã kiểm của tôi, so sánh: vốn tự có, góp vốn, vay, và xin trả chậm nhà cung cấp. Mỗi cách ghi chi phí, nghĩa vụ, rủi ro, giấy tờ còn thiếu. Đây là tình huống giả định, không khuyên tôi chọn khoản vay nào.",
+   "cong_cu": [
+    "accounting.report.income_statement",
+    "accounting.cash.balances",
+    "accounting.debts.partner_balances"
+   ],
+   "lam_gi": "Đọc hồ sơ mẫu, lập bảng so sánh bốn cách.",
+   "tu_kiem": "Tính lại chi phí vay trên phiếu, hỏi người có chuyên môn trước khi quyết định thật.",
+   "thay": [],
+   "ghi_chu": null,
+   "con_thieu": null
+  },
+  {
+   "id": "V3.1.B5.C06",
+   "che_do": "doc",
+   "prompt": "Từ số tiền, khách nợ và khoản phải trả trong Open Kế Toán, lập kế hoạch dùng vốn 30 ngày theo bốn tuần. Ghi rõ khoản nào là giả định, giữ lại khoản dự phòng tôi ghi ở phiếu. Không chuyển tiền, không lập lệnh chi.",
+   "cong_cu": [
+    "accounting.cash.balances",
+    "accounting.debts.partner_balances",
+    "accounting.balance.get"
+   ],
+   "lam_gi": "Đọc số dư đầu kỳ và nghĩa vụ, xếp vào bốn tuần.",
+   "tu_kiem": "Cộng lại từng tuần trên phiếu, không tuần nào được âm.",
+   "thay": [],
+   "ghi_chu": null,
+   "con_thieu": null
+  }
+ ]
+}

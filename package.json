@@ -8,7 +8,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "check": "node tools/validate.mjs && node tools/scoreboard.mjs --check && node tools/v3/kiem.mjs && node tools/v3/sinh.mjs --check && node tools/v3/ca-hai.mjs && node --test tools/validate.test.mjs tools/v3/kiem.test.mjs",
+    "check": "node tools/validate.mjs && node tools/scoreboard.mjs --check && node tools/v3/kiem.mjs && node tools/v3/sinh.mjs --check && node tools/v3/ca-hai.mjs && node --test tools/validate.test.mjs tools/v3/kiem.test.mjs && node tools/v3/ca-hai.mjs thu",
     "check:sources": "node tools/check-sources.mjs",
     "scoreboard": "node tools/scoreboard.mjs --write",
     "v3": "node tools/v3/sinh.mjs",

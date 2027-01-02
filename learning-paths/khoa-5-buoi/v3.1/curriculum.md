@@ -4,7 +4,7 @@ Theo định hướng chủ chương trình chốt ngày 02/01/2027. Định v�
 
 | Buổi | Bài / phút | Cuối buổi người học có |
 |---|---:|---|
-| B1 Làm chủ công nghệ | 5 / 75 | Mở và phân biệt ba phần mềm, biết dữ liệu ở đâu, biết kiểm quyền sở hữu |
+| B1 Làm chủ công nghệ | 5 / 75 | Mở một bộ trên Open Backend, phân biệt ba module, biết dữ liệu ở đâu, biết kiểm quyền sở hữu |
 | B2 CRM: X10 năng lực tiếp cận và chăm sóc khách hàng | 5 / 75 | Danh sách khách đủ điều kiện, lời tiếp cận soạn sẵn, bảng việc chăm sóc, bảng đo năng suất |
 | B3 POS: Tối đa hóa doanh số | 5 / 75 | Đơn hàng, kiểm tồn, cách tăng giá trị đơn, kiểm đổi trả, bảng chốt ca |
 | B4 Kế toán: Tối ưu chi phí, tự động hóa hệ thống | 5 / 75 | Bảng doanh thu – giá vốn – chi phí – lợi nhuận, đối chiếu đơn với sổ, bảng mục lệch |

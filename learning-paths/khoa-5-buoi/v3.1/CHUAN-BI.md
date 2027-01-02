@@ -2,7 +2,7 @@
 
 Trang này dành cho người phụ trách lớp. Người học không cần đọc.
 
-Dựng ba phần mềm theo [hướng dẫn của bản V3](../v3/CHUAN-BI.md). Bản V3.1 dùng thêm dữ liệu dưới đây.
+Khóa học dùng một bộ: nền Open Backend và ba module Open Cake, Open Kiot, Open Kế Toán. Chưa có bộ cài chung, nên hiện dựng từng module theo [hướng dẫn của bản V3](../v3/CHUAN-BI.md). Bản V3.1 dùng thêm dữ liệu dưới đây.
 
 ## Bài B2.C02: thêm ba khách mẫu vào Open Cake
 
@@ -23,3 +23,20 @@ KT_PASSWORD='...' node learning-paths/khoa-5-buoi/v3.1/B4-ke-toan/C02-thuc-su-la
 ```
 
 Tiền mặt còn 11.000.000đ là đúng. Dạy xong, chạy lại với `go` thay cho `nap` để hủy ba phiếu chi, tiền mặt về 13.000.000đ cho các bài buổi 5. Muốn dạy lại bài này sau khi đã gỡ thì trả bản thử về dữ liệu ban đầu trước, vì phiếu đã hủy vẫn để lại dòng ghi âm trong báo cáo chi phí.
+
+## Nối trợ lý AI chỉ đọc vào Open Kế Toán
+
+Đã chạy với Open Kế Toán v0.6.1 và Claude Code. Trợ lý khác chưa thử.
+
+1. Đăng nhập bằng tài khoản Chủ sở hữu, mở **HT02 Khoá API**, bấm **Tạo khoá**, chỉ tích **Đọc báo cáo, sổ sách**. Với khoá này trợ lý thấy 29 lệnh đọc và không có lệnh ghi nào.
+2. Lưu khoá vào biến môi trường `KT_KHOA_DOC` trên máy của bạn. Không ghi vào tệp trong kho này.
+3. Khai đường nối:
+
+   ```bash
+   claude mcp add --transport http ketoan http://127.0.0.1:18088/mcp --header "X-Api-Key: $KT_KHOA_DOC"
+   ```
+
+4. Mở phiên mới, hỏi “Open Kế Toán có những báo cáo nào?”. Trợ lý trả lời được là đã nối.
+5. Dạy xong, bấm **Thu hồi** ở HT02. Khoá mất hiệu lực ngay.
+
+Open Cake và Open Kiot có đường nối chỉ đọc ở [PR 80](https://github.com/hoanganh8389/open-cake/pull/80) và [PR 354](https://github.com/hoanganh8389/open-kiot/pull/354), chưa vào bản chính.

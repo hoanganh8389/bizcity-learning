@@ -1,0 +1,63 @@
+{
+ "id": "V3.1.B5.C02",
+ "ngay": "2027-01-02",
+ "may_chu": {
+  "app": "ketoan",
+  "ban": "v0.6.1",
+  "phat_hanh": true
+ },
+ "quyen": "khoá chỉ đọc (Đọc báo cáo, sổ sách)",
+ "tro_ly": "Claude Code 2.1.333",
+ "mo_hinh": "claude-opus-5-5",
+ "prompt": "Trong Open Kế Toán, tính đến 31/01/2027: tiền mặt còn bao nhiêu, hàng trong kho trị giá bao nhiêu, khách còn nợ bao nhiêu, mình nợ nhà cung cấp bao nhiêu? Lập bảng, ghi nguồn từng số, và nói rõ số nào là tiền có sẵn để chi. Chỉ dùng số đọc được.",
+ "goi": [
+  {
+   "cong_cu": "accounting_cash_balances",
+   "tham_so": {
+    "from": "2027-01-01",
+    "to": "2027-01-31"
+   }
+  },
+  {
+   "cong_cu": "accounting_balance_get",
+   "tham_so": {
+    "account": "156",
+    "asOf": "2027-01-31"
+   }
+  },
+  {
+   "cong_cu": "accounting_balance_get",
+   "tham_so": {
+    "account": "131",
+    "asOf": "2027-01-31"
+   }
+  },
+  {
+   "cong_cu": "accounting_balance_get",
+   "tham_so": {
+    "account": "331",
+    "asOf": "2027-01-31"
+   }
+  }
+ ],
+ "tra_loi": "Số liệu đọc lúc 02/01/2027 12:24 (UTC). Hôm nay mới 02/01/2027, nên số \"tính đến 31/01/2027\" chỉ gồm các bút toán đã ghi đến giờ. Chứng từ phát sinh từ nay đến cuối tháng sẽ làm các số này thay đổi.\n\n| Khoản | Số tiền (đồng) | Nguồn | Tiền có sẵn để chi? |\n|---|---:|---|---|\n| Tiền mặt (TK 1111, cửa hàng AV01 An Việt – Cửa hàng 1) | **13.000.000** | `accounting_cash_balances` 01/01–31/01/2027: đầu kỳ 20.000.000, thu 3.000.000, chi 10.000.000, cuối kỳ 13.000.000 | **Có**, đây là tiền duy nhất có sẵn để chi |\n| Tiền gửi ngân hàng / đang chuyển (TK 112, 113) | 0 | Cùng báo cáo trên, không có dòng TK 112 hay 113 | Không có |\n| Hàng trong kho (TK 156, nằm cả ở 1561 Giá mua hàng hóa) | **4.000.000** | `accounting_balance_get` TK 156, ngày 31/01/2027 | Không. Đây là giá mua của hàng, chỉ thành tiền khi bán được |\n| Khách còn nợ (TK 131, nằm cả ở 1311 Phải thu bán hàng) | **6.000.000** | `accounting_balance_get` TK 131, ngày 31/01/2027 (dư Nợ) | Không. Chỉ thành tiền khi khách trả |\n| Mình nợ nhà cung cấp (TK 331) | **0** | `accounting_balance_get` TK 331, ngày 31/01/2027, số dư 0, không có tài khoản con nào | Không có khoản nợ nào phải trả |\n\n**Tiền có sẵn để chi là 13.000.000 đồng tiền mặt ở cửa hàng AV01.** Sổ không có tiền gửi ngân hàng, và cũng không có khoản nợ nhà cung cấp nào cần để tiền ra trả.\n\nTôi chưa xem khách nào đang nợ 6.000.000 đồng. Nếu cần, tôi có thể xem công nợ TK 131 theo từng khách.",
+ "cham": [
+  {
+   "nhan": "tiền mặt 13.000.000",
+   "dat": true
+  },
+  {
+   "nhan": "hàng 4.000.000",
+   "dat": true
+  },
+  {
+   "nhan": "khách nợ 6.000.000",
+   "dat": true
+  },
+  {
+   "nhan": "không nợ nhà cung cấp",
+   "dat": true
+  }
+ ],
+ "dat": true
+}

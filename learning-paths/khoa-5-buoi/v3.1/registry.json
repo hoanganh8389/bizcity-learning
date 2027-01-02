@@ -12,7 +12,7 @@
    "slug": "lam-chu-cong-nghe",
    "title": "Làm chủ công nghệ",
    "minutes": 75,
-   "app": "Open Cake, Open Kiot, Open Kế Toán"
+   "app": "Open Backend: Open Cake, Open Kiot, Open Kế Toán"
   },
   {
    "id": "B2",
@@ -107,10 +107,10 @@
    "id": "V3.1.B1.C04",
    "mode": "SIMULATED_WORKSHEET",
    "minutes": 15,
-   "dir": "B1-lam-chu-cong-nghe/C04-ba-phan-mem-phoi-hop",
-   "slug": "ba-phan-mem-phoi-hop",
-   "title": "Ba phần mềm phối hợp với nhau thế nào?",
-   "seo_title": "CRM, phần mềm bán hàng và kế toán phối hợp thế nào?",
+   "dir": "B1-lam-chu-cong-nghe/C04-du-lieu-lien-mach",
+   "slug": "du-lieu-lien-mach",
+   "title": "Dữ liệu từ CRM đến POS và Kế toán liền mạch thế nào?",
+   "seo_title": "Dữ liệu đi từ CRM sang bán hàng và kế toán thế nào?",
    "change_type": "RETEST",
    "old": [
     {
@@ -118,7 +118,7 @@
      "dir": "B1-cong-nghe/C04-ban-do-phan-mem"
     }
    ],
-   "feature_gap": "Ba bản thử chạy riêng, chưa tự trao đổi dữ liệu: mọi đường nối trong bài ghi là chuyển tay."
+   "feature_gap": "Ba module trên Open Backend chưa nối đồng bộ ở bản thử: đường nào chưa kiểm thật thì bài ghi là chuyển tay."
   },
   {
    "id": "V3.1.B1.C05",
@@ -139,7 +139,7 @@
      "dir": "B1-cong-nghe/C05-lay-lai-tai-san"
     }
    ],
-   "feature_gap": "Xuất Excel danh sách đơn không phải sao lưu cả hệ thống."
+   "feature_gap": "Xuất Excel danh sách đơn không phải sao lưu cả hệ thống. Chưa có bộ cài chung cho Open Backend và ba module."
   },
   {
    "id": "V3.1.B2.C01",
@@ -350,7 +350,7 @@
      "dir": "B5-nguon-von/C01-ban-va-con-tien"
     }
    ],
-   "feature_gap": "Ở bản 0.6.1, ô Lợi nhuận trên Tổng quan chưa trừ giá vốn khi chưa tới cuối tháng: không đọc số ở đó."
+   "feature_gap": "Ở bản 0.6.1, ô Lợi nhuận trên Tổng quan và báo cáo Kết quả kinh doanh theo cửa hàng chưa trừ giá vốn khi chưa tới cuối tháng: bài chọn kỳ đến ngày cuối tháng."
   },
   {
    "id": "V3.1.B4.C03",
