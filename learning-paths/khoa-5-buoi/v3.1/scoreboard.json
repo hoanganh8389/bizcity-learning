@@ -648,10 +648,10 @@
     "G07": "PASS",
     "G08": "N/A"
    },
-   "run_id": "20270102T133014Z-chinh",
-   "replay_run_id": "20270102T133504Z-lam-lai",
+   "run_id": "20270102T140403Z-chinh",
+   "replay_run_id": "20270102T140524Z-lam-lai",
    "doc_lap": "PASS",
-   "elapsed_sec": 111,
+   "elapsed_sec": 79,
    "app": {
     "ten": "ketoan",
     "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
@@ -734,10 +734,10 @@
     "G07": "PASS",
     "G08": "N/A"
    },
-   "run_id": "20270102T134001Z-chinh",
-   "replay_run_id": "20270102T134056Z-lam-lai",
+   "run_id": "20270102T142017Z-chinh",
+   "replay_run_id": "20270102T142139Z-lam-lai",
    "doc_lap": "FAIL",
-   "elapsed_sec": 54,
+   "elapsed_sec": 80,
    "app": {
     "ten": "ketoan",
     "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
@@ -777,10 +777,10 @@
     "G07": "PASS",
     "G08": "N/A"
    },
-   "run_id": "20270102T134152Z-chinh",
-   "replay_run_id": "20270102T134259Z-lam-lai",
+   "run_id": "20270102T141107Z-chinh",
+   "replay_run_id": "20270102T141219Z-lam-lai",
    "doc_lap": "FAIL",
-   "elapsed_sec": 65,
+   "elapsed_sec": 70,
    "app": {
     "ten": "ketoan",
     "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
@@ -859,10 +859,10 @@
     "G07": "PASS",
     "G08": "N/A"
    },
-   "run_id": "20270102T133906Z-chinh",
-   "replay_run_id": "20270102T133927Z-lam-lai",
+   "run_id": "20270102T141333Z-chinh",
+   "replay_run_id": "20270102T141403Z-lam-lai",
    "doc_lap": "PASS",
-   "elapsed_sec": 20,
+   "elapsed_sec": 28,
    "app": null,
    "so_anh": 6,
    "public_url": null,
