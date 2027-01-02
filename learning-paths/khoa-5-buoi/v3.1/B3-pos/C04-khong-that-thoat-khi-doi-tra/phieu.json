@@ -1,0 +1,97 @@
+{
+ "title": "Khách trả hàng: tự tính rồi so với phần mềm",
+ "dau": [
+  1,
+  8
+ ],
+ "nhap": [
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "B6",
+  "C9",
+  "C10",
+  "C11"
+ ],
+ "rows": [
+  [
+   "Trước khi khách trả",
+   "Điền vào",
+   "",
+   ""
+  ],
+  [
+   "Giá một cái (đ)",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Số cái đã bán trong đơn gốc",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Số cái khách trả",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Kho đang còn (cái)",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Tiền đang có trong két (đ)",
+   "",
+   "",
+   ""
+  ],
+  [
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Sau khi khách trả",
+   "Phải là",
+   "Phần mềm ghi",
+   "So"
+  ],
+  [
+   "Tiền trả lại khách (đ)",
+   "=B2*B4",
+   "",
+   "=IF(COUNTIF(C9:C9,\"\")=1,\"Chưa điền\",IF(B9=C9,\"Khớp\",\"Lệch\"))"
+  ],
+  [
+   "Hàng trong kho (cái)",
+   "=B5+B4",
+   "",
+   "=IF(COUNTIF(C10:C10,\"\")=1,\"Chưa điền\",IF(B10=C10,\"Khớp\",\"Lệch\"))"
+  ],
+  [
+   "Tiền trong két (đ)",
+   "=B6-B2*B4",
+   "",
+   "=IF(COUNTIF(C11:C11,\"\")=1,\"Chưa điền\",IF(B11=C11,\"Khớp\",\"Lệch\"))"
+  ],
+  [
+   "Còn được trả thêm (cái)",
+   "=B3-B4",
+   "",
+   ""
+  ],
+  [
+   "Kết quả",
+   "=IF(B4>B3,\"Trả quá số đã bán, dừng lại\",IF(COUNTIF(D9:D11,\"Khớp\")=3,\"Đúng cả ba\",\"Xem lại dòng chưa khớp\"))",
+   "",
+   ""
+  ]
+ ]
+}
