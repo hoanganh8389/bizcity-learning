@@ -11,7 +11,7 @@ Chỉ đếm bài có URL mở được không cần đăng nhập, đủ ảnh,
 | Phiên AI độc lập làm theo trang và đạt | 4/26 |
 | Trang đủ điều kiện công khai | 4/26 |
 | **Trang công khai đã kiểm URL** | **0/26** |
-| Lỗi đã đóng / đã ghi | 0/0 |
+| Lỗi đã đóng / đã ghi | 0/5 |
 | Video (Giai đoạn 2) | 0/26 |
 | Người học thật đã làm đạt (G06) | 0/26 |
 
