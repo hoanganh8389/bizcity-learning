@@ -29,7 +29,7 @@ Bạn có một lời hỏi thăm đang chờ duyệt cho khách vừa mua, và 
 
 Bấm lại ô đó, chọn **Chọn khoảng ngày…**. Cả hai ô **Từ** và **đến** đều chọn ngày hôm nay.
 
-![Danh bạ lọc theo lần mua cuối từ hôm nay: còn Anh Bình và Cô Chi](evidence/20270102T134342Z-chinh/01-vua-mua.png)
+![Danh bạ lọc theo lần mua cuối từ hôm nay: còn Anh Bình và Cô Chi](evidence/20270102T140235Z-chinh/01-vua-mua.png)
 
 **Bạn sẽ thấy:** Còn **2 liên hệ**: Anh Bình và Cô Chi. Đây là hai người vừa mua.
 
@@ -39,7 +39,7 @@ Bấm lại ô đó, chọn **Chọn khoảng ngày…**. Cả hai ô **Từ** v
 
 Giữ nguyên ngày, bấm thêm **Bỏ khách từ chối nhận tin** ở hàng trên.
 
-![Bật thêm Bỏ khách từ chối nhận tin, danh bạ còn một mình Cô Chi](evidence/20270102T134342Z-chinh/02-bo-tu-choi.png)
+![Bật thêm Bỏ khách từ chối nhận tin, danh bạ còn một mình Cô Chi](evidence/20270102T140235Z-chinh/02-bo-tu-choi.png)
 
 **Bạn sẽ thấy:** Còn **1 liên hệ** là Cô Chi. Anh Bình cũng vừa mua, nhưng anh đã nói đừng nhắn quảng cáo, nên mình để anh yên.
 
@@ -54,7 +54,7 @@ Bấm **Cài đặt** (bánh răng), kéo xuống mục **Danh mục nhỏ**, b�
 
 Gõ nguyên chữ `{ten_khach}` kể cả hai dấu ngoặc. Bấm **Lưu**.
 
-![Lời hỏi thăm khách vừa mua đã lưu trong Tin nhắn nhanh](evidence/20270102T134342Z-chinh/03-loi-nhan.png)
+![Lời hỏi thăm khách vừa mua đã lưu trong Tin nhắn nhanh](evidence/20270102T140235Z-chinh/03-loi-nhan.png)
 
 **Bạn sẽ thấy:** Danh sách có dòng **Hỏi thăm khách vừa mua**. Lời này hỏi chuyện món đã mua, chưa mời mua thêm.
 
@@ -62,7 +62,7 @@ Gõ nguyên chữ `{ten_khach}` kể cả hai dấu ngoặc. Bấm **Lưu**.
 
 Bấm **Hộp thư** (bong bóng chat), bấm tin của **Cô Chi**. Bấm nút **tia sét** cạnh ô soạn, rồi bấm **Hỏi thăm khách vừa mua**. Đọc lại một lượt.
 
-![Lời hỏi thăm nằm trong ô soạn của Cô Chi, đã điền đúng tên, chưa gửi](evidence/20270102T134342Z-chinh/04-nhap-co-chi.png)
+![Lời hỏi thăm nằm trong ô soạn của Cô Chi, đã điền đúng tên, chưa gửi](evidence/20270102T140235Z-chinh/04-nhap-co-chi.png)
 
 **Bạn sẽ thấy:** Ô soạn ghi “Chào Cô Chi, cảm ơn bạn đã mua ở shop…”. Tin nằm yên trong ô, chưa gửi. Với khách lớn tuổi, bạn nên sửa “bạn” thành “cô”.
 
@@ -72,7 +72,7 @@ Mở phiếu. Ô **Quá bao nhiêu ngày là lâu?** gõ `30`.
 
 Ở cột **Mời?**, gõ `x` cho **Chị Lan** và **Cô Sáu**. Cột **Ngày định nhắn** của hai người đó gõ `05/01`. Ba dòng còn lại để trống.
 
-![Phiếu khách cũ với mốc 30 ngày: 2 người chờ nhắn, 1 người bị loại, 1 người phải hỏi trước](evidence/20270102T134342Z-chinh/05-result.png)
+![Phiếu khách cũ với mốc 30 ngày: 2 người chờ nhắn, 1 người bị loại, 1 người phải hỏi trước](evidence/20270102T140235Z-chinh/05-result.png)
 
 **Bạn sẽ thấy:** **4 khách** quá mốc 30 ngày, nhưng chỉ **2 người** báo **Chờ nhắn**. Chị Hà bị loại vì đã từ chối. Anh Long phải hỏi trước. Anh Tú mới mua 12 ngày, chưa tới mốc.
 
@@ -97,9 +97,9 @@ Trong **Hộp thư**, bấm vào **Anh Bình**. Nhìn dòng chữ ngay trên ô 
 
 Sang phiếu, gõ thêm `x` cho **Chị Hà**.
 
-![Khung chat của Anh Bình báo khách đã từ chối nhận tin chào hàng, ô Tin chào hàng bị khóa](evidence/20270102T134342Z-chinh/06-khach-tu-choi.png)
+![Khung chat của Anh Bình báo khách đã từ chối nhận tin chào hàng, ô Tin chào hàng bị khóa](evidence/20270102T140235Z-chinh/06-khach-tu-choi.png)
 
-**Điều đúng phải xảy ra:** Phần mềm báo **Khách đã từ chối nhận tin chào hàng. Chỉ trả lời điều khách hỏi.** Ô **Tin chào hàng** bị mờ, không tích được. Trên phiếu, dòng Chị Hà báo **Sai: khách đã từ chối**. Xóa dấu `x` đó đi.
+**Điều đúng phải xảy ra:** Phần mềm báo **Khách đã từ chối nhận tin chào hàng. Chỉ trả lời điều khách hỏi.** Ô **Tin chào hàng** bị mờ, không tích được. Trên phiếu, dòng Chị Hà báo **Sai: khách đã từ chối**, **Khách bị loại vì từ chối** từ 1 về 0, và kết quả đổi thành **Phải bỏ người đã từ chối**. Xóa dấu `x` đó đi là phiếu trở lại như trước.
 
 ## Đến lượt bạn (7 phút)
 
