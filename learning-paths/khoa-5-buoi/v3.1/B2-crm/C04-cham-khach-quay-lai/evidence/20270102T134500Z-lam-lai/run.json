@@ -1,0 +1,185 @@
+{
+  "run_id": "20270102T134500Z-lam-lai",
+  "chapter_id": "V3.1.B2.C04",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.1",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "cake",
+    "commit": "a4ee35f4eaf4c01142bc7c3fccafc042d9769b71",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "Shop Hoa Mai: 5 khách mẫu, 2 đơn đã giao trong ngày và 1 khách từ chối nhận tin, nạp bằng chuan-bi.mjs; phiếu có 5 khách cũ với số ngày giả",
+  "phieu_sha": "658f9df149a4b2fc1f71f6599c9d809fe94a76ec476903c0350472a8031c88a5",
+  "kich_ban_sha": "2f1e27f30a4c0ee9047a4b9a3cc1c42ed4c9361281c71cdaddb6742e4c4d0dfd",
+  "started_at": "2027-01-02T13:45:00.317Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "lau-chua-mua",
+      "nhan": "Trên phần mềm: khách 30 ngày chưa mua lại",
+      "value": 0,
+      "unit": "khách"
+    },
+    {
+      "id": "vua-mua",
+      "nhan": "Trên phần mềm: khách mua hôm nay",
+      "value": 2,
+      "unit": "khách"
+    },
+    {
+      "id": "duoc-hoi",
+      "nhan": "Khách mua hôm nay, không từ chối nhận tin",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "nhap",
+      "nhan": "Lời hỏi thăm trong ô soạn",
+      "value": "Đúng tên Cô Chi"
+    },
+    {
+      "id": "da-gui",
+      "nhan": "Tin đã gửi cho khách",
+      "value": 0,
+      "unit": "tin"
+    },
+    {
+      "id": "qua-moc",
+      "nhan": "Trên phiếu: khách quá 30 ngày chưa mua",
+      "value": 4,
+      "unit": "khách"
+    },
+    {
+      "id": "cho-nhan",
+      "nhan": "Khách trong danh sách chờ nhắn",
+      "value": 2,
+      "unit": "khách"
+    },
+    {
+      "id": "bi-loai",
+      "nhan": "Khách bị loại vì từ chối",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "hoi-truoc",
+      "nhan": "Khách phải hỏi trước",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Danh sách chờ đã rõ"
+    }
+  ],
+  "actual": [
+    {
+      "id": "lau-chua-mua",
+      "value": 0,
+      "khop": true
+    },
+    {
+      "id": "vua-mua",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "duoc-hoi",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "nhap",
+      "value": "Đúng tên Cô Chi",
+      "khop": true
+    },
+    {
+      "id": "da-gui",
+      "value": 0,
+      "khop": true
+    },
+    {
+      "id": "qua-moc",
+      "value": 4,
+      "khop": true
+    },
+    {
+      "id": "cho-nhan",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "bi-loai",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "hoi-truoc",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Danh sách chờ đã rõ",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T134500Z-lam-lai/05-result.png",
+      "step": 5,
+      "file": "05-result.png",
+      "sha256": "cecab0926fe61d26e7b701fe4b5767f5e97d53f8f245ad57178e25530957dc57",
+      "raw_sha256": "0fd0abf423fbaab55190b6c796f4726fe1029c5e4b477ac4ba250a71bf79d52e",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T13:45:47.562Z",
+      "alt": "Phiếu khách cũ với mốc 30 ngày: 2 người chờ nhắn, 1 người bị loại, 1 người phải hỏi trước"
+    },
+    {
+      "id": "20270102T134500Z-lam-lai/06-khach-tu-choi.png",
+      "step": "ca-sai",
+      "file": "06-khach-tu-choi.png",
+      "sha256": "321788cde187febfc4c48599bc48e8749b9db96b223b546538d4eff01e6589de",
+      "raw_sha256": "22f30b083ac7c7f5770e8ab8a171ec6f6e0a5ffe9882f7290a7badef420e15ad",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/inbox?conv=01MBBACPSS3067NWK4WT7DAPS8",
+      "at": "2027-01-02T13:46:03.856Z",
+      "alt": "Khung chat của Anh Bình báo khách đã từ chối nhận tin chào hàng, ô Tin chào hàng bị khóa"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Nhắn chào hàng cho khách đã từ chối",
+      "dat": true,
+      "thay": "ô Tin chào hàng bị khóa; máy chủ trả 409: Khách này đã từ chối nhận tin chào hàng."
+    },
+    {
+      "mo_ta": "Mời Chị Hà trên phiếu dù chị đã từ chối",
+      "dat": true,
+      "thay": "Sai: khách đã từ chối; Phải bỏ người đã từ chối"
+    },
+    {
+      "mo_ta": "Mời khách chưa hỏi",
+      "dat": true,
+      "thay": "Chưa hỏi mà đã mời"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T13:46:05.854Z",
+  "elapsed_sec": 66
+}

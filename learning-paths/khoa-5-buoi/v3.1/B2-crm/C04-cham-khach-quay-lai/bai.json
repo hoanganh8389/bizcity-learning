@@ -1,0 +1,45 @@
+{
+ "app": "cake", "phieu": true, "fixture": "Shop Hoa Mai: 5 khách mẫu, 2 đơn đã giao trong ngày và 1 khách từ chối nhận tin, nạp bằng chuan-bi.mjs; phiếu có 5 khách cũ với số ngày giả", "FE": 2,
+ "tra_loi": "Chia khách theo lần mua cuối. Người vừa mua thì hỏi thăm món đã mua, người lâu chưa mua mới mời quay lại. Trước khi soạn lời nào, bỏ người đã từ chối và hỏi trước người chưa rõ ý.",
+ "mo_ta": "Lọc khách theo lần mua cuối, bỏ người từ chối nhận tin, soạn lời hỏi thăm và lập danh sách mời khách cũ quay lại. Bài 15 phút có phiếu mẫu.",
+ "cot_loi": ["duoc-hoi", "da-gui", "cho-nhan"],
+ "mo_dau": "Chị khách mua áo hôm qua nhận được tin “Lâu rồi không gặp chị, ghé shop nhé!”. Còn cô khách quen hai tháng chưa quay lại thì chẳng ai nhắc tới. Cùng một câu gửi cho tất cả, người vừa mua thấy phiền, người cần hỏi thăm lại bị quên.",
+ "claim": "Tôi chọn được đúng khách để hỏi thăm hoặc mời quay lại, và không nhắn người đã từ chối.",
+ "ket_qua": "Bạn có một lời hỏi thăm đang chờ duyệt cho khách vừa mua, và một danh sách chờ gồm 2 khách cũ kèm ngày định nhắn.",
+ "chuan_bi": [
+  "Mở **Open Cake** bản thử, bấm **Danh bạ** (tấm thẻ). Cột **Mua lần cuối** có ngày hôm nay ở dòng **Anh Bình** và **Cô Chi** là đúng. Chưa có thì nhờ người phụ trách lớp nạp đơn mẫu.",
+  "Đơn trên bản thử đều vừa giao hôm nay, nên phần khách vừa mua làm trên phần mềm. Phần khách lâu chưa mua làm trên phiếu, với 5 khách trong một cuốn sổ giả.",
+  "Bài này chỉ soạn, không gửi. Trong ô soạn tin, **Enter là gửi**, nên đừng bấm Enter và đừng bấm nút **Gửi**."
+ ],
+ "steps": [
+  {"tieu_de": "Lọc khách vừa mua", "lam": "Ở **Danh bạ**, bấm ô **Lần mua cuối: tất cả** và chọn thử **30 ngày chưa mua lại**. Danh sách trống, vì đơn nào ở đây cũng mới hôm nay.\n\nBấm lại ô đó, chọn **Chọn khoảng ngày…**. Cả hai ô **Từ** và **đến** đều chọn ngày hôm nay.", "anh": "vua-mua", "thay": "Còn **2 liên hệ**: Anh Bình và Cô Chi. Đây là hai người vừa mua.", "neu_sai": "Vẫn trống thì nhìn ô **đến**: phần mềm còn giữ ngày của lần lọc trước, đổi nó thành hôm nay."},
+  {"tieu_de": "Bỏ người đã từ chối", "lam": "Giữ nguyên ngày, bấm thêm **Bỏ khách từ chối nhận tin** ở hàng trên.", "anh": "bo-tu-choi", "thay": "Còn **1 liên hệ** là Cô Chi. Anh Bình cũng vừa mua, nhưng anh đã nói đừng nhắn quảng cáo, nên mình để anh yên.", "neu_sai": "Vẫn thấy Anh Bình thì nút lọc chưa chuyển màu xanh, bấm lại một lần."},
+  {"tieu_de": "Viết sẵn lời hỏi thăm", "lam": "Bấm **Cài đặt** (bánh răng), kéo xuống mục **Danh mục nhỏ**, bấm ô **Tin nhắn nhanh**, rồi bấm **Thêm**.\n\n- **Tên**: `Hỏi thăm khách vừa mua`\n- **Nội dung**: `Chào {ten_khach}, cảm ơn bạn đã mua ở shop. Đồ mặc có vừa ý không? Cần đổi size thì nhắn shop nhé.`\n\nGõ nguyên chữ `{ten_khach}` kể cả hai dấu ngoặc. Bấm **Lưu**.", "anh": "loi-nhan", "thay": "Danh sách có dòng **Hỏi thăm khách vừa mua**. Lời này hỏi chuyện món đã mua, chưa mời mua thêm."},
+  {"tieu_de": "Chèn cho Cô Chi rồi dừng lại", "lam": "Bấm **Hộp thư** (bong bóng chat), bấm tin của **Cô Chi**. Bấm nút **tia sét** cạnh ô soạn, rồi bấm **Hỏi thăm khách vừa mua**. Đọc lại một lượt.", "anh": "nhap-co-chi", "thay": "Ô soạn ghi “Chào Cô Chi, cảm ơn bạn đã mua ở shop…”. Tin nằm yên trong ô, chưa gửi. Với khách lớn tuổi, bạn nên sửa “bạn” thành “cô”."},
+  {"tieu_de": "Chọn khách cũ để mời quay lại", "lam": "Mở phiếu. Ô **Quá bao nhiêu ngày là lâu?** gõ `30`.\n\nỞ cột **Mời?**, gõ `x` cho **Chị Lan** và **Cô Sáu**. Cột **Ngày định nhắn** của hai người đó gõ `05/01`. Ba dòng còn lại để trống.", "anh": "result", "thay": "**4 khách** quá mốc 30 ngày, nhưng chỉ **2 người** báo **Chờ nhắn**. Chị Hà bị loại vì đã từ chối. Anh Long phải hỏi trước. Anh Tú mới mua 12 ngày, chưa tới mốc."}
+ ],
+ "expected": [
+  {"id": "lau-chua-mua", "nhan": "Trên phần mềm: khách 30 ngày chưa mua lại", "value": 0, "unit": "khách"},
+  {"id": "vua-mua", "nhan": "Trên phần mềm: khách mua hôm nay", "value": 2, "unit": "khách"},
+  {"id": "duoc-hoi", "nhan": "Khách mua hôm nay, không từ chối nhận tin", "value": 1, "unit": "khách"},
+  {"id": "nhap", "nhan": "Lời hỏi thăm trong ô soạn", "value": "Đúng tên Cô Chi"},
+  {"id": "da-gui", "nhan": "Tin đã gửi cho khách", "value": 0, "unit": "tin"},
+  {"id": "qua-moc", "nhan": "Trên phiếu: khách quá 30 ngày chưa mua", "value": 4, "unit": "khách"},
+  {"id": "cho-nhan", "nhan": "Khách trong danh sách chờ nhắn", "value": 2, "unit": "khách"},
+  {"id": "bi-loai", "nhan": "Khách bị loại vì từ chối", "value": 1, "unit": "khách"},
+  {"id": "hoi-truoc", "nhan": "Khách phải hỏi trước", "value": 1, "unit": "khách"},
+  {"id": "ket-qua", "nhan": "Kết quả của phiếu", "value": "Danh sách chờ đã rõ"}
+ ],
+ "ca_sai": {"tieu_de": "nhắn chào hàng cho người đã từ chối", "lam": "Trong **Hộp thư**, bấm vào **Anh Bình**. Nhìn dòng chữ ngay trên ô soạn, rồi thử bấm ô **Tin chào hàng** ở góc phải.\n\nSang phiếu, gõ thêm `x` cho **Chị Hà**.", "anh": "khach-tu-choi", "thay": "Phần mềm báo **Khách đã từ chối nhận tin chào hàng. Chỉ trả lời điều khách hỏi.** Ô **Tin chào hàng** bị mờ, không tích được. Trên phiếu, dòng Chị Hà báo **Sai: khách đã từ chối**. Xóa dấu `x` đó đi."},
+ "tu_lam": {"de": "Shop bạn bán đồ mặc mùa, 30 ngày là quá sớm để gọi là lâu.\n\n1. Trên phiếu, xóa các dấu `x` và ngày. Đổi mốc thành `60`.\n2. Chọn lại người mời, ngày nhắn là `08/01`. Đoán trước: mấy khách quá mốc, mấy khách chờ nhắn, mấy khách phải hỏi trước?\n3. Trên phần mềm, lưu thêm một lời trong **Tin nhắn nhanh**, tên `Mời khách cũ quay lại`. Viết bằng giọng của bạn, có `{ten_khach}`, có một câu cho khách đường từ chối.", "dap_an": "Quá mốc còn **2 khách**: Chị Hà và Cô Sáu. Chị Hà đã từ chối, nên chỉ **1 khách** chờ nhắn là Cô Sáu. **0 khách** phải hỏi trước: Anh Long mới 35 ngày, chưa tới mốc. Kết quả vẫn là **Danh sách chờ đã rõ**.\n\nLời mời ví dụ: `Chào {ten_khach}, lâu rồi shop chưa gặp bạn. Shop có vài mẫu mới, bạn muốn xem ảnh thì nhắn lại nhé. Không tiện nhận tin thì báo shop, shop sẽ dừng.`\n\nDanh sách **Tin nhắn nhanh** giờ có 2 lời, dùng cho hai lúc khác nhau."},
+ "giu_lai": "Giữ phiếu danh sách chờ và hai lời nhắn. Đúng ngày định nhắn, mở phiếu, tự đọc lại từng lời rồi mới gửi. Hai tuần sau mở lại, ghi bên cạnh ai đã thật sự mua lại.",
+ "dieu_kien_dat": ["Người vừa mua và người lâu chưa mua nhận hai lời khác nhau.", "Không có người từ chối nào trong danh sách chờ; người chưa hỏi thì hỏi trước.", "Mỗi người trong danh sách chờ có một ngày định nhắn.", "Chưa có tin nào bị gửi đi."],
+ "luu_y": ["Phần mềm không tự gửi và không tự nhắc tới ngày. Lời nháp và danh sách chờ đều đợi bạn.", "Máy chủ chặn tin được đánh dấu **Tin chào hàng** tới người đã từ chối. Nếu bạn gõ lời mời mà quên đánh dấu, phần mềm hiểu đó là câu trả lời thường. Phần đó vẫn do bạn giữ.", "**Mua lần cuối** chỉ tính đơn đã giao lập trong Open Cake. Đơn bán ở quầy bằng Open Kiot chưa tự sang đây, nên khách mua ở quầy vẫn phải dò sổ."],
+ "lop_phu": [
+  {"hoi": "Bao nhiêu ngày thì gọi là lâu?", "dap": "Tùy món bạn bán. Đồ ăn có thể 10 ngày, quần áo có thể 60 ngày. Nhìn vài khách quen xem họ thường bao lâu mua lại một lần, rồi lấy mốc dài hơn khoảng đó."},
+  {"hoi": "Khách chưa rõ ý thì hỏi thế nào?", "dap": "Hỏi lúc đang nói chuyện sẵn: “Khi có mẫu mới, shop nhắn cho mình được không ạ?”. Khách trả lời rồi thì mở hồ sơ, bấm **Khách đồng ý nhận tin** hoặc **Khách từ chối nhận tin**."},
+  {"hoi": "Mời rồi khách có quay lại không?", "dap": "Không ai hứa trước được. Danh sách này giúp bạn nói đúng người, đúng chuyện. Có hiệu quả hay không thì đếm người mua lại sau hai tuần mới biết."},
+  {"hoi": "Trên shop thật, tôi lọc thẳng người lâu chưa mua được không?", "dap": "Được. Khi đơn trong Open Cake đã có từ nhiều tháng, ô **Lần mua cuối** có sẵn mốc 30, 60, 90 và 180 ngày chưa mua lại. Bấm thêm **Bỏ khách từ chối nhận tin** là ra danh sách để bắt đầu."}
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}
