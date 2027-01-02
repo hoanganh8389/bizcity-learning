@@ -97,7 +97,7 @@ Số đơn vừa bán và ảnh Thẻ kho có số đơn đó. Khi kho lệch, b
 
 - Bạn đọc được số còn lại ngay ở màn bán hàng.
 - Bạn tính đúng số còn lại trước khi mở kho, và chỉ ra được đơn nào làm kho giảm.
-- Bạn thử bán quá số còn và thấy phần mềm chặn.
+- Bạn thử bán quá số còn và thấy phần mềm dừng lại, hạ xuống đúng số còn.
 
 ## Cần nhớ
 
