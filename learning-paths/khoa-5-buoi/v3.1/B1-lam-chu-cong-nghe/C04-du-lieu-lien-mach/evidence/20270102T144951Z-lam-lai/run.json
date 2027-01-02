@@ -1,14 +1,14 @@
 {
-  "run_id": "20270102T142315Z-lam-lai",
+  "run_id": "20270102T144951Z-lam-lai",
   "chapter_id": "V3.1.B1.C04",
   "kind": "lam-lai",
   "curriculum_version": "V3.1",
   "mode": "SIMULATED_WORKSHEET",
   "app": null,
   "fixture": "Phiếu bản đồ dữ liệu: Open Cake, Open Kiot, Open Kế Toán chạy riêng; số lần và số phút là số ví dụ",
-  "phieu_sha": "64ba9597329f2a2e258e763fc4a1292d81816c2a7881fa859c46fac93c1e3e16",
-  "kich_ban_sha": "3022df0a8fae45ce35df5d4f82f3433581bfb0def7300cf93792ab7f0555d13d",
-  "started_at": "2027-01-02T14:23:15.549Z",
+  "phieu_sha": "bb42486f5904936489303d2d62a68075174f447757cbe28b200e4f12a26b6cab",
+  "kich_ban_sha": "c60202d021b05aa8aea211397341e4a8111dab5b9147b3c80d22b347821176ba",
+  "started_at": "2027-01-02T14:49:51.466Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "viewport": "1440x900",
   "expected": [
@@ -90,7 +90,7 @@
   ],
   "shots": [
     {
-      "id": "20270102T142315Z-lam-lai/05-result.png",
+      "id": "20270102T144951Z-lam-lai/05-result.png",
       "step": 5,
       "file": "05-result.png",
       "sha256": "4c42b161d2de3e45de2eef85fbd2a338a5bec0aabc23ee850705df4ea88b45bf",
@@ -100,21 +100,21 @@
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T14:23:25.300Z",
+      "at": "2027-01-02T14:50:01.313Z",
       "alt": "Dò lại một đơn: số đơn và tiền khớp, bản đồ đã xong"
     },
     {
-      "id": "20270102T142315Z-lam-lai/06-tuong-tu-chay.png",
+      "id": "20270102T144951Z-lam-lai/06-tuong-tu-chay.png",
       "step": "ca-sai",
       "file": "06-tuong-tu-chay.png",
-      "sha256": "95efecd68f92349567b57fde3298069382b78b0acd65f421d81f98860899acdd",
+      "sha256": "99c0cd360e7d19768c6a5d13afaf93d06834691988292ede055dc5f858648021",
       "raw_sha256": "80ce9ff16f67b91f868f73a4dafc9cacfa25a1c93d1297186fb0ecbe06c6253e",
       "phien": "ca sai",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T14:23:30.418Z",
+      "at": "2027-01-02T14:50:06.144Z",
       "alt": "Ghi Tự chạy ở dòng tiền bán: phiếu báo bản thử chưa tự chạy"
     }
   ],
@@ -128,6 +128,11 @@
       "mo_ta": "Chép thiếu một số 0",
       "dat": true,
       "thay": "chênh 270000; Lệch; Dò lại đơn bị lệch"
+    },
+    {
+      "mo_ta": "Gõ chữ vào ô số",
+      "dat": true,
+      "thay": "Chỉ gõ chữ số; Chỉ gõ chữ số; Chỉ gõ chữ số"
     }
   ],
   "vai": {
@@ -136,6 +141,6 @@
   },
   "ghi_chu": [],
   "result": "PASS",
-  "ended_at": "2027-01-02T14:23:31.138Z",
+  "ended_at": "2027-01-02T14:50:07.033Z",
   "elapsed_sec": 16
 }

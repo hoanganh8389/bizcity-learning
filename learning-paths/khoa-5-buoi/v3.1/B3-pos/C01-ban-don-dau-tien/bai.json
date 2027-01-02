@@ -38,7 +38,7 @@
   },
   {
    "tieu_de": "Mở lại đơn để kiểm",
-   "lam": "Đóng hộp vừa xong. Trên thanh đầu trang, bấm **Tổng quan**, chọn **Đơn hàng**, rồi bấm vào đúng số đơn vừa ghi.",
+   "lam": "Bấm **✕** để đóng hộp vừa xong. Trên thanh đầu trang, bấm **Tổng quan**, chọn **Đơn hàng**, rồi bấm vào đúng số đơn vừa ghi.",
    "anh": "check",
    "thay": "Đơn còn nguyên: 2 cái Sản phẩm A, 300.000đ."
   }
@@ -79,7 +79,7 @@
   "de": "Bán **3 cái** Sản phẩm A. Khách đưa 500.000đ. Trước khi bấm, tự tính xem đơn bao nhiêu tiền và phải trả lại bao nhiêu. Bán xong, mở lại đơn để kiểm.",
   "dap_an": "Đơn 450.000đ, trả lại khách 50.000đ."
  },
- "giu_lai": "Số đơn bạn vừa tạo và một ảnh chụp hóa đơn. Bài sau dùng lại đơn này để xem kho còn bao nhiêu.",
+ "giu_lai": "Số đơn bạn vừa tạo và một ảnh chụp hóa đơn. Bài sau bạn sẽ bán thêm một đơn để xem kho giảm thế nào.",
  "dieu_kien_dat": [
   "Đơn có số riêng, mở lại được, đúng số lượng và đúng tiền.",
   "Bạn tự tính đúng tiền trả lại trước khi nhìn màn hình.",

@@ -42,15 +42,15 @@ Mở phiếu. Ở dòng **Sản phẩm A**, ô **Món mời thêm** gõ `Túi đ
 
 ### 3. Lưu khách rồi mời thêm túi
 
-Khách thứ hai cũng mua 1 cái `SP-A`. Xin phép khách rồi bấm **+ Thêm khách**, gõ **Số điện thoại** `0900000001`, **Tên khách** `Khách Mẫu 01`, bấm **Lưu khách**.
+Khách thứ hai cũng mua 1 cái `SP-A`. Hỏi khách: “Cho shop lưu số để hỏi thăm hàng đã mua nhé?”. Khách đồng ý rồi mới bấm **+ Thêm khách**, gõ **Số điện thoại** `0900000001`, **Tên khách** `Khách Mẫu 01`, bấm **Lưu khách**.
 
 Đưa `SP-A` vào giỏ, đọc thành tiếng câu mời của bạn. Khách đồng ý thì thêm `SP-B`. Nhấn **F7**, ô **Khách đưa** gõ `200000`, bấm **Xác nhận (Enter)**, rồi bấm **Bán đơn mới (Enter)**.
 
 ![Giỏ của Khách Mẫu 01 có Sản phẩm A và Túi đựng mẫu B, tổng thanh toán 200.000 đồng](evidence/20270102T141820Z-chinh/03-moi-them.png)
 
-**Bạn sẽ thấy:** Trước khi thu tiền, **Tổng thanh toán** từ 150.000 lên 200.000 và khung khách hàng ghi Khách Mẫu 01. Khách nói không thì thôi, bạn vẫn bán như đơn thứ nhất.
+**Bạn sẽ thấy:** Trước khi thu tiền, **Tổng thanh toán** từ 150.000 lên 200.000 và ô **Tên KH** ghi Khách Mẫu 01. Khách nói không thì thôi, bạn vẫn bán như đơn thứ nhất.
 
-**Nếu chưa đúng:** Khung khách hàng đang trống thì gõ số điện thoại vào đó và chọn khách, làm **trước** khi thu tiền.
+**Nếu chưa đúng:** Ô **Tên KH** còn ghi “Bán cho người tiêu dùng” là đơn chưa gắn khách. Gõ số điện thoại vào ô **Khách hàng** rồi chọn khách, làm **trước** khi thu tiền.
 
 ### 4. Xem lại khách đã mua gì
 
@@ -72,7 +72,7 @@ Bấm **Tổng quan**, rồi chọn dòng **Tổng quan**. Để khoảng ngày 
 
 Trên phiếu: **Đơn 1** gõ `150000`, **Đơn 2** gõ `200000` và `x` ở cột bên cạnh. **Số đơn trên phần mềm** gõ `2`, **Một đơn khi chưa mời thêm** gõ `150000`, **Giá mua vào của món mời thêm** gõ `chưa biết`.
 
-Phần khách: gõ `Khách Mẫu 01`, `1 Sản phẩm A, 1 túi, 200.000đ`, `Hỏi thăm hàng đã mua`, và việc sẽ làm `Hỏi túi có vừa không, 09/01`.
+Phần khách: **Tên khách trên phần mềm** gõ `Khách Mẫu 01`. **Khách đã mua gì, hết bao nhiêu** gõ `1 Sản phẩm A, 1 túi, 200.000đ`. **Khách đồng ý cho shop nhắn về việc gì** gõ `Hỏi thăm hàng đã mua`, đúng việc bạn đã hỏi ở bước 3. **Việc sẽ làm và ngày làm** gõ `Hỏi túi có vừa không, 09/01`.
 
 ![Phiếu: trung bình mỗi đơn 175.000 đồng, tăng thêm 25.000, phần khách đã đủ](evidence/20270102T141820Z-chinh/06-check.png)
 
@@ -109,6 +109,8 @@ Cuối cùng, nghĩ về cửa hàng của bạn: ở dòng trống dưới **S�
 <details><summary>Xem đáp án sau khi đã tự làm</summary>
 
 Đơn 3 là 350.000đ, đơn 4 là 150.000đ. **Tổng quan** ghi 4 đơn, 850.000đ. Nhớ sửa **Số đơn trên phần mềm** thành `4`. Trung bình mỗi đơn 212.500đ, tăng thêm 62.500đ.
+
+Đừng nhận hết 62.500đ là nhờ lời mời. Hai túi mời thêm được 100.000đ, chia 4 đơn là 25.000đ. 37.500đ còn lại là vì khách ở đơn 3 tự mua 2 Sản phẩm A.
 
 Món mời kèm của bạn thì không có đáp án chung. Câu mời tốt là câu ngắn, nói rõ món gì, giá bao nhiêu, và món đó thật sự dùng cùng món khách đang cầm.
 

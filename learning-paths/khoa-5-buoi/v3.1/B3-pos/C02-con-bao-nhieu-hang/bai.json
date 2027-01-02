@@ -60,7 +60,7 @@
  "dieu_kien_dat": [
   "Bạn đọc được số còn lại ngay ở màn bán hàng.",
   "Bạn tính đúng số còn lại trước khi mở kho, và chỉ ra được đơn nào làm kho giảm.",
-  "Bạn thử bán quá số còn và thấy phần mềm chặn."
+  "Bạn thử bán quá số còn và thấy phần mềm dừng lại, hạ xuống đúng số còn."
  ],
  "luu_y": [
   "Số trên phần mềm chỉ đúng khi mọi lần nhập, bán và trả hàng đều được ghi vào. Hàng hỏng hay thất lạc phải đếm kho mới biết.",

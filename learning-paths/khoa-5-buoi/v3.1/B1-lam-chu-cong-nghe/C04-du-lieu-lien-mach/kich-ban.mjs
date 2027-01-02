@@ -15,8 +15,10 @@ export default async (t) => {
 };
 export const caSai = async (t) => {
   await dien(t); await t.dien('D4', 'Tự chạy');
-  await t.chup('tuong-tu-chay', 'ca-sai', 'Ghi Tự chạy ở dòng tiền bán: phiếu báo bản thử chưa tự chạy', [o(t, 'A4'), o(t, 'E16')]);
+  await t.chup('tuong-tu-chay', 'ca-sai', 'Ghi Tự chạy ở dòng tiền bán: phiếu báo bản thử chưa tự chạy', [[o(t, 'A4'), o(t, 'E4')], [o(t, 'A14'), o(t, 'B16')]]);
   const c = await t.o('E4'), k = await t.o('B16'); t.saiDung('Tưởng tiền bán tự vào sổ kế toán', c === 'Bản thử chưa tự chạy' && k === 'Xem lại bản đồ', `${c}; ${k}`);
   await t.dien('D4', 'Chép tay'); await t.dien('C13', 30000);
   const e = await t.o('D13'), m = await t.o('E13'), q = await t.o('B16'); t.saiDung('Chép thiếu một số 0', e === 270000 && m === 'Lệch' && q === 'Dò lại đơn bị lệch', `chênh ${e}; ${m}; ${q}`);
+  await t.dien('C13', 300000); await t.dien('C7', '2 phút');
+  const f = await t.o('D7'), g = await t.o('D10'), i = await t.o('B16'); t.saiDung('Gõ chữ vào ô số', [f, g, i].every((x) => x === 'Chỉ gõ chữ số'), `${f}; ${g}; ${i}`);
 };

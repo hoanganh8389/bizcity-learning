@@ -9,15 +9,15 @@
   ["Tiền bán trong ngày, để ghi sổ", "", "", "", "=IF(AND(B4=\"Open Kiot\",C4=\"Open Kế Toán\",D4=\"Chép tay\"),\"Đúng\",IF(D4=\"Tự chạy\",\"Bản thử chưa tự chạy\",\"Xem lại\"))"],
   ["Khách đã mua gì, để chăm lại", "", "", "", "=IF(AND(B5=\"Open Kiot\",C5=\"Open Cake\",D5=\"Chép tay\"),\"Đúng\",IF(D5=\"Tự chạy\",\"Bản thử chưa tự chạy\",\"Xem lại\"))"],
   ["Chỗ đang nhập lại", "Số lần mỗi ngày", "Số phút mỗi lần", "Số phút mỗi ngày", "Chỗ nào tốn nhất"],
-  ["Chép khách sang Open Kiot", "", "", "=ROUND(B7*C7,1)", "=IF(D10=0,\"Chưa điền\",IF(D7=MAX(D7:D9),\"Tốn nhất\",\"-\"))"],
-  ["Chép tiền bán sang Open Kế Toán", "", "", "=ROUND(B8*C8,1)", "=IF(D10=0,\"Chưa điền\",IF(D8=MAX(D7:D9),\"Tốn nhất\",\"-\"))"],
-  ["Ghi lại đơn đã mua vào Open Cake", "", "", "=ROUND(B9*C9,1)", "=IF(D10=0,\"Chưa điền\",IF(D9=MAX(D7:D9),\"Tốn nhất\",\"-\"))"],
-  ["Cộng số phút nhập lại mỗi ngày", "", "", "=ROUND(SUM(D7:D9),1)", ""],
+  ["Chép khách sang Open Kiot", "", "", "=IF(AND(SUM(B7)=B7,SUM(C7)=C7),ROUND(B7*C7,1),\"Chỉ gõ chữ số\")", "=IF(D10=\"Chỉ gõ chữ số\",\"Xem lại\",IF(D10=0,\"Chưa điền\",IF(D7=MAX(D7:D9),\"Tốn nhất\",\"-\")))"],
+  ["Chép tiền bán sang Open Kế Toán", "", "", "=IF(AND(SUM(B8)=B8,SUM(C8)=C8),ROUND(B8*C8,1),\"Chỉ gõ chữ số\")", "=IF(D10=\"Chỉ gõ chữ số\",\"Xem lại\",IF(D10=0,\"Chưa điền\",IF(D8=MAX(D7:D9),\"Tốn nhất\",\"-\")))"],
+  ["Ghi lại đơn đã mua vào Open Cake", "", "", "=IF(AND(SUM(B9)=B9,SUM(C9)=C9),ROUND(B9*C9,1),\"Chỉ gõ chữ số\")", "=IF(D10=\"Chỉ gõ chữ số\",\"Xem lại\",IF(D10=0,\"Chưa điền\",IF(D9=MAX(D7:D9),\"Tốn nhất\",\"-\")))"],
+  ["Cộng số phút nhập lại mỗi ngày", "", "", "=IF(COUNTIF(D7:D9,\"Chỉ gõ chữ số\")>0,\"Chỉ gõ chữ số\",ROUND(SUM(D7:D9),1))", ""],
   ["Dò lại một đơn", "Số ở Open Kiot", "Số ở Open Kế Toán", "Chênh", "Kiểm"],
   ["Số đơn", "", "", "", "=IF(OR(B12=0,C12=0),\"Chưa ghi\",IF(B12=C12,\"Khớp\",\"Lệch\"))"],
-  ["Tiền của đơn (đ)", "", "", "=B13-C13", "=IF(OR(B13=0,C13=0),\"Chưa ghi\",IF(B13=C13,\"Khớp\",\"Lệch\"))"],
+  ["Tiền của đơn (đ)", "", "", "=IF(AND(SUM(B13)=B13,SUM(C13)=C13),B13-C13,\"Chỉ gõ chữ số\")", "=IF(D13=\"Chỉ gõ chữ số\",\"Xem lại\",IF(OR(B13=0,C13=0),\"Chưa ghi\",IF(B13=C13,\"Khớp\",\"Lệch\")))"],
   ["Số dòng bản đồ đúng", "=COUNTIF(E2:E5,\"Đúng\")", "", "", ""],
   ["Số chỗ còn chép tay", "=COUNTIF(D2:D5,\"Chép tay\")", "", "", ""],
-  ["Kết quả", "=IF(B14<4,\"Xem lại bản đồ\",IF(D10=0,\"Ghi số phút nhập lại\",IF(OR(E12=\"Chưa ghi\",E13=\"Chưa ghi\"),\"Dò thử một đơn\",IF(AND(E12=\"Khớp\",E13=\"Khớp\"),\"Bản đồ đã xong\",\"Dò lại đơn bị lệch\"))))", "", "", ""]
+  ["Kết quả", "=IF(B14<4,\"Xem lại bản đồ\",IF(COUNTIF(D7:D13,\"Chỉ gõ chữ số\")>0,\"Chỉ gõ chữ số\",IF(D10=0,\"Ghi số phút nhập lại\",IF(OR(E12=\"Chưa ghi\",E13=\"Chưa ghi\"),\"Dò thử một đơn\",IF(AND(E12=\"Khớp\",E13=\"Khớp\"),\"Bản đồ đã xong\",\"Dò lại đơn bị lệch\")))))", "", "", ""]
  ]
 }

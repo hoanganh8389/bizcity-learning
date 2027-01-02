@@ -9,7 +9,7 @@ async function moHoan(t, so) {
   await hop(t).getByRole('button', { name: 'Hoàn hàng' }).click(); await oHoan(t).waitFor();
 }
 async function hoanMot(t, chup) {
-  const p = t.page; await oHoan(t).fill('1'); await hop(t).getByLabel('Lý do').fill('Khách đổi ý, hàng còn nguyên'); await p.waitForTimeout(400);
+  const p = t.page; await oHoan(t).fill('1'); await hop(t).getByLabel('Lý do').fill('Khách đổi ý, hàng còn nguyên'); await hop(t).getByLabel('Lý do').blur(); await p.waitForTimeout(400);
   if (chup) await chup(); await hop(t).getByRole('button', { name: 'Xác nhận hoàn' }).click(); await p.getByTestId('return-total').waitFor();
 }
 const dong = async (t) => { await hop(t).getByRole('button', { name: 'Đóng', exact: true }).last().click(); await hop(t).waitFor({ state: 'hidden' }); };

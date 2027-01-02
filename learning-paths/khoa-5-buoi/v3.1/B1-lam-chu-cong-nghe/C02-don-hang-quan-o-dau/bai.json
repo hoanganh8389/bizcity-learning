@@ -23,7 +23,7 @@
   },
   {
    "tieu_de": "Tìm đơn bằng số điện thoại",
-   "lam": "Ngay dưới tên cột **SĐT** có một ô nhỏ. Gõ `0900000001` vào đó.",
+   "lam": "Ngay dưới tên cột **SĐT** có một ô nhỏ. Gõ đủ `0900000001` vào đó. Ô này hẹp nên chữ số đầu có thể bị khuất; muốn chắc, nhìn số đầy đủ ở cột SĐT bên dưới.",
    "anh": "tim-don",
    "thay": "Danh sách còn 2 đơn, đều của **Khách Mẫu 01**. Khách không nhớ số đơn cũng không sao, chỉ cần số điện thoại đã cho lúc mua."
   },
