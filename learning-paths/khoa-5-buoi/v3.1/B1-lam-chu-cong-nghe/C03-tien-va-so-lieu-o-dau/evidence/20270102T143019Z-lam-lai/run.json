@@ -1,0 +1,176 @@
+{
+  "run_id": "20270102T143019Z-lam-lai",
+  "chapter_id": "V3.1.B1.C03",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.1",
+  "mode": "APP_LAB",
+  "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt tháng 01/2027: góp 20.000.000đ, mua hàng trả 10.000.000đ, bán 60 cái × 150.000đ cho Khách mẫu Bình, khách trả 3.000.000đ",
+  "kich_ban_sha": "c7be51c4e5db51d4837951e75dfbcd9e657b644d445c76dd24a69cc09d55c61e",
+  "started_at": "2027-01-02T14:30:19.694Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "tien",
+      "nhan": "Ô Tiền ở trang Tổng quan",
+      "value": 13000000,
+      "unit": "đ"
+    },
+    {
+      "id": "phai-thu",
+      "nhan": "Ô Phải thu ở trang Tổng quan",
+      "value": 6000000,
+      "unit": "đ"
+    },
+    {
+      "id": "dau-ky",
+      "nhan": "Tiền mặt đầu kỳ",
+      "value": 20000000,
+      "unit": "đ"
+    },
+    {
+      "id": "thu",
+      "nhan": "Tiền thu từ BH0001",
+      "value": 3000000,
+      "unit": "đ"
+    },
+    {
+      "id": "chi",
+      "nhan": "Tiền chi ở PC0001",
+      "value": 10000000,
+      "unit": "đ"
+    },
+    {
+      "id": "cuoi-ky",
+      "nhan": "Tiền mặt cuối kỳ",
+      "value": 13000000,
+      "unit": "đ"
+    },
+    {
+      "id": "so-cai",
+      "nhan": "Số lượng trên hóa đơn BH0001",
+      "value": 60,
+      "unit": "cái"
+    },
+    {
+      "id": "tien-hang",
+      "nhan": "Tiền hàng trên hóa đơn BH0001",
+      "value": 9000000,
+      "unit": "đ"
+    },
+    {
+      "id": "da-tra",
+      "nhan": "Khách đã trả",
+      "value": 3000000,
+      "unit": "đ"
+    },
+    {
+      "id": "khach-no",
+      "nhan": "Khách mẫu Bình còn nợ",
+      "value": 6000000,
+      "unit": "đ"
+    }
+  ],
+  "actual": [
+    {
+      "id": "tien",
+      "value": 13000000,
+      "khop": true
+    },
+    {
+      "id": "phai-thu",
+      "value": 6000000,
+      "khop": true
+    },
+    {
+      "id": "dau-ky",
+      "value": 20000000,
+      "khop": true
+    },
+    {
+      "id": "thu",
+      "value": 3000000,
+      "khop": true
+    },
+    {
+      "id": "chi",
+      "value": 10000000,
+      "khop": true
+    },
+    {
+      "id": "cuoi-ky",
+      "value": 13000000,
+      "khop": true
+    },
+    {
+      "id": "so-cai",
+      "value": 60,
+      "khop": true
+    },
+    {
+      "id": "tien-hang",
+      "value": 9000000,
+      "khop": true
+    },
+    {
+      "id": "da-tra",
+      "value": 3000000,
+      "khop": true
+    },
+    {
+      "id": "khach-no",
+      "value": 6000000,
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T143019Z-lam-lai/04-cong-no.png",
+      "step": 4,
+      "file": "04-cong-no.png",
+      "sha256": "fe8ae73984c94e954a70eb57bbc6a55ded32a6233762ed0cf6c0be0fe5a43886",
+      "raw_sha256": "89d2fd9873590a43fad2462a8177e19d05205ffef8633598f7d3b8db1c372217",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/bao-cao/cong-no-phai-thu",
+      "at": "2027-01-02T14:30:50.945Z",
+      "alt": "Tổng hợp công nợ phải thu: Khách mẫu Bình còn nợ 6.000.000"
+    },
+    {
+      "id": "20270102T143019Z-lam-lai/05-nham-thang.png",
+      "step": "ca-sai",
+      "file": "05-nham-thang.png",
+      "sha256": "1e84838e986eab0e2d97e70f0e4264e21010164656a95d09406193511124ad27",
+      "raw_sha256": "686229cde95ebc047025146ba66abacd3553ebf170b0443ba55439163b5a8f83",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/quy/so-quy-tien-mat",
+      "at": "2027-01-02T14:31:14.537Z",
+      "alt": "Sổ quỹ xem nhầm tháng 12/2026: không có dòng thu chi nào"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Xem nhầm tháng 12/2026",
+      "dat": true,
+      "thay": "không có phiếu nào; Số tồn cuối kỳ 0"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:31:14.905Z",
+  "elapsed_sec": 55
+}
