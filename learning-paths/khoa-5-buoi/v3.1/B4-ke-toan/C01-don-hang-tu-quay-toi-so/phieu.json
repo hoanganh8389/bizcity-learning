@@ -1,0 +1,16 @@
+{
+ "title": "Phiếu đối chiếu một đơn: quầy và sổ kế toán",
+ "dau": [1, 8],
+ "nhap": ["B2", "C2", "B3", "C3", "B4", "C4", "B5", "C5", "C6"],
+ "gop": {"A8:E8": 24},
+ "rows": [
+  ["Đối chiếu", "Ở quầy (Open Kiot)", "Trong sổ (Open Kế Toán)", "Lệch", "Đọc ở đâu"],
+  ["Số đơn / số chứng từ", "", "", "", "Kiot: hộp Đã chốt đơn. Kế Toán: đầu phiếu bán"],
+  ["Số lượng Sản phẩm A", "", "", "=B3-C3", "Đơn ở quầy và cột SL trên phiếu bán"],
+  ["Tiền hàng (đ)", "", "", "=B4-C4", "Kế Toán: Sổ nhật ký chung, dòng Đơn Kiot"],
+  ["Tiền đã thu (đ)", "", "", "=B5-C5", "Kế Toán: Sổ nhật ký chung, dòng Thu tiền bán hàng"],
+  ["Số chứng từ mang số đơn này", 1, "", "=B6-C6", "Kế Toán: tìm số đơn ở màn Bán hàng, đếm số dòng"],
+  ["Kiểm", "=IF(OR(B3=0,B4=0,B5=0),\"Chưa điền đủ\",IF(C6=0,\"Thiếu chứng từ\",IF(C6>1,\"Trùng chứng từ\",IF(AND(D3=0,D4=0,D5=0),\"Khớp\",\"Lệch\"))))", "", "", ""],
+  ["Mỗi đơn ở quầy phải có đúng một chứng từ trong sổ", "", "", "", ""]
+ ]
+}
