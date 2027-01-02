@@ -28,5 +28,6 @@ export async function chuanBi(gocKiot, khoa, gocKt, matKhau) {
 if (process.argv[1]?.replace(/\\/g, '/').endsWith('C05-kiem-moi-ngay/chuan-bi.mjs')) {
   const [gk, gt] = process.argv.slice(2);
   if (!gk || !gt || !process.env.KIOT_KEY || !process.env.KT_PASSWORD) { console.error("Dùng: KIOT_KEY='...' KT_PASSWORD='...' node chuan-bi.mjs http://127.0.0.1:<cổng Open Kiot> http://127.0.0.1:<cổng Open Kế Toán>"); process.exit(2); }
-  const so = await chuanBi(gk, process.env.KIOT_KEY, gt, process.env.KT_PASSWORD); console.log(`Đã nạp: ba đơn ${so.join(', ')}; bên kế toán có hai chứng từ, thiếu ${so[2]}.`);
+  const so = await chuanBi(gk, process.env.KIOT_KEY, gt, process.env.KT_PASSWORD).catch((e) => { console.error(e.message); process.exitCode = 1; });
+  if (so) console.log(`Đã nạp: ba đơn ${so.join(', ')}; bên kế toán có hai chứng từ, thiếu ${so[2]}.`);
 }

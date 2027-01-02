@@ -4,10 +4,10 @@
 // Chạy "nap" lại không tạo trùng. Lập và hủy bằng đúng chức năng của phần mềm, không sửa cơ sở dữ liệu. Chỉ nhận địa chỉ trên chính máy này.
 // Đã "go" rồi mà muốn dạy lại thì trả bản thử về ban đầu trước: phiếu hủy vẫn để lại dòng ghi âm trong báo cáo chi tiết chi phí.
 import { noi } from '../C01-don-hang-tu-quay-toi-so/chuan-bi.mjs';
-import { CHI } from '../C02-thuc-su-lai-bao-nhieu/chuan-bi.mjs';
 
+// Ba khoản đầu trùng với bài C02.
 /** Khoản giao hàng cố ý có hai phiếu giống hệt nhau: người học phải tự tìm ra và đi hỏi, phần mềm không kết luận hộ. */
-const DU = [...CHI, ['Trả tiền giao hàng', '64174', 500000], ['Mua túi đựng hàng', '64121', 100000]], NGAY = '2027-01-02', CN = 'AV01';
+const DU = [['Trả tiền thuê cửa hàng', '64172', 1200000], ['Trả tiền điện nước', '64173', 300000], ['Trả tiền giao hàng', '64174', 500000], ['Trả tiền giao hàng', '64174', 500000], ['Mua túi đựng hàng', '64121', 100000]], NGAY = '2027-01-02', CN = 'AV01';
 
 export async function chuanBi(goc, matKhau, viec = 'nap') {
   const goi = await noi(goc, matKhau), co = (await goi('GET', `/documents?from=${NGAY}&to=${NGAY}&pageSize=50&branchCode=${CN}`)).filter((d) => d.docType === 'payment' && !['cancelled', 'voided'].includes(d.status));
