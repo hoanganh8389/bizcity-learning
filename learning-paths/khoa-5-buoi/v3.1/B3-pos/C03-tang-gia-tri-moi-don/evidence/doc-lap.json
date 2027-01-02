@@ -1,0 +1,29 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T14:46:54.923Z",
+  "ket_qua": {
+    "don1": 150000,
+    "don2": 200000,
+    "khach_tong_chi": 200000,
+    "so_don": 2,
+    "doanh_thu": 350000,
+    "trung_binh": 175000,
+    "tang_them": 25000,
+    "ket_qua_don": "Đơn trung bình tăng, chưa biết lãi",
+    "ket_qua_khach": "Đủ để chăm lại khách",
+    "ca_sai": "200.000; 1; 200.000; 50.000; Số đơn chưa khớp phần mềm",
+    "tu_lam": "4 đơn, 850.000, trung bình 212.500, tăng 62.500"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Không kẹt ở bước nào."
+  ],
+  "gop_y": [
+    "Phần tự làm dễ hiểu sai: mức tăng 62.500 có phần do khách đơn 3 tự mua 2 Sản phẩm A. Tiền túi chỉ là 100.000 trên 4 đơn, tức 25.000 mỗi đơn. Đáp án cần nói rõ.",
+    "\"Khung khách hàng đang trống\": trên màn khung này vẫn ghi KL, Bán cho người tiêu dùng, chỉ ô tìm khách là trống.",
+    "Bước 6 đưa bốn nội dung phần khách mà không nêu tên ô; dòng \"Khách đồng ý cho shop nhắn về việc gì\" chưa có bước nào hỏi khách.",
+    "Lưu ý độc lập: phiên này mở cả trang một lượt nên đã thấy phần đáp án trước khi làm \"Đến lượt bạn\"; số ở phần đó vẫn đọc từ phần mềm hoặc phiếu, không chép từ đáp án."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T14:46:54.924Z",
+  "ket_qua": {
+    "tra_khach": 150000,
+    "nhap_lai": 1,
+    "kho": 99,
+    "ket_truoc": 800000,
+    "ket_sau": 650000,
+    "doanh_thu": 150000,
+    "phieu": "Đúng cả ba",
+    "ca_sai": "2 hạ còn 1, \"Chỉ còn trả được 1, đã lấy 1.\", vẫn 1 phiếu hoàn",
+    "tu_lam": "trả 100.000, SP-B còn 99, còn trả thêm 1",
+    "thu_ngan": "Tài khoản này không lập được phiếu hoàn, nhờ quản lý."
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Phần Thử làm sai: bấm Tổng quan, Đơn hàng thì hộp chi tiết đơn cũ đang mở sẵn, che danh sách; trang chỉ nói \"Mở lại đơn vừa rồi\". Đoán ra ngay là bấm Hoàn hàng luôn trong hộp đó."
+  ],
+  "gop_y": [
+    "Ảnh 02: ô Lý do hẹp, chữ bị che mất đầu câu.",
+    "Bước 1 có bốn màn nhưng chỉ có ảnh hóa đơn, chưa có ảnh kho 98 và két 800.000.",
+    "Lưu ý độc lập: phiên này mở cả trang một lượt nên đã thấy phần đáp án trước khi làm \"Đến lượt bạn\"; số ở phần đó vẫn đọc từ phần mềm hoặc phiếu, không chép từ đáp án."
+  ]
+}

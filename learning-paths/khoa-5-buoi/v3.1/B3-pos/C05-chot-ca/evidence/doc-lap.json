@@ -1,0 +1,27 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T14:46:54.926Z",
+  "ket_qua": {
+    "doanh_thu": 350000,
+    "tien_mat": 300000,
+    "chuyen_khoan": 50000,
+    "ket_phai_co": 800000,
+    "lech_khi_dem_500k": -300000,
+    "dem_du": 800000,
+    "lech": 0,
+    "so_don": 2,
+    "tong_ds": 350000,
+    "ca_sai": "Đếm tiền trong két theo mệnh giá (két trống thì ghi 0 ở Tiền lẻ khác).; ca vẫn mở",
+    "tu_lam": "bán 350.000, két phải có 400.000, thiếu 50.000"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Không kẹt ở bước nào."
+  ],
+  "gop_y": [
+    "Bước 3: nhãn trên màn có cả \"Tiền mặt bán\" và \"Tiền mặt\" cùng 300.000; trang chưa nói hai dòng là một khoản.",
+    "Lưu ý độc lập: phiên này mở cả trang một lượt nên đã thấy phần đáp án trước khi làm \"Đến lượt bạn\"; số ở phần đó vẫn đọc từ phần mềm hoặc phiếu, không chép từ đáp án."
+  ]
+}

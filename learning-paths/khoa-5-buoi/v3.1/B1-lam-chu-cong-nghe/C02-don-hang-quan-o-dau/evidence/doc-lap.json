@@ -1,0 +1,28 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T14:46:54.914Z",
+  "ket_qua": {
+    "so_don": 4,
+    "tong": 700000,
+    "don_khach_01": 2,
+    "don_mo": 300000,
+    "so_luong_A": 2,
+    "tong_chi": 500000,
+    "quay": "Q1",
+    "doanh_thu_ca": 700000,
+    "hom_qua": "Không có đơn nào trong khoảng lọc.",
+    "tu_lam": "Khách Mẫu 02, 1 Sản phẩm A, 150.000, chuyển khoản; đơn 50.000 là Khách lẻ, không có số điện thoại"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Không kẹt ở bước nào."
+  ],
+  "gop_y": [
+    "Ảnh 02-tim-don: ô lọc SĐT hẹp nên số gõ vào bị che mất chữ số đầu.",
+    "Cuối trang không có liên kết sang bài sau.",
+    "Phiên này cũng đã đọc và chạy nap-don.mjs với vai người phụ trách lớp nên biết trước dữ liệu 4 đơn.",
+    "Lưu ý độc lập: phiên này mở cả trang một lượt nên đã thấy phần đáp án trước khi làm \"Đến lượt bạn\"; số ở phần đó vẫn đọc từ phần mềm hoặc phiếu, không chép từ đáp án."
+  ]
+}

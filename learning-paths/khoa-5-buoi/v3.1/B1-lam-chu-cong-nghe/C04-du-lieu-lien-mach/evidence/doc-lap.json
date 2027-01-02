@@ -1,0 +1,27 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T14:46:54.920Z",
+  "ket_qua": {
+    "dong_dung": 4,
+    "chep_tay": 3,
+    "phut": 44,
+    "ton_nhat": "Chép tiền bán sang Open Kế Toán",
+    "do_don": "Khớp",
+    "ket_qua": "Bản đồ đã xong",
+    "ca_sai": "Bản thử chưa tự chạy; 3; 2; Xem lại bản đồ",
+    "tu_lam": "Lệch; -90.000; Dò lại đơn bị lệch"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Không kẹt khi gõ đúng như trang."
+  ],
+  "gop_y": [
+    "Excel thật (dấu thập phân là chấm): gõ \"0,5\" hoặc \"2 phút\" ở Số phút mỗi lần thì cột Số phút mỗi ngày, Chỗ nào tốn nhất báo #VALUE!; với \"0,5\" ô Kết quả cũng #VALUE!. Phần tự làm mời điền số của cửa hàng mình nên dễ gặp.",
+    "Gõ tiền có dấu chấm \"300.000\" thì Excel này hiểu là 300 mà phiếu vẫn báo Khớp. Trang nên dặn gõ liền, không dấu chấm.",
+    "Ảnh 06: khung đỏ bao từ dòng 4 đến dòng 16, quá rộng, khó thấy dòng đổi.",
+    "Không kiểm câu \"sổ bên Open Kế Toán không tự thay đổi\" vì bài không mở phần mềm.",
+    "Lưu ý độc lập: phiên này mở cả trang một lượt nên đã thấy phần đáp án trước khi làm \"Đến lượt bạn\"; số ở phần đó vẫn đọc từ phần mềm hoặc phiếu, không chép từ đáp án."
+  ]
+}

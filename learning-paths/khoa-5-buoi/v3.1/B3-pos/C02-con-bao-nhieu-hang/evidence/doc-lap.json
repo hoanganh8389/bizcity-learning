@@ -1,0 +1,22 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T14:46:54.922Z",
+  "ket_qua": {
+    "A_truoc": 100,
+    "A_sau": 98,
+    "B": 100,
+    "xuat_theo_don": 2,
+    "ca_sai": "99 → 98 Cái (tồn chỉ còn 98), giỏ 14.700.000, kho vẫn 98",
+    "tu_lam": "SP-B còn 97; 98 → 97 Cái"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Không kẹt ở bước nào."
+  ],
+  "gop_y": [
+    "\"thấy phần mềm chặn\" chưa sát: phần mềm hạ số lượng xuống đúng số còn, rồi mời bấm thanh toán (F7 / F8 / F9) lần nữa (phiên này không bấm tiếp).",
+    "Lưu ý độc lập: phiên này mở cả trang một lượt nên đã thấy phần đáp án trước khi làm \"Đến lượt bạn\"; số ở phần đó vẫn đọc từ phần mềm hoặc phiếu, không chép từ đáp án."
+  ]
+}
