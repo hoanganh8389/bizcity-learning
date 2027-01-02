@@ -1,0 +1,178 @@
+{
+  "run_id": "20270102T141305Z-chinh",
+  "chapter_id": "V3.1.B1.C01",
+  "kind": "chinh",
+  "curriculum_version": "V3.1",
+  "mode": "APP_LAB",
+  "app": {
+    "ten": "cake",
+    "commit": "a4ee35f4eaf4c01142bc7c3fccafc042d9769b71",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "Shop Hoa Mai: 2 khách mẫu có sẵn",
+  "kich_ban_sha": "3d6db04484e9879ec309254f5cf4212eb05774938f73f10f4dd86ddbdcf64248",
+  "started_at": "2027-01-02T14:13:05.914Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "lien-he",
+      "nhan": "Khách trong danh bạ",
+      "value": 2,
+      "unit": "khách"
+    },
+    {
+      "id": "noi-nhan",
+      "nhan": "Số nơi chị Hương từng liên hệ",
+      "value": 2,
+      "unit": "nơi"
+    },
+    {
+      "id": "lan-cham",
+      "nhan": "Số lần trao đổi trong hồ sơ",
+      "value": 3,
+      "unit": "lần"
+    },
+    {
+      "id": "tim-lai",
+      "nhan": "Gõ “huong”, số khách tìm thấy",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "noi-khac",
+      "nhan": "Cỡ của chị Hương khi mở ở trình duyệt khác",
+      "value": "M"
+    }
+  ],
+  "actual": [
+    {
+      "id": "lien-he",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "noi-nhan",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "lan-cham",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "tim-lai",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "noi-khac",
+      "value": "M",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T141305Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "50638e304ddf383e3250c23b9895b9c4a92778213267968d1fcca6a71a334cb2",
+      "raw_sha256": "06bff976599f8b4cc60c26bbe87b507932f80b7885111e076cafd08cf3badb0b",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/contacts",
+      "at": "2027-01-02T14:13:20.664Z",
+      "alt": "Danh bạ của shop có 2 khách: Anh Khoa và Nguyễn Thu Hương"
+    },
+    {
+      "id": "20270102T141305Z-chinh/02-ho-so.png",
+      "step": 2,
+      "file": "02-ho-so.png",
+      "sha256": "b73e293abc5565bef9099f1c6aca0cdee9b8bd474604b07e852e00845e68692f",
+      "raw_sha256": "e28140703fefa8dee8dfea7b03c79504f47bd7eab65468f993ceb47dfed8339c",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/contacts/01MBB0GGDFNXSEJ2D871TWSZRH",
+      "at": "2027-01-02T14:13:23.298Z",
+      "alt": "Hồ sơ Nguyễn Thu Hương: nhắn từ bình luận Facebook và Fanpage, ba lần trao đổi nằm chung một chỗ"
+    },
+    {
+      "id": "20270102T141305Z-chinh/03-ghi-co.png",
+      "step": 3,
+      "file": "03-ghi-co.png",
+      "sha256": "432741f4f4a2a16fe81b5dd1cd80e49ba657c7a2eb4da07d32408d6d810167ed",
+      "raw_sha256": "81b1a4cb3f30213ee75861725ad4f85c9d87b4b8baaf6d727d6a143b4d3510f9",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/contacts/01MBB0GGDFNXSEJ2D871TWSZRH",
+      "at": "2027-01-02T14:13:24.665Z",
+      "alt": "Phiếu Thêm thông tin: loại Cỡ, giá trị M"
+    },
+    {
+      "id": "20270102T141305Z-chinh/04-tim-lai.png",
+      "step": 4,
+      "file": "04-tim-lai.png",
+      "sha256": "142d6d099583d28161cba8a8e050a6560552c4e69ab4691a7a7603954b4d4eae",
+      "raw_sha256": "f9f28a61d0016abb8c03959571f7d440720a9b700870a9d5e56a11676534718c",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/contacts?q=huong",
+      "at": "2027-01-02T14:13:29.024Z",
+      "alt": "Gõ huong vào ô tìm, danh bạ còn đúng một khách là Nguyễn Thu Hương"
+    },
+    {
+      "id": "20270102T141305Z-chinh/05-check.png",
+      "step": 5,
+      "file": "05-check.png",
+      "sha256": "0fdf3d1b812353d245bef671cf99588bc0fb125691ba0cd0701413bb6f85f0ed",
+      "raw_sha256": "f5da80e8bbc2c0e1f4d5b84bb94454487286df59c98c6eda5b61b8b07353e776",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/contacts/01MBB0GGDFNXSEJ2D871TWSZRH",
+      "at": "2027-01-02T14:13:33.402Z",
+      "alt": "Mở lại hồ sơ bằng địa chỉ đã chép, mục Thông tin đã lưu vẫn ghi Cỡ M"
+    },
+    {
+      "id": "20270102T141305Z-chinh/06-quen-bo-loc.png",
+      "step": "ca-sai",
+      "file": "06-quen-bo-loc.png",
+      "sha256": "820a79adbe249a627473d2c6a23cca783bd6d2cf1ae25e3f981619358c9be383",
+      "raw_sha256": "c66fddde176e2b8b9870edae87df1473db0725fd288eaab62c9dda9d523acb1a",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/contacts?consent=denied",
+      "at": "2027-01-02T14:13:48.143Z",
+      "alt": "Còn bật bộ lọc Khách từ chối nhận tin nên danh bạ trống, khách không bị mất"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Để quên bộ lọc rồi tưởng mất khách",
+      "dat": true,
+      "thay": "đang lọc: trống; bỏ lọc: 2 liên hệ"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [
+    "Chưa đăng nhập mà hỏi danh bạ: máy chủ trả 401"
+  ],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:13:50.359Z",
+  "elapsed_sec": 44
+}

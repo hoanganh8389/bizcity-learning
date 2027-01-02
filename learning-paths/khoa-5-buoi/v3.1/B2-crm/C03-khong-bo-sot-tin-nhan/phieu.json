@@ -1,0 +1,133 @@
+{
+ "title": "Việc trả lời khách hôm nay",
+ "dau": [
+  1,
+  8
+ ],
+ "nhap": [
+  "A2",
+  "B2",
+  "C2",
+  "D2",
+  "E2",
+  "A3",
+  "B3",
+  "C3",
+  "D3",
+  "E3",
+  "A4",
+  "B4",
+  "C4",
+  "D4",
+  "E4",
+  "A5",
+  "B5",
+  "C5",
+  "D5",
+  "E5",
+  "A6",
+  "B6",
+  "C6",
+  "D6",
+  "E6",
+  "B8"
+ ],
+ "rows": [
+  [
+   "Khách",
+   "Cần làm gì",
+   "Ai lo",
+   "Hẹn xong trước mấy giờ",
+   "Xong chưa? (x)",
+   "Kiểm"
+  ],
+  [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "=IF(A2=0,\"\",IF(B2=0,\"Thiếu việc\",IF(C2=0,\"Thiếu người lo\",IF(D2=0,\"Thiếu giờ hẹn\",IF(E2=\"x\",\"Xong\",IF(B8=0,\"Đủ\",IF(B8>D2,\"Quá hẹn\",IF(D2-B8<=1,\"Sắp tới hẹn\",\"Còn giờ\"))))))))"
+  ],
+  [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "=IF(A3=0,\"\",IF(B3=0,\"Thiếu việc\",IF(C3=0,\"Thiếu người lo\",IF(D3=0,\"Thiếu giờ hẹn\",IF(E3=\"x\",\"Xong\",IF(B8=0,\"Đủ\",IF(B8>D3,\"Quá hẹn\",IF(D3-B8<=1,\"Sắp tới hẹn\",\"Còn giờ\"))))))))"
+  ],
+  [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "=IF(A4=0,\"\",IF(B4=0,\"Thiếu việc\",IF(C4=0,\"Thiếu người lo\",IF(D4=0,\"Thiếu giờ hẹn\",IF(E4=\"x\",\"Xong\",IF(B8=0,\"Đủ\",IF(B8>D4,\"Quá hẹn\",IF(D4-B8<=1,\"Sắp tới hẹn\",\"Còn giờ\"))))))))"
+  ],
+  [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "=IF(A5=0,\"\",IF(B5=0,\"Thiếu việc\",IF(C5=0,\"Thiếu người lo\",IF(D5=0,\"Thiếu giờ hẹn\",IF(E5=\"x\",\"Xong\",IF(B8=0,\"Đủ\",IF(B8>D5,\"Quá hẹn\",IF(D5-B8<=1,\"Sắp tới hẹn\",\"Còn giờ\"))))))))"
+  ],
+  [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "=IF(A6=0,\"\",IF(B6=0,\"Thiếu việc\",IF(C6=0,\"Thiếu người lo\",IF(D6=0,\"Thiếu giờ hẹn\",IF(E6=\"x\",\"Xong\",IF(B8=0,\"Đủ\",IF(B8>D6,\"Quá hẹn\",IF(D6-B8<=1,\"Sắp tới hẹn\",\"Còn giờ\"))))))))"
+  ],
+  [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Bây giờ là mấy giờ?",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Việc ghi đủ",
+   "=COUNTIF(F2:F6,\"Đủ\")+COUNTIF(F2:F6,\"Xong\")+COUNTIF(F2:F6,\"Quá hẹn\")+COUNTIF(F2:F6,\"Sắp tới hẹn\")+COUNTIF(F2:F6,\"Còn giờ\")",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Việc quá hẹn",
+   "=COUNTIF(F2:F6,\"Quá hẹn\")",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Việc sắp tới hẹn",
+   "=COUNTIF(F2:F6,\"Sắp tới hẹn\")",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Kết quả",
+   "=IF(COUNTIF(F2:F6,\"Thiếu việc\")+COUNTIF(F2:F6,\"Thiếu người lo\")+COUNTIF(F2:F6,\"Thiếu giờ hẹn\")>0,\"Còn việc chưa đủ\",IF(B9=0,\"Chưa có việc nào\",IF(B10>0,\"Có việc quá hẹn, làm trước\",\"Việc nào cũng có người lo và giờ hẹn\")))",
+   "",
+   "",
+   "",
+   ""
+  ]
+ ]
+}

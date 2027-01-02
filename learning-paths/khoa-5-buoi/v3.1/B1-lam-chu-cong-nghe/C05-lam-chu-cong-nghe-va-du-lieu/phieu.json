@@ -1,0 +1,173 @@
+{
+ "title": "Shop đang làm chủ những gì?",
+ "dau": [
+  1,
+  10
+ ],
+ "nhap": [
+  "B2",
+  "C2",
+  "D2",
+  "E2",
+  "F2",
+  "B3",
+  "C3",
+  "D3",
+  "E3",
+  "F3",
+  "B4",
+  "C4",
+  "D4",
+  "E4",
+  "F4",
+  "B5",
+  "C5",
+  "D5",
+  "E5",
+  "F5",
+  "B6",
+  "C6",
+  "D6",
+  "E6",
+  "F6",
+  "B7",
+  "C7",
+  "D7",
+  "E7",
+  "F7",
+  "B8",
+  "C8",
+  "D8",
+  "E8",
+  "F8",
+  "B10"
+ ],
+ "rows": [
+  [
+   "Tài sản",
+   "Ai đứng tên",
+   "Ai vào được",
+   "Bạn đã thấy gì làm bằng chứng",
+   "Trạng thái (Đã kiểm / Chờ)",
+   "Hỏi ai, ngày nào",
+   "Kiểm"
+  ],
+  [
+   "Bản cài phần mềm",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "=IF(OR(B2=0,C2=0),\"Thiếu tên người\",IF(E2=\"Đã kiểm\",IF(D2=0,\"Chưa có bằng chứng\",IF(B2=B10,\"Của mình, đã kiểm\",\"Người khác đứng tên\")),IF(E2=\"Chờ\",IF(F2=0,\"Thiếu ngày hẹn\",\"Chờ kiểm\"),\"Ghi Đã kiểm hoặc Chờ\")))"
+  ],
+  [
+   "Tên miền",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "=IF(OR(B3=0,C3=0),\"Thiếu tên người\",IF(E3=\"Đã kiểm\",IF(D3=0,\"Chưa có bằng chứng\",IF(B3=B10,\"Của mình, đã kiểm\",\"Người khác đứng tên\")),IF(E3=\"Chờ\",IF(F3=0,\"Thiếu ngày hẹn\",\"Chờ kiểm\"),\"Ghi Đã kiểm hoặc Chờ\")))"
+  ],
+  [
+   "Máy chủ",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "=IF(OR(B4=0,C4=0),\"Thiếu tên người\",IF(E4=\"Đã kiểm\",IF(D4=0,\"Chưa có bằng chứng\",IF(B4=B10,\"Của mình, đã kiểm\",\"Người khác đứng tên\")),IF(E4=\"Chờ\",IF(F4=0,\"Thiếu ngày hẹn\",\"Chờ kiểm\"),\"Ghi Đã kiểm hoặc Chờ\")))"
+  ],
+  [
+   "Tài khoản chủ trong phần mềm",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "=IF(OR(B5=0,C5=0),\"Thiếu tên người\",IF(E5=\"Đã kiểm\",IF(D5=0,\"Chưa có bằng chứng\",IF(B5=B10,\"Của mình, đã kiểm\",\"Người khác đứng tên\")),IF(E5=\"Chờ\",IF(F5=0,\"Thiếu ngày hẹn\",\"Chờ kiểm\"),\"Ghi Đã kiểm hoặc Chờ\")))"
+  ],
+  [
+   "Dữ liệu khách",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "=IF(OR(B6=0,C6=0),\"Thiếu tên người\",IF(E6=\"Đã kiểm\",IF(D6=0,\"Chưa có bằng chứng\",IF(B6=B10,\"Của mình, đã kiểm\",\"Người khác đứng tên\")),IF(E6=\"Chờ\",IF(F6=0,\"Thiếu ngày hẹn\",\"Chờ kiểm\"),\"Ghi Đã kiểm hoặc Chờ\")))"
+  ],
+  [
+   "Bản sao lưu",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "=IF(OR(B7=0,C7=0),\"Thiếu tên người\",IF(E7=\"Đã kiểm\",IF(D7=0,\"Chưa có bằng chứng\",IF(B7=B10,\"Của mình, đã kiểm\",\"Người khác đứng tên\")),IF(E7=\"Chờ\",IF(F7=0,\"Thiếu ngày hẹn\",\"Chờ kiểm\"),\"Ghi Đã kiểm hoặc Chờ\")))"
+  ],
+  [
+   "Lần thử lấy lại từ bản sao lưu",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "=IF(OR(B8=0,C8=0),\"Thiếu tên người\",IF(E8=\"Đã kiểm\",IF(D8=0,\"Chưa có bằng chứng\",IF(B8=B10,\"Của mình, đã kiểm\",\"Người khác đứng tên\")),IF(E8=\"Chờ\",IF(F8=0,\"Thiếu ngày hẹn\",\"Chờ kiểm\"),\"Ghi Đã kiểm hoặc Chờ\")))"
+  ],
+  [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Chủ doanh nghiệp là ai?",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Của mình, đã kiểm",
+   "=COUNTIF(G2:G8,\"Của mình, đã kiểm\")",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Người khác đứng tên",
+   "=COUNTIF(G2:G8,\"Người khác đứng tên\")",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Còn chờ kiểm",
+   "=COUNTIF(G2:G8,\"Chờ kiểm\")",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Kết quả",
+   "=IF(B11+B12+B13<7,\"Còn dòng phải điền\",IF(B12>0,\"Có tài sản đứng tên người khác\",IF(B13>0,\"Đủ 7 dòng, còn việc phải hỏi\",\"Đã kiểm đủ 7 dòng\")))",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ ]
+}

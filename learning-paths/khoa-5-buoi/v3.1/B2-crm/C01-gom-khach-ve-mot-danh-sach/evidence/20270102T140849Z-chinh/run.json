@@ -1,0 +1,231 @@
+{
+  "run_id": "20270102T140849Z-chinh",
+  "chapter_id": "V3.1.B2.C01",
+  "kind": "chinh",
+  "curriculum_version": "V3.1",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "cake",
+    "commit": "a4ee35f4eaf4c01142bc7c3fccafc042d9769b71",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "Shop Hoa Mai: 2 khách mẫu có sẵn trên phần mềm, 2 khách ngoài sổ tay do người học thêm",
+  "phieu_sha": "ecb504cdc14d2e2264128d833416f44e41d0f4bbfdff14cbfb616e0e202d2211",
+  "kich_ban_sha": "ab71ef2eb164e64b86b3c4c86b24da77e4f1f314dc54ab625a25603086192ca6",
+  "started_at": "2027-01-02T14:08:49.835Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "ban-dau",
+      "nhan": "Khách có sẵn trong danh bạ",
+      "value": 2,
+      "unit": "khách"
+    },
+    {
+      "id": "sau-them",
+      "nhan": "Khách trong danh bạ sau khi thêm",
+      "value": 4,
+      "unit": "khách"
+    },
+    {
+      "id": "tu-choi-app",
+      "nhan": "Lọc “Khách từ chối nhận tin” trên phần mềm",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "ghi-du",
+      "nhan": "Khách ghi đủ trên phiếu",
+      "value": 4,
+      "unit": "khách"
+    },
+    {
+      "id": "dang-hoi",
+      "nhan": "Khách đang hỏi",
+      "value": 3,
+      "unit": "khách"
+    },
+    {
+      "id": "da-mua",
+      "nhan": "Khách đã mua, có căn cứ",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "duoc-nhan",
+      "nhan": "Khách được nhắn chào hàng",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "phai-hoi",
+      "nhan": "Khách còn phải hỏi",
+      "value": 2,
+      "unit": "khách"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Danh sách dùng được"
+    }
+  ],
+  "actual": [
+    {
+      "id": "ban-dau",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "sau-them",
+      "value": 4,
+      "khop": true
+    },
+    {
+      "id": "tu-choi-app",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "ghi-du",
+      "value": 4,
+      "khop": true
+    },
+    {
+      "id": "dang-hoi",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "da-mua",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "duoc-nhan",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "phai-hoi",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Danh sách dùng được",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T140849Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "50638e304ddf383e3250c23b9895b9c4a92778213267968d1fcca6a71a334cb2",
+      "raw_sha256": "06bff976599f8b4cc60c26bbe87b507932f80b7885111e076cafd08cf3badb0b",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/contacts",
+      "at": "2027-01-02T14:09:15.145Z",
+      "alt": "Danh bạ ban đầu có 2 liên hệ là hai khách đã nhắn tin cho shop"
+    },
+    {
+      "id": "20270102T140849Z-chinh/02-them-khach.png",
+      "step": 2,
+      "file": "02-them-khach.png",
+      "sha256": "1fbe4c91c670c6f9bceddfdbf077398e6b87765f51a6d88d73d06d019fa6389f",
+      "raw_sha256": "1eecce145b64efcdc62fbc64cd549451129d5e32aa7cc0e76732435898abe0ac",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/contacts",
+      "at": "2027-01-02T14:09:16.579Z",
+      "alt": "Phiếu Thêm khách đã gõ tên và số điện thoại của Chị Dung"
+    },
+    {
+      "id": "20270102T140849Z-chinh/03-quyen-nhan.png",
+      "step": 3,
+      "file": "03-quyen-nhan.png",
+      "sha256": "fcfbaae2f931d0e69c2ea4d9ab9acbbb1a813c98bde059f0d68ab5052135844e",
+      "raw_sha256": "180ec5f9d269d7146a5146bd899d0c94eb0253424e96e76f1b131ee5ad5c1964",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/contacts/01MBBBQEHM0DVJ516R05VB2SRH",
+      "at": "2027-01-02T14:09:20.106Z",
+      "alt": "Hồ sơ Chị Dung: mục Nhận tin chào hàng ghi Đồng ý nhận"
+    },
+    {
+      "id": "20270102T140849Z-chinh/04-danh-ba.png",
+      "step": 4,
+      "file": "04-danh-ba.png",
+      "sha256": "81c58f06c2896011fba92ea2bdef8653c35fc209f9a4ea565e19a04acda2d945",
+      "raw_sha256": "9681c407abfc370d7ea373f9e79786bf3c810ed70247f784756209382b176b7e",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/contacts",
+      "at": "2027-01-02T14:09:27.981Z",
+      "alt": "Danh bạ có 4 liên hệ, Anh Phong mang dấu Không nhận tin chào hàng"
+    },
+    {
+      "id": "20270102T140849Z-chinh/05-result.png",
+      "step": 5,
+      "file": "05-result.png",
+      "sha256": "b2ff42e3d6a2641da3cfcf9bbb7773789ec54befd25256fb815233a0484132d7",
+      "raw_sha256": "dc4eb15d2472242fee9f7a6248d75c0cdea59bacf459cffeaec4ed1b10acf0d4",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:09:34.247Z",
+      "alt": "Phiếu có 4 khách đủ nguồn, nhóm và quyền nhắn tin, kết quả Danh sách dùng được"
+    },
+    {
+      "id": "20270102T140849Z-chinh/06-trung-so.png",
+      "step": "ca-sai",
+      "file": "06-trung-so.png",
+      "sha256": "523bdbc9dfb004dce5f50e7e2a4ae26b04d1e9c2f89010ff70b99dd5d12dac3e",
+      "raw_sha256": "7494c691d4db0652fe0922bc7f5e4bad85e26149b36675254abe95210d61ab3d",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/contacts",
+      "at": "2027-01-02T14:10:02.090Z",
+      "alt": "Thêm lại số của Chị Dung dưới tên khác, phần mềm báo số đã là của một khách"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Thêm một khách hai lần bằng cùng số điện thoại",
+      "dat": true,
+      "thay": "nút Thêm mờ đi, danh bạ vẫn 4 liên hệ"
+    },
+    {
+      "mo_ta": "Xếp vào Đã mua khi chưa có căn cứ",
+      "dat": true,
+      "thay": "Chưa có căn cứ đã mua"
+    },
+    {
+      "mo_ta": "Ghi một khách hai dòng trên phiếu",
+      "dat": true,
+      "thay": "Trùng khách; Có khách bị ghi hai lần"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:10:06.894Z",
+  "elapsed_sec": 77
+}

@@ -1,0 +1,42 @@
+{
+ "app": "cake", "phieu": true, "fixture": "Shop Hoa Mai: 2 khách mẫu có sẵn; tên miền hoamai.example, máy chủ may-chu-1.example và tên người là giả", "FE": 2,
+ "tra_loi": "Đăng nhập được chưa có nghĩa là làm chủ. Bạn làm chủ khi tên miền và máy chủ đứng tên mình, có tài khoản chủ, và đã thấy bản sao lưu được thử lấy lại.",
+ "mo_ta": "Kiểm tên miền, máy chủ, tài khoản chủ, dữ liệu và bản sao lưu đang đứng tên ai, ai vào được, còn thiếu bằng chứng gì. Bài 15 phút có phiếu.",
+ "cot_loi": ["cua-minh", "nguoi-khac", "con-cho"],
+ "mo_dau": "Người làm web cho shop đổi số điện thoại. Tên miền sắp hết hạn, bạn gọi nhà cung cấp thì họ hỏi: “Tên miền này đứng tên anh Thành, chị là ai?” Nếu chuyện đó xảy ra sáng mai, bạn còn giữ được những gì?",
+ "claim": "Tôi biết shop đang làm chủ thứ gì, thứ gì còn nằm trong tay người khác.",
+ "ket_qua": "Bạn có phiếu 7 dòng: 4 thứ đã kiểm là của mình, 1 thứ người khác đứng tên, 2 việc phải hỏi kèm tên người và ngày hẹn.",
+ "chuan_bi": [
+  "Mở **Open Cake** bản thử. Trong bài, bạn đóng vai **chị Mai**, chủ shop.",
+  "Hồ sơ giả của shop: tên miền `hoamai.example` ghi đứng tên **anh Thành làm web**. Hóa đơn thuê máy chủ `may-chu-1.example` ghi tên **chị Mai**, còn người giữ chìa khóa là **anh Nam giữ máy**.",
+  "**Đứng tên** là tài sản thuộc về ai trên giấy tờ. **Vào được** là ai có chìa khóa. Hai việc này thường là hai người khác nhau."
+ ],
+ "steps": [
+  {"tieu_de": "Xem ai mang vai Chủ", "lam": "Ở cột biểu tượng bên trái, bấm **Cài đặt** (bánh răng), kéo xuống, bấm **Nhân viên & quyền**.", "anh": "start", "thay": "Có **1 người** mang vai **Chủ**. Trong bài, coi người đó là chị Mai. Shop thật mà thấy tên lạ ở vai này thì phải hỏi ngay."},
+  {"tieu_de": "Xem dữ liệu và phiên bản", "lam": "Bấm **Danh bạ** (tấm thẻ), đọc số liên hệ. Nhìn góc dưới bên phải màn hình, rồi thử tìm một nút để tải danh sách khách về máy.", "anh": "danh-ba", "thay": "Có **2 liên hệ**, góc dưới ghi **Open Backend phiên bản** kèm con số. Màn này chưa có nút xuất hay sao lưu, nên bản sao phải hỏi người giữ máy chủ."},
+  {"tieu_de": "Ghi ba thứ bạn vừa tự thấy", "lam": "Mở phiếu. Ô **Chủ doanh nghiệp là ai?** gõ `Chị Mai`. Điền bốn cột **Ai đứng tên**, **Ai vào được**, **Bằng chứng**, **Trạng thái**:\n\n- **Bản cài phần mềm**: `Chị Mai` · `Anh Nam giữ máy` · `Số phiên bản ở góc dưới` · `Đã kiểm`\n- **Tài khoản chủ trong phần mềm**: `Chị Mai` · `Chị Mai` · `Màn Nhân viên, vai Chủ` · `Đã kiểm`\n- **Dữ liệu khách**: `Chị Mai` · `Chị Mai và anh Nam` · `Danh bạ có 2 khách` · `Đã kiểm`", "anh": "tu-kiem", "thay": "Ba dòng vừa điền báo **Của mình, đã kiểm**. Bốn dòng kia còn báo **Thiếu tên người** vì bạn chưa ghi tới."},
+  {"tieu_de": "Ghi tên miền và máy chủ", "lam": "Theo hồ sơ giả ở phần chuẩn bị:\n\n- **Tên miền**: `Anh Thành làm web` · `Anh Thành làm web` · `Trang quản lý tên miền` · `Đã kiểm`\n- **Máy chủ**: `Chị Mai` · `Anh Nam giữ máy` · `Hóa đơn thuê máy` · `Đã kiểm`", "anh": "ten-mien", "thay": "Máy chủ là của mình. Tên miền báo **Người khác đứng tên**: bạn đã kiểm rồi, và kết quả là nó chưa phải của bạn."},
+  {"tieu_de": "Ghi phần sao lưu rồi đọc kết quả", "lam": "Bạn chưa thấy tệp sao lưu nào, nên hai dòng cuối để trống cột bằng chứng:\n\n- **Bản sao lưu**: `Chị Mai` · `Anh Nam giữ máy` · để trống · `Chờ` · `Anh Nam, 09/01`\n- **Lần thử lấy lại từ bản sao lưu**: gõ giống dòng trên", "anh": "result", "thay": "**4** thứ của mình, **1** thứ người khác đứng tên, **2** việc còn chờ. Kết quả ghi **Có tài sản đứng tên người khác**. Việc đầu tiên là nói chuyện với anh Thành về tên miền."}
+ ],
+ "expected": [
+  {"id": "nguoi-chu", "nhan": "Người mang vai Chủ trên phần mềm", "value": 1, "unit": "người"},
+  {"id": "so-khach", "nhan": "Khách trong danh bạ", "value": 2, "unit": "khách"},
+  {"id": "nut-xuat", "nhan": "Nút xuất hoặc sao lưu ở màn Danh bạ", "value": 0, "unit": "nút"},
+  {"id": "cua-minh", "nhan": "Thứ của mình, đã kiểm", "value": 4, "unit": "thứ"},
+  {"id": "nguoi-khac", "nhan": "Thứ người khác đứng tên", "value": 1, "unit": "thứ"},
+  {"id": "con-cho", "nhan": "Việc còn chờ kiểm", "value": 2, "unit": "việc"},
+  {"id": "ket-qua", "nhan": "Kết quả của phiếu", "value": "Có tài sản đứng tên người khác"}
+ ],
+ "ca_sai": {"tieu_de": "nghe nói có sao lưu rồi ghi Đã kiểm", "lam": "Anh Nam nhắn: “Chị yên tâm, máy sao lưu hằng ngày mà.” Ở dòng **Bản sao lưu**, đổi `Chờ` thành `Đã kiểm`, xóa ô ngày hẹn, vẫn để trống ô bằng chứng.", "anh": "nghe-noi", "thay": "Dòng đó báo **Chưa có bằng chứng**. **Còn chờ kiểm** tụt từ 2 xuống 1, và kết quả đổi thành **Còn dòng phải điền**. Lời nói không lấy lại được dữ liệu. Chỉ ghi **Đã kiểm** khi chính bạn thấy tệp sao lưu và ngày của nó. Trả lại chữ `Chờ` và `Anh Nam, 09/01`."},
+ "tu_lam": {"de": "Một tuần sau có hai tin:\n\n- Anh Thành đã chuyển tên miền. Bạn mở trang quản lý tên miền thấy tên chị Mai, và chính chị Mai đăng nhập được.\n- Anh Nam cho bạn xem tệp sao lưu ngày 08/01, nhưng chưa thử lấy lại lần nào.\n\nSửa hai dòng **Tên miền** và **Bản sao lưu** trên phiếu. Dòng nào phải giữ nguyên **Chờ**? Đoán trước ba con số và dòng kết quả.", "dap_an": "- **Tên miền**: `Chị Mai` · `Chị Mai` · `Trang quản lý tên miền` · `Đã kiểm`\n- **Bản sao lưu**: bằng chứng `Tệp ngày 08/01`, trạng thái `Đã kiểm`\n- **Lần thử lấy lại** vẫn **Chờ**. Có tệp chưa chắc dùng được.\n\nPhiếu ghi **6** thứ của mình, **0** thứ người khác đứng tên, **1** việc còn chờ. Kết quả: **Đủ 7 dòng, còn việc phải hỏi**."},
+ "giu_lai": "Cất phiếu ở nơi chỉ bạn và một người bạn tin mở được. Làm một phiếu thật cho shop trong tuần này, rồi xem lại mỗi quý và mỗi khi đổi người làm web hoặc người giữ máy.",
+ "dieu_kien_dat": ["Đủ 7 dòng, dòng nào cũng có tên người đứng tên và người vào được.", "Chỉ ghi **Đã kiểm** khi chính mắt bạn thấy bằng chứng.", "Mỗi dòng **Chờ** có tên người phải hỏi và ngày hẹn.", "Bạn nói được vì sao đăng nhập được, hay có một tệp Excel, vẫn chưa phải là làm chủ."],
+ "luu_y": ["Xuất một danh sách ra Excel không phải là sao lưu cả hệ thống. Tệp đó để xem lại; nó không dựng lại được phần mềm, tin nhắn, tài khoản và cài đặt.", "Open Cake, Open Kiot và Open Kế Toán hiện cài riêng từng phần mềm, chưa có bộ cài chung. Shop dùng mấy phần mềm thì hỏi máy chủ và bản sao lưu của từng ấy.", "Không ghi mật khẩu vào phiếu này, kể cả khi chỉ mình bạn xem."],
+ "lop_phu": [
+  {"hoi": "Phần mềm mã nguồn mở thì tôi sở hữu cái gì?", "dap": "Bạn có quyền dùng, giữ bản cài và nhờ người khác sửa theo giấy phép đi kèm. Phần thật sự riêng của shop là dữ liệu, tên miền, máy chủ và tài khoản chủ."},
+  {"hoi": "Tôi thuê người giữ máy, vậy có còn làm chủ không?", "dap": "Còn, nếu hợp đồng và hóa đơn đứng tên bạn, bạn có tài khoản chủ, và có người thứ hai lấy lại được dữ liệu từ bản sao lưu. Thuê người làm khác với giao luôn quyền."},
+  {"hoi": "Nên hỏi người giữ máy câu gì?", "dap": "Bốn câu: bản sao lưu gần nhất ngày nào, cất ở đâu ngoài máy chủ, lần gần nhất thử lấy lại là bao giờ, và nếu anh bận thì ai làm thay được?"},
+  {"hoi": "Người khác đang đứng tên miền thì làm sao?", "dap": "Hỏi nhẹ nhàng trước: nhiều người đăng ký hộ cho nhanh, không có ý giữ. Nhờ họ chuyển tên người đăng ký, rồi bạn tự đăng nhập xem lại. Vướng giấy tờ thì hỏi thẳng nơi bán tên miền."}
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

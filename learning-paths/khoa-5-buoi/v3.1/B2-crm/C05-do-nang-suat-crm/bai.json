@@ -1,0 +1,46 @@
+{
+ "app": "cake", "phieu": true, "fixture": "Shop Hoa Mai: 5 khách mẫu đã gắn nhãn, 1 khách từ chối nhận tin, nạp bằng chuan-bi.mjs của bài B2.C04; số phút trên phiếu là số ví dụ", "FE": 2,
+ "tra_loi": "Chọn một việc, làm theo cách cũ rồi cách mới, trên cùng nhóm khách và bấm giờ cả hai. Lấy số khách làm đúng chia số phút, rồi chia hai kết quả cho nhau là ra hệ số.",
+ "mo_ta": "Bấm giờ hai cách xếp 5 khách: đọc từng tin và lọc danh bạ. Tính số khách đúng mỗi phút, hệ số của riêng bạn và lập bảng cơ hội bán hàng.",
+ "cot_loi": ["dung-moi", "loi-moi", "co-hoi"],
+ "mo_dau": "Người bán phần mềm nào cũng nói “nhanh gấp mấy lần”. Nhưng nhanh hơn với ai, làm việc gì, có sai khách nào không? Câu đó chỉ bạn trả lời được, bằng một cái đồng hồ và 5 khách của chính mình.",
+ "claim": "Tôi tự đo được cách mới nhanh hơn cách cũ bao nhiêu, kèm số khách làm đúng và làm sai.",
+ "ket_qua": "Bạn có bảng 5 khách đã xếp xong, trong đó 3 cơ hội bán hàng đều có việc tiếp theo, và hệ số do chính bạn bấm giờ.",
+ "chuan_bi": [
+  "Mở **Open Cake** bản thử, bấm **Danh bạ** (tấm thẻ). Thấy **5 liên hệ** và các nhãn **Đang hỏi**, **Đã mua** là đủ. Thiếu thì nhờ người phụ trách lớp nạp khách mẫu.",
+  "Mở phiếu của bài và để sẵn đồng hồ bấm giờ trên điện thoại.",
+  "Việc cần đo: xếp 5 khách vào ba nhóm. **Cơ hội** là đang hỏi mua và chưa từ chối. **Đã mua** là đã nhận hàng. **Không mời** là đã từ chối nhận tin, dù họ có đang hỏi hay không."
+ ],
+ "steps": [
+  {"tieu_de": "Bấm giờ cách cũ: đọc từng tin", "lam": "Bấm giờ. Mở **Hộp thư** (bong bóng chat), bấm vào từng khách, đọc tin rồi gõ nhóm vào cột **Cách cũ** của phiếu. Chỉ đọc tin, đừng nhìn nhãn màu.\n\nĐủ 5 khách thì dừng đồng hồ, ghi lại số phút. **Nguyễn Thu Hương** có hai dòng trong Hộp thư nhưng chỉ là một khách.", "anh": "cach-cu", "thay": "Cô Chi viết “Cô nhận được áo rồi” nên vào nhóm **Đã mua**. Làm vậy với cả 5 người, cột **Cách cũ** không còn ô trống."},
+  {"tieu_de": "Bấm giờ cách mới: lọc ra cơ hội", "lam": "Bấm giờ lại từ đầu. Mở **Danh bạ**, bấm nhãn **Đang hỏi**, rồi bấm **Bỏ khách từ chối nhận tin**. Gõ `Cơ hội` cho những khách còn lại, ở cột **Cách mới**.", "anh": "co-hoi", "thay": "Còn **3 liên hệ**: Nguyễn Thu Hương, Anh Khoa và Chị An."},
+  {"tieu_de": "Lọc nốt hai nhóm còn lại", "lam": "Bấm lại hai nút vừa bật để tắt. Bấm **Đã mua**, gõ `Đã mua` cho người hiện ra, rồi tắt.\n\nBấm **Khách từ chối nhận tin**, gõ `Không mời` cho người hiện ra. Dừng đồng hồ, ghi số phút.", "anh": "khong-moi", "thay": "**Đã mua** có 1 người là Cô Chi. **Khách từ chối nhận tin** có 1 người là Anh Bình, như trong ảnh."},
+  {"tieu_de": "Soát lại và ghi việc tiếp theo", "lam": "Đồng hồ đã dừng, giờ soát chậm. Mở từng khách xem cả tin lẫn nhãn, gõ nhóm đúng vào cột **Soát lại**.\n\nVới ba khách **Cơ hội**, ghi thêm một việc ở cột **Việc tiếp theo**.", "anh": "bang-co-hoi", "thay": "Cả 5 dòng báo **Đủ**. Đây là bảng cơ hội: ba người đang hỏi, mỗi người một việc để làm ngay."},
+  {"tieu_de": "Điền số phút và đọc hệ số", "lam": "Ở dòng **Số phút bấm giờ**, điền số phút của hai cách. Một phút rưỡi thì gõ `1,5`.\n\nẢnh dưới dùng **số ví dụ** là 5 phút và 2 phút để xem phiếu tính thế nào. Bạn điền số của mình.", "anh": "result", "thay": "Với số ví dụ: cách cũ 5 khách ÷ 5 phút = **1**, cách mới 5 khách ÷ 2 phút = **2,5**. Hệ số là **2,5**. Hệ số của bạn sẽ khác, có khi dưới 1, và vẫn là kết quả đúng.", "neu_sai": "Hệ số báo **Chưa đủ số** là còn thiếu một ô số phút. Hiện **#VALUE!** thì gõ số lẻ bằng dấu chấm: `1.5`."}
+ ],
+ "expected": [
+  {"id": "co-hoi-loc", "nhan": "Lọc ra khách đang hỏi, không từ chối", "value": 3, "unit": "khách"},
+  {"id": "da-mua-loc", "nhan": "Lọc ra khách đã mua", "value": 1, "unit": "khách"},
+  {"id": "tu-choi-loc", "nhan": "Lọc ra khách từ chối nhận tin", "value": 1, "unit": "khách"},
+  {"id": "dung-cu", "nhan": "Cách cũ xếp đúng", "value": 5, "unit": "khách"},
+  {"id": "dung-moi", "nhan": "Cách mới xếp đúng", "value": 5, "unit": "khách"},
+  {"id": "loi-moi", "nhan": "Cách mới xếp sai", "value": 0, "unit": "khách"},
+  {"id": "toc-cu", "nhan": "Ví dụ 5 phút: khách đúng mỗi phút", "value": 1, "unit": "khách"},
+  {"id": "toc-moi", "nhan": "Ví dụ 2 phút: khách đúng mỗi phút", "value": 2.5, "unit": "khách"},
+  {"id": "he-so", "nhan": "Hệ số với số phút ví dụ", "value": 2.5, "unit": "lần"},
+  {"id": "co-hoi", "nhan": "Cơ hội bán hàng trên bảng", "value": 3, "unit": "khách"},
+  {"id": "ket-qua", "nhan": "Kết quả của phiếu", "value": "Đo xong, bảng đã rõ"}
+ ],
+ "ca_sai": {"tieu_de": "nhanh mà xếp sai khách", "lam": "Giả sử bạn vội, ở **Danh bạ** chỉ bấm **Đang hỏi** mà quên **Bỏ khách từ chối nhận tin**. Danh sách ra 4 người, có cả Anh Bình.\n\nTrên phiếu, đổi **Cách mới** của Anh Bình thành `Cơ hội`, số phút cách mới thành `1`.", "anh": "nhanh-ma-sai", "thay": "Mất có 1 phút, nhưng dòng Anh Bình báo **Cách mới xếp sai**. Ở cột **Cách mới**, khách xếp đúng còn 4, xếp sai thành 1. Khách đúng mỗi phút lên 4, trông nhanh hơn hẳn, nhưng hệ số chỉ báo **Sửa lỗi trước** và kết quả là **Cách mới còn xếp sai**. Nhanh mà mời nhầm người đã từ chối thì không tính. Sửa lại thành `Không mời` và trả lại số phút của bạn."},
+ "tu_lam": {"de": "Chị An vừa ghé shop lấy áo len và trả đủ tiền. Chuyện này không có trong tin nhắn, bạn nhớ tính vào cả hai cách.\n\n1. Trong **Hộp thư**, mở Chị An. Ở hàng nhãn phía trên ô soạn, bấm **Đã mua** để bật và bấm **Đang hỏi** để tắt.\n2. Đoán trước: mỗi nhóm giờ có mấy khách?\n3. Xóa các ô vàng trên phiếu. Đo lại cả hai cách, lần này làm **cách mới trước**, cách cũ sau.\n4. Ghi hệ số lần này cạnh hệ số lần trước.", "dap_an": "**Cơ hội** còn **2 khách**: Nguyễn Thu Hương và Anh Khoa. **Đã mua** có **2 khách**: Cô Chi và Chị An. **Không mời** vẫn **1 khách** là Anh Bình.\n\nPhiếu báo **Đo xong, bảng đã rõ** khi cả 5 dòng đều **Đủ**. Hệ số là số của bạn, không có đáp án chung. Muốn thử công thức: 4 phút và 2 phút, cùng đúng 5 khách, phiếu ra 1,25 và 2,5, hệ số **2**."},
+ "giu_lai": "Giữ phiếu này. Cuối tuần, chọn 10 khách thật, đo lại đúng hai cách đó. Ghi đủ bốn số: bao nhiêu khách, bao nhiêu phút, bao nhiêu lỗi, hệ số mấy.",
+ "dieu_kien_dat": ["Hai cách làm trên cùng 5 khách, cùng một người, cùng cách chia nhóm.", "Số phút là số bạn tự bấm giờ, không chép từ ảnh.", "Cách mới không xếp sai khách nào.", "Khách nào là cơ hội cũng có một việc tiếp theo."],
+ "luu_y": ["Phần mềm chưa có báo cáo thời gian xử lý từng khách, nên bài này bấm giờ bằng tay.", "Cách mới chỉ nhanh khi nhãn đã gắn sẵn và gắn đúng. Nếu hôm đó bạn phải ngồi gắn nhãn, cộng cả số phút đó vào cách mới.", "**X10** của buổi này là đích để hướng tới. Hệ số bạn được phép nói với người khác là hệ số bạn đã đo. Nhanh hơn cũng chưa có nghĩa là bán được nhiều hơn."],
+ "lop_phu": [
+  {"hoi": "Đo 5 khách có đủ để tin không?", "dap": "Đủ để biết cách đo, chưa đủ để kết luận. 5 khách thì đọc từng tin cũng nhanh. Hãy đo lại với 20 hoặc 50 khách của shop, khi đó khác biệt mới rõ."},
+  {"hoi": "Sao lần hai phải đổi thứ tự?", "dap": "Làm cách cũ trước thì bạn đã nhớ mặt khách, nên cách sau tự nhiên nhanh hơn. Đổi thứ tự rồi so hai hệ số sẽ công bằng hơn."},
+  {"hoi": "Hệ số ra dưới 1 thì sao?", "dap": "Nghĩa là hôm đó cách mới chậm hơn. Thường do chưa quen nút hoặc nhãn còn thiếu. Ghi lại đúng như vậy, rồi đo lần nữa sau một tuần dùng."},
+  {"hoi": "Có bảng cơ hội rồi, làm gì tiếp?", "dap": "Làm cột **Việc tiếp theo** từ trên xuống. Khách hỏi trước thì trả lời trước. Xong người nào, đổi nhãn người đó, để ngày mai lọc ra là đúng."}
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

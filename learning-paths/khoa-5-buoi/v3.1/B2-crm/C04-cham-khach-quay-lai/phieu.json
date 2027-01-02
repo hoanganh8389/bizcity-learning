@@ -1,0 +1,160 @@
+{
+ "title": "Mời ai quay lại, ngày nào?",
+ "dau": [
+  1,
+  8
+ ],
+ "nhap": [
+  "D2",
+  "E2",
+  "F2",
+  "D3",
+  "E3",
+  "F3",
+  "D4",
+  "E4",
+  "F4",
+  "D5",
+  "E5",
+  "F5",
+  "D6",
+  "E6",
+  "F6",
+  "B9"
+ ],
+ "rows": [
+  [
+   "Khách cũ trong sổ",
+   "Số ngày chưa mua lại",
+   "Món đã mua",
+   "Cho nhắn chào hàng?",
+   "Mời? (x)",
+   "Ngày định nhắn",
+   "Kiểm"
+  ],
+  [
+   "Chị Lan",
+   42,
+   "Áo khoác dạ",
+   "Đồng ý",
+   "",
+   "",
+   "=IF(B9=0,\"Chưa có mốc ngày\",IF(D2=\"Từ chối\",IF(E2=\"x\",\"Sai: khách đã từ chối\",\"Loại, không nhắn\"),IF(B2<=B9,IF(E2=\"x\",\"Chưa tới mốc, bỏ dấu x\",\"Chưa tới mốc\"),IF(D2<>\"Đồng ý\",IF(E2=\"x\",\"Chưa hỏi mà đã mời\",\"Hỏi khách trước\"),IF(E2=\"x\",IF(F2=0,\"Thiếu ngày nhắn\",\"Chờ nhắn\"),\"Lâu chưa mua, chưa chọn\")))))"
+  ],
+  [
+   "Anh Tú",
+   12,
+   "Áo thun",
+   "Đồng ý",
+   "",
+   "",
+   "=IF(B9=0,\"Chưa có mốc ngày\",IF(D3=\"Từ chối\",IF(E3=\"x\",\"Sai: khách đã từ chối\",\"Loại, không nhắn\"),IF(B3<=B9,IF(E3=\"x\",\"Chưa tới mốc, bỏ dấu x\",\"Chưa tới mốc\"),IF(D3<>\"Đồng ý\",IF(E3=\"x\",\"Chưa hỏi mà đã mời\",\"Hỏi khách trước\"),IF(E3=\"x\",IF(F3=0,\"Thiếu ngày nhắn\",\"Chờ nhắn\"),\"Lâu chưa mua, chưa chọn\")))))"
+  ],
+  [
+   "Chị Hà",
+   65,
+   "Váy hoa",
+   "Từ chối",
+   "",
+   "",
+   "=IF(B9=0,\"Chưa có mốc ngày\",IF(D4=\"Từ chối\",IF(E4=\"x\",\"Sai: khách đã từ chối\",\"Loại, không nhắn\"),IF(B4<=B9,IF(E4=\"x\",\"Chưa tới mốc, bỏ dấu x\",\"Chưa tới mốc\"),IF(D4<>\"Đồng ý\",IF(E4=\"x\",\"Chưa hỏi mà đã mời\",\"Hỏi khách trước\"),IF(E4=\"x\",IF(F4=0,\"Thiếu ngày nhắn\",\"Chờ nhắn\"),\"Lâu chưa mua, chưa chọn\")))))"
+  ],
+  [
+   "Cô Sáu",
+   80,
+   "Áo len",
+   "Đồng ý",
+   "",
+   "",
+   "=IF(B9=0,\"Chưa có mốc ngày\",IF(D5=\"Từ chối\",IF(E5=\"x\",\"Sai: khách đã từ chối\",\"Loại, không nhắn\"),IF(B5<=B9,IF(E5=\"x\",\"Chưa tới mốc, bỏ dấu x\",\"Chưa tới mốc\"),IF(D5<>\"Đồng ý\",IF(E5=\"x\",\"Chưa hỏi mà đã mời\",\"Hỏi khách trước\"),IF(E5=\"x\",IF(F5=0,\"Thiếu ngày nhắn\",\"Chờ nhắn\"),\"Lâu chưa mua, chưa chọn\")))))"
+  ],
+  [
+   "Anh Long",
+   35,
+   "Quần kaki",
+   "Chưa hỏi",
+   "",
+   "",
+   "=IF(B9=0,\"Chưa có mốc ngày\",IF(D6=\"Từ chối\",IF(E6=\"x\",\"Sai: khách đã từ chối\",\"Loại, không nhắn\"),IF(B6<=B9,IF(E6=\"x\",\"Chưa tới mốc, bỏ dấu x\",\"Chưa tới mốc\"),IF(D6<>\"Đồng ý\",IF(E6=\"x\",\"Chưa hỏi mà đã mời\",\"Hỏi khách trước\"),IF(E6=\"x\",IF(F6=0,\"Thiếu ngày nhắn\",\"Chờ nhắn\"),\"Lâu chưa mua, chưa chọn\")))))"
+  ],
+  [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Đặt mốc",
+   "Số",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Quá bao nhiêu ngày là lâu?",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Khách quá mốc",
+   "=IF(B9=0,0,IF(B2>B9,1,0)+IF(B3>B9,1,0)+IF(B4>B9,1,0)+IF(B5>B9,1,0)+IF(B6>B9,1,0))",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Khách chờ nhắn",
+   "=COUNTIF(G2:G6,\"Chờ nhắn\")",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Khách bị loại vì từ chối",
+   "=COUNTIF(G2:G6,\"Loại, không nhắn\")",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Khách phải hỏi trước",
+   "=COUNTIF(G2:G6,\"Hỏi khách trước\")",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Kết quả",
+   "=IF(COUNTIF(G2:G6,\"Sai: khách đã từ chối\")>0,\"Phải bỏ người đã từ chối\",IF(B9=0,\"Chưa có mốc ngày\",IF(COUNTIF(G2:G6,\"Chưa tới mốc, bỏ dấu x\")+COUNTIF(G2:G6,\"Chưa hỏi mà đã mời\")+COUNTIF(G2:G6,\"Thiếu ngày nhắn\")+COUNTIF(G2:G6,\"Lâu chưa mua, chưa chọn\")>0,\"Xem lại cột Mời và ngày nhắn\",IF(B11=0,\"Chưa có ai để mời\",\"Danh sách chờ đã rõ\"))))",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ ],
+ "chu": [
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6"
+ ]
+}

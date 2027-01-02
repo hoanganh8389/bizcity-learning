@@ -1,0 +1,238 @@
+{
+  "run_id": "20270102T140431Z-chinh",
+  "chapter_id": "V3.1.B2.C03",
+  "kind": "chinh",
+  "curriculum_version": "V3.1",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "cake",
+    "commit": "a4ee35f4eaf4c01142bc7c3fccafc042d9769b71",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "Shop Hoa Mai: 2 khách mẫu có sẵn và 3 khách nạp bằng nap-khach.mjs của bài B2.C02, cả 5 người đang chờ trả lời",
+  "phieu_sha": "7cc37a46fb8d4847d952098f5b803417d2a563d8d587d37578a4012155b52732",
+  "kich_ban_sha": "f3426adbf5c49f45b90a7f0898eed6ddae6b21d6b348740306222708a10858c6",
+  "started_at": "2027-01-02T14:04:31.737Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "dang-cho",
+      "nhan": "Khách đang chờ trả lời",
+      "value": 5,
+      "unit": "khách"
+    },
+    {
+      "id": "nguoi-lo",
+      "nhan": "Người giữ hội thoại của chị Hương",
+      "value": "Chủ shop (dev)"
+    },
+    {
+      "id": "cua-toi",
+      "nhan": "Khách trong mục Của tôi",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "con-nhap",
+      "nhan": "Lời nháp sau khi đóng trang và mở lại",
+      "value": "Còn nguyên"
+    },
+    {
+      "id": "da-gui",
+      "nhan": "Tin đã gửi cho chị Hương",
+      "value": 0,
+      "unit": "tin"
+    },
+    {
+      "id": "viec-du",
+      "nhan": "Việc ghi đủ trên phiếu",
+      "value": 3,
+      "unit": "việc"
+    },
+    {
+      "id": "sap-toi",
+      "nhan": "Lúc 15 giờ: việc sắp tới hẹn",
+      "value": 1,
+      "unit": "việc"
+    },
+    {
+      "id": "qua-hen",
+      "nhan": "Lúc 17 giờ: việc quá hẹn",
+      "value": 1,
+      "unit": "việc"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Lúc 17 giờ: kết quả của phiếu",
+      "value": "Có việc quá hẹn, làm trước"
+    }
+  ],
+  "actual": [
+    {
+      "id": "dang-cho",
+      "value": 5,
+      "khop": true
+    },
+    {
+      "id": "nguoi-lo",
+      "value": "Chủ shop (dev)",
+      "khop": true
+    },
+    {
+      "id": "con-nhap",
+      "value": "Còn nguyên",
+      "khop": true
+    },
+    {
+      "id": "cua-toi",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "da-gui",
+      "value": 0,
+      "khop": true
+    },
+    {
+      "id": "viec-du",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "sap-toi",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "qua-hen",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Có việc quá hẹn, làm trước",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T140431Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "f4bbd2ed1a390e26af9dce083e3c3f41f1375fa5b754ae81560f9643bdd193c2",
+      "raw_sha256": "5fc4dc003c4c2cd2f3bd869403b11d298346314c089866af2c7cab7efaeb688a",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/inbox?filter=unanswered&conv=01MBB0GGPN3VFJNV4WVXJF9W26",
+      "at": "2027-01-02T14:04:46.948Z",
+      "alt": "Mục Chờ trả lời có 5 khách, người chờ lâu nhất là Nguyễn Thu Hương ở trên cùng"
+    },
+    {
+      "id": "20270102T140431Z-chinh/02-giao-viec.png",
+      "step": 2,
+      "file": "02-giao-viec.png",
+      "sha256": "7b8fbe47006c18ed1ea8cebdbc57929d9bf18733a8b4d02a5164965c0e7a10a1",
+      "raw_sha256": "d39e6b48e56bf1237568d9fecc2a6cc0c0a341dfa7a3bb5f42e87a56dcb80980",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/inbox?filter=unanswered&conv=01MBB0GGPN3VFJNV4WVXJF9W26",
+      "at": "2027-01-02T14:04:48.223Z",
+      "alt": "Hộp Giao hội thoại để chọn người lo cho chị Hương"
+    },
+    {
+      "id": "20270102T140431Z-chinh/03-ghi-chu.png",
+      "step": 3,
+      "file": "03-ghi-chu.png",
+      "sha256": "296622625d8d59ca3c19bfac41f8c9151815d3e5fbcac5e1f210f9b7824488d8",
+      "raw_sha256": "46c92e89df4b01095ec6d87affd46ac1d4b67f2b646b3d47c46a2f16451a6e2a",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/inbox?filter=unanswered&conv=01MBB0GGPN3VFJNV4WVXJF9W26",
+      "at": "2027-01-02T14:04:50.778Z",
+      "alt": "Ghi chú nội bộ màu vàng nêu việc cần làm và giờ hẹn 16 giờ"
+    },
+    {
+      "id": "20270102T140431Z-chinh/04-ban-nhap.png",
+      "step": 4,
+      "file": "04-ban-nhap.png",
+      "sha256": "025853b707d53d5376c592b2e6ca481cf6ae572fa2f1e2ccbbbdc03734d31114",
+      "raw_sha256": "320247b39c910478e68494c18d8e562290fa42fa7ce841bbe541948661aadf28",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/inbox?filter=unanswered&conv=01MBB0GGPN3VFJNV4WVXJF9W26",
+      "at": "2027-01-02T14:04:52.129Z",
+      "alt": "Lời nháp nằm trong ô soạn, chưa gửi"
+    },
+    {
+      "id": "20270102T140431Z-chinh/05-check.png",
+      "step": 5,
+      "file": "05-check.png",
+      "sha256": "11bfab796d06002fcd07c453b2d604ad79ce718fce7f6fa7979f4419daa1d1ad",
+      "raw_sha256": "0b9187921fd9dcf8b8e42827ee75d313d59ab212e06533de493bb30c5cf8120f",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/inbox?filter=mine&conv=01MBB0GGPN3VFJNV4WVXJF9W26",
+      "at": "2027-01-02T14:05:02.283Z",
+      "alt": "Mở lại mục Của tôi: lời nháp vẫn trong ô soạn, khung chat chưa có tin mới"
+    },
+    {
+      "id": "20270102T140431Z-chinh/06-result.png",
+      "step": 6,
+      "file": "06-result.png",
+      "sha256": "702fb869fe5b37a773f2944179d46479ca8cc0e483d0fb7b786ed68a0107f572",
+      "raw_sha256": "ebde0eb665ab839152ec8db55d3076f2ccb18924d98c4702778b4256e21634df",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:05:09.112Z",
+      "alt": "Phiếu lúc 17 giờ: việc của chị Hương báo Quá hẹn vì hẹn trước 16 giờ"
+    },
+    {
+      "id": "20270102T140431Z-chinh/07-thieu-hen.png",
+      "step": "ca-sai",
+      "file": "07-thieu-hen.png",
+      "sha256": "c3dd902a3b6d6b50b4e2126f8b7fe7ccd1f8f178e07f3820d3eaf233a4af6759",
+      "raw_sha256": "193cd662c1a76165efa8c5423b427ad12dc95c22b8609faf90c57489544f7704",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:05:24.421Z",
+      "alt": "Việc trả lời chị Hương chưa có giờ hẹn, phiếu báo Thiếu giờ hẹn"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Giao việc mà quên giờ hẹn",
+      "dat": true,
+      "thay": "Thiếu giờ hẹn; việc đủ 2, quá hẹn 0, sắp tới 2; Còn việc chưa đủ"
+    },
+    {
+      "mo_ta": "Có hẹn mà không ai lo",
+      "dat": true,
+      "thay": "Thiếu người lo"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:05:27.405Z",
+  "elapsed_sec": 56
+}
