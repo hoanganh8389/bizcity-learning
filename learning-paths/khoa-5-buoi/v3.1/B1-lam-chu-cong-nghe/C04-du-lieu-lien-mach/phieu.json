@@ -1,0 +1,23 @@
+{
+ "title": "Bản đồ dữ liệu của cửa hàng",
+ "dau": [1, 6, 11],
+ "nhap": ["B2", "C2", "D2", "B3", "C3", "D3", "B4", "C4", "D4", "B5", "C5", "D5", "B7", "C7", "B8", "C8", "B9", "C9", "B12", "C12", "B13", "C13"],
+ "rows": [
+  ["Dữ liệu nào?", "Đang nằm ở", "Cần dùng tiếp ở", "Đi bằng cách nào (Chép tay / Tự chạy)", "Kiểm"],
+  ["Tên, số điện thoại khách hỏi mua", "", "", "", "=IF(AND(B2=\"Open Cake\",C2=\"Open Kiot\",D2=\"Chép tay\"),\"Đúng\",IF(D2=\"Tự chạy\",\"Bản thử chưa tự chạy\",\"Xem lại\"))"],
+  ["Số hàng đã bán, để trừ kho", "", "", "", "=IF(AND(B3=\"Open Kiot\",C3=\"Open Kiot\",D3=\"Tự chạy\"),\"Đúng\",\"Xem lại\")"],
+  ["Tiền bán trong ngày, để ghi sổ", "", "", "", "=IF(AND(B4=\"Open Kiot\",C4=\"Open Kế Toán\",D4=\"Chép tay\"),\"Đúng\",IF(D4=\"Tự chạy\",\"Bản thử chưa tự chạy\",\"Xem lại\"))"],
+  ["Khách đã mua gì, để chăm lại", "", "", "", "=IF(AND(B5=\"Open Kiot\",C5=\"Open Cake\",D5=\"Chép tay\"),\"Đúng\",IF(D5=\"Tự chạy\",\"Bản thử chưa tự chạy\",\"Xem lại\"))"],
+  ["Chỗ đang nhập lại", "Số lần mỗi ngày", "Số phút mỗi lần", "Số phút mỗi ngày", "Chỗ nào tốn nhất"],
+  ["Chép khách sang Open Kiot", "", "", "=ROUND(B7*C7,1)", "=IF(D10=0,\"Chưa điền\",IF(D7=MAX(D7:D9),\"Tốn nhất\",\"-\"))"],
+  ["Chép tiền bán sang Open Kế Toán", "", "", "=ROUND(B8*C8,1)", "=IF(D10=0,\"Chưa điền\",IF(D8=MAX(D7:D9),\"Tốn nhất\",\"-\"))"],
+  ["Ghi lại đơn đã mua vào Open Cake", "", "", "=ROUND(B9*C9,1)", "=IF(D10=0,\"Chưa điền\",IF(D9=MAX(D7:D9),\"Tốn nhất\",\"-\"))"],
+  ["Cộng số phút nhập lại mỗi ngày", "", "", "=ROUND(SUM(D7:D9),1)", ""],
+  ["Dò lại một đơn", "Số ở Open Kiot", "Số ở Open Kế Toán", "Chênh", "Kiểm"],
+  ["Số đơn", "", "", "", "=IF(OR(B12=0,C12=0),\"Chưa ghi\",IF(B12=C12,\"Khớp\",\"Lệch\"))"],
+  ["Tiền của đơn (đ)", "", "", "=B13-C13", "=IF(OR(B13=0,C13=0),\"Chưa ghi\",IF(B13=C13,\"Khớp\",\"Lệch\"))"],
+  ["Số dòng bản đồ đúng", "=COUNTIF(E2:E5,\"Đúng\")", "", "", ""],
+  ["Số chỗ còn chép tay", "=COUNTIF(D2:D5,\"Chép tay\")", "", "", ""],
+  ["Kết quả", "=IF(B14<4,\"Xem lại bản đồ\",IF(D10=0,\"Ghi số phút nhập lại\",IF(OR(E12=\"Chưa ghi\",E13=\"Chưa ghi\"),\"Dò thử một đơn\",IF(AND(E12=\"Khớp\",E13=\"Khớp\"),\"Bản đồ đã xong\",\"Dò lại đơn bị lệch\"))))", "", "", ""]
+ ]
+}
