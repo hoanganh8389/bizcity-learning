@@ -93,7 +93,7 @@ Tháng vắng khách, cửa hàng chỉ dư 800 nghìn. Đổi **Tiền dư mỗ
 
 ## Đến lượt bạn (7 phút)
 
-Thử cách pha trộn (số mẫu): vay 3.000.000đ và chủ góp 2.000.000đ cùng lúc. Lưu một bản sao của phiếu rồi làm hai việc. (1) Ở dòng **4. Vay tiền** của bảng đầu, gõ đè: tiền mặt, mình nợ, vốn của chủ mỗi ô bao nhiêu thì cột Kiểm báo Khớp? (2) Vay 3.000.000đ trả trong 6 tháng, lãi và phí 80.000đ mỗi tháng, cửa hàng dư 500.000đ mỗi tháng: trả nổi không? Kéo ra 10 tháng, lãi và phí mỗi tháng vẫn vậy, thì sao?
+Thử cách pha trộn (số mẫu): vay 3.000.000đ và chủ góp 2.000.000đ cùng lúc. Lưu một bản sao của phiếu rồi làm hai việc. (1) Ở dòng **4. Vay tiền** của bảng đầu, gõ đè: tiền mặt, mình nợ, vốn của chủ mỗi ô bao nhiêu thì cột Kiểm báo Khớp? Ô vốn của chủ ở dòng **Mấy cách làm số này tăng lên** sẽ thành 2, vậy là đúng. (2) Vay 3.000.000đ trả trong 6 tháng, lãi và phí 80.000đ mỗi tháng, cửa hàng dư 500.000đ mỗi tháng: trả nổi không? Kéo ra 10 tháng, lãi và phí mỗi tháng vẫn vậy, thì sao?
 
 <details><summary>Xem đáp án sau khi đã tự làm</summary>
 
