@@ -1,4 +1,4 @@
-// Dựng và trả ba hệ thử về dữ liệu gốc. Chỉ đụng CSDL có tên bắt đầu bằng mã của hệ thử (blp2-kiot, blv3-cake, blp3-ketoan).
+// Dựng và trả ba hệ thử về dữ liệu gốc. Chỉ đụng CSDL có tên bắt đầu bằng mã của hệ thử (blp2-kiot, blv3-cake, blp3-ketoan; Kế Toán bản 2 là blp4-ketoan, cổng 18089).
 // Dùng: node tools/v3/lab.mjs <kiot|cake|ketoan> <goc|reset> [số bản] [vai Kiot]   · cần LAB_ROOT = thư mục chứa các bản clone kiot, cake, okt061.
 import { execFileSync, spawn } from 'node:child_process';
 import { existsSync, openSync, readFileSync, writeFileSync } from 'node:fs';
@@ -6,31 +6,31 @@ import { join } from 'node:path';
 
 export const ROOT = process.env.LAB_ROOT;
 const HE = {
-  kiot: { thuMuc: 'kiot', db: 'blp2-kiot-db-1', user: 'kiot', csdl: (n) => `kiot_lab_${n}`, nguon: 'kiot', web: (n) => 5740 + n, api: (n) => 8740 + n },
-  cake: { thuMuc: 'cake', db: 'blv3-cake-db-1', user: 'cake', csdl: () => 'cake', nguon: 'cake', web: () => 18110 },
-  ketoan: { thuMuc: 'okt061', db: 'blp3-ketoan-db-1', user: 'ketoan', csdl: () => 'ketoan', nguon: 'ketoan', web: () => 18088 },
+  kiot: { thuMuc: 'kiot', db: () => 'blp2-kiot-db-1', user: 'kiot', csdl: (n) => `kiot_lab_${n}`, nguon: 'kiot', web: (n) => 5740 + n, api: (n) => 8740 + n },
+  cake: { thuMuc: 'cake', db: () => 'blv3-cake-db-1', user: 'cake', csdl: () => 'cake', nguon: 'cake', web: () => 18110 },
+  ketoan: { thuMuc: 'okt061', db: (n) => `blp${n + 2}-ketoan-db-1`, user: 'ketoan', csdl: () => 'ketoan', nguon: 'ketoan', web: (n) => 18087 + n },
 };
 export const he = (ten) => HE[ten] ?? (() => { throw new Error(`Không có hệ thử ${ten}`); })();
 export const diaChi = (ten, n = 1) => `http://127.0.0.1:${he(ten).web(n)}`;
 export const env = (ten) => Object.fromEntries(readFileSync(join(ROOT, he(ten).thuMuc, '.env'), 'utf8').split(/\r?\n/).map((l) => l.match(/^([A-Z_0-9]+)=(.*)$/)).filter(Boolean).map((m) => [m[1], m[2].replace(/^"|"$/g, '')]));
 export const commit = (ten) => execFileSync('git', ['-C', join(ROOT, he(ten).thuMuc), 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
-const sql = (h, ...cau) => execFileSync('docker', ['exec', h.db, 'psql', '-q', '-v', 'ON_ERROR_STOP=1', '-U', h.user, '-d', 'postgres', ...cau.flatMap((c) => ['-c', c])], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+const sql = (h, n, ...cau) => execFileSync('docker', ['exec', h.db(n), 'psql', '-q', '-v', 'ON_ERROR_STOP=1', '-U', h.user, '-d', 'postgres', ...cau.flatMap((c) => ['-c', c])], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
 // Kiot bản 4 trở lên: có tài khoản thật (chủ, quản lý, thu ngân) và màn đăng nhập; bản 1–3 chạy bằng khoá máy dev.
 const coTaiKhoan = (n) => n >= 4;
 const goc = (ten, n = 1) => `${he(ten).nguon}_goc${ten === 'kiot' && coTaiKhoan(n) ? '_nd' : ''}`;
 
 /** Chụp CSDL đang chạy thành bản gốc. */
-export function luuGoc(ten, tu, n = 1) { const h = he(ten); sql(h, `DROP DATABASE IF EXISTS ${goc(ten, n)} WITH (FORCE)`, `SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname='${tu ?? h.nguon}'`, `CREATE DATABASE ${goc(ten, n)} TEMPLATE ${tu ?? h.nguon}`); }
+export function luuGoc(ten, tu, n = 1) { const h = he(ten); sql(h, n, `DROP DATABASE IF EXISTS ${goc(ten, n)} WITH (FORCE)`, `SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname='${tu ?? h.nguon}'`, `CREATE DATABASE ${goc(ten, n)} TEMPLATE ${tu ?? h.nguon}`); }
 const cho = async (url) => { for (let i = 0; i < 200; i++) { if (await fetch(url, { signal: AbortSignal.timeout(2000) }).then((r) => r.ok, () => false)) return; await new Promise((x) => setTimeout(x, 400)); } throw new Error(`${url} không lên`); };
 const tepPid = (n) => join(ROOT, 'lab', `kiot-${n}.json`);
 const docPid = (n) => (existsSync(tepPid(n)) ? JSON.parse(readFileSync(tepPid(n), 'utf8')) : {});
 /** Trả hệ thử về bản gốc: dừng máy chủ, chép lại CSDL, bật lại. Xoá CSDL khi máy chủ còn chạy làm nó tắt giữa chừng. */
 export async function reset(ten, n = 1, vai) {
-  const h = he(ten), d = h.csdl(n), chep = () => sql(h, `DROP DATABASE IF EXISTS ${d} WITH (FORCE)`, `CREATE DATABASE ${d} TEMPLATE ${goc(ten, n)}`);
+  const h = he(ten), d = h.csdl(n), chep = () => sql(h, n, `DROP DATABASE IF EXISTS ${d} WITH (FORCE)`, `CREATE DATABASE ${d} TEMPLATE ${goc(ten, n)}`);
   if (ten === 'kiot') { const cu = docPid(n); if (cu.api) try { process.kill(cu.api); } catch { /* đã tắt */ } await new Promise((x) => setTimeout(x, 300)); chep(); await moKiot(n, vai); return; }
-  const api = h.db.replace('-db-', '-api-');
+  const api = h.db(n).replace('-db-', '-api-');
   execFileSync('docker', ['stop', '-t', '3', api], { stdio: 'ignore' }); chep(); execFileSync('docker', ['start', api], { stdio: 'ignore' });
-  await cho(`${diaChi(ten)}/api/v1/system/health/ready`);
+  await cho(`${diaChi(ten, n)}/api/v1/system/health/ready`);
 }
 /** Bật một bản Kiot riêng cho từng lane: CSDL, cổng API và cổng web riêng. Web đang chạy thì giữ nguyên. */
 async function moKiot(n, vai = 'owner') {
