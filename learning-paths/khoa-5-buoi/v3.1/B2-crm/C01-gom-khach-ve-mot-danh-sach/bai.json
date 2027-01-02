@@ -1,0 +1,44 @@
+{
+ "app": "cake", "phieu": true, "fixture": "Shop Hoa Mai: 2 khách mẫu có sẵn trên phần mềm, 2 khách ngoài sổ tay do người học thêm", "FE": 2,
+ "tra_loi": "Khách nhắn Zalo hay Facebook thì tự vào danh bạ, khách trong sổ tay thì bạn thêm bằng số điện thoại. Với mỗi người, ghi thêm ba điều: biết shop từ đâu, đang hỏi hay đã mua, và có cho nhắn tin chào hàng không.",
+ "mo_ta": "Gom khách từ Zalo, Facebook, sổ tay và điện thoại nhân viên về một danh sách, không trùng người, biết rõ ai cho phép nhắn tin. Bài 15 phút.",
+ "cot_loi": ["sau-them", "duoc-nhan", "ket-qua"],
+ "mo_dau": "Nhân viên bán hàng xin nghỉ, và số của khách quen nằm hết trong điện thoại của bạn ấy. Phần còn lại ở Zalo, ở Facebook, ở cuốn sổ cạnh quầy. Ngay tối nay, bạn kể được tên bao nhiêu khách của mình?",
+ "claim": "Tôi gom được khách từ nhiều nơi về một danh sách của shop, mỗi người một lần.",
+ "ket_qua": "Bạn có 4 khách trong danh bạ của shop và một phiếu ghi rõ từng người đến từ đâu, đang hỏi hay đã mua, có cho nhắn tin chào hàng không.",
+ "chuan_bi": [
+  "Mở **Open Cake** bản thử, bấm **Danh bạ** (tấm thẻ). Thấy **2 liên hệ** là đúng. Nhiều hơn thì nhờ người phụ trách lớp trả bản thử về ban đầu.",
+  "Coi như shop có thêm hai khách nằm ngoài phần mềm. **Chị Dung**, trong sổ tay ở quầy, đã mua và đồng ý nhận tin. **Anh Phong**, trong điện thoại nhân viên, đang hỏi hàng và không muốn nhận tin chào hàng.",
+  "Tên và số trong bài đều là giả. Đừng gõ khách thật vào bản thử."
+ ],
+ "steps": [
+  {"tieu_de": "Xem ai đã có sẵn", "lam": "Ở cột biểu tượng bên trái, bấm **Danh bạ** (tấm thẻ). Nhìn dòng đếm dưới danh sách.", "anh": "start", "thay": "Có **2 liên hệ**: Anh Khoa và Nguyễn Thu Hương. Hai người này từng nhắn cho shop nên phần mềm tự ghi vào."},
+  {"tieu_de": "Thêm khách trong sổ tay", "lam": "Bấm **Thêm khách**. Ô **Tên khách** gõ `Chị Dung`, ô **Số điện thoại** gõ `0909 000 101`, ô **Email** để trống. Bấm **Thêm**.", "anh": "them-khach", "thay": "Hồ sơ **Chị Dung** mở ra, có số 0909000101.", "neu_sai": "Nút **Thêm** còn mờ thì đọc dòng chữ nhỏ dưới ô Email: thường là thiếu số, hoặc số gõ chưa đủ 10 chữ số."},
+  {"tieu_de": "Ghi khách có cho nhắn tin không", "lam": "Ngay trong hồ sơ Chị Dung, tìm mục **Nhận tin chào hàng** ở cột trái, bấm **Khách đồng ý nhận tin**.", "anh": "quyen-nhan", "thay": "Chữ **Chưa rõ** đổi thành **Đồng ý nhận**. Với khách thật, chỉ bấm nút này sau khi bạn đã hỏi họ."},
+  {"tieu_de": "Thêm người không muốn nhận tin", "lam": "Bấm **Danh bạ**, bấm **Thêm khách**, gõ `Anh Phong` và `0909 000 102`, bấm **Thêm**. Trong hồ sơ, bấm **Khách từ chối nhận tin**. Bấm **Danh bạ** để quay lại.", "anh": "danh-ba", "thay": "Danh bạ có **4 liên hệ**. Cạnh tên Anh Phong có dấu **Không nhận tin chào hàng**. Bạn vẫn giữ anh trong danh sách để không ai nhắn nhầm."},
+  {"tieu_de": "Ghi nguồn và nhóm vào phiếu", "lam": "Mở phiếu, gõ 4 dòng, mỗi dòng theo thứ tự các cột:\n\n- `Anh Khoa` · `Zalo: Anh Khoa - sỉ HN` · `Zalo của shop` · `Đang hỏi` · để trống · `Chưa hỏi`\n- `Nguyễn Thu Hương` · `Facebook: Thu Hương` · `Bình luận Facebook` · `Đang hỏi` · để trống · `Chưa hỏi`\n- `Chị Dung` · `0909 000 101` · `Sổ tay ở quầy` · `Đã mua` · `Hóa đơn 28/12` · `Đồng ý`\n- `Anh Phong` · `0909 000 102` · `Điện thoại nhân viên` · `Đang hỏi` · để trống · `Từ chối`\n\nGõ số điện thoại có dấu cách như trên để Excel không xóa mất số 0 ở đầu.", "anh": "result", "thay": "Cả 4 dòng báo **Đủ**: 3 người đang hỏi, 1 người đã mua. Hiện chỉ **1 người** được nhắn chào hàng, còn 2 người phải hỏi. Chưa hỏi thì chưa phải là đồng ý."}
+ ],
+ "expected": [
+  {"id": "ban-dau", "nhan": "Khách có sẵn trong danh bạ", "value": 2, "unit": "khách"},
+  {"id": "sau-them", "nhan": "Khách trong danh bạ sau khi thêm", "value": 4, "unit": "khách"},
+  {"id": "tu-choi-app", "nhan": "Lọc “Khách từ chối nhận tin” trên phần mềm", "value": 1, "unit": "khách"},
+  {"id": "ghi-du", "nhan": "Khách ghi đủ trên phiếu", "value": 4, "unit": "khách"},
+  {"id": "dang-hoi", "nhan": "Khách đang hỏi", "value": 3, "unit": "khách"},
+  {"id": "da-mua", "nhan": "Khách đã mua, có căn cứ", "value": 1, "unit": "khách"},
+  {"id": "duoc-nhan", "nhan": "Khách được nhắn chào hàng", "value": 1, "unit": "khách"},
+  {"id": "phai-hoi", "nhan": "Khách còn phải hỏi", "value": 2, "unit": "khách"},
+  {"id": "ket-qua", "nhan": "Kết quả của phiếu", "value": "Danh sách dùng được"}
+ ],
+ "ca_sai": {"tieu_de": "một khách ghi hai lần", "lam": "Trong cuốn sổ còn một dòng “Dung áo len”, cùng số với Chị Dung. Ở **Danh bạ**, bấm **Thêm khách**, gõ `Dung áo len` và `0909000101`, rồi bấm **Thêm**.", "anh": "trung-so", "thay": "Phần mềm báo số này **đã là của một khách trong danh bạ, nên không tạo thêm**, và nút **Thêm** mờ đi. Bấm **Mở khách đó** sẽ ra đúng hồ sơ Chị Dung. Hai cái tên, một con người: nếu thêm được, bạn sẽ nhắn chị hai lần. Bấm **Huỷ**."},
+ "tu_lam": {"de": "Trong sổ tay còn **Cô Mai**, số `0909 000 103`, có hóa đơn ngày 30/12, chưa ai hỏi cô có muốn nhận tin không.\n\n1. Thêm Cô Mai vào danh bạ. Mục **Nhận tin chào hàng** nên bấm nút nào?\n2. Ghi Cô Mai vào dòng 6 của phiếu, đủ 6 cột.\n3. Đoán trước: danh bạ có mấy liên hệ? Phiếu có mấy người đã mua, mấy người được nhắn chào hàng, mấy người còn phải hỏi?", "dap_an": "1. Không bấm nút nào. Chưa hỏi thì để nguyên **Chưa rõ**.\n\n2. `Cô Mai` · `0909 000 103` · `Sổ tay ở quầy` · `Đã mua` · `Hóa đơn 30/12` · `Chưa hỏi`.\n\n3. Danh bạ có **5 liên hệ**. Phiếu có **2 người đã mua**, vẫn chỉ **1 người** được nhắn chào hàng, **3 người** còn phải hỏi. Mua rồi không có nghĩa là đồng ý nhận tin."},
+ "giu_lai": "Lưu phiếu vào thư mục của shop. Mỗi lần gặp khách mới ở quầy, thêm vào danh bạ và phiếu ngay trong ngày, rồi tranh thủ hỏi: “Khi có mẫu mới, shop nhắn cho mình được không ạ?”",
+ "dieu_kien_dat": ["Danh bạ có đủ 4 khách, không ai bị ghi hai lần.", "Khách nào cũng có nguồn và nhóm; người xếp vào **Đã mua** phải có căn cứ.", "Bạn chỉ ra được ai được nhắn chào hàng, ai phải hỏi trước, ai không nhắn."],
+ "luu_y": ["Danh bạ chưa có ô ghi khách đến từ đâu. Khách thêm tay cũng chưa gắn được nhãn nhóm, vì nhãn gắn trong khung chat. Nguồn và nhóm vì thế nằm trên phiếu.", "Phiếu và phần mềm không tự nối với nhau. Đổi một bên thì sửa bên kia.", "Phần mềm nhận ra khách trùng nhờ số điện thoại hoặc email, không nhờ tên. Một người vừa nhắn Facebook vừa đọc số ở quầy có thể nằm thành hai hồ sơ."],
+ "lop_phu": [
+  {"hoi": "Tôi có nên chép hết cuốn sổ cũ vào không?", "dap": "Bắt đầu từ khách mua gần đây và khách đang hỏi. Mỗi ngày chép thêm một ít. Người bạn không còn nhớ là ai, hoặc không có lý do gì để liên hệ, thì để lại trong sổ."},
+  {"hoi": "Số khách trong điện thoại nhân viên thì sao?", "dap": "Xin bạn ấy bàn giao những khách liên hệ vì việc mua bán ở shop, không lấy danh bạ riêng. Từ nay, khách mới của shop thì ghi thẳng vào danh bạ chung."},
+  {"hoi": "Một người có hai hồ sơ thì gộp thế nào?", "dap": "Trong hồ sơ khách có mục **Có thể là cùng người**. Nếu phần mềm gợi ý đúng, bấm **Ghép…** và xác nhận. Chỉ ghép khi bạn biết chắc; trùng tên chưa đủ. Ghép nhầm thì tách lại được trong 30 ngày."},
+  {"hoi": "Khách từ chối rồi thì có nên xóa đi không?", "dap": "Giữ lại. Xóa đi, lần sau có người thêm lại rồi nhắn nhầm. Khách từ chối tin chào hàng vẫn được trả lời khi họ chủ động hỏi."}
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}
