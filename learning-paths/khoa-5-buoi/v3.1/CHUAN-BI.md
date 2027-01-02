@@ -26,7 +26,7 @@ Thấy “Đã đủ 5 khách mẫu và 3 nhãn.” là xong. Chạy lại khôn
 
 ## Các bài B2.C03, B2.C04, B2.C05
 
-Sau bài B2.C01, trả Open Cake về dữ liệu ban đầu: bài đó thêm khách, còn các bài sau cần đúng 5 khách mẫu.
+Sau bài B2.C01, trả Open Cake về dữ liệu ban đầu: bài đó thêm khách, còn các bài sau cần đúng 5 khách mẫu. Trả xong, mỗi máy phải mở cửa sổ ẩn danh mới: cửa sổ đang mở từ trước sẽ báo phiên đã hết hạn và tải lại trang không đủ.
 
 - **B2.C03:** chạy lại lệnh `nap-khach.mjs` ở trên.
 - **B2.C04 và B2.C05:** chạy đúng ngày học, vì đơn mẫu mang ngày chạy lệnh:
