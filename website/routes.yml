@@ -1,21 +1,6 @@
-# Đề xuất, chưa đối chiếu với đường dẫn đang có trên bizcity.vn và chưa xuất bản.
+# Đường dẫn đã dựng ở open-hub (nhánh feat/dao-tao), chờ chủ duyệt, chưa xuất bản.
 status: PROPOSED
 routes:
-  - { path: /dao-tao/, source: website/public-copy.md }
-  - { path: /dao-tao/khoa-5-buoi/, source: learning-paths/khoa-5-buoi/v3/README.md }
-  - { path: "/dao-tao/khoa-5-buoi/[buoi]/[bai]/", source: learning-paths/khoa-5-buoi/v3/registry.json }
-  - { path: /dao-tao/lam-chu-cong-nghe/, source: curriculum/index.yml }
-  - { path: /dao-tao/ownership/, source: curriculum/V00-ownership/README.md }
-  - { path: /dao-tao/setup/, source: curriculum/V01-setup/README.md }
-  - { path: /dao-tao/connect/, source: curriculum/V02-connect/README.md }
-  - { path: /dao-tao/business-flow/, source: curriculum/V03-business-flow/README.md }
-  - { path: /dao-tao/controls-automation/, source: curriculum/V04-controls-automation/README.md }
-  - { path: /dao-tao/identity-mastery/, source: curriculum/V05-identity-mastery/README.md }
-  - { path: "/dao-tao/thuc-hanh/[small-win-slug]/", source: smallwins/ }
-  - { path: /dao-tao/lo-trinh/cua-hang/, source: learning-paths/chu-cua-hang.md }
-  - { path: /dao-tao/lo-trinh/chuoi-ban-le/, source: learning-paths/chuoi-ban-le.md }
-  - { path: /dao-tao/lo-trinh/chu-doanh-nghiep/, source: learning-paths/chu-doanh-nghiep.md }
-  - { path: /dao-tao/lo-trinh/ke-toan/, source: learning-paths/ke-toan.md }
-  - { path: /dao-tao/chuyen-giao/, source: null }
-  - { path: /dao-tao/thu-vien/, source: templates/ }
-  - { path: /dao-tao/tien-do/, source: governance/SCOREBOARD.md }
+  - { path: /dao-tao/, source: learning-paths/khoa-5-buoi/v3.1/web.json }
+  - { path: "/dao-tao/[buoi]/", source: learning-paths/khoa-5-buoi/v3.1/registry.json }
+  - { path: "/dao-tao/[buoi]/[bai]/", source: learning-paths/khoa-5-buoi/v3.1/registry.json }
