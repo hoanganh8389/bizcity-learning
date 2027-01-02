@@ -1,5 +1,5 @@
 {
-  "run_id": "20270102T141333Z-chinh",
+  "run_id": "20270102T143749Z-chinh",
   "chapter_id": "V3.1.B5.C06",
   "kind": "chinh",
   "curriculum_version": "V3.1",
@@ -7,8 +7,8 @@
   "app": null,
   "fixture": "Phiếu kế hoạch 30 ngày từ 01/02/2027: tiền 13.000.000đ, khách nợ 6.000.000đ, dự phòng 2.000.000đ, vay thử 5.000.000đ trả 1.100.000đ trong tuần 4. Số giả.",
   "phieu_sha": "fbba5f9cb7b763000acb3233570b8fd04754d63017a700fee4dd80344940adf2",
-  "kich_ban_sha": "35ffe4e5f0817ffb38cc40e77f970527588a7c79b4ea618772d00a6bcb082cee",
-  "started_at": "2027-01-02T14:13:33.021Z",
+  "kich_ban_sha": "07852bc60a220ad3da8e0902399b4e6bcab2081786902c3a20fe9a86768e9ac7",
+  "started_at": "2027-01-02T14:37:49.317Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "viewport": "1440x900",
   "expected": [
@@ -92,7 +92,7 @@
   ],
   "shots": [
     {
-      "id": "20270102T141333Z-chinh/01-start.png",
+      "id": "20270102T143749Z-chinh/01-start.png",
       "step": 1,
       "file": "01-start.png",
       "sha256": "1bc06726fedf4aa96a7561a0df15f69dca8ff64d9d488b9ed7509c0ddf544f64",
@@ -102,11 +102,11 @@
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T14:13:36.822Z",
+      "at": "2027-01-02T14:37:52.231Z",
       "alt": "Phần đầu kế hoạch: nhập 100 cái, tiền 13.000.000, khách nợ 6.000.000, dự phòng 2.000.000"
     },
     {
-      "id": "20270102T141333Z-chinh/02-bon-tuan.png",
+      "id": "20270102T143749Z-chinh/02-bon-tuan.png",
       "step": 2,
       "file": "02-bon-tuan.png",
       "sha256": "d494be47c588c62d10c1b93f4f5e009c1f7287935701d6587c8cc8af1d0b8e4f",
@@ -116,11 +116,11 @@
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T14:13:40.166Z",
+      "at": "2027-01-02T14:37:54.933Z",
       "alt": "Bốn tuần nếu đúng kế hoạch: còn lại 11.000.000, 7.000.000, 6.000.000, 2.900.000"
     },
     {
-      "id": "20270102T141333Z-chinh/03-khach-cham.png",
+      "id": "20270102T143749Z-chinh/03-khach-cham.png",
       "step": 3,
       "file": "03-khach-cham.png",
       "sha256": "3ec65abe0d3eaa90d7ba2a688ac9896011b72f55e9f9b2cce1b65333177a1b27",
@@ -130,11 +130,11 @@
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T14:13:41.324Z",
+      "at": "2027-01-02T14:37:56.085Z",
       "alt": "Nếu khách chưa trả nợ, tuần 4 còn âm 100.000, kết luận Có tuần hết tiền"
     },
     {
-      "id": "20270102T141333Z-chinh/04-result.png",
+      "id": "20270102T143749Z-chinh/04-result.png",
       "step": 4,
       "file": "04-result.png",
       "sha256": "464f164e7550ff026f7fe458a65a23932c2f80660a1e37a12477094485123da5",
@@ -144,25 +144,25 @@
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T14:13:42.774Z",
+      "at": "2027-01-02T14:37:57.502Z",
       "alt": "Nhập 70 cái: khách chưa trả nợ thì tuần 4 vẫn còn 2.900.000, đủ chi và giữ được dự phòng"
     },
     {
-      "id": "20270102T141333Z-chinh/05-check.png",
+      "id": "20270102T143749Z-chinh/05-check.png",
       "step": 5,
       "file": "05-check.png",
-      "sha256": "e0465253ee71b82d2b58ea61a56d37b318a5cac1a4baafd3123777e1b2be25b0",
+      "sha256": "f3f4808bb3b02b98b3c9351bf4e3d86b890b74f9bf7e86db5fa880f20277086c",
       "raw_sha256": "a94ee137ea763557e959ee40948dedca8981878385bdca34c0314dbfcadea6cf",
       "phien": "bài",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T14:13:46.143Z",
+      "at": "2027-01-02T14:37:59.687Z",
       "alt": "Người lo, hạn của ba việc và ba con số nhìn lại vào ngày thứ 30"
     },
     {
-      "id": "20270102T141333Z-chinh/06-quen-tra.png",
+      "id": "20270102T143749Z-chinh/06-quen-tra.png",
       "step": "ca-sai",
       "file": "06-quen-tra.png",
       "sha256": "8efab485198ee51b88a642357fdef7e54dcc363f3089f619e32e3ee041ecce73",
@@ -172,7 +172,7 @@
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T14:13:55.010Z",
+      "at": "2027-01-02T14:38:04.925Z",
       "alt": "Xoá khoản phải trả: tuần 4 tăng lên 7.000.000 nhưng kết luận nhắc chưa ghi tiền phải trả"
     }
   ],
@@ -199,6 +199,6 @@
   },
   "ghi_chu": [],
   "result": "PASS",
-  "ended_at": "2027-01-02T14:14:00.973Z",
-  "elapsed_sec": 28
+  "ended_at": "2027-01-02T14:38:08.721Z",
+  "elapsed_sec": 19
 }

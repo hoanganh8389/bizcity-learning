@@ -1,5 +1,5 @@
 {
-  "run_id": "20270102T141403Z-lam-lai",
+  "run_id": "20270102T143809Z-lam-lai",
   "chapter_id": "V3.1.B5.C06",
   "kind": "lam-lai",
   "curriculum_version": "V3.1",
@@ -7,8 +7,8 @@
   "app": null,
   "fixture": "Phiếu kế hoạch 30 ngày từ 01/02/2027: tiền 13.000.000đ, khách nợ 6.000.000đ, dự phòng 2.000.000đ, vay thử 5.000.000đ trả 1.100.000đ trong tuần 4. Số giả.",
   "phieu_sha": "fbba5f9cb7b763000acb3233570b8fd04754d63017a700fee4dd80344940adf2",
-  "kich_ban_sha": "35ffe4e5f0817ffb38cc40e77f970527588a7c79b4ea618772d00a6bcb082cee",
-  "started_at": "2027-01-02T14:14:03.091Z",
+  "kich_ban_sha": "07852bc60a220ad3da8e0902399b4e6bcab2081786902c3a20fe9a86768e9ac7",
+  "started_at": "2027-01-02T14:38:09.844Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "viewport": "1440x900",
   "expected": [
@@ -92,21 +92,21 @@
   ],
   "shots": [
     {
-      "id": "20270102T141403Z-lam-lai/05-check.png",
+      "id": "20270102T143809Z-lam-lai/05-check.png",
       "step": 5,
       "file": "05-check.png",
-      "sha256": "e0465253ee71b82d2b58ea61a56d37b318a5cac1a4baafd3123777e1b2be25b0",
+      "sha256": "f3f4808bb3b02b98b3c9351bf4e3d86b890b74f9bf7e86db5fa880f20277086c",
       "raw_sha256": "a94ee137ea763557e959ee40948dedca8981878385bdca34c0314dbfcadea6cf",
       "phien": "bài",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T14:14:17.499Z",
+      "at": "2027-01-02T14:38:21.414Z",
       "alt": "Người lo, hạn của ba việc và ba con số nhìn lại vào ngày thứ 30"
     },
     {
-      "id": "20270102T141403Z-lam-lai/06-quen-tra.png",
+      "id": "20270102T143809Z-lam-lai/06-quen-tra.png",
       "step": "ca-sai",
       "file": "06-quen-tra.png",
       "sha256": "8efab485198ee51b88a642357fdef7e54dcc363f3089f619e32e3ee041ecce73",
@@ -116,7 +116,7 @@
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T14:14:23.938Z",
+      "at": "2027-01-02T14:38:27.058Z",
       "alt": "Xoá khoản phải trả: tuần 4 tăng lên 7.000.000 nhưng kết luận nhắc chưa ghi tiền phải trả"
     }
   ],
@@ -143,6 +143,6 @@
   },
   "ghi_chu": [],
   "result": "PASS",
-  "ended_at": "2027-01-02T14:14:28.724Z",
-  "elapsed_sec": 26
+  "ended_at": "2027-01-02T14:38:30.785Z",
+  "elapsed_sec": 21
 }

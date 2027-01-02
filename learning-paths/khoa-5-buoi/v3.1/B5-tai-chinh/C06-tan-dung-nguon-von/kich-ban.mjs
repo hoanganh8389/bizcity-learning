@@ -12,7 +12,7 @@ export default async (t) => {
   await dien(t, { C12: 7e6, B2: 'Nhập 70 cái Sản phẩm A' }); t.so('tuan4-7', await t.o('E14')); t.so('cham-7', await t.o('E15')); t.so('ket-luan', await t.o('B16'));
   await chup(t, 'result', 4, 'Nhập 70 cái: khách chưa trả nợ thì tuần 4 vẫn còn 2.900.000, đủ chi và giữ được dự phòng', 'B15', 'E15', 'B16');
   await dien(t, VIEC); t.so('no-30', await t.o('B23'));
-  await chup(t, 'check', 5, 'Người lo, hạn của ba việc và ba con số nhìn lại vào ngày thứ 30', 'B22', 'B24');
+  await chup(t, 'check', 5, 'Người lo, hạn của ba việc và ba con số nhìn lại vào ngày thứ 30', 'B18', 'C20', 'B24');
 };
 export const caSai = async (t) => {
   await t.phieu(); await dien(t, { ...DAU, ...TUAN, B2: 'Nhập 70 cái Sản phẩm A', C12: 7e6, ...VIEC, E13: '' });
