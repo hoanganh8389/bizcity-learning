@@ -27,7 +27,7 @@ Bạn có một khách đã có người giữ, một lời nháp chờ duyệt,
 
 Ở cột biểu tượng bên trái, bấm **Hộp thư** (bong bóng chat), rồi bấm **Chờ trả lời**. Bấm vào người trên cùng.
 
-![Mục Chờ trả lời có 5 khách, người chờ lâu nhất là Nguyễn Thu Hương ở trên cùng](evidence/20270102T133159Z-chinh/01-start.png)
+![Mục Chờ trả lời có 5 khách, người chờ lâu nhất là Nguyễn Thu Hương ở trên cùng](evidence/20270102T140431Z-chinh/01-start.png)
 
 **Bạn sẽ thấy:** Có **5 khách** đang chờ, dưới tên ghi đã chờ bao lâu. Trên cùng là **Nguyễn Thu Hương** với tin “Còn size M không shop?”.
 
@@ -35,9 +35,9 @@ Bạn có một khách đã có người giữ, một lời nháp chờ duyệt,
 
 Bấm **Chưa ai giữ** ở góc trên khung chat. Trong hộp **Giao hội thoại**, bấm **Chủ shop (dev)**.
 
-![Hộp Giao hội thoại để chọn người lo cho chị Hương](evidence/20270102T133159Z-chinh/02-giao-viec.png)
+![Hộp Giao hội thoại để chọn người lo cho chị Hương](evidence/20270102T140431Z-chinh/02-giao-viec.png)
 
-**Bạn sẽ thấy:** Nút đổi thành **Giữ: Chủ shop (dev)**. Từ lúc này, ai mở ra cũng biết đã có người lo.
+**Bạn sẽ thấy:** Hộp có tên người đang làm việc như ảnh. Bấm xong, nút đổi thành **Giữ: Chủ shop (dev)**. Từ lúc này, ai mở ra cũng biết đã có người lo.
 
 ### 3. Ghi việc và giờ hẹn
 
@@ -47,7 +47,7 @@ Bấm **Ghi chú nội bộ** ngay trên ô soạn, gõ:
 
 Bấm **Lưu ghi chú**.
 
-![Ghi chú nội bộ màu vàng nêu việc cần làm và giờ hẹn 16 giờ](evidence/20270102T133159Z-chinh/03-ghi-chu.png)
+![Ghi chú nội bộ màu vàng nêu việc cần làm và giờ hẹn 16 giờ](evidence/20270102T140431Z-chinh/03-ghi-chu.png)
 
 **Bạn sẽ thấy:** Một khung vàng hiện trong khung chat. Chỉ người trong shop thấy, khách không nhận được.
 
@@ -59,7 +59,7 @@ Bấm **Trả lời khách**, gõ vào ô soạn:
 
 Đừng bấm Enter. Giá lấy từ bình luận cũ của shop. Còn size M thì bạn chưa xem kho, nên chỉ hẹn chứ không hứa còn hàng.
 
-![Lời nháp nằm trong ô soạn, chưa gửi](evidence/20270102T133159Z-chinh/04-ban-nhap.png)
+![Lời nháp nằm trong ô soạn, chưa gửi](evidence/20270102T140431Z-chinh/04-ban-nhap.png)
 
 **Bạn sẽ thấy:** Lời nháp nằm trong ô soạn, chưa thành bong bóng bên phải.
 
@@ -67,7 +67,7 @@ Bấm **Trả lời khách**, gõ vào ô soạn:
 
 Đóng hẳn thẻ Open Cake trên trình duyệt, rồi mở lại. Bấm **Hộp thư**, bấm **Của tôi**, bấm vào chị Hương.
 
-![Mở lại mục Của tôi: lời nháp vẫn trong ô soạn, khung chat chưa có tin mới](evidence/20270102T133159Z-chinh/05-check.png)
+![Mở lại mục Của tôi: lời nháp vẫn trong ô soạn, khung chat chưa có tin mới](evidence/20270102T140431Z-chinh/05-check.png)
 
 **Bạn sẽ thấy:** **Của tôi** có 1 khách. Lời nháp vẫn còn nguyên, và khung chat không có tin nào vừa gửi.
 
@@ -81,9 +81,9 @@ Mở phiếu, gõ 3 dòng, mỗi dòng bốn cột đầu. Giờ hẹn chỉ gõ
 
 Ô **Bây giờ là mấy giờ?** gõ `15`, nhìn cột **Kiểm**. Rồi đổi thành `17`, như thể đã hai giờ trôi qua.
 
-![Phiếu lúc 17 giờ: việc của chị Hương báo Quá hẹn vì hẹn trước 16 giờ](evidence/20270102T133159Z-chinh/06-result.png)
+![Phiếu lúc 17 giờ: việc của chị Hương báo Quá hẹn vì hẹn trước 16 giờ](evidence/20270102T140431Z-chinh/06-result.png)
 
-**Bạn sẽ thấy:** Lúc 15 giờ, chị Hương báo **Sắp tới hẹn**. Lúc 17 giờ, chị Hương báo **Quá hẹn** và phiếu nhắc **Có việc quá hẹn, làm trước**.
+**Bạn sẽ thấy:** Lúc 15 giờ, chị Hương báo **Sắp tới hẹn**, hai người kia **Còn giờ**. Lúc 17 giờ như trong ảnh: **1 việc quá hẹn** là chị Hương, **2 việc sắp tới hẹn**, và phiếu nhắc **Có việc quá hẹn, làm trước**.
 
 ## Kiểm kết quả
 
@@ -103,9 +103,9 @@ Mở phiếu, gõ 3 dòng, mỗi dòng bốn cột đầu. Giờ hẹn chỉ gõ
 
 Trên phiếu, xóa số `16` ở dòng chị Hương, vẫn để ô giờ là `17`.
 
-![Việc trả lời chị Hương chưa có giờ hẹn, phiếu báo Thiếu giờ hẹn](evidence/20270102T133159Z-chinh/07-thieu-hen.png)
+![Việc trả lời chị Hương chưa có giờ hẹn, phiếu báo Thiếu giờ hẹn](evidence/20270102T140431Z-chinh/07-thieu-hen.png)
 
-**Điều đúng phải xảy ra:** Dòng chị Hương báo **Thiếu giờ hẹn**, và phiếu nhắc **Còn việc chưa đủ**. Để ý: số việc quá hẹn tụt về 0. Việc không có giờ hẹn thì không bao giờ báo trễ, nên nó chính là việc dễ bị quên nhất. Gõ lại `16` để sửa.
+**Điều đúng phải xảy ra:** Dòng chị Hương báo **Thiếu giờ hẹn**, và phiếu nhắc **Còn việc chưa đủ**. Để ý: **Việc ghi đủ** từ 3 còn 2, **Việc quá hẹn** từ 1 tụt về 0, còn **Việc sắp tới hẹn** vẫn là 2. Việc không có giờ hẹn thì không bao giờ báo trễ, nên nó chính là việc dễ bị quên nhất. Gõ lại `16` để sửa.
 
 ## Đến lượt bạn (7 phút)
 
@@ -147,6 +147,6 @@ Giữ phiếu việc trong ngày. Chọn hai giờ cố định, ví dụ 11 gi�
 
 ---
 
-[← Bài trước: Tiếp cận nhiều khách hơn mà không phải làm từng việc từ đầu](../../B2-crm/C02-tiep-can-nhieu-khach-hon/README.md) · [Mục lục](../../README.md)
+[← Bài trước: Tiếp cận nhiều khách hơn mà không phải làm từng việc từ đầu](../../B2-crm/C02-tiep-can-nhieu-khach-hon/README.md) · [Mục lục](../../README.md) · [Bài sau →: Chăm đúng khách, đúng lúc để họ quay lại](../../B2-crm/C04-cham-khach-quay-lai/README.md)
 
 <sub>V3.1.B2.C03 · chạy trên Open Cake bản [a4ee35f4](https://github.com/hoanganh8389/open-cake/tree/a4ee35f4eaf4c01142bc7c3fccafc042d9769b71) · cập nhật 2027-01-02 · dữ liệu mẫu, không phải khách thật</sub>

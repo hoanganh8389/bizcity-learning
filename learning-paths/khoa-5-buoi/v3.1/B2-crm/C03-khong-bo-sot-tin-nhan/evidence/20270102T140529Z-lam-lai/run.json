@@ -1,5 +1,5 @@
 {
-  "run_id": "20270102T133537Z-lam-lai",
+  "run_id": "20270102T140529Z-lam-lai",
   "chapter_id": "V3.1.B2.C03",
   "kind": "lam-lai",
   "curriculum_version": "V3.1",
@@ -11,8 +11,8 @@
   },
   "fixture": "Shop Hoa Mai: 2 khách mẫu có sẵn và 3 khách nạp bằng nap-khach.mjs của bài B2.C02, cả 5 người đang chờ trả lời",
   "phieu_sha": "7cc37a46fb8d4847d952098f5b803417d2a563d8d587d37578a4012155b52732",
-  "kich_ban_sha": "0b1cea24f6de7f43f13512d675fe3bc2f2e917b0ad56e7b75f3da700f822f5ad",
-  "started_at": "2027-01-02T13:35:37.905Z",
+  "kich_ban_sha": "f3426adbf5c49f45b90a7f0898eed6ddae6b21d6b348740306222708a10858c6",
+  "started_at": "2027-01-02T14:05:29.729Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "viewport": "1440x900",
   "expected": [
@@ -117,31 +117,31 @@
   ],
   "shots": [
     {
-      "id": "20270102T133537Z-lam-lai/06-result.png",
+      "id": "20270102T140529Z-lam-lai/06-result.png",
       "step": 6,
       "file": "06-result.png",
-      "sha256": "d113989cb2294d0b01f1c6be458a90d7fc875b05c34750110308ed4a31d49ce0",
+      "sha256": "702fb869fe5b37a773f2944179d46479ca8cc0e483d0fb7b786ed68a0107f572",
       "raw_sha256": "ebde0eb665ab839152ec8db55d3076f2ccb18924d98c4702778b4256e21634df",
       "phien": "bài",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:36:09.746Z",
+      "at": "2027-01-02T14:06:19.785Z",
       "alt": "Phiếu lúc 17 giờ: việc của chị Hương báo Quá hẹn vì hẹn trước 16 giờ"
     },
     {
-      "id": "20270102T133537Z-lam-lai/07-thieu-hen.png",
+      "id": "20270102T140529Z-lam-lai/07-thieu-hen.png",
       "step": "ca-sai",
       "file": "07-thieu-hen.png",
-      "sha256": "9c5cd7b1ae1fbe05673113aead86132021889904d407f2d48dff838ea141825b",
-      "raw_sha256": "1eb863e554884866d3f7ad86a58376b102ef28dfa5eef5c5ac4c28d3f7eb3c07",
+      "sha256": "c3dd902a3b6d6b50b4e2126f8b7fe7ccd1f8f178e07f3820d3eaf233a4af6759",
+      "raw_sha256": "193cd662c1a76165efa8c5423b427ad12dc95c22b8609faf90c57489544f7704",
       "phien": "ca sai",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:36:19.447Z",
+      "at": "2027-01-02T14:06:50.064Z",
       "alt": "Việc trả lời chị Hương chưa có giờ hẹn, phiếu báo Thiếu giờ hẹn"
     }
   ],
@@ -149,7 +149,7 @@
     {
       "mo_ta": "Giao việc mà quên giờ hẹn",
       "dat": true,
-      "thay": "Thiếu giờ hẹn; việc quá hẹn 0; Còn việc chưa đủ"
+      "thay": "Thiếu giờ hẹn; việc đủ 2, quá hẹn 0, sắp tới 2; Còn việc chưa đủ"
     },
     {
       "mo_ta": "Có hẹn mà không ai lo",
@@ -163,6 +163,6 @@
   },
   "ghi_chu": [],
   "result": "PASS",
-  "ended_at": "2027-01-02T13:36:20.408Z",
-  "elapsed_sec": 43
+  "ended_at": "2027-01-02T14:07:13.864Z",
+  "elapsed_sec": 104
 }

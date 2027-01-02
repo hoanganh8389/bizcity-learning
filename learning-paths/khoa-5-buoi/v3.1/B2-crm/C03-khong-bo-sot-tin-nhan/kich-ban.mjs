@@ -33,16 +33,16 @@ export default async (t) => {
   t.so('con-nhap', (await moi.getByLabel('Soạn tin').inputValue()) === NHAP ? 'Còn nguyên' : 'Mất nháp'); await moi.close();
   await t.mo('/#/inbox'); await tab(t, 'Của tôi'); t.so('cua-toi', await p.getByRole('option').count()); await p.getByRole('option').first().click(); await p.waitForTimeout(900);
   t.so('da-gui', await p.locator('.msgs').getByText('Size M em xem kho').count());
-  await t.chup('check', 5, 'Mở lại mục Của tôi: lời nháp vẫn trong ô soạn, khung chat chưa có tin mới', p.locator('.dinput'));
+  await t.chup('check', 5, 'Mở lại mục Của tôi: lời nháp vẫn trong ô soạn, khung chat chưa có tin mới', [p.getByRole('option').first(), p.locator('.dinput')]);
   await t.phieu(); for (const [i, v] of BA_VIEC.entries()) await dong(t, i + 2, ...v);
   await t.dien('B8', 15); t.so('viec-du', await t.o('B9')); t.so('sap-toi', await t.o('B11'));
   await t.dien('B8', 17); t.so('qua-hen', await t.o('B10')); t.so('ket-qua', await t.o('B12'));
-  await t.chup('result', 6, 'Phiếu lúc 17 giờ: việc của chị Hương báo Quá hẹn vì hẹn trước 16 giờ', [o(t, 'A2'), o(t, 'F2')]);
+  await t.chup('result', 6, 'Phiếu lúc 17 giờ: việc của chị Hương báo Quá hẹn vì hẹn trước 16 giờ', [o(t, 'A2'), o(t, 'F12')]);
 };
 export const caSai = async (t) => {
-  await t.phieu(); await dong(t, 2, ...HUONG.slice(0, 3)); await t.dien('B8', 17);
-  await t.chup('thieu-hen', 'ca-sai', 'Việc trả lời chị Hương chưa có giờ hẹn, phiếu báo Thiếu giờ hẹn', o(t, 'F2'));
-  const f = await t.o('F2'), q = await t.o('B10'), k = await t.o('B12');
-  t.saiDung('Giao việc mà quên giờ hẹn', f === 'Thiếu giờ hẹn' && q === 0 && k === 'Còn việc chưa đủ', `${f}; việc quá hẹn ${q}; ${k}`);
+  await t.phieu(); for (const [i, v] of BA_VIEC.entries()) await dong(t, i + 2, ...v); await t.dien('B8', 17); await t.dien('D2', '');
+  await t.chup('thieu-hen', 'ca-sai', 'Việc trả lời chị Hương chưa có giờ hẹn, phiếu báo Thiếu giờ hẹn', [o(t, 'A2'), o(t, 'F12')]);
+  const f = await t.o('F2'), q = await t.o('B10'), d = await t.o('B9'), s = await t.o('B11'), k = await t.o('B12');
+  t.saiDung('Giao việc mà quên giờ hẹn', f === 'Thiếu giờ hẹn' && q === 0 && d === 2 && s === 2 && k === 'Còn việc chưa đủ', `${f}; việc đủ ${d}, quá hẹn ${q}, sắp tới ${s}; ${k}`);
   await t.dien('D2', 16); await t.dien('C2', ''); const c = await t.o('F2'); t.saiDung('Có hẹn mà không ai lo', c === 'Thiếu người lo', c);
 };
