@@ -1,5 +1,5 @@
 {
-  "run_id": "20270102T142444Z-lam-lai",
+  "run_id": "20270102T145122Z-lam-lai",
   "chapter_id": "V3.1.B3.C01",
   "kind": "lam-lai",
   "curriculum_version": "V3.1",
@@ -10,8 +10,8 @@
     "ban_goc": "an-viet"
   },
   "fixture": "An Việt: SP-A giá 150.000đ, tồn 100, quầy Q1",
-  "kich_ban_sha": "4bb6860e331ae86712791994cb909e200c4ae881e0b5420060197403d3829405",
-  "started_at": "2027-01-02T14:24:44.612Z",
+  "kich_ban_sha": "2d26ac411062c4d2c2f54f7e42560ecbc17ae72e6d96fdf73bfaa3e50f1c9872",
+  "started_at": "2027-01-02T14:51:22.725Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "viewport": "1440x900",
   "expected": [
@@ -64,31 +64,31 @@
   ],
   "shots": [
     {
-      "id": "20270102T142444Z-lam-lai/05-check.png",
+      "id": "20270102T145122Z-lam-lai/05-check.png",
       "step": 5,
       "file": "05-check.png",
-      "sha256": "cceadd838750f844e1062a6b8d02ae939459d2ddf5dff9c93cccc7dc56fc93e8",
-      "raw_sha256": "cceadd838750f844e1062a6b8d02ae939459d2ddf5dff9c93cccc7dc56fc93e8",
+      "sha256": "fc34af4f1a7999f743fbb97cf75727b82a06b7918b7b92199eca819c72591185",
+      "raw_sha256": "c99b22f3de031431eea6c40237358d84f46ee2cbae00f86871e7cae9c51add4b",
       "phien": "bài",
-      "khoanh": false,
+      "khoanh": true,
       "source_kind": "APP_UI",
       "scope": "LAB",
-      "route": "#/don-hang/kiot.sale%3A01MBBCMYWTRBYAB98NBHDDAKE8",
-      "at": "2027-01-02T14:25:28.649Z",
+      "route": "#/don-hang/kiot.sale%3A01MBBE5M4VD3GT459614KM0K9X",
+      "at": "2027-01-02T14:52:04.037Z",
       "alt": "Mở lại đơn vừa bán trong danh sách đơn hàng, tổng 300.000 đồng"
     },
     {
-      "id": "20270102T142444Z-lam-lai/06-khach-dua-thieu.png",
+      "id": "20270102T145122Z-lam-lai/06-khach-dua-thieu.png",
       "step": "ca-sai",
       "file": "06-khach-dua-thieu.png",
-      "sha256": "b13ea587a7344ecf11a218a9b7d39b0a4da37eec3346ffcf2d32e5118122cad4",
-      "raw_sha256": "86431fcedf75668675e6bc21ddbb2f4f3b68c3eaf0eafa5dbd06427cd3e0d390",
+      "sha256": "3b44219ab17a860e04cf44c875664594ca4407f9b99ff5b04fae326e0612bc97",
+      "raw_sha256": "0dd432fc5e7809330b56fe9312e3f24de0f37e92bd3ba8090cd68d0a5badfeb4",
       "phien": "ca sai",
       "khoanh": true,
       "source_kind": "APP_UI",
       "scope": "LAB",
       "route": "#/ban-hang",
-      "at": "2027-01-02T14:25:59.352Z",
+      "at": "2027-01-02T14:52:37.545Z",
       "alt": "Khách đưa 200.000 cho đơn 300.000: phần mềm không cho xác nhận"
     }
   ],
@@ -105,6 +105,6 @@
   },
   "ghi_chu": [],
   "result": "PASS",
-  "ended_at": "2027-01-02T14:26:02.065Z",
+  "ended_at": "2027-01-02T14:52:40.098Z",
   "elapsed_sec": 77
 }

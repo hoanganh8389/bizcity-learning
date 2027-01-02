@@ -26,7 +26,7 @@ Bạn có một đơn 300.000đ với số đơn riêng, nhận 500.000đ và tr
 
 Nhìn lên góc trên, ô **Quầy** chọn **Quầy 1 (Q1)**. Bấm **Mở ca**, gõ `500000` vào **Tiền đầu ca**, rồi bấm **Mở ca** trong hộp vừa hiện.
 
-![Hộp mở ca của Quầy 1 với tiền đầu ca 500.000 đồng](evidence/20270102T142332Z-chinh/01-start.png)
+![Hộp mở ca của Quầy 1 với tiền đầu ca 500.000 đồng](evidence/20270102T145008Z-chinh/01-start.png)
 
 **Bạn sẽ thấy:** Hộp mở ca ghi 500.000đ tiền đầu ca. Bấm xong, nút **Mở ca** ở góc trên đổi thành **Chốt ca**. Vậy là ca đang mở.
 
@@ -36,7 +36,7 @@ Nhìn lên góc trên, ô **Quầy** chọn **Quầy 1 (Q1)**. Bấm **Mở ca**
 
 Bấm ô **Tìm sản phẩm**, gõ `SP-A` rồi nhấn **Enter**. Làm lại lần nữa để có 2 cái.
 
-![Giỏ hàng có 2 Sản phẩm A, tổng thanh toán 300.000 đồng](evidence/20270102T142332Z-chinh/02-gio-hang.png)
+![Giỏ hàng có 2 Sản phẩm A, tổng thanh toán 300.000 đồng](evidence/20270102T145008Z-chinh/02-gio-hang.png)
 
 **Bạn sẽ thấy:** Giỏ có Sản phẩm A, số lượng 2. **Tổng thanh toán** là 300.000.
 
@@ -44,7 +44,7 @@ Bấm ô **Tìm sản phẩm**, gõ `SP-A` rồi nhấn **Enter**. Làm lại l�
 
 Nhấn phím **F7** (tiền mặt). Hộp **Thanh toán tiền mặt** hiện ra. Ở ô **Khách đưa**, gõ `500000`.
 
-![Khách đưa 500.000 đồng, tiền trả lại 200.000 đồng](evidence/20270102T142332Z-chinh/03-nhan-tien.png)
+![Khách đưa 500.000 đồng, tiền trả lại 200.000 đồng](evidence/20270102T145008Z-chinh/03-nhan-tien.png)
 
 **Bạn sẽ thấy:** Dòng **Tiền thối** màu xanh tự ra 200.000. Đó là tiền trả lại khách.
 
@@ -52,15 +52,15 @@ Nhấn phím **F7** (tiền mặt). Hộp **Thanh toán tiền mặt** hiện ra
 
 Bấm **Xác nhận (Enter)**.
 
-![Hóa đơn sau khi bán: tổng 300.000, trả lại 200.000 và số đơn](evidence/20270102T142332Z-chinh/04-result.png)
+![Hóa đơn sau khi bán: tổng 300.000, trả lại 200.000 và số đơn](evidence/20270102T145008Z-chinh/04-result.png)
 
 **Bạn sẽ thấy:** Hộp **Đã chốt đơn** hiện số đơn bắt đầu bằng `HD-`, **Tổng** 300.000 và **Tiền thối** 200.000. Ghi số đơn ra giấy.
 
 ### 5. Mở lại đơn để kiểm
 
-Đóng hộp vừa xong. Trên thanh đầu trang, bấm **Tổng quan**, chọn **Đơn hàng**, rồi bấm vào đúng số đơn vừa ghi.
+Bấm **✕** để đóng hộp vừa xong. Trên thanh đầu trang, bấm **Tổng quan**, chọn **Đơn hàng**, rồi bấm vào đúng số đơn vừa ghi.
 
-![Mở lại đơn vừa bán trong danh sách đơn hàng, tổng 300.000 đồng](evidence/20270102T142332Z-chinh/05-check.png)
+![Mở lại đơn vừa bán trong danh sách đơn hàng, tổng 300.000 đồng](evidence/20270102T145008Z-chinh/05-check.png)
 
 **Bạn sẽ thấy:** Đơn còn nguyên: 2 cái Sản phẩm A, 300.000đ.
 
@@ -77,7 +77,7 @@ Bấm **Xác nhận (Enter)**.
 
 Đóng đơn, bấm **Bán hàng** rồi bán lại 2 cái, nhưng ở ô **Khách đưa** gõ `200000` rồi thử bấm **Xác nhận**. Xem xong bấm **Huỷ (Esc)**, bấm **Xóa giỏ** và xác nhận **Xoá giỏ** để bắt đầu lại.
 
-![Khách đưa 200.000 cho đơn 300.000: phần mềm không cho xác nhận](evidence/20270102T142332Z-chinh/06-khach-dua-thieu.png)
+![Khách đưa 200.000 cho đơn 300.000: phần mềm không cho xác nhận](evidence/20270102T145008Z-chinh/06-khach-dua-thieu.png)
 
 **Điều đúng phải xảy ra:** Dòng đỏ báo **Còn thiếu** 100.000, nút **Xác nhận** mờ đi và danh sách không có đơn mới.
 
@@ -97,7 +97,7 @@ Bán **3 cái** Sản phẩm A. Khách đưa 500.000đ. Trước khi bấm, tự
 
 ## Giữ lại
 
-Số đơn bạn vừa tạo và một ảnh chụp hóa đơn. Bài sau dùng lại đơn này để xem kho còn bao nhiêu.
+Số đơn bạn vừa tạo và một ảnh chụp hóa đơn. Bài sau bạn sẽ bán thêm một đơn để xem kho giảm thế nào.
 
 ## Khi nào được nói “tôi làm được”
 

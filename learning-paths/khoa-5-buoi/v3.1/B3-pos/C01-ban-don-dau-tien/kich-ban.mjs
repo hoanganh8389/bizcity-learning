@@ -16,9 +16,9 @@ export default async (t) => {
   await t.chup('result', 4, 'Hóa đơn sau khi bán: tổng 300.000, trả lại 200.000 và số đơn', p.getByTestId('receipt-total'));
   const so = (await p.locator('body').innerText()).match(/HD-\d+-\d+/)[0];
   await t.mo('/#/don-hang'); await p.reload(); await p.getByText(so).first().click(); await p.waitForTimeout(1200);
-  const chu = await p.locator('body').innerText();
+  const chu = await p.locator('body').innerText(), h = p.getByTestId('order-detail');
   t.so('don-mo-lai', chu.includes(so) && /300\.000/.test(chu) ? 300000 : 0);
-  await t.chup('check', 5, `Mở lại đơn vừa bán trong danh sách đơn hàng, tổng 300.000 đồng`);
+  await t.chup('check', 5, `Mở lại đơn vừa bán trong danh sách đơn hàng, tổng 300.000 đồng`, [[h.locator('tbody tr').first()], [h.getByText('Tổng', { exact: true }).first().locator('xpath=..')]]);
 };
 export const caSai = async (t) => {
   const p = t.page;
