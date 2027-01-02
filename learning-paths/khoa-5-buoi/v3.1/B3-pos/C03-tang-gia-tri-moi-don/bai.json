@@ -30,10 +30,10 @@
   },
   {
    "tieu_de": "Lưu khách rồi mời thêm túi",
-   "lam": "Khách thứ hai cũng mua 1 cái `SP-A`. Xin phép khách rồi bấm **+ Thêm khách**, gõ **Số điện thoại** `0900000001`, **Tên khách** `Khách Mẫu 01`, bấm **Lưu khách**.\n\nĐưa `SP-A` vào giỏ, đọc thành tiếng câu mời của bạn. Khách đồng ý thì thêm `SP-B`. Nhấn **F7**, ô **Khách đưa** gõ `200000`, bấm **Xác nhận (Enter)**, rồi bấm **Bán đơn mới (Enter)**.",
+   "lam": "Khách thứ hai cũng mua 1 cái `SP-A`. Hỏi khách: “Cho shop lưu số để hỏi thăm hàng đã mua nhé?”. Khách đồng ý rồi mới bấm **+ Thêm khách**, gõ **Số điện thoại** `0900000001`, **Tên khách** `Khách Mẫu 01`, bấm **Lưu khách**.\n\nĐưa `SP-A` vào giỏ, đọc thành tiếng câu mời của bạn. Khách đồng ý thì thêm `SP-B`. Nhấn **F7**, ô **Khách đưa** gõ `200000`, bấm **Xác nhận (Enter)**, rồi bấm **Bán đơn mới (Enter)**.",
    "anh": "moi-them",
-   "thay": "Trước khi thu tiền, **Tổng thanh toán** từ 150.000 lên 200.000 và khung khách hàng ghi Khách Mẫu 01. Khách nói không thì thôi, bạn vẫn bán như đơn thứ nhất.",
-   "neu_sai": "Khung khách hàng đang trống thì gõ số điện thoại vào đó và chọn khách, làm **trước** khi thu tiền."
+   "thay": "Trước khi thu tiền, **Tổng thanh toán** từ 150.000 lên 200.000 và ô **Tên KH** ghi Khách Mẫu 01. Khách nói không thì thôi, bạn vẫn bán như đơn thứ nhất.",
+   "neu_sai": "Ô **Tên KH** còn ghi “Bán cho người tiêu dùng” là đơn chưa gắn khách. Gõ số điện thoại vào ô **Khách hàng** rồi chọn khách, làm **trước** khi thu tiền."
   },
   {
    "tieu_de": "Xem lại khách đã mua gì",
@@ -49,7 +49,7 @@
   },
   {
    "tieu_de": "Tính xem mời thêm được gì",
-   "lam": "Trên phiếu: **Đơn 1** gõ `150000`, **Đơn 2** gõ `200000` và `x` ở cột bên cạnh. **Số đơn trên phần mềm** gõ `2`, **Một đơn khi chưa mời thêm** gõ `150000`, **Giá mua vào của món mời thêm** gõ `chưa biết`.\n\nPhần khách: gõ `Khách Mẫu 01`, `1 Sản phẩm A, 1 túi, 200.000đ`, `Hỏi thăm hàng đã mua`, và việc sẽ làm `Hỏi túi có vừa không, 09/01`.",
+   "lam": "Trên phiếu: **Đơn 1** gõ `150000`, **Đơn 2** gõ `200000` và `x` ở cột bên cạnh. **Số đơn trên phần mềm** gõ `2`, **Một đơn khi chưa mời thêm** gõ `150000`, **Giá mua vào của món mời thêm** gõ `chưa biết`.\n\nPhần khách: **Tên khách trên phần mềm** gõ `Khách Mẫu 01`. **Khách đã mua gì, hết bao nhiêu** gõ `1 Sản phẩm A, 1 túi, 200.000đ`. **Khách đồng ý cho shop nhắn về việc gì** gõ `Hỏi thăm hàng đã mua`, đúng việc bạn đã hỏi ở bước 3. **Việc sẽ làm và ngày làm** gõ `Hỏi túi có vừa không, 09/01`.",
    "anh": "check",
    "thay": "**Trung bình mỗi đơn** 175.000, **Trung bình tăng thêm** 25.000. Kết quả các đơn báo **Đơn trung bình tăng, chưa biết lãi**, phần khách báo **Đủ để chăm lại khách**. Muốn biết lãi, phải hỏi được túi nhập vào bao nhiêu tiền."
   }
@@ -73,7 +73,7 @@
  },
  "tu_lam": {
   "de": "Bán thêm hai đơn nữa trong cùng ca. Đơn 3: 2 Sản phẩm A và 1 túi. Đơn 4: 1 Sản phẩm A, khách không lấy túi. Đoán trước trung bình của cả 4 đơn, rồi mở lại **Tổng quan** và điền tiếp vào phiếu để kiểm.\n\nCuối cùng, nghĩ về cửa hàng của bạn: ở dòng trống dưới **Sản phẩm A**, ghi một món khách hay mua, một món đi kèm hợp lý và câu mời bằng giọng của bạn.",
-  "dap_an": "Đơn 3 là 350.000đ, đơn 4 là 150.000đ. **Tổng quan** ghi 4 đơn, 850.000đ. Nhớ sửa **Số đơn trên phần mềm** thành `4`. Trung bình mỗi đơn 212.500đ, tăng thêm 62.500đ.\n\nMón mời kèm của bạn thì không có đáp án chung. Câu mời tốt là câu ngắn, nói rõ món gì, giá bao nhiêu, và món đó thật sự dùng cùng món khách đang cầm."
+  "dap_an": "Đơn 3 là 350.000đ, đơn 4 là 150.000đ. **Tổng quan** ghi 4 đơn, 850.000đ. Nhớ sửa **Số đơn trên phần mềm** thành `4`. Trung bình mỗi đơn 212.500đ, tăng thêm 62.500đ.\n\nĐừng nhận hết 62.500đ là nhờ lời mời. Hai túi mời thêm được 100.000đ, chia 4 đơn là 25.000đ. 37.500đ còn lại là vì khách ở đơn 3 tự mua 2 Sản phẩm A.\n\nMón mời kèm của bạn thì không có đáp án chung. Câu mời tốt là câu ngắn, nói rõ món gì, giá bao nhiêu, và món đó thật sự dùng cùng món khách đang cầm."
  },
  "giu_lai": "Phiếu có câu mời, con số trung bình mỗi đơn và việc sẽ làm với khách. Bên trong có thông tin khách, nên cất nơi chỉ người cần dùng mới xem được.",
  "dieu_kien_dat": [
@@ -90,7 +90,7 @@
  "lop_phu": [
   {"hoi": "Nên chọn món nào để mời kèm?", "dap": "Món dùng cùng món chính, giá thấp hơn hẳn, và trong kho còn đủ. Gõ mã hàng ở màn bán hàng để nhìn cột **Tồn kho bán** trước khi mời."},
   {"hoi": "Câu hẹn nhắn khách có tự chạy không?", "dap": "Không. Việc sẽ làm nằm trên phiếu, tới ngày bạn tự mở ra làm. Khách lưu ở Open Kiot cũng chưa tự sang phần mềm chăm sóc khách hàng Open Cake trong bản thử này."},
-  {"hoi": "Quên gắn khách vào đơn thì sao?", "dap": "Phần mềm vẫn cho bán, đơn nằm ở **Khách lẻ** và không hiện trong lịch sử của khách. Tập nhìn khung khách hàng trước khi nhấn F7."},
+  {"hoi": "Quên gắn khách vào đơn thì sao?", "dap": "Phần mềm vẫn cho bán, đơn nằm ở **Khách lẻ** và không hiện trong lịch sử của khách. Tập nhìn ô **Tên KH** trước khi nhấn F7."},
   {"hoi": "Trung bình mỗi đơn tăng thì cửa hàng lãi hơn phải không?", "dap": "Chưa chắc. Món mời thêm bán 50.000đ mà nhập vào 48.000đ thì gần như không lãi. Ghi được giá mua vào rồi hãy tính tiếp."}
  ],
  "ra_soat": {"anh": true, "loi_hua": true}
