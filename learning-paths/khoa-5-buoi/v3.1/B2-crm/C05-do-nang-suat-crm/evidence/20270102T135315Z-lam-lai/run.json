@@ -1,0 +1,197 @@
+{
+  "run_id": "20270102T135315Z-lam-lai",
+  "chapter_id": "V3.1.B2.C05",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.1",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "cake",
+    "commit": "a4ee35f4eaf4c01142bc7c3fccafc042d9769b71",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "Shop Hoa Mai: 5 khách mẫu đã gắn nhãn, 1 khách từ chối nhận tin, nạp bằng chuan-bi.mjs của bài B2.C04; số phút trên phiếu là số ví dụ",
+  "phieu_sha": "4058fae19bfe10a38f87c5e673002d17aece5c8d35bad7181eef142ddcc7eff1",
+  "kich_ban_sha": "9d7fc0140242ea5b563940c9125027b3b4dfd4b8da4e469aa08dd341910143b5",
+  "started_at": "2027-01-02T13:53:15.402Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "co-hoi-loc",
+      "nhan": "Lọc ra khách đang hỏi, không từ chối",
+      "value": 3,
+      "unit": "khách"
+    },
+    {
+      "id": "da-mua-loc",
+      "nhan": "Lọc ra khách đã mua",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "tu-choi-loc",
+      "nhan": "Lọc ra khách từ chối nhận tin",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "dung-cu",
+      "nhan": "Cách cũ xếp đúng",
+      "value": 5,
+      "unit": "khách"
+    },
+    {
+      "id": "dung-moi",
+      "nhan": "Cách mới xếp đúng",
+      "value": 5,
+      "unit": "khách"
+    },
+    {
+      "id": "loi-moi",
+      "nhan": "Cách mới xếp sai",
+      "value": 0,
+      "unit": "khách"
+    },
+    {
+      "id": "toc-cu",
+      "nhan": "Ví dụ 5 phút: khách đúng mỗi phút",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "toc-moi",
+      "nhan": "Ví dụ 2 phút: khách đúng mỗi phút",
+      "value": 2.5,
+      "unit": "khách"
+    },
+    {
+      "id": "he-so",
+      "nhan": "Hệ số với số phút ví dụ",
+      "value": 2.5,
+      "unit": "lần"
+    },
+    {
+      "id": "co-hoi",
+      "nhan": "Cơ hội bán hàng trên bảng",
+      "value": 3,
+      "unit": "khách"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Đo xong, bảng đã rõ"
+    }
+  ],
+  "actual": [
+    {
+      "id": "co-hoi-loc",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "da-mua-loc",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "tu-choi-loc",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "dung-cu",
+      "value": 5,
+      "khop": true
+    },
+    {
+      "id": "dung-moi",
+      "value": 5,
+      "khop": true
+    },
+    {
+      "id": "loi-moi",
+      "value": 0,
+      "khop": true
+    },
+    {
+      "id": "toc-cu",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "toc-moi",
+      "value": 2.5,
+      "khop": true
+    },
+    {
+      "id": "he-so",
+      "value": 2.5,
+      "khop": true
+    },
+    {
+      "id": "co-hoi",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Đo xong, bảng đã rõ",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T135315Z-lam-lai/05-result.png",
+      "step": 5,
+      "file": "05-result.png",
+      "sha256": "fa4ce5057e5feec62e368a29323af221f1c50a96731345f6d0ae13a15b27dcf4",
+      "raw_sha256": "ba642f274ea3281b3a289fc42b7c8e77598e1472d61f147837fd9cb4dd51481d",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T13:54:00.160Z",
+      "alt": "Phần đo của phiếu với số phút ví dụ 5 và 2: hệ số 2,5 và 3 cơ hội bán hàng"
+    },
+    {
+      "id": "20270102T135315Z-lam-lai/06-nhanh-ma-sai.png",
+      "step": "ca-sai",
+      "file": "06-nhanh-ma-sai.png",
+      "sha256": "6707a8d658b02e5b4396b6413d7b2ce86dfbdd9b4025d907016d0770aa08b8d5",
+      "raw_sha256": "73ab3499ca3c9b36711b73a36123b1a508884c622cd83b7ba64309f268fd738d",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T13:54:53.182Z",
+      "alt": "Cách mới chỉ mất 1 phút nhưng xếp sai Anh Bình, phiếu không cho tính hệ số"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Đổi nhãn Chị An thì danh sách đổi theo",
+      "dat": true,
+      "thay": "Đang hỏi còn 2, Đã mua 2"
+    },
+    {
+      "mo_ta": "Quên bỏ khách từ chối khi lọc",
+      "dat": true,
+      "thay": "lọc ra 4 khách; Cách mới xếp sai; Sửa lỗi trước; Cách mới còn xếp sai"
+    },
+    {
+      "mo_ta": "Quên bấm giờ cách mới",
+      "dat": true,
+      "thay": "Chưa đủ số"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T13:54:54.366Z",
+  "elapsed_sec": 99
+}
