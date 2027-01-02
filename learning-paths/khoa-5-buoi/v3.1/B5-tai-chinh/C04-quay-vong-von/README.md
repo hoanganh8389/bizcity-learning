@@ -30,7 +30,7 @@ Bạn có phiếu so hai cách: bây giờ tiền đi một vòng mất 40 ngày
 
 Bấm **Báo cáo** ở trên cùng, bấm vào ô **Tìm báo cáo theo tên hoặc mã**, gõ `lãi gộp`, bấm **Lãi gộp theo mặt hàng**. Gõ `01/01/2027` vào ô ngày đầu, `31/01/2027` vào ô ngày cuối, rồi bấm **Tìm kiếm**.
 
-![Báo cáo Lãi gộp theo mặt hàng tháng 01/2027: doanh thu thuần 9.000.000, giá vốn 6.000.000](evidence/20270102T141107Z-chinh/01-start.png)
+![Báo cáo Lãi gộp theo mặt hàng tháng 01/2027: doanh thu thuần 9.000.000, giá vốn 6.000.000](evidence/20270102T143832Z-chinh/01-start.png)
 
 **Bạn sẽ thấy:** **Doanh thu thuần** 9.000.000 và **Giá vốn** 6.000.000. Gõ hai số này vào cột **Bây giờ** của phiếu.
 
@@ -38,9 +38,9 @@ Bấm **Báo cáo** ở trên cùng, bấm vào ô **Tìm báo cáo theo tên ho
 
 ### 2. Lấy số hàng còn nằm trong kho
 
-Bấm **Báo cáo**, gõ `tổng hợp tồn kho` vào ô tìm, bấm **Tổng hợp tồn kho**. Kiểm hai ô ngày vẫn là cả tháng 01. Bấm nút **Cột** ở góc phải bảng, bỏ dấu ở hai dòng có chữ **(Nhập chuyển kho)**, rồi bấm **Cột** lần nữa để đóng.
+Bấm **Báo cáo**, gõ `tổng hợp tồn kho` vào ô tìm, bấm **Tổng hợp tồn kho**. Kiểm hai ô ngày vẫn là cả tháng 01. Bấm nút **Cột** ở góc phải bảng, bỏ dấu ở bốn dòng có chữ **chuyển kho**, rồi bấm **Cột** lần nữa để đóng.
 
-![Tổng hợp tồn kho: Sản phẩm A còn 40 cái, giá trị cuối kỳ 4.000.000](evidence/20270102T141107Z-chinh/02-ton-kho.png)
+![Tổng hợp tồn kho: Sản phẩm A còn 40 cái, giá trị cuối kỳ 4.000.000](evidence/20270102T143832Z-chinh/02-ton-kho.png)
 
 **Bạn sẽ thấy:** Dòng **Sản phẩm A**, cột **Cuối kỳ**: còn 40 cái, giá trị 4.000.000. Gõ `4000000` vào ô **Hàng trong kho**.
 
@@ -52,7 +52,7 @@ Bấm **Báo cáo**, gõ `công nợ phải thu` vào ô tìm, bấm **Tổng h�
 
 Làm lại y như vậy với `công nợ phải trả`, báo cáo **Tổng hợp công nợ phải trả nhà cung cấp**.
 
-![Khách mẫu Bình còn nợ 6.000.000 ở cột Số dư cuối kỳ](evidence/20270102T141107Z-chinh/03-khach-no.png)
+![Khách mẫu Bình còn nợ 6.000.000 ở cột Số dư cuối kỳ](evidence/20270102T143832Z-chinh/03-khach-no.png)
 
 **Bạn sẽ thấy:** **Khách mẫu Bình** còn nợ 6.000.000. Bên nhà cung cấp, hai ô **Số dư cuối kỳ** để trống, nghĩa là 0đ. Gõ `6000000` và `0` vào phiếu.
 
@@ -62,7 +62,7 @@ Làm lại y như vậy với `công nợ phải trả`, báo cáo **Tổng hợ
 
 Trên phiếu, nhìn cột **Bây giờ** của bảng **Tiền bị giữ bao lâu**.
 
-![Cột Bây giờ: hàng nằm kho 20 ngày, chờ khách trả 20 ngày, tiền đi một vòng 40 ngày](evidence/20270102T141107Z-chinh/04-bay-gio.png)
+![Cột Bây giờ: hàng nằm kho 20 ngày, chờ khách trả 20 ngày, tiền đi một vòng 40 ngày](evidence/20270102T143832Z-chinh/04-bay-gio.png)
 
 **Bạn sẽ thấy:** Hàng nằm kho 20 ngày, chờ khách trả thêm 20 ngày, nhà cung cấp không cho chờ ngày nào. **Tiền đi một vòng** mất 40 ngày, nên một tháng chưa quay trọn được một vòng: 0,75.
 
@@ -70,15 +70,15 @@ Trên phiếu, nhìn cột **Bây giờ** của bảng **Tiền bị giữ bao l
 
 Ở cột **Cách mới**, giữ nguyên **Bán được** `9000000` và **Giá vốn** `6000000`. Đổi ba số: **Hàng trong kho** `2000000`, **Khách còn nợ** `3000000`, **Mình nợ nhà cung cấp** `1000000`.
 
-![Cột Cách mới: tiền đi một vòng 15 ngày, một tháng quay được 2 vòng](evidence/20270102T141107Z-chinh/05-cach-moi.png)
+![Cột Cách mới: tiền đi một vòng 15 ngày, một tháng quay được 2 vòng](evidence/20270102T143832Z-chinh/05-cach-moi.png)
 
 **Bạn sẽ thấy:** Một vòng còn 15 ngày, một tháng quay được 2 vòng. Kết luận ghi **Vốn quay nhanh hơn**. Cột cuối nói mỗi số đổi được nhờ việc gì: nhập ít mà nhập nhiều lần, nhắc khách đúng hẹn, xin nhà cung cấp cho trả chậm.
 
 ### 6. Đọc đúng số tiền được nhả ra
 
-Nhìn hai dòng **Tiền được nhả ra** và **Trong đó là tiền mình nợ thêm**. Viết xuống dưới phiếu một việc bạn sẽ làm trước trong tuần này.
+Nhìn hai dòng **Tiền được nhả ra** và **Trong đó là tiền mình nợ thêm**. Rồi gõ một việc vào ô **Một việc làm trước trong tuần này**, ví dụ `Nhắc khách trả 3 triệu`.
 
-![Tiền được nhả ra 6.000.000, trong đó 1.000.000 là tiền mình nợ thêm](evidence/20270102T141107Z-chinh/06-check.png)
+![Tiền được nhả ra 6.000.000, trong đó 1.000.000 là tiền mình nợ thêm](evidence/20270102T143832Z-chinh/06-check.png)
 
 **Bạn sẽ thấy:** Tiền được nhả ra 6.000.000đ: bớt nằm trong hàng 2 triệu, bớt nằm ở khách 3 triệu, và 1 triệu là tiền mình nợ nhà cung cấp thêm, tới hẹn phải trả. 6 triệu này là tiền về sớm hơn, không phải lãi.
 
@@ -104,9 +104,9 @@ Nhìn hai dòng **Tiền được nhả ra** và **Trong đó là tiền mình n
 
 Giả sử nhập ít quá nên nhiều lúc hết hàng để bán. Ở cột **Cách mới**, đổi **Bán được** thành `6000000` và **Giá vốn** thành `4000000`.
 
-![Cắt hàng quá tay: một vòng 22,5 ngày nhưng bán ít đi, kết luận nhắc cân lại](evidence/20270102T141107Z-chinh/07-ban-hut.png)
+![Cắt hàng quá tay: một vòng 22,5 ngày nhưng bán ít đi, kết luận nhắc cân lại](evidence/20270102T143832Z-chinh/07-ban-hut.png)
 
-**Điều đúng phải xảy ra:** Một vòng vẫn nhanh hơn bây giờ: 22,5 ngày so với 40. Nhưng kết luận nhắc **Nhanh hơn nhưng bán ít đi, cân lại**: lãi gộp tụt từ 3.000.000 còn 2.000.000. Quay nhanh mà mất khách thì không phải cách hay. Gõ lại `9000000` và `6000000` để sửa.
+**Điều đúng phải xảy ra:** Một vòng vẫn nhanh hơn bây giờ: 22,5 ngày so với 40. Nhưng kết luận nhắc **Nhanh hơn nhưng bán ít đi, cân lại**: lãi gộp tụt từ 3.000.000 còn 2.000.000. Ô **Tiền được nhả ra** vẫn là 6.000.000, nên đừng chỉ nhìn ô đó. Quay nhanh mà mất khách thì không phải cách hay. Gõ lại `9000000` và `6000000` để sửa.
 
 ## Đến lượt bạn (7 phút)
 

@@ -14,8 +14,12 @@
   "C3",
   "C4",
   "C5",
-  "C6"
+  "C6",
+  "B17"
  ],
+ "gop": {
+  "B17:D17": 32
+ },
  "rows": [
   [
    "Số của một tháng (tính tròn 30 ngày)",
@@ -111,6 +115,12 @@
    "Kết luận",
    "",
    "=IF(COUNTIF(B2:C6,\"\")>0,\"Chưa điền đủ\",IF(OR(C11<=0,B11<=0),\"Số chưa hợp lý, xem lại\",IF(C11>=B11,\"Chưa nhanh hơn\",IF(C2<B2,\"Nhanh hơn nhưng bán ít đi, cân lại\",\"Vốn quay nhanh hơn\"))))",
+   ""
+  ],
+  [
+   "Một việc làm trước trong tuần này",
+   "",
+   "",
    ""
   ]
  ]
