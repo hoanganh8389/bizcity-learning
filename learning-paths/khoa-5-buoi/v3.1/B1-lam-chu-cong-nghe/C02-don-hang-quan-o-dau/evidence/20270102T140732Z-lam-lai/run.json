@@ -1,0 +1,166 @@
+{
+  "run_id": "20270102T140732Z-lam-lai",
+  "chapter_id": "V3.1.B1.C02",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.1",
+  "mode": "APP_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "60d4842cf72cab2302deb26784cb4e38c6c237d5",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt ở quầy Q1, nap-don.mjs nạp thêm 2 khách và 4 đơn trong ngày: 300.000đ, 50.000đ, 200.000đ, 150.000đ; ca đã chốt",
+  "kich_ban_sha": "f355d6b6f45c86c0e0f4364ae4856237eca51358104162c69537216274019814",
+  "started_at": "2027-01-02T14:07:32.731Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "so-don",
+      "nhan": "Số đơn trong ngày ở quầy Q1",
+      "value": 4,
+      "unit": "đơn"
+    },
+    {
+      "id": "tong",
+      "nhan": "Tổng tiền 4 đơn",
+      "value": 700000,
+      "unit": "đ"
+    },
+    {
+      "id": "don-khach",
+      "nhan": "Số đơn của Khách Mẫu 01",
+      "value": 2,
+      "unit": "đơn"
+    },
+    {
+      "id": "khach-tren-don",
+      "nhan": "Tên khách trên đơn vừa mở",
+      "value": "Khách Mẫu 01"
+    },
+    {
+      "id": "so-luong",
+      "nhan": "Số Sản phẩm A trên đơn",
+      "value": 2,
+      "unit": "cái"
+    },
+    {
+      "id": "tong-don",
+      "nhan": "Tiền của đơn vừa mở",
+      "value": 300000,
+      "unit": "đ"
+    },
+    {
+      "id": "tong-chi",
+      "nhan": "Khách Mẫu 01 đã mua hết",
+      "value": 500000,
+      "unit": "đ"
+    },
+    {
+      "id": "quay",
+      "nhan": "Quầy bán",
+      "value": "Q1"
+    },
+    {
+      "id": "ca-ban",
+      "nhan": "Doanh thu của ca đã chốt",
+      "value": 700000,
+      "unit": "đ"
+    }
+  ],
+  "actual": [
+    {
+      "id": "so-don",
+      "value": 4,
+      "khop": true
+    },
+    {
+      "id": "tong",
+      "value": 700000,
+      "khop": true
+    },
+    {
+      "id": "don-khach",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "khach-tren-don",
+      "value": "Khách Mẫu 01",
+      "khop": true
+    },
+    {
+      "id": "so-luong",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "tong-don",
+      "value": 300000,
+      "khop": true
+    },
+    {
+      "id": "tong-chi",
+      "value": 500000,
+      "khop": true
+    },
+    {
+      "id": "quay",
+      "value": "Q1",
+      "khop": true
+    },
+    {
+      "id": "ca-ban",
+      "value": 700000,
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T140732Z-lam-lai/05-check.png",
+      "step": 5,
+      "file": "05-check.png",
+      "sha256": "49f829c384a56eb3186ff86fdf3e053155c640737c14825fc1f4472b4556ef75",
+      "raw_sha256": "79a24c23fa591e5a79d064f289830144261c68328a4be3596c7255c66f67fb5e",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ca",
+      "at": "2027-01-02T14:09:20.715Z",
+      "alt": "Ca đã chốt của quầy Q1: bốn đơn, doanh thu 700.000 đồng"
+    },
+    {
+      "id": "20270102T140732Z-lam-lai/06-sai-ngay.png",
+      "step": "ca-sai",
+      "file": "06-sai-ngay.png",
+      "sha256": "9330a4f2f042f728838095cbb8f57345d9ec71610d843881e201997c9a2b35ac",
+      "raw_sha256": "1cbef70fe08c3e2d0a59ef5fd2f94e4cfaddfb5f54bf62d8f9cc3d1d1c571180",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/don-hang",
+      "at": "2027-01-02T14:10:13.460Z",
+      "alt": "Chọn nhầm kỳ Hôm qua: danh sách không có đơn nào"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Tìm đơn sai ngày rồi tưởng mất đơn",
+      "dat": true,
+      "thay": "Hôm qua: 0 đơn; chọn lại Hôm nay: 4 đơn"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [
+    "Đã nạp 2 khách, 4 đơn mẫu, tổng 700.000đ, và chốt ca ở quầy Q1.",
+    "Đã nạp 2 khách, 4 đơn mẫu, tổng 700.000đ, và chốt ca ở quầy Q1."
+  ],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:10:15.517Z",
+  "elapsed_sec": 163
+}

@@ -1,0 +1,86 @@
+{
+ "app": "kiot",
+ "fixture": "An Việt ở quầy Q1, nap-don.mjs nạp thêm 2 khách và 4 đơn trong ngày: 300.000đ, 50.000đ, 200.000đ, 150.000đ; ca đã chốt",
+ "FE": 3,
+ "tra_loi": "Đơn bán ở quầy nằm trong Open Kiot. Mỗi đơn có một số riêng, ghi rõ ai mua, mua gì, trả bằng cách nào; biết số điện thoại của khách là tìm lại được.",
+ "mo_ta": "Mở Open Kiot, tìm lại đơn đã bán bằng số điện thoại, xem khách mua gì, trả bằng gì và đơn thuộc quầy nào. Làm theo ảnh thật trong 15 phút.",
+ "cot_loi": ["so-don", "don-khach", "tong-don"],
+ "mo_dau": "Khách gọi: “Hôm nay chị mua ở shop, em xem lại giúp chị hết bao nhiêu?”. Cuốn sổ thì nhân viên cầm về, ảnh chụp màn hình thì trôi mất trong nhóm chat. Đơn hàng của mình mà mình phải đi hỏi người khác.",
+ "claim": "Tôi tự tìm lại được một đơn đã bán.",
+ "ket_qua": "Bạn ghi lại được số đơn 300.000đ của Khách Mẫu 01, biết khách mua 2 Sản phẩm A, trả tiền mặt, mua ở quầy Q1.",
+ "chuan_bi": [
+  "Mở bản thử Open Kiot. Góc trên, ô **Quầy** chọn **Quầy 1 (Q1)**.",
+  "Người phụ trách lớp đã nạp sẵn **4 đơn mẫu** trong ngày. Bài này chỉ xem, bạn chưa phải bán gì.",
+  "Chuẩn bị giấy để ghi một số đơn, dạng `HD-` kèm năm và số thứ tự."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Mở chỗ cất đơn hàng",
+   "lam": "Trên thanh đầu trang, bấm **Tổng quan**, chọn **Đơn hàng**. Ô **Kỳ** để **Hôm nay**.",
+   "anh": "start",
+   "thay": "Có 4 đơn. Dòng **Tổng cộng** ghi 700.000. Mỗi dòng là một lần bán: khách nào, trả bằng gì, bao nhiêu tiền, lúc mấy giờ.",
+   "neu_sai": "Không có đơn nào thì đổi **Kỳ** sang **Cả tháng này**. Vẫn trống thì báo người phụ trách lớp nạp đơn mẫu."
+  },
+  {
+   "tieu_de": "Tìm đơn bằng số điện thoại",
+   "lam": "Ngay dưới tên cột **SĐT** có một ô nhỏ. Gõ `0900000001` vào đó.",
+   "anh": "tim-don",
+   "thay": "Danh sách còn 2 đơn, đều của **Khách Mẫu 01**. Khách không nhớ số đơn cũng không sao, chỉ cần số điện thoại đã cho lúc mua."
+  },
+  {
+   "tieu_de": "Mở đơn và trả lời khách",
+   "lam": "Bấm vào **Mã đơn** của đơn 300.000. Đọc rồi ghi số đơn ra giấy. Xem xong bấm **Đóng**.",
+   "anh": "result",
+   "thay": "Khách mua 2 cái Sản phẩm A, mỗi cái 150.000, **Tổng** 300.000, trả **Tiền mặt**. Có cả giờ bán và người bán."
+  },
+  {
+   "tieu_de": "Xem khách này đã mua những gì",
+   "lam": "Bấm **Tổng quan**, chọn **Khách hàng**. Ở ô **Tìm khách** gõ `0900000001`, rồi bấm vào tên khách.",
+   "anh": "khach",
+   "thay": "**Lịch sử đơn hàng** có 2 đơn, **Tổng chi** 500.000. Hai đơn vừa lọc và lịch sử này là cùng một dữ liệu, xem từ hai phía."
+  },
+  {
+   "tieu_de": "Xem đơn được bán ở quầy nào",
+   "lam": "Bấm **Tổng quan**, chọn **Ca bán**, bấm dòng **Ca đã chốt của quầy này**, rồi bấm **Xem**.",
+   "anh": "check",
+   "thay": "Biên bản ghi quầy **Q1**, **Số đơn** 4, **Doanh thu** 700.000, đúng bằng tổng 4 đơn ở bước 1. Cửa hàng có nhiều quầy thì mỗi quầy một danh sách, chọn quầy ở góc trên."
+  }
+ ],
+ "expected": [
+  {"id": "so-don", "nhan": "Số đơn trong ngày ở quầy Q1", "value": 4, "unit": "đơn"},
+  {"id": "tong", "nhan": "Tổng tiền 4 đơn", "value": 700000, "unit": "đ"},
+  {"id": "don-khach", "nhan": "Số đơn của Khách Mẫu 01", "value": 2, "unit": "đơn"},
+  {"id": "khach-tren-don", "nhan": "Tên khách trên đơn vừa mở", "value": "Khách Mẫu 01"},
+  {"id": "so-luong", "nhan": "Số Sản phẩm A trên đơn", "value": 2, "unit": "cái"},
+  {"id": "tong-don", "nhan": "Tiền của đơn vừa mở", "value": 300000, "unit": "đ"},
+  {"id": "tong-chi", "nhan": "Khách Mẫu 01 đã mua hết", "value": 500000, "unit": "đ"},
+  {"id": "quay", "nhan": "Quầy bán", "value": "Q1"},
+  {"id": "ca-ban", "nhan": "Doanh thu của ca đã chốt", "value": 700000, "unit": "đ"}
+ ],
+ "ca_sai": {
+  "tieu_de": "chọn nhầm ngày rồi tưởng mất đơn",
+  "lam": "Đóng hộp đang mở, bấm **Tổng quan**, chọn **Đơn hàng**. Ô dưới cột **SĐT** còn số cũ thì bấm **Bỏ lọc, sắp xếp**. Rồi đổi ô **Kỳ** sang **Hôm qua**.",
+  "anh": "sai-ngay",
+  "thay": "Hai ô ngày lùi lại một ngày và màn hình ghi “Không có đơn nào trong khoảng lọc.” Đơn không mất, bạn đang nhìn sai ngày. Chọn lại **Hôm nay** thì đủ 4 đơn. Trước khi lo mất đơn, hãy xem lại **Kỳ** và **Quầy**."
+ },
+ "tu_lam": {
+  "de": "Khách có số `0900000002` gọi hỏi đơn của mình. Tự tìm rồi trả lời: khách tên gì, mua gì, hết bao nhiêu, trả bằng cách nào?\n\nSau đó tìm đơn **50.000đ**. Bạn có gọi lại được cho người mua đơn này không, vì sao?",
+  "dap_an": "Khách Mẫu 02 mua 1 Sản phẩm A, hết 150.000đ, trả chuyển khoản.\n\nĐơn 50.000đ là 1 Túi đựng mẫu B, ghi **Khách lẻ** và không có số điện thoại, nên không biết gọi cho ai. Muốn tìm lại được khách thì phải xin phép lưu số ngay lúc bán."
+ },
+ "giu_lai": "Số đơn 300.000đ vừa ghi và ảnh chi tiết đơn. Bài cuối buổi này dùng lại khi bạn lần theo đường đi của một đơn hàng.",
+ "dieu_kien_dat": [
+  "Bạn tìm ra đơn bằng số điện thoại, không cần ai chỉ.",
+  "Bạn nói được khách mua gì, hết bao nhiêu, trả bằng gì và mua ở quầy nào.",
+  "Bạn biết kiểm **Kỳ** và **Quầy** khi không thấy đơn."
+ ],
+ "luu_y": [
+  "Lịch sử mua hàng có số điện thoại của khách. Chỉ người cần dùng mới nên được xem.",
+  "Đây là đơn mẫu, khách không có thật."
+ ],
+ "lop_phu": [
+  {"hoi": "Đơn bán qua tin nhắn có tự nằm ở đây không?", "dap": "Trong bản thử thì không. Tin nhắn với khách nằm ở Open Cake, đơn phải được nhập ở Open Kiot. Bài [Dữ liệu từ CRM đến POS và Kế toán liền mạch thế nào?](../C04-du-lieu-lien-mach/README.md) chỉ cho bạn từng chỗ còn chép tay."},
+  {"hoi": "Tôi lấy danh sách đơn ra khỏi phần mềm được không?", "dap": "Được. Trên màn **Đơn hàng** có nút **Xuất Excel** để tải danh sách đang xem về máy."},
+  {"hoi": "Khách đọc số đơn trên bill thì tìm ở đâu?", "dap": "Gõ số đó vào ô nhỏ dưới cột **Mã đơn**, giống cách bạn vừa làm với số điện thoại."}
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}
