@@ -1,5 +1,5 @@
 {
-  "run_id": "20270102T132740Z-lam-lai",
+  "run_id": "20270102T141352Z-lam-lai",
   "chapter_id": "V3.1.B1.C01",
   "kind": "lam-lai",
   "curriculum_version": "V3.1",
@@ -10,8 +10,8 @@
     "ban_goc": "an-viet"
   },
   "fixture": "Shop Hoa Mai: 2 khách mẫu có sẵn",
-  "kich_ban_sha": "a465519c56a99e8e7403c37711a533326cc7f07a9846d3930ea16e53d4400d31",
-  "started_at": "2027-01-02T13:27:40.630Z",
+  "kich_ban_sha": "3d6db04484e9879ec309254f5cf4212eb05774938f73f10f4dd86ddbdcf64248",
+  "started_at": "2027-01-02T14:13:52.467Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "viewport": "1440x900",
   "expected": [
@@ -74,21 +74,21 @@
   ],
   "shots": [
     {
-      "id": "20270102T132740Z-lam-lai/05-check.png",
+      "id": "20270102T141352Z-lam-lai/05-check.png",
       "step": 5,
       "file": "05-check.png",
-      "sha256": "2e0b290c68e710fcecf5faec89dd74daf1f4c4f2ceff3db4dd97b333c461b1b3",
-      "raw_sha256": "9458fcc8ccbb5d13213c14fd7d5ae811d794ceb8dd9681aacd51558dc12bdf93",
+      "sha256": "3f8ecbb0d5943addbdb13bb1a5bff1856ee68428c5725358401c8954e707cef1",
+      "raw_sha256": "01b8cbda978c418e9dd3852ab1b8c6c7c17ccfc49d7787ed87b2738db9ade459",
       "phien": "bài",
       "khoanh": true,
       "source_kind": "APP_UI",
       "scope": "LAB",
       "route": "#/contacts/01MBB0GGDFNXSEJ2D871TWSZRH",
-      "at": "2027-01-02T13:28:04.317Z",
+      "at": "2027-01-02T14:14:23.091Z",
       "alt": "Mở lại hồ sơ bằng địa chỉ đã chép, mục Thông tin đã lưu vẫn ghi Cỡ M"
     },
     {
-      "id": "20270102T132740Z-lam-lai/06-quen-bo-loc.png",
+      "id": "20270102T141352Z-lam-lai/06-quen-bo-loc.png",
       "step": "ca-sai",
       "file": "06-quen-bo-loc.png",
       "sha256": "8076df7e9a8c8e31dccb33253175ed194c91e80bfa018244978832de0800f20e",
@@ -98,7 +98,7 @@
       "source_kind": "APP_UI",
       "scope": "LAB",
       "route": "#/contacts?consent=denied",
-      "at": "2027-01-02T13:28:16.000Z",
+      "at": "2027-01-02T14:14:37.108Z",
       "alt": "Còn bật bộ lọc Khách từ chối nhận tin nên danh bạ trống, khách không bị mất"
     }
   ],
@@ -117,6 +117,6 @@
     "Chưa đăng nhập mà hỏi danh bạ: máy chủ trả 401"
   ],
   "result": "PASS",
-  "ended_at": "2027-01-02T13:28:17.482Z",
-  "elapsed_sec": 37
+  "ended_at": "2027-01-02T14:14:38.472Z",
+  "elapsed_sec": 46
 }

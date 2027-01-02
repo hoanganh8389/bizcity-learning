@@ -26,7 +26,7 @@ Bạn có hồ sơ của một khách với cỡ áo vừa ghi thêm, mở lại
 
 Ở cột biểu tượng bên trái, bấm **Danh bạ** (hình tấm thẻ).
 
-![Danh bạ của shop có 2 khách: Anh Khoa và Nguyễn Thu Hương](evidence/20270102T132654Z-chinh/01-start.png)
+![Danh bạ của shop có 2 khách: Anh Khoa và Nguyễn Thu Hương](evidence/20270102T141305Z-chinh/01-start.png)
 
 **Bạn sẽ thấy:** Danh sách có **2 liên hệ**: Anh Khoa và Nguyễn Thu Hương. Đây là khách của shop, không phải danh bạ điện thoại của một người.
 
@@ -34,7 +34,7 @@ Bạn có hồ sơ của một khách với cỡ áo vừa ghi thêm, mở lại
 
 Bấm vào **Nguyễn Thu Hương**. Nhìn mục **Danh tính** bên trái và **Dòng thời gian** bên phải.
 
-![Hồ sơ Nguyễn Thu Hương: nhắn từ bình luận Facebook và Fanpage, ba lần trao đổi nằm chung một chỗ](evidence/20270102T132654Z-chinh/02-ho-so.png)
+![Hồ sơ Nguyễn Thu Hương: nhắn từ bình luận Facebook và Fanpage, ba lần trao đổi nằm chung một chỗ](evidence/20270102T141305Z-chinh/02-ho-so.png)
 
 **Bạn sẽ thấy:** Chị Hương từng bình luận ở Facebook rồi nhắn vào Fanpage. Hai nơi, một hồ sơ, **3 lần trao đổi** nằm chung một chỗ, có cả giá 390.000đ shop đã báo.
 
@@ -44,9 +44,9 @@ Trong mục **Thông tin đã lưu**, bấm **Thêm thông tin**. Ô **Loại** 
 
 Bôi đen địa chỉ trên thanh trình duyệt, chép lại và dán tạm vào ghi chú. Đó là địa chỉ của riêng hồ sơ này.
 
-![Phiếu Thêm thông tin: loại Cỡ, giá trị M](evidence/20270102T132654Z-chinh/03-ghi-co.png)
+![Phiếu Thêm thông tin: loại Cỡ, giá trị M](evidence/20270102T141305Z-chinh/03-ghi-co.png)
 
-**Bạn sẽ thấy:** Mục **Thông tin đã lưu** có dòng **Cỡ: M**, kèm giờ bạn vừa ghi.
+**Bạn sẽ thấy:** Trước khi lưu, hộp thoại ghi **Cỡ** và **M** như ảnh. Lưu xong, mục **Thông tin đã lưu** có dòng **Cỡ: M**, kèm giờ bạn vừa ghi.
 
 **Nếu chưa đúng:** Nút **Lưu** còn mờ là do ô **Giá trị** đang trống.
 
@@ -54,7 +54,7 @@ Bôi đen địa chỉ trên thanh trình duyệt, chép lại và dán tạm v�
 
 Bấm **Danh bạ**. Gõ `huong` vào ô **Tên, số điện thoại…**, không cần gõ dấu.
 
-![Gõ huong vào ô tìm, danh bạ còn đúng một khách là Nguyễn Thu Hương](evidence/20270102T132654Z-chinh/04-tim-lai.png)
+![Gõ huong vào ô tìm, danh bạ còn đúng một khách là Nguyễn Thu Hương](evidence/20270102T141305Z-chinh/04-tim-lai.png)
 
 **Bạn sẽ thấy:** Danh sách còn đúng **1 liên hệ** là Nguyễn Thu Hương. Lần sau khách quay lại, bạn tìm theo cách này.
 
@@ -62,7 +62,7 @@ Bấm **Danh bạ**. Gõ `huong` vào ô **Tên, số điện thoại…**, khô
 
 Mở trình duyệt thứ hai, dán địa chỉ đã chép rồi nhấn **Enter**. Nếu phần mềm hỏi đăng nhập, dùng đúng tài khoản người phụ trách lớp đưa.
 
-![Mở lại hồ sơ bằng địa chỉ đã chép, mục Thông tin đã lưu vẫn ghi Cỡ M](evidence/20270102T132654Z-chinh/05-check.png)
+![Mở lại hồ sơ bằng địa chỉ đã chép, mục Thông tin đã lưu vẫn ghi Cỡ M](evidence/20270102T141305Z-chinh/05-check.png)
 
 **Bạn sẽ thấy:** Vẫn là chị Hương, vẫn **Cỡ: M**. Trình duyệt này chưa từng mở hồ sơ, vậy thông tin không nằm trong trình duyệt. Nó nằm trên máy chủ chạy Open Cake.
 
@@ -80,7 +80,7 @@ Mở trình duyệt thứ hai, dán địa chỉ đã chép rồi nhấn **Enter
 
 Ở **Danh bạ**, xóa chữ trong ô tìm, rồi bấm **Khách từ chối nhận tin** ở hàng trên.
 
-![Còn bật bộ lọc Khách từ chối nhận tin nên danh bạ trống, khách không bị mất](evidence/20270102T132654Z-chinh/06-quen-bo-loc.png)
+![Còn bật bộ lọc Khách từ chối nhận tin nên danh bạ trống, khách không bị mất](evidence/20270102T141305Z-chinh/06-quen-bo-loc.png)
 
 **Điều đúng phải xảy ra:** Danh sách trống trơn và ghi **Không có liên hệ khớp bộ lọc**. Khách không mất: bạn đang xem nhóm chưa có ai. Bấm lại **Khách từ chối nhận tin** cho hết màu xanh, đủ **2 liên hệ** trở về.
 
