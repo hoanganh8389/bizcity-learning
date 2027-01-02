@@ -1,27 +1,25 @@
 {
   "result": "PASS",
   "by": "phiên AI độc lập",
-  "at": "2027-01-02T13:55:33.023Z",
+  "at": "2027-01-02T14:34:25.172Z",
   "ket_qua": {
-    "nhap10_dung": 2900000,
-    "nhap10_cham": -100000,
-    "ket_luan10": "Có tuần hết tiền, sửa lại kế hoạch",
-    "nhap7_dung": 5900000,
-    "nhap7_cham": 2900000,
-    "ket_luan7": "Đủ chi và giữ được dự phòng",
-    "khach_cu_con_no": 3000000,
+    "nhap10_dung_ke_hoach": 2900000,
+    "nhap10_khach_chua_tra": -100000,
+    "ket_luan_10": "Có tuần hết tiền, sửa lại kế hoạch",
+    "nhap7_dung_ke_hoach": 5900000,
+    "nhap7_khach_chua_tra": 2900000,
+    "ket_luan_7": "Đủ chi và giữ được dự phòng",
+    "khach_con_no": 3000000,
+    "con_phai_tra": 4400000,
     "ca_sai": "7.000.000; Chưa ghi tiền phải trả cho vốn huy động",
-    "tu_lam": "7.000.000 / 5.000.000 Đủ chi; không góp còn 2.000.000, lẹm vào dự phòng"
+    "tu_lam": "7.000.000 / 5.000.000, Đủ chi và giữ được dự phòng; không góp: 2.000.000, Đủ chi nhưng lẹm vào dự phòng"
   },
   "ca_sai": true,
   "tu_lam": true,
-  "ket": [
-    "Trang bảo để sẵn kế hoạch thu nợ của bài 3 (khách nợ 9.000.000) nhưng bước 1 gõ khách đang nợ 6.000.000, không giải thích vì sao khác."
-  ],
+  "ket": [],
   "gop_y": [
-    "Ảnh 03 khoanh dòng Còn lại nếu khách chưa trả nợ nhưng không khoanh Kết luận, trong khi lời nhắc cả hai.",
-    "Ảnh 06 để trống Người lo, Hạn và 4.400.000, khác phiếu người học đã điền ở bước 5.",
-    "Cột Hạn không khoá kiểu ngày: Excel cài vùng Mỹ hiện 10/2/2027.",
-    "Đáp án nằm cùng tệp README.md nên đã lọt vào mắt khi đọc trang; kết quả phần tự làm vẫn được tính lại độc lập bằng Excel thật."
+    "Bài chỉ cho bán thu tiền ngay 1.000.000 mỗi tuần (gần 7 cái), nhập 70 cái thì phải khoảng 10 tuần mới bán hết nếu chỉ bán kiểu đó; người học có thể hỏi vì sao nhập nhiều vậy.",
+    "Ảnh bước 5: lời nói cả người lo và hạn, khung đỏ chỉ khoanh ba con số.",
+    "Phiên này đã đọc cả trang (gồm đáp án) trước khi tự làm; số phần \"Đến lượt bạn\" là do phiếu Excel thật tính ra từ số đề bài."
   ]
 }

@@ -1,50 +1,30 @@
 {
   "result": "PASS",
   "by": "phiên AI độc lập",
-  "at": "2027-01-02T11:30:53.399Z",
+  "at": "2027-01-02T14:34:25.169Z",
   "ket_qua": {
-    "ton_dau": 20000000,
-    "thu": 3000000,
-    "chi": 10000000,
-    "ton_cuoi": 13000000,
-    "hang_so_luong": 40,
+    "dau_thang": 20000000,
+    "tien_vao": 3000000,
+    "tien_ra": 10000000,
+    "tien_con": 13000000,
+    "kiem_dong_tien": "Khớp",
     "hang": 4000000,
     "khach_no": 6000000,
     "minh_no": 0,
-    "lai_gop": 3000000,
     "cong_ba_cho": 23000000,
     "von_quay_vong": 10000000,
-    "kiem": "Khớp / Khớp",
-    "thu_sai": {
-      "cong_ba_cho": 17000000,
-      "kiem_ban_do": "Lệch"
-    },
-    "tu_lam": {
-      "tien_mat": 8000000,
-      "khop_ket": true,
-      "cong_ba_cho": 18000000,
-      "von_quay_vong": 8000000,
-      "kiem_ban_do": "Khớp",
-      "lo_7_trieu": "Không"
-    }
+    "kiem_ban_do": "Khớp",
+    "ca_sai": "17.000.000, Lệch",
+    "tu_lam": "8.000.000 khớp két; vốn quay vòng 8.000.000; Kiểm bản đồ Khớp"
   },
   "ca_sai": true,
   "tu_lam": true,
   "ket": [
-    "Bước 1–4: \"gõ `sổ quỹ`\" không nói gõ vào ô nào; bấm Báo cáo xong ô tìm chưa được chọn sẵn, trên đầu trang còn một ô tìm khác. Đoán đúng ngay.",
-    "Bước 6: lãi gộp \"đọc ở báo cáo Lãi gộp theo mặt hàng\" nhưng không có cách mở và khoảng ngày. Đoán đúng ngay."
+    "Bước 1, màn 1366x768, cột trái đang mở: cột Tồn bị cắt (20.000.0, 13.000.0), trang chưa nhắc Thu gọn hay kéo ngang ở bước này."
   ],
   "gop_y": [
-    "Kiểm bản đồ dùng lãi gộp: chỉ đúng khi chưa có chi phí và cửa hàng mới mở; phải là lãi sau khi trừ mọi chi phí.",
-    "Vốn đang quay vòng: lời trên trang không nói phải trừ mình nợ.",
-    "Sổ quỹ tiền mặt chưa gồm tiền trong ngân hàng.",
-    "Bước 2–4 không nhắc kiểm ô ngày.",
-    "Nhắc lưu bản phiếu 01/2027 trước Đến lượt bạn."
-  ],
-  "tu_lam_khong_thay_dap_an": {
-    "by": "cùng phiên, chỉ được đưa bản trang đã cắt đáp án và ảnh",
-    "at": "2027-01-02",
-    "khop_dap_an": true
-  },
-  "sau_gop_y": "Làm trên bản chữ trước khi sửa. Đã sửa các chỗ kẹt, cách kiểm bản đồ vốn (so với lãi sau chi phí, không phải lãi gộp) và nhãn phiếu theo góp ý, rồi chạy lại hai lượt bằng kịch bản; chưa có phiên độc lập làm lại trên bản chữ mới. Chưa có người rà chuyên môn kế toán. Chưa đo được thời gian người thật."
+    "Kéo sang phải thì tên Sản phẩm A, Khách mẫu Bình, Nhà cung cấp mẫu trôi khỏi màn, trong khi lời bảo nhìn dòng theo tên; Thu gọn cột trái như bài 1 và 4 sẽ đỡ.",
+    "Bước 6 cần Lãi gộp 3.000.000 nhưng chỉ nói tên báo cáo, không nói cách mở.",
+    "Phiên này đã đọc cả trang (gồm đáp án) trước khi tự làm; số phần \"Đến lượt bạn\" là do phiếu Excel thật tính ra từ số đề bài."
+  ]
 }

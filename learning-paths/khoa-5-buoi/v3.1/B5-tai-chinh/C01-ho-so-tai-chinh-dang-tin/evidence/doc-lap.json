@@ -1,7 +1,7 @@
 {
   "result": "PASS",
   "by": "phiên AI độc lập",
-  "at": "2027-01-02T13:55:33.010Z",
+  "at": "2027-01-02T14:34:25.164Z",
   "ket_qua": {
     "ban_duoc": 9000000,
     "gia_von": 6000000,
@@ -11,23 +11,20 @@
     "minh_no": 0,
     "tien_dang_co": 13000000,
     "hang_nhap": 10000000,
-    "hoa_don_BH0001": 9000000,
+    "tong_tien_BH0001": 9000000,
     "lai_gop": 3000000,
-    "phep_khop": 3,
+    "phep_kiem_khop": 3,
     "ket_luan": "Số khớp, còn thiếu 1 giấy tờ",
-    "ca_sai": "Có chỗ lệch, tìm nguyên nhân",
-    "tu_lam": "Tiền đang có lệch 300.000; lãi gộp 4.000.000"
+    "ca_sai": "Lệch / Có chỗ lệch, tìm nguyên nhân",
+    "tu_lam": "Tiền đang có Lệch 300.000; lãi gộp 4.000.000"
   },
   "ca_sai": true,
   "tu_lam": true,
   "ket": [
-    "Sổ quỹ tiền mặt khoá ô Chi nhánh ở \"Tất cả\", không lọc AV01 như các báo cáo kia; trang không nhắc, trong khi mục \"Khi nào được nói\" đòi bảy số cùng một cửa hàng."
+    "Bước 3, màn 1366x768: sau khi ẩn hai cột Nhập chuyển kho, ô Giá trị của Cuối kỳ vẫn bị cắt (chỉ thấy \"4.\"); phải dùng cách Shift + lăn chuột ở phần Nếu chưa đúng. Ẩn thêm Xuất chuyển kho thì khỏi kéo."
   ],
   "gop_y": [
-    "Bước 6 bảo gõ x cả dòng nhà cung cấp xác nhận, giấy đếm kho dù người học chưa có tờ nào; cần nói đây là giả định của bài mẫu.",
-    "Trang Tổng quan ghi Chi phí 0, Lợi nhuận 9.000.000; nên nhắc đừng lấy số này.",
-    "Ảnh 03 và 04: kéo ngang nên mất tên Sản phẩm A, Khách mẫu Bình bị cắt; ảnh 03 chỉ khoanh Cuối kỳ, không khoanh 10.000.000 nhập mua.",
-    "Ảnh 05 chỉ khoanh Tổng cộng, không khoanh Đã thanh toán 3.000.000.",
-    "Đáp án nằm cùng tệp README.md nên đã lọt vào mắt khi đọc trang; kết quả phần tự làm vẫn được tính lại độc lập bằng Excel thật."
+    "Phần Giữ lại bảo ghi tháng, ngày lập, người lập nhưng phiếu không có ô nào cho ba thứ này.",
+    "Phiên này đã đọc cả trang (gồm đáp án) trước khi tự làm; số phần \"Đến lượt bạn\" là do phiếu Excel thật tính ra từ số đề bài."
   ]
 }

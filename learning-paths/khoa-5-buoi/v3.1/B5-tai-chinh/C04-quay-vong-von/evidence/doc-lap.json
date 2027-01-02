@@ -1,7 +1,7 @@
 {
-  "result": "FAIL",
+  "result": "PASS",
   "by": "phiên AI độc lập",
-  "at": "2027-01-02T13:55:33.020Z",
+  "at": "2027-01-02T14:34:25.171Z",
   "ket_qua": {
     "ban_duoc": 9000000,
     "gia_von": 6000000,
@@ -10,23 +10,23 @@
     "minh_no": 0,
     "ngay_kho": 20,
     "ngay_cho_khach": 20,
-    "vong_bay_gio": 40,
-    "quay_bay_gio": "giá trị 0,75, Excel hiện 1",
-    "vong_moi": 15,
-    "quay_moi": 2,
+    "mot_vong": 40,
+    "so_vong": 0.75,
+    "mot_vong_moi": 15,
+    "so_vong_moi": 2,
     "nha_ra": 6000000,
     "no_them": 1000000,
-    "ca_sai": "giá trị 22,5, Excel hiện 23; Nhanh hơn nhưng bán ít đi, cân lại",
-    "tu_lam": "giá trị 32,5 và 17,5, Excel hiện 33 và 18; nhả ra 4.000.000, nợ thêm 0"
+    "ca_sai": "22,5 ngày; Nhanh hơn nhưng bán ít đi, cân lại",
+    "tu_lam": "32,5 ngày; 17,5 ngày; nhả ra 4.000.000, nợ thêm 0"
   },
   "ca_sai": true,
   "tu_lam": true,
   "ket": [
-    "phieu.xlsx định dạng các ô B8:C12 là #,##0 nên Excel thật làm tròn: bước 4 hiện 1 vòng thay vì 0,75; ca sai hiện 23 thay vì 22,5; tự làm hiện 33 và 18 thay vì 32,5 và 17,5. Người học không khớp được bảng Kiểm kết quả."
+    "Bước 2, màn 1366x768: ô Giá trị của Cuối kỳ vẫn bị cắt sau khi ẩn hai cột Nhập chuyển kho, như bài 1."
   ],
   "gop_y": [
-    "Ảnh 04 và 07 hiện 0,75 và 22,5, khác tệp phiếu mở bằng Excel.",
-    "Ảnh 02 và 03 kéo ngang nên mất tên Sản phẩm A, Khách mẫu Bình bị cắt.",
-    "Đáp án nằm cùng tệp README.md nên đã lọt vào mắt khi đọc trang; kết quả phần tự làm vẫn được tính lại độc lập bằng Excel thật."
+    "Bước 6 bảo viết một việc xuống dưới phiếu nhưng phiếu không có ô ghi sẵn.",
+    "Ở ca sai, Tiền được nhả ra vẫn là 6.000.000 dù bán hụt; trang chưa nhắc, người học dễ thấy lạ.",
+    "Phiên này đã đọc cả trang (gồm đáp án) trước khi tự làm; số phần \"Đến lượt bạn\" là do phiếu Excel thật tính ra từ số đề bài."
   ]
 }
