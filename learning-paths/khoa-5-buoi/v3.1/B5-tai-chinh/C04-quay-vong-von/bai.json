@@ -31,7 +31,7 @@
   },
   {
    "tieu_de": "Lấy số hàng còn nằm trong kho",
-   "lam": "Bấm **Báo cáo**, gõ `tổng hợp tồn kho` vào ô tìm, bấm **Tổng hợp tồn kho**. Kiểm hai ô ngày vẫn là cả tháng 01. Bấm nút **Cột** ở góc phải bảng, bỏ dấu ở hai dòng có chữ **(Nhập chuyển kho)**, rồi bấm **Cột** lần nữa để đóng.",
+   "lam": "Bấm **Báo cáo**, gõ `tổng hợp tồn kho` vào ô tìm, bấm **Tổng hợp tồn kho**. Kiểm hai ô ngày vẫn là cả tháng 01. Bấm nút **Cột** ở góc phải bảng, bỏ dấu ở bốn dòng có chữ **chuyển kho**, rồi bấm **Cột** lần nữa để đóng.",
    "anh": "ton-kho",
    "thay": "Dòng **Sản phẩm A**, cột **Cuối kỳ**: còn 40 cái, giá trị 4.000.000. Gõ `4000000` vào ô **Hàng trong kho**.",
    "neu_sai": "Màn hình nhỏ nên vẫn chưa thấy cột cần đọc thì giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải."
@@ -57,7 +57,7 @@
   },
   {
    "tieu_de": "Đọc đúng số tiền được nhả ra",
-   "lam": "Nhìn hai dòng **Tiền được nhả ra** và **Trong đó là tiền mình nợ thêm**. Viết xuống dưới phiếu một việc bạn sẽ làm trước trong tuần này.",
+   "lam": "Nhìn hai dòng **Tiền được nhả ra** và **Trong đó là tiền mình nợ thêm**. Rồi gõ một việc vào ô **Một việc làm trước trong tuần này**, ví dụ `Nhắc khách trả 3 triệu`.",
    "anh": "check",
    "thay": "Tiền được nhả ra 6.000.000đ: bớt nằm trong hàng 2 triệu, bớt nằm ở khách 3 triệu, và 1 triệu là tiền mình nợ nhà cung cấp thêm, tới hẹn phải trả. 6 triệu này là tiền về sớm hơn, không phải lãi."
   }
@@ -146,7 +146,7 @@
   "tieu_de": "cắt hàng quá tay, bán hụt",
   "lam": "Giả sử nhập ít quá nên nhiều lúc hết hàng để bán. Ở cột **Cách mới**, đổi **Bán được** thành `6000000` và **Giá vốn** thành `4000000`.",
   "anh": "ban-hut",
-  "thay": "Một vòng vẫn nhanh hơn bây giờ: 22,5 ngày so với 40. Nhưng kết luận nhắc **Nhanh hơn nhưng bán ít đi, cân lại**: lãi gộp tụt từ 3.000.000 còn 2.000.000. Quay nhanh mà mất khách thì không phải cách hay. Gõ lại `9000000` và `6000000` để sửa."
+  "thay": "Một vòng vẫn nhanh hơn bây giờ: 22,5 ngày so với 40. Nhưng kết luận nhắc **Nhanh hơn nhưng bán ít đi, cân lại**: lãi gộp tụt từ 3.000.000 còn 2.000.000. Ô **Tiền được nhả ra** vẫn là 6.000.000, nên đừng chỉ nhìn ô đó. Quay nhanh mà mất khách thì không phải cách hay. Gõ lại `9000000` và `6000000` để sửa."
  },
  "tu_lam": {
   "de": "Một cửa hàng khác (số mẫu, một tháng): bán 12.000.000đ, giá vốn 8.000.000đ, hàng trong kho 8.000.000đ, khách nợ 4.000.000đ, mình nợ nhà cung cấp 2.000.000đ. Cách mới: dọn bớt hàng bán chậm để kho còn 4.000.000đ, các số khác giữ nguyên. Đoán trước: tiền chậm nhất ở đoạn nào? Rồi điền vào một bản sao của phiếu và trả lời: (1) bây giờ một vòng mấy ngày; (2) cách mới một vòng mấy ngày; (3) nhả ra bao nhiêu tiền, trong đó bao nhiêu là nợ thêm?",

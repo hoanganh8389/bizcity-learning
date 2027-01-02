@@ -1,0 +1,208 @@
+{
+  "run_id": "20270102T145241Z-lam-lai",
+  "chapter_id": "V3.1.B5.C01",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.1",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt tháng 01/2027: góp 20.000.000đ, mua 100 cái × 100.000đ trả đủ, bán 60 cái × 150.000đ, khách trả 3.000.000đ",
+  "phieu_sha": "fe4ca8f2049c63cc17d832521cb7132990f66cbf66231cd1017c559e402d5612",
+  "kich_ban_sha": "30f3bd75fa4cb78f24e67e49a1dfb4963f927205fa9744364b1a3de1ac95e1b2",
+  "started_at": "2027-01-02T14:52:41.687Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "doanh-thu",
+      "nhan": "Bán được (doanh thu)",
+      "value": 9000000,
+      "unit": "đ"
+    },
+    {
+      "id": "gia-von",
+      "nhan": "Giá vốn của hàng đã bán",
+      "value": 6000000,
+      "unit": "đ"
+    },
+    {
+      "id": "thuc-thu",
+      "nhan": "Tiền khách đã trả",
+      "value": 3000000,
+      "unit": "đ"
+    },
+    {
+      "id": "khach-no",
+      "nhan": "Khách còn nợ",
+      "value": 6000000,
+      "unit": "đ"
+    },
+    {
+      "id": "ton",
+      "nhan": "Hàng còn trong kho",
+      "value": 4000000,
+      "unit": "đ"
+    },
+    {
+      "id": "minh-no",
+      "nhan": "Mình nợ người khác",
+      "value": 0,
+      "unit": "đ"
+    },
+    {
+      "id": "tien",
+      "nhan": "Tiền đang có",
+      "value": 13000000,
+      "unit": "đ"
+    },
+    {
+      "id": "nhap",
+      "nhan": "Hàng nhập trong tháng",
+      "value": 10000000,
+      "unit": "đ"
+    },
+    {
+      "id": "hoa-don",
+      "nhan": "Tổng tiền trên hoá đơn BH0001",
+      "value": 9000000,
+      "unit": "đ"
+    },
+    {
+      "id": "lai-gop",
+      "nhan": "Lãi gộp (chưa trừ chi phí)",
+      "value": 3000000,
+      "unit": "đ"
+    },
+    {
+      "id": "khop",
+      "nhan": "Số phép kiểm báo Khớp",
+      "value": 3,
+      "unit": "phép"
+    },
+    {
+      "id": "ket-luan",
+      "nhan": "Kết luận của phiếu",
+      "value": "Số khớp, còn thiếu 1 giấy tờ"
+    }
+  ],
+  "actual": [
+    {
+      "id": "doanh-thu",
+      "value": 9000000,
+      "khop": true
+    },
+    {
+      "id": "gia-von",
+      "value": 6000000,
+      "khop": true
+    },
+    {
+      "id": "thuc-thu",
+      "value": 3000000,
+      "khop": true
+    },
+    {
+      "id": "tien",
+      "value": 13000000,
+      "khop": true
+    },
+    {
+      "id": "nhap",
+      "value": 10000000,
+      "khop": true
+    },
+    {
+      "id": "ton",
+      "value": 4000000,
+      "khop": true
+    },
+    {
+      "id": "minh-no",
+      "value": 0,
+      "khop": true
+    },
+    {
+      "id": "khach-no",
+      "value": 6000000,
+      "khop": true
+    },
+    {
+      "id": "hoa-don",
+      "value": 9000000,
+      "khop": true
+    },
+    {
+      "id": "lai-gop",
+      "value": 3000000,
+      "khop": true
+    },
+    {
+      "id": "khop",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "ket-luan",
+      "value": "Số khớp, còn thiếu 1 giấy tờ",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T145241Z-lam-lai/06-check.png",
+      "step": 6,
+      "file": "06-check.png",
+      "sha256": "29f2e2171b2b91bac932566de818605c535da46cd8f1788d74b9d9496e62fdf4",
+      "raw_sha256": "3cee4362b28f1a9ec1a065379494336cf355c29ff93a9a566ca4da48194ecc92",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:53:31.331Z",
+      "alt": "Phiếu bảy số đã điền: ba phép kiểm báo Khớp, kết luận Số khớp, còn thiếu 1 giấy tờ"
+    },
+    {
+      "id": "20270102T145241Z-lam-lai/07-to-hong.png",
+      "step": "ca-sai",
+      "file": "07-to-hong.png",
+      "sha256": "c3ac4aee243e87f5b4e729223cdab86256ae2c3bcb2353b74ce2b225d017c72a",
+      "raw_sha256": "6f43cd2fdcb868384119e1f4974b3b63b78822e98f788908971a257c54faa0fb",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:53:48.464Z",
+      "alt": "Sửa số bán được thành 12.000.000: dòng kiểm Khách còn nợ báo Lệch"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Sửa số bán được cho đẹp",
+      "dat": true,
+      "thay": "Lệch; Có chỗ lệch, tìm nguyên nhân"
+    },
+    {
+      "mo_ta": "Bỏ trống một số",
+      "dat": true,
+      "thay": "Chưa đủ bảy số"
+    },
+    {
+      "mo_ta": "Bài tự làm: két thiếu 300.000đ so với sổ",
+      "dat": true,
+      "thay": "Khớp; Khớp; Lệch; 4000000; Có chỗ lệch, tìm nguyên nhân"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:53:50.840Z",
+  "elapsed_sec": 69
+}

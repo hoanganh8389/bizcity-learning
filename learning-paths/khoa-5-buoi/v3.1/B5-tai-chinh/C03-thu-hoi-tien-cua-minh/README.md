@@ -60,7 +60,7 @@ Gõ **Tiền mặt** `13000000` và **Hàng trong kho** `4000000` ở cột **H�
 
 ![Nếu thu đúng kế hoạch: tiền mặt 17.000.000, khách còn nợ 5.000.000, cộng ba chỗ vẫn 26.000.000](evidence/20270102T142017Z-chinh/04-result.png)
 
-**Bạn sẽ thấy:** Cột **Theo kế hoạch**: tiền lên 17.000.000, khách còn nợ 5.000.000. **Cộng ba chỗ** vẫn 26.000.000 và **Tăng thêm** là 0. Bạn có thêm tiền để nhập hàng, nhưng không lãi thêm và vốn của bạn cũng không tăng.
+**Bạn sẽ thấy:** Cột **Theo kế hoạch**: tiền lên 17.000.000, khách còn nợ 5.000.000. **Cộng ba chỗ** vẫn 26.000.000 và **Tăng thêm** là 0. Bài trước cộng ra 23.000.000; ở đây nhiều hơn 3.000.000 vì có thêm nợ của Lan và Hoa ở cửa hàng thứ hai. Bạn có thêm tiền để nhập hàng, nhưng không lãi thêm và vốn của bạn cũng không tăng.
 
 ### 5. Soạn câu nhắc dễ nghe
 

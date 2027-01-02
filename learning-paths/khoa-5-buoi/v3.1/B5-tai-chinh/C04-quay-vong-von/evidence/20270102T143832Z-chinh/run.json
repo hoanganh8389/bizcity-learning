@@ -1,0 +1,290 @@
+{
+  "run_id": "20270102T143832Z-chinh",
+  "chapter_id": "V3.1.B5.C04",
+  "kind": "chinh",
+  "curriculum_version": "V3.1",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt tháng 01/2027: góp 20.000.000đ, mua 100 cái × 100.000đ trả đủ, bán 60 cái × 150.000đ, khách trả 3.000.000đ; cách mới trên phiếu: hàng còn 2.000.000đ, khách nợ 3.000.000đ, nợ nhà cung cấp 1.000.000đ",
+  "phieu_sha": "dafde0d0eb6cf7db85715247abeb2860b1b47a211cdb6c1eb02575975dd90720",
+  "kich_ban_sha": "b9a2a27ffa30fa2ded9ee9232a04f78b26849abac6767264168baf1494502cdb",
+  "started_at": "2027-01-02T14:38:32.222Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "ban",
+      "nhan": "Bán được trong tháng",
+      "value": 9000000,
+      "unit": "đ"
+    },
+    {
+      "id": "gia-von",
+      "nhan": "Giá vốn của hàng đã bán",
+      "value": 6000000,
+      "unit": "đ"
+    },
+    {
+      "id": "ton",
+      "nhan": "Hàng trong kho",
+      "value": 4000000,
+      "unit": "đ"
+    },
+    {
+      "id": "khach-no",
+      "nhan": "Khách còn nợ",
+      "value": 6000000,
+      "unit": "đ"
+    },
+    {
+      "id": "minh-no",
+      "nhan": "Mình nợ nhà cung cấp",
+      "value": 0,
+      "unit": "đ"
+    },
+    {
+      "id": "ngay-kho",
+      "nhan": "Hàng nằm trong kho, bây giờ",
+      "value": 20,
+      "unit": "ngày"
+    },
+    {
+      "id": "ngay-khach",
+      "nhan": "Chờ khách trả, bây giờ",
+      "value": 20,
+      "unit": "ngày"
+    },
+    {
+      "id": "vong-cu",
+      "nhan": "Tiền đi một vòng, bây giờ",
+      "value": 40,
+      "unit": "ngày"
+    },
+    {
+      "id": "so-vong-cu",
+      "nhan": "Một tháng quay được, bây giờ",
+      "value": 0.75,
+      "unit": "vòng"
+    },
+    {
+      "id": "vong-moi",
+      "nhan": "Tiền đi một vòng, cách mới",
+      "value": 15,
+      "unit": "ngày"
+    },
+    {
+      "id": "so-vong-moi",
+      "nhan": "Một tháng quay được, cách mới",
+      "value": 2,
+      "unit": "vòng"
+    },
+    {
+      "id": "nha-ra",
+      "nhan": "Tiền được nhả ra",
+      "value": 6000000,
+      "unit": "đ"
+    },
+    {
+      "id": "no-them",
+      "nhan": "Trong đó là tiền mình nợ thêm",
+      "value": 1000000,
+      "unit": "đ"
+    }
+  ],
+  "actual": [
+    {
+      "id": "ban",
+      "value": 9000000,
+      "khop": true
+    },
+    {
+      "id": "gia-von",
+      "value": 6000000,
+      "khop": true
+    },
+    {
+      "id": "ton",
+      "value": 4000000,
+      "khop": true
+    },
+    {
+      "id": "minh-no",
+      "value": 0,
+      "khop": true
+    },
+    {
+      "id": "khach-no",
+      "value": 6000000,
+      "khop": true
+    },
+    {
+      "id": "ngay-kho",
+      "value": 20,
+      "khop": true
+    },
+    {
+      "id": "ngay-khach",
+      "value": 20,
+      "khop": true
+    },
+    {
+      "id": "vong-cu",
+      "value": 40,
+      "khop": true
+    },
+    {
+      "id": "so-vong-cu",
+      "value": 0.75,
+      "khop": true
+    },
+    {
+      "id": "vong-moi",
+      "value": 15,
+      "khop": true
+    },
+    {
+      "id": "so-vong-moi",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "nha-ra",
+      "value": 6000000,
+      "khop": true
+    },
+    {
+      "id": "no-them",
+      "value": 1000000,
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T143832Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "2dbb0324f982d431b58433e5d604ced9439b46a683a5d0db926a08a97bb6622a",
+      "raw_sha256": "b4cff6659d3e51593b61d3bfcc9f2a16cd8671d6ffa1cb4d042b3782889f90b6",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/ban-hang/lai-gop",
+      "at": "2027-01-02T14:38:56.301Z",
+      "alt": "Báo cáo Lãi gộp theo mặt hàng tháng 01/2027: doanh thu thuần 9.000.000, giá vốn 6.000.000"
+    },
+    {
+      "id": "20270102T143832Z-chinh/02-ton-kho.png",
+      "step": 2,
+      "file": "02-ton-kho.png",
+      "sha256": "571b198cf99d8da9da3b30c6b917589b3f15f76cfeffe97fbe24e9ad96893928",
+      "raw_sha256": "024528024c6a6187ba3a8cf0de45358135cb02ddcb5119cdd9e93de1bc3d07b6",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/bao-cao/nhap-xuat-ton",
+      "at": "2027-01-02T14:39:02.398Z",
+      "alt": "Tổng hợp tồn kho: Sản phẩm A còn 40 cái, giá trị cuối kỳ 4.000.000"
+    },
+    {
+      "id": "20270102T143832Z-chinh/03-khach-no.png",
+      "step": 3,
+      "file": "03-khach-no.png",
+      "sha256": "f703682df33928cba9d1882f1c799a63e72335876fd59a66fefdabbae4f99136",
+      "raw_sha256": "2656aa697441f0d1e9c1b330df12e2a7bd1befae89361affe65165bd646adfc2",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/bao-cao/cong-no-phai-thu",
+      "at": "2027-01-02T14:39:07.182Z",
+      "alt": "Khách mẫu Bình còn nợ 6.000.000 ở cột Số dư cuối kỳ"
+    },
+    {
+      "id": "20270102T143832Z-chinh/04-bay-gio.png",
+      "step": 4,
+      "file": "04-bay-gio.png",
+      "sha256": "b381ead62db185efc915e40215b4c34c6b55b835381b12a3ce4958825e1c9b04",
+      "raw_sha256": "d729531dbe54d60d5a812b04146a9f19c72168cfa8fd57a7e606f57ba654a4f7",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:39:08.994Z",
+      "alt": "Cột Bây giờ: hàng nằm kho 20 ngày, chờ khách trả 20 ngày, tiền đi một vòng 40 ngày"
+    },
+    {
+      "id": "20270102T143832Z-chinh/05-cach-moi.png",
+      "step": 5,
+      "file": "05-cach-moi.png",
+      "sha256": "5f19c31a046e45ea06edad89dead33aa2719905d008f5ca1d55c474bc3850980",
+      "raw_sha256": "f5c0ec01cb9aec735def55947ba64c6b44be546c32905c83fcdfbbccd7a67e36",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:39:10.662Z",
+      "alt": "Cột Cách mới: tiền đi một vòng 15 ngày, một tháng quay được 2 vòng"
+    },
+    {
+      "id": "20270102T143832Z-chinh/06-check.png",
+      "step": 6,
+      "file": "06-check.png",
+      "sha256": "ead743c157c906dc132c4f923f4261c4e56f7145e73443d2d581818d78686b99",
+      "raw_sha256": "ad944c52b1d712a3f2ebd4a202c9bb980f51d4bc144ea541827e7086da7f9772",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:39:11.779Z",
+      "alt": "Tiền được nhả ra 6.000.000, trong đó 1.000.000 là tiền mình nợ thêm"
+    },
+    {
+      "id": "20270102T143832Z-chinh/07-ban-hut.png",
+      "step": "ca-sai",
+      "file": "07-ban-hut.png",
+      "sha256": "839bc0cdf795af3f2b6ef2867ba36c73a9c9a79aeaa4d01fa013b58fd9af9faa",
+      "raw_sha256": "417f54861e4fedf549e930a6c21c0813d177bb532072b6a04a76fb6d37bc79ff",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:39:26.537Z",
+      "alt": "Cắt hàng quá tay: một vòng 22,5 ngày nhưng bán ít đi, kết luận nhắc cân lại"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Vốn quay nhanh hơn nhưng bán hụt",
+      "dat": true,
+      "thay": "22.5; Nhanh hơn nhưng bán ít đi, cân lại"
+    },
+    {
+      "mo_ta": "Chất thêm hàng vào kho",
+      "dat": true,
+      "thay": "Chưa nhanh hơn"
+    },
+    {
+      "mo_ta": "Bài tự làm: dọn bớt hàng bán chậm",
+      "dat": true,
+      "thay": "30; 32.5; 17.5; 4000000; 0; Vốn quay nhanh hơn"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:39:30.093Z",
+  "elapsed_sec": 58
+}

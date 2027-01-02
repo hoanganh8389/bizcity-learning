@@ -1,0 +1,261 @@
+{
+  "run_id": "20270102T144233Z-chinh",
+  "chapter_id": "V3.1.B5.C02",
+  "kind": "chinh",
+  "curriculum_version": "V3.1",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt tháng 01/2027: góp 20.000.000đ, mua 100 cái × 100.000đ trả đủ, bán 60 cái × 150.000đ, khách trả 3.000.000đ",
+  "phieu_sha": "0e88c3f4e794394e1d081babf85f43d4ba58317797bdab7432c1117025a03bbb",
+  "kich_ban_sha": "f146a91662a594f8b982d7eca6de2249e2c2bab3a6eb9cba6e1785f53e5dfd56",
+  "started_at": "2027-01-02T14:42:33.027Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "dau-ky",
+      "nhan": "Có sẵn đầu tháng (tiền chủ góp)",
+      "value": 20000000,
+      "unit": "đ"
+    },
+    {
+      "id": "vao",
+      "nhan": "Tiền vào: khách trả",
+      "value": 3000000,
+      "unit": "đ"
+    },
+    {
+      "id": "ra",
+      "nhan": "Tiền ra: trả nhà cung cấp",
+      "value": 10000000,
+      "unit": "đ"
+    },
+    {
+      "id": "tien",
+      "nhan": "Tiền mặt còn lại",
+      "value": 13000000,
+      "unit": "đ"
+    },
+    {
+      "id": "kiem-tien",
+      "nhan": "Ô Kiểm dòng tiền",
+      "value": "Khớp"
+    },
+    {
+      "id": "ton",
+      "nhan": "Hàng trong kho",
+      "value": 4000000,
+      "unit": "đ"
+    },
+    {
+      "id": "khach-no",
+      "nhan": "Khách còn nợ mình",
+      "value": 6000000,
+      "unit": "đ"
+    },
+    {
+      "id": "minh-no",
+      "nhan": "Mình nợ người khác",
+      "value": 0,
+      "unit": "đ"
+    },
+    {
+      "id": "tong",
+      "nhan": "Cộng ba chỗ: tiền, hàng, khách nợ",
+      "value": 23000000,
+      "unit": "đ"
+    },
+    {
+      "id": "quay-vong",
+      "nhan": "Vốn đang quay vòng",
+      "value": 10000000,
+      "unit": "đ"
+    },
+    {
+      "id": "kiem",
+      "nhan": "Ô Kiểm bản đồ",
+      "value": "Khớp"
+    }
+  ],
+  "actual": [
+    {
+      "id": "dau-ky",
+      "value": 20000000,
+      "khop": true
+    },
+    {
+      "id": "vao",
+      "value": 3000000,
+      "khop": true
+    },
+    {
+      "id": "ra",
+      "value": 10000000,
+      "khop": true
+    },
+    {
+      "id": "ton",
+      "value": 4000000,
+      "khop": true
+    },
+    {
+      "id": "khach-no",
+      "value": 6000000,
+      "khop": true
+    },
+    {
+      "id": "minh-no",
+      "value": 0,
+      "khop": true
+    },
+    {
+      "id": "tien",
+      "value": 13000000,
+      "khop": true
+    },
+    {
+      "id": "kiem-tien",
+      "value": "Khớp",
+      "khop": true
+    },
+    {
+      "id": "tong",
+      "value": 23000000,
+      "khop": true
+    },
+    {
+      "id": "quay-vong",
+      "value": 10000000,
+      "khop": true
+    },
+    {
+      "id": "kiem",
+      "value": "Khớp",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T144233Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "d8c01677bd38499ead01d57bdc2e34f64392a69c1ea0fc5a7322c2c66aae1479",
+      "raw_sha256": "32d106d7f50087d4f4e36ea1c02afd26167a91a8903a3d5a87ebc90b80715ecf",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/quy/so-quy-tien-mat",
+      "at": "2027-01-02T14:42:56.130Z",
+      "alt": "Sổ quỹ tiền mặt tháng 01/2027: đầu kỳ 20.000.000, thu 3.000.000, chi 10.000.000, cuối kỳ 13.000.000"
+    },
+    {
+      "id": "20270102T144233Z-chinh/02-ton-kho.png",
+      "step": 2,
+      "file": "02-ton-kho.png",
+      "sha256": "0ec9dd0b19a2f9ab2deeb3f70d793cd9a29aa7ab7628ea91c423fcc76b783486",
+      "raw_sha256": "158a0b6f19b780ed7f0d1f46a22b79be6e24e5081ca9eba02b9b71ac8f8792f8",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/bao-cao/nhap-xuat-ton",
+      "at": "2027-01-02T14:43:00.266Z",
+      "alt": "Tổng hợp tồn kho: Sản phẩm A còn 40 cái, giá trị cuối kỳ 4.000.000"
+    },
+    {
+      "id": "20270102T144233Z-chinh/03-khach-no.png",
+      "step": 3,
+      "file": "03-khach-no.png",
+      "sha256": "f48e533580a4538a74e16b35f84c47a3e7155df52530c9229dbd151c4171f30d",
+      "raw_sha256": "571488202468cf5eadecea884ed052f241ba298e87a2b3bc5da032784cdadf56",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/bao-cao/cong-no-phai-thu",
+      "at": "2027-01-02T14:43:03.243Z",
+      "alt": "Khách mẫu Bình còn nợ 6.000.000 cuối kỳ"
+    },
+    {
+      "id": "20270102T144233Z-chinh/04-minh-no.png",
+      "step": 4,
+      "file": "04-minh-no.png",
+      "sha256": "b5005ec5effac52d6ce438354708fecf19ae7870dcd7c43690365084a803400f",
+      "raw_sha256": "4c859cba0c586fdf437e8a7d4d9e1c8b76261f410a5168c75233d4896aae3218",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/bao-cao/cong-no-phai-tra",
+      "at": "2027-01-02T14:43:06.135Z",
+      "alt": "Nhà cung cấp mẫu: mua 10.000.000, đã trả 10.000.000, số dư cuối kỳ để trống"
+    },
+    {
+      "id": "20270102T144233Z-chinh/05-dong-tien.png",
+      "step": 5,
+      "file": "05-dong-tien.png",
+      "sha256": "06730ef7dc73545d315be56cb18be607157701b6ba6b4028b3e54073d4f71427",
+      "raw_sha256": "f44a3b82ed54c1edb76279ddd71bbd7f1c8ee6e8dabf32f73aa614bb52d7fdff",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:43:11.524Z",
+      "alt": "Bảng dòng tiền: có sẵn 20 triệu, vào 3 triệu, ra 10 triệu, còn 13 triệu, ô Kiểm dòng tiền báo Khớp"
+    },
+    {
+      "id": "20270102T144233Z-chinh/06-check.png",
+      "step": 6,
+      "file": "06-check.png",
+      "sha256": "51fbb594861f1359cc54981499208c752325bf7085c1fa0a0a01fde2c989ed60",
+      "raw_sha256": "efa4d7308574d5ea097c6b1ff1e0a4bc05bd770d3728af6846959e7ae4ea439e",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:43:13.307Z",
+      "alt": "Bản đồ vốn: tiền 13 triệu, hàng 4 triệu, khách nợ 6 triệu, mình nợ 0đ; ô Kiểm bản đồ báo Khớp"
+    },
+    {
+      "id": "20270102T144233Z-chinh/07-quen-khach-no.png",
+      "step": "ca-sai",
+      "file": "07-quen-khach-no.png",
+      "sha256": "73a6cab52856c25c2952690a647a43d65161d257387bb4365f8a3221dd1a4f94",
+      "raw_sha256": "6faeb005cd781fe9593b83e4ac934578ab5c4c27593b8b4505026be21a99c56e",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:43:36.202Z",
+      "alt": "Quên tiền khách nợ: cộng ba chỗ còn 17.000.000, ô Kiểm bản đồ báo Lệch"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Cộng tiền chủ góp thêm một lần vào tiền vào",
+      "dat": true,
+      "thay": "tiền mặt còn lại 33000000; Lệch"
+    },
+    {
+      "mo_ta": "Quên tiền khách đang nợ",
+      "dat": true,
+      "thay": "cộng ba chỗ 17000000; Lệch"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:43:54.309Z",
+  "elapsed_sec": 81
+}

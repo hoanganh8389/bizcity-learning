@@ -1,0 +1,148 @@
+{
+  "run_id": "20270102T144635Z-lam-lai",
+  "chapter_id": "V3.1.B5.C06",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.1",
+  "mode": "SIMULATED_WORKSHEET",
+  "app": null,
+  "fixture": "Phiếu kế hoạch 30 ngày từ 01/02/2027: tiền 13.000.000đ, khách nợ 6.000.000đ, dự phòng 2.000.000đ, vay thử 5.000.000đ trả 1.100.000đ trong tuần 4. Số giả.",
+  "phieu_sha": "fbba5f9cb7b763000acb3233570b8fd04754d63017a700fee4dd80344940adf2",
+  "kich_ban_sha": "29705ec00d1ec099a2947be76dbf25e9c823cc873c724f4e2a4a3502c4016da9",
+  "started_at": "2027-01-02T14:46:35.163Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "tuan4-10",
+      "nhan": "Nhập 10 triệu: tuần 4 còn lại nếu đúng kế hoạch",
+      "value": 2900000,
+      "unit": "đ"
+    },
+    {
+      "id": "cham-10",
+      "nhan": "Nhập 10 triệu: tuần 4 còn lại nếu khách chưa trả",
+      "value": -100000,
+      "unit": "đ"
+    },
+    {
+      "id": "kl-10",
+      "nhan": "Kết luận khi nhập 10 triệu",
+      "value": "Có tuần hết tiền, sửa lại kế hoạch"
+    },
+    {
+      "id": "tuan4-7",
+      "nhan": "Nhập 7 triệu: tuần 4 còn lại nếu đúng kế hoạch",
+      "value": 5900000,
+      "unit": "đ"
+    },
+    {
+      "id": "cham-7",
+      "nhan": "Nhập 7 triệu: tuần 4 còn lại nếu khách chưa trả",
+      "value": 2900000,
+      "unit": "đ"
+    },
+    {
+      "id": "ket-luan",
+      "nhan": "Kết luận khi nhập 7 triệu",
+      "value": "Đủ chi và giữ được dự phòng"
+    },
+    {
+      "id": "no-30",
+      "nhan": "Ngày thứ 30, khách cũ còn nợ",
+      "value": 3000000,
+      "unit": "đ"
+    }
+  ],
+  "actual": [
+    {
+      "id": "tuan4-10",
+      "value": 2900000,
+      "khop": true
+    },
+    {
+      "id": "cham-10",
+      "value": -100000,
+      "khop": true
+    },
+    {
+      "id": "kl-10",
+      "value": "Có tuần hết tiền, sửa lại kế hoạch",
+      "khop": true
+    },
+    {
+      "id": "tuan4-7",
+      "value": 5900000,
+      "khop": true
+    },
+    {
+      "id": "cham-7",
+      "value": 2900000,
+      "khop": true
+    },
+    {
+      "id": "ket-luan",
+      "value": "Đủ chi và giữ được dự phòng",
+      "khop": true
+    },
+    {
+      "id": "no-30",
+      "value": 3000000,
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T144635Z-lam-lai/05-check.png",
+      "step": 5,
+      "file": "05-check.png",
+      "sha256": "7e5325962ae2852b26470301fb255cf7c51d9a02fda7c21ed28fd187f5312ba7",
+      "raw_sha256": "a94ee137ea763557e959ee40948dedca8981878385bdca34c0314dbfcadea6cf",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:46:44.356Z",
+      "alt": "Người lo, hạn của ba việc và ba con số nhìn lại vào ngày thứ 30"
+    },
+    {
+      "id": "20270102T144635Z-lam-lai/06-quen-tra.png",
+      "step": "ca-sai",
+      "file": "06-quen-tra.png",
+      "sha256": "8efab485198ee51b88a642357fdef7e54dcc363f3089f619e32e3ee041ecce73",
+      "raw_sha256": "43d84a6a2edd02c66dbfbf03dfff986b3217f19e9736da63fdbc09951ca83693",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:46:48.735Z",
+      "alt": "Xoá khoản phải trả: tuần 4 tăng lên 7.000.000 nhưng kết luận nhắc chưa ghi tiền phải trả"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Quên khoản phải trả lại cho vốn huy động",
+      "dat": true,
+      "thay": "7000000; Chưa ghi tiền phải trả cho vốn huy động"
+    },
+    {
+      "mo_ta": "Dự định thu nhiều hơn số khách đang nợ",
+      "dat": true,
+      "thay": "Thu nhiều hơn số khách đang nợ"
+    },
+    {
+      "mo_ta": "Bài tự làm: sửa quầy, người nhà góp rồi đổi ý",
+      "dat": true,
+      "thay": "7000000; 5000000; Đủ chi và giữ được dự phòng; 2000000; Đủ chi nhưng lẹm vào dự phòng"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:46:51.904Z",
+  "elapsed_sec": 17
+}
