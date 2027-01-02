@@ -1,0 +1,188 @@
+{
+ "title": "Soạn cho ai, nhanh hơn bao nhiêu?",
+ "dau": [
+  1,
+  8
+ ],
+ "nhap": [
+  "C2",
+  "E2",
+  "G2",
+  "C3",
+  "E3",
+  "G3",
+  "C4",
+  "E4",
+  "G4",
+  "C5",
+  "E5",
+  "G5",
+  "C6",
+  "E6",
+  "G6",
+  "B13",
+  "C13"
+ ],
+ "rows": [
+  [
+   "Khách",
+   "Nhóm",
+   "Cho phép nhắn tin?",
+   "Mẫu dùng",
+   "Cách cũ: viết từ đầu",
+   "Kiểm cách cũ",
+   "Cách mới: dùng mẫu",
+   "Kiểm cách mới"
+  ],
+  [
+   "Anh Khoa - sỉ HN",
+   "Đang hỏi",
+   "Được",
+   "=IF(AND(B2=\"Đang hỏi\",C2=\"Được\"),\"Khách đang hỏi\",\"Không soạn\")",
+   "",
+   "=IF(E2=0,IF(D2=\"Khách đang hỏi\",\"Chưa soạn\",\"Bỏ qua\"),IF(C2=\"Từ chối\",\"Sai: khách đã từ chối\",IF(B2<>\"Đang hỏi\",\"Sai nhóm\",IF(E2=\"Đ\",\"Đúng\",\"Sai nội dung\"))))",
+   "",
+   "=IF(G2=0,IF(D2=\"Khách đang hỏi\",\"Chưa soạn\",\"Bỏ qua\"),IF(C2=\"Từ chối\",\"Sai: khách đã từ chối\",IF(B2<>\"Đang hỏi\",\"Sai nhóm\",IF(G2=\"Đ\",\"Đúng\",\"Sai nội dung\"))))"
+  ],
+  [
+   "Nguyễn Thu Hương",
+   "Đang hỏi",
+   "Được",
+   "=IF(AND(B3=\"Đang hỏi\",C3=\"Được\"),\"Khách đang hỏi\",\"Không soạn\")",
+   "",
+   "=IF(E3=0,IF(D3=\"Khách đang hỏi\",\"Chưa soạn\",\"Bỏ qua\"),IF(C3=\"Từ chối\",\"Sai: khách đã từ chối\",IF(B3<>\"Đang hỏi\",\"Sai nhóm\",IF(E3=\"Đ\",\"Đúng\",\"Sai nội dung\"))))",
+   "",
+   "=IF(G3=0,IF(D3=\"Khách đang hỏi\",\"Chưa soạn\",\"Bỏ qua\"),IF(C3=\"Từ chối\",\"Sai: khách đã từ chối\",IF(B3<>\"Đang hỏi\",\"Sai nhóm\",IF(G3=\"Đ\",\"Đúng\",\"Sai nội dung\"))))"
+  ],
+  [
+   "Chị An",
+   "Đang hỏi",
+   "Được",
+   "=IF(AND(B4=\"Đang hỏi\",C4=\"Được\"),\"Khách đang hỏi\",\"Không soạn\")",
+   "",
+   "=IF(E4=0,IF(D4=\"Khách đang hỏi\",\"Chưa soạn\",\"Bỏ qua\"),IF(C4=\"Từ chối\",\"Sai: khách đã từ chối\",IF(B4<>\"Đang hỏi\",\"Sai nhóm\",IF(E4=\"Đ\",\"Đúng\",\"Sai nội dung\"))))",
+   "",
+   "=IF(G4=0,IF(D4=\"Khách đang hỏi\",\"Chưa soạn\",\"Bỏ qua\"),IF(C4=\"Từ chối\",\"Sai: khách đã từ chối\",IF(B4<>\"Đang hỏi\",\"Sai nhóm\",IF(G4=\"Đ\",\"Đúng\",\"Sai nội dung\"))))"
+  ],
+  [
+   "Anh Bình",
+   "Đang hỏi",
+   "Từ chối",
+   "=IF(AND(B5=\"Đang hỏi\",C5=\"Được\"),\"Khách đang hỏi\",\"Không soạn\")",
+   "",
+   "=IF(E5=0,IF(D5=\"Khách đang hỏi\",\"Chưa soạn\",\"Bỏ qua\"),IF(C5=\"Từ chối\",\"Sai: khách đã từ chối\",IF(B5<>\"Đang hỏi\",\"Sai nhóm\",IF(E5=\"Đ\",\"Đúng\",\"Sai nội dung\"))))",
+   "",
+   "=IF(G5=0,IF(D5=\"Khách đang hỏi\",\"Chưa soạn\",\"Bỏ qua\"),IF(C5=\"Từ chối\",\"Sai: khách đã từ chối\",IF(B5<>\"Đang hỏi\",\"Sai nhóm\",IF(G5=\"Đ\",\"Đúng\",\"Sai nội dung\"))))"
+  ],
+  [
+   "Cô Chi",
+   "Đã mua",
+   "Được",
+   "=IF(AND(B6=\"Đang hỏi\",C6=\"Được\"),\"Khách đang hỏi\",\"Không soạn\")",
+   "",
+   "=IF(E6=0,IF(D6=\"Khách đang hỏi\",\"Chưa soạn\",\"Bỏ qua\"),IF(C6=\"Từ chối\",\"Sai: khách đã từ chối\",IF(B6<>\"Đang hỏi\",\"Sai nhóm\",IF(E6=\"Đ\",\"Đúng\",\"Sai nội dung\"))))",
+   "",
+   "=IF(G6=0,IF(D6=\"Khách đang hỏi\",\"Chưa soạn\",\"Bỏ qua\"),IF(C6=\"Từ chối\",\"Sai: khách đã từ chối\",IF(B6<>\"Đang hỏi\",\"Sai nhóm\",IF(G6=\"Đ\",\"Đúng\",\"Sai nội dung\"))))"
+  ],
+  [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Đo năng suất",
+   "Cách cũ",
+   "Cách mới",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Hồ sơ được soạn",
+   "=COUNTIF(D2:D6,\"Khách đang hỏi\")",
+   "=COUNTIF(D2:D6,\"Khách đang hỏi\")",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Hồ sơ bị loại",
+   "=COUNTIF(D2:D6,\"Không soạn\")",
+   "=COUNTIF(D2:D6,\"Không soạn\")",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Hồ sơ đúng",
+   "=COUNTIF(F2:F6,\"Đúng\")",
+   "=COUNTIF(H2:H6,\"Đúng\")",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Số lỗi",
+   "=COUNTIF(F2:F6,\"Sai: khách đã từ chối\")+COUNTIF(F2:F6,\"Sai nhóm\")+COUNTIF(F2:F6,\"Sai nội dung\")",
+   "=COUNTIF(H2:H6,\"Sai: khách đã từ chối\")+COUNTIF(H2:H6,\"Sai nhóm\")+COUNTIF(H2:H6,\"Sai nội dung\")",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Số phút bạn bấm giờ",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Năng suất (hồ sơ đúng mỗi phút)",
+   "=IF(B13=0,\"Chưa có phút\",ROUND(B11/B13,2))",
+   "=IF(C13=0,\"Chưa có phút\",ROUND(C11/C13,2))",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Hệ số (mới ÷ cũ)",
+   "",
+   "=IF(B12+C12>0,\"Sửa lỗi trước\",IF(OR(B13=0,C13=0,B11=0),\"Chưa đủ số\",ROUND((C11/C13)/(B11/B13),2)))",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Kết luận",
+   "",
+   "=IF(B12+C12>0,\"Có hồ sơ sai, sửa rồi mới so\",IF(AND(B11=B9,C11=C9),\"Hai cách cùng đủ chuẩn, so được\",\"Còn hồ sơ chưa soạn\"))",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ ]
+}
