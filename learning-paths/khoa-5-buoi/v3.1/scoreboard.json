@@ -11,28 +11,28 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "EVIDENCE_REVIEW",
+   "stage": "PAGE_READY",
    "FE": 3,
    "VR": [
     2,
-    1,
     2,
     2,
-    1
+    2,
+    2
    ],
    "gates": {
     "G01": "PASS",
     "G02": "PASS",
     "G03": "PASS",
     "G04": "PASS",
-    "G05": "PENDING",
+    "G05": "PASS",
     "G06": "PENDING",
     "G07": "PASS",
     "G08": "N/A"
    },
    "run_id": "20270102T141305Z-chinh",
    "replay_run_id": "20270102T141352Z-lam-lai",
-   "doc_lap": null,
+   "doc_lap": "PASS",
    "elapsed_sec": 44,
    "app": {
     "ten": "cake",
@@ -43,7 +43,7 @@
    "public_url": null,
    "public_checked_at": null,
    "hold_reason": null,
-   "next_action": "Phiên độc lập làm theo trang",
+   "next_action": "Công khai rồi kiểm URL",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B1-lam-chu-cong-nghe/C01-khach-hang-luu-o-dau/README.md"
   },
   {
@@ -54,28 +54,28 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "EVIDENCE_REVIEW",
+   "stage": "PAGE_READY",
    "FE": 3,
    "VR": [
     2,
-    1,
     2,
     2,
-    1
+    2,
+    2
    ],
    "gates": {
     "G01": "PASS",
     "G02": "PASS",
     "G03": "PASS",
     "G04": "PASS",
-    "G05": "PENDING",
+    "G05": "PASS",
     "G06": "PENDING",
     "G07": "PASS",
     "G08": "N/A"
    },
    "run_id": "20270102T140436Z-chinh",
    "replay_run_id": "20270102T140732Z-lam-lai",
-   "doc_lap": null,
+   "doc_lap": "PASS",
    "elapsed_sec": 173,
    "app": {
     "ten": "kiot",
@@ -86,7 +86,7 @@
    "public_url": null,
    "public_checked_at": null,
    "hold_reason": null,
-   "next_action": "Phiên độc lập làm theo trang",
+   "next_action": "Công khai rồi kiểm URL",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B1-lam-chu-cong-nghe/C02-don-hang-quan-o-dau/README.md"
   },
   {
@@ -140,35 +140,35 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "EVIDENCE_REVIEW",
+   "stage": "PAGE_READY",
    "FE": "N/A",
    "VR": [
     2,
-    1,
     2,
     2,
-    1
+    2,
+    2
    ],
    "gates": {
     "G01": "PASS",
     "G02": "PASS",
     "G03": "PASS",
     "G04": "PASS",
-    "G05": "PENDING",
+    "G05": "PASS",
     "G06": "PENDING",
     "G07": "PASS",
     "G08": "N/A"
    },
    "run_id": "20270102T142256Z-chinh",
    "replay_run_id": "20270102T142315Z-lam-lai",
-   "doc_lap": null,
+   "doc_lap": "PASS",
    "elapsed_sec": 17,
    "app": null,
    "so_anh": 6,
    "public_url": null,
    "public_checked_at": null,
    "hold_reason": null,
-   "next_action": "Phiên độc lập làm theo trang",
+   "next_action": "Công khai rồi kiểm URL",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B1-lam-chu-cong-nghe/C04-du-lieu-lien-mach/README.md"
   },
   {
@@ -179,28 +179,28 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "EVIDENCE_REVIEW",
+   "stage": "PAGE_READY",
    "FE": 2,
    "VR": [
     2,
-    1,
     2,
     2,
-    1
+    2,
+    2
    ],
    "gates": {
     "G01": "PASS",
     "G02": "PASS",
     "G03": "PASS",
     "G04": "PASS",
-    "G05": "PENDING",
+    "G05": "PASS",
     "G06": "PENDING",
     "G07": "PASS",
     "G08": "N/A"
    },
    "run_id": "20270102T141125Z-chinh",
    "replay_run_id": "20270102T141208Z-lam-lai",
-   "doc_lap": null,
+   "doc_lap": "PASS",
    "elapsed_sec": 41,
    "app": {
     "ten": "cake",
@@ -211,7 +211,7 @@
    "public_url": null,
    "public_checked_at": null,
    "hold_reason": null,
-   "next_action": "Phiên độc lập làm theo trang",
+   "next_action": "Công khai rồi kiểm URL",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B1-lam-chu-cong-nghe/C05-lam-chu-cong-nghe-va-du-lieu/README.md"
   },
   {
@@ -222,28 +222,28 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "EVIDENCE_REVIEW",
+   "stage": "PAGE_READY",
    "FE": 2,
    "VR": [
     2,
-    1,
     2,
     2,
-    1
+    2,
+    2
    ],
    "gates": {
     "G01": "PASS",
     "G02": "PASS",
     "G03": "PASS",
     "G04": "PASS",
-    "G05": "PENDING",
+    "G05": "PASS",
     "G06": "PENDING",
     "G07": "PASS",
     "G08": "N/A"
    },
    "run_id": "20270102T140849Z-chinh",
    "replay_run_id": "20270102T141008Z-lam-lai",
-   "doc_lap": null,
+   "doc_lap": "PASS",
    "elapsed_sec": 77,
    "app": {
     "ten": "cake",
@@ -254,7 +254,7 @@
    "public_url": null,
    "public_checked_at": null,
    "hold_reason": null,
-   "next_action": "Phiên độc lập làm theo trang",
+   "next_action": "Công khai rồi kiểm URL",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B2-crm/C01-gom-khach-ve-mot-danh-sach/README.md"
   },
   {
@@ -308,28 +308,28 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "EVIDENCE_REVIEW",
+   "stage": "PAGE_READY",
    "FE": 2,
    "VR": [
     2,
-    1,
     2,
     2,
-    1
+    2,
+    2
    ],
    "gates": {
     "G01": "PASS",
     "G02": "PASS",
     "G03": "PASS",
     "G04": "PASS",
-    "G05": "PENDING",
+    "G05": "PASS",
     "G06": "PENDING",
     "G07": "PASS",
     "G08": "N/A"
    },
    "run_id": "20270102T140431Z-chinh",
    "replay_run_id": "20270102T140529Z-lam-lai",
-   "doc_lap": null,
+   "doc_lap": "PASS",
    "elapsed_sec": 56,
    "app": {
     "ten": "cake",
@@ -340,7 +340,7 @@
    "public_url": null,
    "public_checked_at": null,
    "hold_reason": null,
-   "next_action": "Phiên độc lập làm theo trang",
+   "next_action": "Công khai rồi kiểm URL",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B2-crm/C03-khong-bo-sot-tin-nhan/README.md"
   },
   {
@@ -351,28 +351,28 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "EVIDENCE_REVIEW",
+   "stage": "PAGE_READY",
    "FE": 2,
    "VR": [
     2,
-    1,
     2,
     2,
-    1
+    2,
+    2
    ],
    "gates": {
     "G01": "PASS",
     "G02": "PASS",
     "G03": "PASS",
     "G04": "PASS",
-    "G05": "PENDING",
+    "G05": "PASS",
     "G06": "PENDING",
     "G07": "PASS",
     "G08": "N/A"
    },
    "run_id": "20270102T140235Z-chinh",
    "replay_run_id": "20270102T140327Z-lam-lai",
-   "doc_lap": null,
+   "doc_lap": "PASS",
    "elapsed_sec": 50,
    "app": {
     "ten": "cake",
@@ -383,7 +383,7 @@
    "public_url": null,
    "public_checked_at": null,
    "hold_reason": null,
-   "next_action": "Phiên độc lập làm theo trang",
+   "next_action": "Công khai rồi kiểm URL",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B2-crm/C04-cham-khach-quay-lai/README.md"
   },
   {
@@ -394,28 +394,28 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "EVIDENCE_REVIEW",
+   "stage": "PAGE_READY",
    "FE": 2,
    "VR": [
     2,
-    1,
     2,
     2,
-    1
+    2,
+    2
    ],
    "gates": {
     "G01": "PASS",
     "G02": "PASS",
     "G03": "PASS",
     "G04": "PASS",
-    "G05": "PENDING",
+    "G05": "PASS",
     "G06": "PENDING",
     "G07": "PASS",
     "G08": "N/A"
    },
    "run_id": "20270102T141520Z-chinh",
    "replay_run_id": "20270102T141642Z-lam-lai",
-   "doc_lap": null,
+   "doc_lap": "PASS",
    "elapsed_sec": 79,
    "app": {
     "ten": "cake",
@@ -426,7 +426,7 @@
    "public_url": null,
    "public_checked_at": null,
    "hold_reason": null,
-   "next_action": "Phiên độc lập làm theo trang",
+   "next_action": "Công khai rồi kiểm URL",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B2-crm/C05-do-nang-suat-crm/README.md"
   },
   {
@@ -480,28 +480,28 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "EVIDENCE_REVIEW",
+   "stage": "PAGE_READY",
    "FE": 3,
    "VR": [
     2,
-    1,
     2,
     2,
-    1
+    2,
+    2
    ],
    "gates": {
     "G01": "PASS",
     "G02": "PASS",
     "G03": "PASS",
     "G04": "PASS",
-    "G05": "PENDING",
+    "G05": "PASS",
     "G06": "PENDING",
     "G07": "PASS",
     "G08": "N/A"
    },
    "run_id": "20270102T140131Z-chinh",
    "replay_run_id": "20270102T140300Z-lam-lai",
-   "doc_lap": null,
+   "doc_lap": "PASS",
    "elapsed_sec": 88,
    "app": {
     "ten": "kiot",
@@ -512,7 +512,7 @@
    "public_url": null,
    "public_checked_at": null,
    "hold_reason": null,
-   "next_action": "Phiên độc lập làm theo trang",
+   "next_action": "Công khai rồi kiểm URL",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B3-pos/C02-con-bao-nhieu-hang/README.md"
   },
   {
@@ -523,28 +523,28 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "EVIDENCE_REVIEW",
+   "stage": "PAGE_READY",
    "FE": 2,
    "VR": [
     2,
-    1,
     2,
     2,
-    1
+    2,
+    2
    ],
    "gates": {
     "G01": "PASS",
     "G02": "PASS",
     "G03": "PASS",
     "G04": "PASS",
-    "G05": "PENDING",
+    "G05": "PASS",
     "G06": "PENDING",
     "G07": "PASS",
     "G08": "N/A"
    },
    "run_id": "20270102T141820Z-chinh",
    "replay_run_id": "20270102T142053Z-lam-lai",
-   "doc_lap": null,
+   "doc_lap": "PASS",
    "elapsed_sec": 152,
    "app": {
     "ten": "kiot",
@@ -555,7 +555,7 @@
    "public_url": null,
    "public_checked_at": null,
    "hold_reason": null,
-   "next_action": "Phiên độc lập làm theo trang",
+   "next_action": "Công khai rồi kiểm URL",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B3-pos/C03-tang-gia-tri-moi-don/README.md"
   },
   {
@@ -566,28 +566,28 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "EVIDENCE_REVIEW",
+   "stage": "PAGE_READY",
    "FE": 2,
    "VR": [
     2,
-    1,
     2,
     2,
-    1
+    2,
+    2
    ],
    "gates": {
     "G01": "PASS",
     "G02": "PASS",
     "G03": "PASS",
     "G04": "PASS",
-    "G05": "PENDING",
+    "G05": "PASS",
     "G06": "PENDING",
     "G07": "PASS",
     "G08": "N/A"
    },
    "run_id": "20270102T141318Z-chinh",
    "replay_run_id": "20270102T141528Z-lam-lai",
-   "doc_lap": null,
+   "doc_lap": "PASS",
    "elapsed_sec": 128,
    "app": {
     "ten": "kiot",
@@ -598,7 +598,7 @@
    "public_url": null,
    "public_checked_at": null,
    "hold_reason": null,
-   "next_action": "Phiên độc lập làm theo trang",
+   "next_action": "Công khai rồi kiểm URL",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B3-pos/C04-khong-that-thoat-khi-doi-tra/README.md"
   },
   {
@@ -609,28 +609,28 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "EVIDENCE_REVIEW",
+   "stage": "PAGE_READY",
    "FE": 3,
    "VR": [
     2,
-    1,
     2,
     2,
-    1
+    2,
+    2
    ],
    "gates": {
     "G01": "PASS",
     "G02": "PASS",
     "G03": "PASS",
     "G04": "PASS",
-    "G05": "PENDING",
+    "G05": "PASS",
     "G06": "PENDING",
     "G07": "PASS",
     "G08": "N/A"
    },
    "run_id": "20270102T141018Z-chinh",
    "replay_run_id": "20270102T141153Z-lam-lai",
-   "doc_lap": null,
+   "doc_lap": "PASS",
    "elapsed_sec": 93,
    "app": {
     "ten": "kiot",
@@ -641,7 +641,7 @@
    "public_url": null,
    "public_checked_at": null,
    "hold_reason": null,
-   "next_action": "Phiên độc lập làm theo trang",
+   "next_action": "Công khai rồi kiểm URL",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B3-pos/C05-chot-ca/README.md"
   },
   {
@@ -886,10 +886,10 @@
     "G07": "PASS",
     "G08": "N/A"
    },
-   "run_id": "20270102T140403Z-chinh",
-   "replay_run_id": "20270102T140524Z-lam-lai",
+   "run_id": "20270102T145135Z-chinh",
+   "replay_run_id": "20270102T145241Z-lam-lai",
    "doc_lap": "PASS",
-   "elapsed_sec": 79,
+   "elapsed_sec": 64,
    "app": {
     "ten": "ketoan",
     "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
@@ -929,10 +929,10 @@
     "G07": "PASS",
     "G08": "N/A"
    },
-   "run_id": "20270102T113227Z-chinh",
-   "replay_run_id": "20270102T113347Z-lam-lai",
+   "run_id": "20270102T144233Z-chinh",
+   "replay_run_id": "20270102T144357Z-lam-lai",
    "doc_lap": "PASS",
-   "elapsed_sec": 58,
+   "elapsed_sec": 81,
    "app": {
     "ten": "ketoan",
     "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
@@ -1015,10 +1015,10 @@
     "G07": "PASS",
     "G08": "N/A"
    },
-   "run_id": "20270102T141107Z-chinh",
-   "replay_run_id": "20270102T141219Z-lam-lai",
+   "run_id": "20270102T143832Z-chinh",
+   "replay_run_id": "20270102T143931Z-lam-lai",
    "doc_lap": "PASS",
-   "elapsed_sec": 70,
+   "elapsed_sec": 58,
    "app": {
     "ten": "ketoan",
     "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
@@ -1097,10 +1097,10 @@
     "G07": "PASS",
     "G08": "N/A"
    },
-   "run_id": "20270102T141333Z-chinh",
-   "replay_run_id": "20270102T141403Z-lam-lai",
+   "run_id": "20270102T144616Z-chinh",
+   "replay_run_id": "20270102T144635Z-lam-lai",
    "doc_lap": "PASS",
-   "elapsed_sec": 28,
+   "elapsed_sec": 17,
    "app": null,
    "so_anh": 6,
    "public_url": null,

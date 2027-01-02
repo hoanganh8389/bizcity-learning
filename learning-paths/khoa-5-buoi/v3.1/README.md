@@ -11,31 +11,31 @@ Bản này đang được soạn. Muốn học đủ 26 bài ngay, mở [khóa V
 
 75 phút · Open Backend: Open Cake, Open Kiot, Open Kế Toán
 
-1. Khách hàng của tôi được lưu ở đâu? (đang soạn)
-2. Đơn hàng của tôi được quản ở đâu? (đang soạn)
+1. [Khách hàng của tôi được lưu ở đâu?](B1-lam-chu-cong-nghe/C01-khach-hang-luu-o-dau/README.md)
+2. [Đơn hàng của tôi được quản ở đâu?](B1-lam-chu-cong-nghe/C02-don-hang-quan-o-dau/README.md)
 3. Tiền và số liệu của tôi được quản ở đâu? (đang soạn)
-4. Dữ liệu từ CRM đến POS và Kế toán liền mạch thế nào? (đang soạn)
-5. Tôi có thực sự làm chủ công nghệ và dữ liệu? (đang soạn)
+4. [Dữ liệu từ CRM đến POS và Kế toán liền mạch thế nào?](B1-lam-chu-cong-nghe/C04-du-lieu-lien-mach/README.md)
+5. [Tôi có thực sự làm chủ công nghệ và dữ liệu?](B1-lam-chu-cong-nghe/C05-lam-chu-cong-nghe-va-du-lieu/README.md)
 
 ## Buổi 2. CRM: X10 năng lực tiếp cận và chăm sóc khách hàng
 
 75 phút · Open Cake
 
-1. Gom khách hàng về một danh sách của doanh nghiệp (đang soạn)
+1. [Gom khách hàng về một danh sách của doanh nghiệp](B2-crm/C01-gom-khach-ve-mot-danh-sach/README.md)
 2. [Tiếp cận nhiều khách hơn mà không phải làm từng việc từ đầu](B2-crm/C02-tiep-can-nhieu-khach-hon/README.md)
-3. Không bỏ sót tin nhắn, không quên lịch hẹn (đang soạn)
-4. Chăm đúng khách, đúng lúc để họ quay lại (đang soạn)
-5. Đo năng suất CRM và nhìn thấy cơ hội bán hàng (đang soạn)
+3. [Không bỏ sót tin nhắn, không quên lịch hẹn](B2-crm/C03-khong-bo-sot-tin-nhan/README.md)
+4. [Chăm đúng khách, đúng lúc để họ quay lại](B2-crm/C04-cham-khach-quay-lai/README.md)
+5. [Đo năng suất CRM và nhìn thấy cơ hội bán hàng](B2-crm/C05-do-nang-suat-crm/README.md)
 
 ## Buổi 3. POS: Tối đa hóa doanh số
 
 75 phút · Open Kiot
 
 1. [Tự bán được đơn hàng đầu tiên](B3-pos/C01-ban-don-dau-tien/README.md)
-2. Biết hàng nào còn để không bỏ lỡ đơn (đang soạn)
-3. Tăng giá trị mỗi đơn và tạo cơ hội khách quay lại (đang soạn)
-4. Không thất thoát tiền khi đổi trả (đang soạn)
-5. Chốt ca để biết hôm nay bán được bao nhiêu (đang soạn)
+2. [Biết hàng nào còn để không bỏ lỡ đơn](B3-pos/C02-con-bao-nhieu-hang/README.md)
+3. [Tăng giá trị mỗi đơn và tạo cơ hội khách quay lại](B3-pos/C03-tang-gia-tri-moi-don/README.md)
+4. [Không thất thoát tiền khi đổi trả](B3-pos/C04-khong-that-thoat-khi-doi-tra/README.md)
+5. [Chốt ca để biết hôm nay bán được bao nhiêu](B3-pos/C05-chot-ca/README.md)
 
 ## Buổi 4. Kế toán: Tối ưu chi phí, tự động hóa hệ thống
 
