@@ -14,23 +14,23 @@ smallwins:
   SW-011: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-011/evidence/2027-01-01-hai-ban-v0.6.1.md, smallwins/SW-011/evidence/2027-01-01-lam-lai-theo-readme.md], blocker: null }
   SW-012: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
   SW-013: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
-  SW-014: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
-  SW-015: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
-  SW-016: { readiness: DRAFT, public_ready: false, evidence: [], blocker: "Cần bản tích hợp thật để lên E2E; trước đó chỉ dạy bằng mô phỏng" }
+  SW-014: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-014/evidence/2027-01-02-ban-thu-v0.6.1.md], blocker: null }
+  SW-015: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-015/evidence/2027-01-02-ban-thu-v0.6.1.md], blocker: null }
+  SW-016: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-016/evidence/2027-01-02-ban-thu-v0.6.1.md], blocker: "Cần bản tích hợp thật để lên E2E; trước đó chỉ dạy bằng mô phỏng" }
   SW-017: { readiness: DRAFT, public_ready: false, evidence: [], blocker: "Cần bản tích hợp thật để lên E2E; trước đó chỉ dạy bằng mô phỏng" }
-  SW-018: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-018: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-018/evidence/2027-01-02-ban-thu-v0.6.1.md], blocker: null }
   SW-019: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
-  SW-020: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
-  SW-021: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-020: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-020/evidence/2027-01-02-ban-thu-v0.6.1.md], blocker: null }
+  SW-021: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-021/evidence/2027-01-02-ban-thu-v0.6.1.md], blocker: null }
   SW-022: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
-  SW-023: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-023: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-023/evidence/2027-01-02-ban-thu-v0.6.1.md], blocker: null }
   SW-024: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
   SW-025: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
   SW-026: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
-  SW-027: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-027: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-027/evidence/2027-01-02-ban-thu-v0.6.1.md], blocker: null }
   SW-028: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
   SW-029: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
-  SW-030: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
+  SW-030: { readiness: DRAFT, public_ready: false, evidence: [smallwins/SW-030/evidence/2027-01-02-ban-thu-v0.6.1.md], blocker: null }
   SW-031: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
   SW-032: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }
   SW-033: { readiness: DRAFT, public_ready: false, evidence: [], blocker: null }

@@ -27,7 +27,7 @@ Trước khi làm:
 Sau khi tôi duyệt, làm trên bản thử với quyền tối thiểu. Kiểm theo:
 - Checklist dẫn về đúng nguồn và phiên bản
 - Ghi rõ nguồn là nháp hay đã kiểm
-- Kết quả trên fixture đúng với đáp án
+- Kết quả trên dữ liệu mẫu đúng với đáp án
 - Ca sai: Tìm một điểm quy tắc chung không hợp với doanh nghiệp mình và ghi quyết định khác đi, kèm lý do.
 
 Cuối cùng nói rõ cái đã kiểm, cái chưa kiểm và bằng chứng; đưa checklist để người khác làm lại.

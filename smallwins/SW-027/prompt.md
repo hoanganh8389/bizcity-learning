@@ -26,7 +26,7 @@ Trước khi làm:
 3. Nêu điểm cần tôi duyệt và cách quay lại. Dừng chờ tôi duyệt.
 
 Sau khi tôi duyệt, làm trên bản thử với quyền tối thiểu. Kiểm theo:
-- A giảm 10, B tăng 9, một món ở trạng thái đang xác minh
+- Bảng cộng ngang khớp; món thiếu có trạng thái riêng, không biến mất
 - Tổng toàn chuỗi không tăng
 - Có người và hạn xác minh
 - Ca sai: B xác nhận nhận 11: phải bị chặn hoặc thành ngoại lệ.

@@ -24,7 +24,7 @@ Trước khi làm:
 3. Nêu điểm cần tôi duyệt và cách quay lại. Dừng chờ tôi duyệt.
 
 Sau khi tôi duyệt, làm trên bản thử với quyền tối thiểu. Kiểm theo:
-- Mỗi mũi tên có chứng từ, thời điểm và người xác nhận
+- Mỗi bước có chứng từ, thời điểm và người xác nhận; bước nào thiếu thì được đánh dấu kèm cách bịt
 - Quy đổi đơn vị tính được kiểm bằng một ví dụ số
 - Ca sai: Tìm một bước không có chứng từ hoặc không có người xác nhận; nếu không tìm ra, nhờ thủ kho phản biện sơ đồ.
 

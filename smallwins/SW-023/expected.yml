@@ -1,5 +1,5 @@
 id: SW-023
-status: NOT_RUN
+status: AUTHOR_RUN
 pass:
   - "Từ 3.000.000 mở được tới từng chứng từ"
   - "Tồn và phải thu khớp, có ghi ngày và phạm vi"

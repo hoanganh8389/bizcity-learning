@@ -107,6 +107,14 @@ export function validate(root) {
     for (const f of m.fixtures) ok(files.some((x) => x.startsWith(`cases/AN-VIET/fixtures/${f}.`)), `${at}: thiếu ${f}`);
     for (const s of m.sources) ok(repos.has(s.repo_id) && s.path, `${at}: nguồn ${s.repo_id} chưa đăng ký`);
   }
+  const khoa = yml('learning-paths/khoa-5-buoi/index.yml'), loai = ['business', 'management', 'practical', 'technical'], sum = loai.map(() => 0);
+  for (const b of khoa.sessions) {
+    for (const [phut, ...chia] of b.parts) ok(phut === chia.slice(0, 4).reduce((x, y) => x + y, 0), `${b.id}: phần ${phut} phút không bằng tổng chia`);
+    ok(b.parts.reduce((x, y) => x + y[0], 0) === 240, `${b.id}: không đủ 240 phút`);
+    for (const w of b.smallwins) ok(labs.has(w), `${b.id}: không có ${w}`);
+    b.parts.forEach((y) => loai.forEach((_, i) => { sum[i] += y[i + 1]; }));
+  }
+  loai.forEach((l, i) => ok(sum[i] === khoa.total_minutes[l], `khóa 5 buổi ${l}: ${sum[i]} phút, cần ${khoa.total_minutes[l]}`));
   for (const r of repos.values()) ok(/^[0-9a-f]{40}$/.test(r.ref), `${r.id}: phải ghim commit đủ 40 ký tự`);
   ok(yml('rubrics/learner-score.yml').criteria.reduce((s, c) => s + c.weight, 0) === 100, 'trọng số rubric khác 100');
 

@@ -36,21 +36,21 @@ Doanh nghiệp đạt bậc tự chủ TC0 đến TC4: chưa đo.
 | Small Win | Bài | Cách làm | Trạng thái | Bằng chứng | Đang vướng |
 |---|---|---|---|---:|---|
 | [SW-013](../smallwins/SW-013/README.md) | Một việc, một nguồn sự thật | W | DRAFT | 0 |  |
-| [SW-014](../smallwins/SW-014/README.md) | API: bàn giao giữa hai bộ phận | S | DRAFT | 0 |  |
-| [SW-015](../smallwins/SW-015/README.md) | MCP: giao công cụ an toàn cho AI | R/S | DRAFT | 0 |  |
-| [SW-016](../smallwins/SW-016/README.md) | Kết nối bán hàng và kế toán | I | DRAFT | 0 | Cần bản tích hợp thật để lên E2E; trước đó chỉ dạy bằng mô phỏng |
+| [SW-014](../smallwins/SW-014/README.md) | API: bàn giao giữa hai bộ phận | S | DRAFT | 1 |  |
+| [SW-015](../smallwins/SW-015/README.md) | MCP: giao công cụ an toàn cho AI | R/S | DRAFT | 1 |  |
+| [SW-016](../smallwins/SW-016/README.md) | Kết nối bán hàng và kế toán | I | DRAFT | 1 | Cần bản tích hợp thật để lên E2E; trước đó chỉ dạy bằng mô phỏng |
 | [SW-017](../smallwins/SW-017/README.md) | Từ khách sang đơn và người tiếp quản | I | DRAFT | 0 | Cần bản tích hợp thật để lên E2E; trước đó chỉ dạy bằng mô phỏng |
-| [SW-018](../smallwins/SW-018/README.md) | Quy tắc an toàn khi kết nối | S | DRAFT | 0 |  |
+| [SW-018](../smallwins/SW-018/README.md) | Quy tắc an toàn khi kết nối | S | DRAFT | 1 |  |
 
 ## V03 Vận hành xuyên suốt
 
 | Small Win | Bài | Cách làm | Trạng thái | Bằng chứng | Đang vướng |
 |---|---|---|---|---:|---|
 | [SW-019](../smallwins/SW-019/README.md) | Từ mua đến trả tiền | R/S + W | DRAFT | 0 |  |
-| [SW-020](../smallwins/SW-020/README.md) | Từ kho đến bán | R/S | DRAFT | 0 |  |
-| [SW-021](../smallwins/SW-021/README.md) | Từ khách đến thu tiền | R/S | DRAFT | 0 |  |
+| [SW-020](../smallwins/SW-020/README.md) | Từ kho đến bán | R/S | DRAFT | 1 |  |
+| [SW-021](../smallwins/SW-021/README.md) | Từ khách đến thu tiền | R/S | DRAFT | 1 |  |
 | [SW-022](../smallwins/SW-022/README.md) | Chốt ca, chốt ngày và đối soát | W/S | DRAFT | 0 |  |
-| [SW-023](../smallwins/SW-023/README.md) | Một sổ, nhiều báo cáo | R/S | DRAFT | 0 |  |
+| [SW-023](../smallwins/SW-023/README.md) | Một sổ, nhiều báo cáo | R/S | DRAFT | 1 |  |
 | [SW-024](../smallwins/SW-024/README.md) | Hóa đơn và giải trình | W/R/S | DRAFT | 0 |  |
 
 ## V04 Tự động hóa và kiểm soát theo ngoại lệ
@@ -59,10 +59,10 @@ Doanh nghiệp đạt bậc tự chủ TC0 đến TC4: chưa đo.
 |---|---|---|---|---:|---|
 | [SW-025](../smallwins/SW-025/README.md) | Bảng điều hành của chủ | W/S | DRAFT | 0 |  |
 | [SW-026](../smallwins/SW-026/README.md) | Vốn lưu động và dự báo | W/S | DRAFT | 0 |  |
-| [SW-027](../smallwins/SW-027/README.md) | Điều hành nhiều cửa hàng | W/S | DRAFT | 0 |  |
+| [SW-027](../smallwins/SW-027/README.md) | Điều hành nhiều cửa hàng | W/S | DRAFT | 1 |  |
 | [SW-028](../smallwins/SW-028/README.md) | Tự động hóa có rào chắn | S/P | DRAFT | 0 |  |
 | [SW-029](../smallwins/SW-029/README.md) | Dấu hiệu sai lệch và gian lận | W/S | DRAFT | 0 |  |
-| [SW-030](../smallwins/SW-030/README.md) | Khi hệ thống gián đoạn | W/S | DRAFT | 0 |  |
+| [SW-030](../smallwins/SW-030/README.md) | Khi hệ thống gián đoạn | W/S | DRAFT | 1 |  |
 
 ## V05 Làm chủ giá trị, bản sắc và cải tiến
 

@@ -1,6 +1,6 @@
 # Bằng chứng SW-014
 
-Chưa có lần chạy nào được ghi nhận. Mỗi lần chạy lưu một tệp `YYYY-MM-DD-<ten-moi-truong>.md` gồm:
+Mỗi lần chạy lưu một tệp `YYYY-MM-DD-<ten-moi-truong>.md` gồm:
 
 - người làm, người kiểm, ngày giờ;
 - phiên bản phần mềm và commit hoặc thẻ nguồn, nếu có dùng phần mềm;

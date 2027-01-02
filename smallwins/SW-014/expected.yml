@@ -1,5 +1,5 @@
 id: SW-014
-status: NOT_RUN
+status: AUTHOR_RUN
 pass:
   - "Sơ đồ có bước xác nhận đã nhận và mã tham chiếu"
   - "Nêu được ít nhất hai lỗi có thể gặp và người xử lý"

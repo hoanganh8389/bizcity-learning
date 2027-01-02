@@ -3,7 +3,7 @@ status: NOT_RUN
 pass:
   - "Checklist dẫn về đúng nguồn và phiên bản"
   - "Ghi rõ nguồn là nháp hay đã kiểm"
-  - "Kết quả trên fixture đúng với đáp án"
+  - "Kết quả trên dữ liệu mẫu đúng với đáp án"
 negative_test: "Tìm một điểm quy tắc chung không hợp với doanh nghiệp mình và ghi quyết định khác đi, kèm lý do."
 fail_if:
   - "Gọi một playbook nháp là quy tắc đã được xác minh."

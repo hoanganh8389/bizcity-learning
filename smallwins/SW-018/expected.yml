@@ -1,5 +1,5 @@
 id: SW-018
-status: NOT_RUN
+status: AUTHOR_RUN
 pass:
   - "Đọc đúng phạm vi thành công"
   - "Sửa dữ liệu và xem đơn vị khác đều bị từ chối"
