@@ -1,0 +1,162 @@
+{
+ "title": "Hồ sơ bảy số của cửa hàng",
+ "dau": [
+  1,
+  9,
+  13,
+  16
+ ],
+ "nhap": [
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "B6",
+  "B7",
+  "B8",
+  "E2",
+  "E3",
+  "E4",
+  "E5",
+  "E6",
+  "E7",
+  "E8",
+  "B14",
+  "B15"
+ ],
+ "rows": [
+  [
+   "Bảy số của tháng",
+   "Số trên phần mềm (đ)",
+   "Đọc ở báo cáo nào",
+   "Giấy tờ hoặc cách kiểm",
+   "Đã có (x)"
+  ],
+  [
+   "Bán được (doanh thu)",
+   "",
+   "Báo cáo Lãi gộp, ô Doanh thu thuần",
+   "Hoá đơn bán hàng",
+   ""
+  ],
+  [
+   "Giá vốn của hàng đã bán",
+   "",
+   "Báo cáo Lãi gộp, ô Giá vốn",
+   "Phiếu nhập hàng",
+   ""
+  ],
+  [
+   "Tiền khách đã trả",
+   "",
+   "Sổ quỹ tiền mặt, cột Thu",
+   "Phiếu thu hoặc hoá đơn",
+   ""
+  ],
+  [
+   "Khách còn nợ",
+   "",
+   "Tổng hợp công nợ phải thu khách hàng",
+   "Tin nhắn hoặc giấy khách xác nhận số nợ",
+   ""
+  ],
+  [
+   "Hàng còn trong kho",
+   "",
+   "Tổng hợp tồn kho, cột Cuối kỳ",
+   "Giấy đếm kho có ngày và người đếm",
+   ""
+  ],
+  [
+   "Mình nợ người khác",
+   "",
+   "Tổng hợp công nợ phải trả nhà cung cấp",
+   "Nhà cung cấp xác nhận số nợ",
+   ""
+  ],
+  [
+   "Tiền đang có",
+   "",
+   "Sổ quỹ tiền mặt, Số tồn cuối kỳ",
+   "Giấy đếm két có ngày và người đếm",
+   ""
+  ],
+  [
+   "Kiểm các số với nhau",
+   "Tính hoặc đếm ra (đ)",
+   "Số ở bảng trên (đ)",
+   "Cách kiểm",
+   "Kết quả"
+  ],
+  [
+   "Khách còn nợ",
+   "=B2-B4",
+   "=B5",
+   "Bán được − khách đã trả",
+   "=IF(COUNTIF(B2:B5,\"\")>0,\"Chưa điền đủ\",IF(B10=C10,\"Khớp\",\"Lệch\"))"
+  ],
+  [
+   "Hàng còn trong kho",
+   "=B14-B3",
+   "=B6",
+   "Hàng nhập trong tháng − giá vốn",
+   "=IF(COUNTIF(B3:B6,\"\")+COUNTIF(B14:B14,\"\")>0,\"Chưa điền đủ\",IF(B11=C11,\"Khớp\",\"Lệch\"))"
+  ],
+  [
+   "Tiền đang có",
+   "=B15",
+   "=B8",
+   "Đếm két",
+   "=IF(COUNTIF(B8:B8,\"\")+COUNTIF(B15:B15,\"\")>0,\"Chưa điền đủ\",IF(B12=C12,\"Khớp\",\"Lệch\"))"
+  ],
+  [
+   "Hai số dùng để kiểm",
+   "Số tiền (đ)",
+   "Lấy ở đâu",
+   "",
+   ""
+  ],
+  [
+   "Hàng nhập trong tháng",
+   "",
+   "Tổng hợp tồn kho, cột Nhập mua / khác",
+   "",
+   ""
+  ],
+  [
+   "Đếm két được",
+   "",
+   "Tự đếm tiền trong két",
+   "",
+   ""
+  ],
+  [
+   "Hồ sơ của bạn",
+   "Kết quả",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Lãi gộp (chưa trừ chi phí)",
+   "=B2-B3",
+   "Bán được − giá vốn",
+   "",
+   ""
+  ],
+  [
+   "Giấy tờ còn thiếu",
+   "=7-COUNTIF(E2:E8,\"x\")",
+   "Số dòng chưa có dấu x",
+   "",
+   ""
+  ],
+  [
+   "Kết luận",
+   "=IF(COUNTIF(B2:B8,\"\")>0,\"Chưa đủ bảy số\",IF(COUNTIF(E10:E12,\"Lệch\")>0,\"Có chỗ lệch, tìm nguyên nhân\",IF(COUNTIF(E10:E12,\"Khớp\")<3,\"Chưa kiểm xong\",IF(B18=0,\"Số khớp, đủ giấy tờ\",\"Số khớp, còn thiếu \"&B18&\" giấy tờ\"))))",
+   "",
+   "",
+   ""
+  ]
+ ]
+}
