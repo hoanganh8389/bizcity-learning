@@ -1,0 +1,152 @@
+{
+  "run_id": "20270102T140131Z-chinh",
+  "chapter_id": "V3.1.B3.C02",
+  "kind": "chinh",
+  "curriculum_version": "V3.1",
+  "mode": "APP_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "60d4842cf72cab2302deb26784cb4e38c6c237d5",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: SP-A tồn 100, SP-B tồn 100, quầy Q1",
+  "kich_ban_sha": "4ed09541a3d4c0b9772a53873cec08d7b8de01d1ec2ca9d735004a71c2f31a89",
+  "started_at": "2027-01-02T14:01:31.451Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "ton-truoc",
+      "nhan": "Sản phẩm A trước khi bán",
+      "value": 100,
+      "unit": "cái"
+    },
+    {
+      "id": "ton-sau",
+      "nhan": "Sản phẩm A sau khi bán",
+      "value": 98,
+      "unit": "cái"
+    },
+    {
+      "id": "ton-b",
+      "nhan": "Túi đựng mẫu B, không bán",
+      "value": 100,
+      "unit": "cái"
+    },
+    {
+      "id": "xuat-ban",
+      "nhan": "Số xuất ghi theo đúng đơn vừa bán",
+      "value": 2,
+      "unit": "cái"
+    }
+  ],
+  "actual": [
+    {
+      "id": "ton-truoc",
+      "value": 100,
+      "khop": true
+    },
+    {
+      "id": "ton-sau",
+      "value": 98,
+      "khop": true
+    },
+    {
+      "id": "ton-b",
+      "value": 100,
+      "khop": true
+    },
+    {
+      "id": "xuat-ban",
+      "value": 2,
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T140131Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "8386f1ace11d237dca9505d4440e1bf4e55d1b7ae580da1d86b95b8debf0a18d",
+      "raw_sha256": "5a901464603db66bdb2f5317f28e4de3ff0da693e7b506efb615e7340e84b031",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T14:02:04.536Z",
+      "alt": "Gõ SP ở ô Tìm sản phẩm: cột Tồn kho bán của Sản phẩm A ghi 100"
+    },
+    {
+      "id": "20270102T140131Z-chinh/02-ban-hai.png",
+      "step": 2,
+      "file": "02-ban-hai.png",
+      "sha256": "fe8132f201e3769f066034704984c3e5cbd5bcce2cdde938abfe34acb3444b17",
+      "raw_sha256": "4e15bb30a30b9bf02a07486e930fbd5cf4cd7cf907a7f28b4747f15c3404c633",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T14:02:09.210Z",
+      "alt": "Đơn bán 2 Sản phẩm A đã chốt, có số đơn và dòng tồn đã trừ"
+    },
+    {
+      "id": "20270102T140131Z-chinh/03-result.png",
+      "step": 3,
+      "file": "03-result.png",
+      "sha256": "e8f361ce3bae083e22bbf8ea2d716ce31630fdb21cd2210acf7e03b037d4305c",
+      "raw_sha256": "70a1edcc3030edcc673d2eda20727c0a4d3b8a9369e697e23f345a18a5a678f9",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/kho/ton",
+      "at": "2027-01-02T14:02:11.870Z",
+      "alt": "Báo cáo tồn kho sau khi bán: Sản phẩm A còn 98, Túi đựng mẫu B vẫn 100"
+    },
+    {
+      "id": "20270102T140131Z-chinh/04-check.png",
+      "step": 4,
+      "file": "04-check.png",
+      "sha256": "2bb1cfde362dca05ac810aeddae3f384b9e0cba8515e577510598f6cf671ad95",
+      "raw_sha256": "5b00a2249f638bf3ad1494209af200f539f21c6cd29dcb9b7597d717fd9a7366",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/kho/the?ma=SP-A",
+      "at": "2027-01-02T14:02:14.846Z",
+      "alt": "Thẻ kho của Sản phẩm A có dòng xuất 2 cái, ghi đúng số đơn vừa bán"
+    },
+    {
+      "id": "20270102T140131Z-chinh/05-ban-qua-ton.png",
+      "step": "ca-sai",
+      "file": "05-ban-qua-ton.png",
+      "sha256": "663090994ec0f29697ab83fd199e628b2da9fc2a93e50d5094756d8ea6313ff1",
+      "raw_sha256": "97287c25a9c9b5910ec4bc87abac48abbe62af3775c17bdd995820c0a464bcd5",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T14:02:55.283Z",
+      "alt": "Gõ bán 99 khi chỉ còn 98: phần mềm dừng lại và báo tồn chỉ còn 98"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Bán 99 khi kho còn 98",
+      "dat": true,
+      "thay": "Số lượng 99 → 98 Cái (tồn chỉ còn 98); hộp thanh toán không mở; vẫn 1 đơn, tồn 98"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:02:59.263Z",
+  "elapsed_sec": 88
+}

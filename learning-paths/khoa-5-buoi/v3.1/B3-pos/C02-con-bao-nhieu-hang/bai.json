@@ -1,0 +1,75 @@
+{
+ "app": "kiot",
+ "fixture": "An Việt: SP-A tồn 100, SP-B tồn 100, quầy Q1",
+ "FE": 3,
+ "tra_loi": "Gõ mã hàng ngay ở ô tìm của màn bán hàng, cột Tồn kho bán cho biết còn bao nhiêu để bán. Bán xong, kho tự trừ, và phần mềm không cho thanh toán số lượng nhiều hơn số đang còn.",
+ "mo_ta": "Xem hàng còn bao nhiêu ngay ở quầy, bán 2 cái rồi kiểm kho từ 100 xuống 98 và tìm đúng đơn đã lấy hàng đi. Có ảnh thật từng bước, làm trong 15 phút.",
+ "cot_loi": ["ton-truoc", "ton-sau", "xuat-ban"],
+ "mo_dau": "Khách nhắn: “Mẫu này còn không shop?”. Bạn chạy ra kho đếm, lúc quay lại thì khách đã hỏi chỗ khác. Lần khác bạn trả lời còn, tới khi lấy hàng mới biết đã hết từ hôm qua. Làm sao trả lời được ngay mà vẫn đúng?",
+ "claim": "Tôi trả lời được hàng nào còn, còn bao nhiêu.",
+ "ket_qua": "Bạn thấy Sản phẩm A từ 100 cái còn 98 cái, và chỉ ra được đơn nào đã lấy đi 2 cái đó.",
+ "chuan_bi": [
+  "Mở bản thử Open Kiot, màn **Bán hàng**, ô **Quầy** chọn **Quầy 1 (Q1)**.",
+  "Hàng mẫu: **Sản phẩm A** (`SP-A`) giá 150.000đ và **Túi đựng mẫu B** (`SP-B`) giá 50.000đ. Kho bắt đầu có 100 cái mỗi loại.",
+  "Kho đang ít hơn 100 vì bạn vừa làm bài khác? Vẫn học được: ghi số đang thấy, bán 2 cái, số mới phải ít hơn đúng 2."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Khách hỏi còn hàng, xem ngay tại quầy",
+   "lam": "Chưa mở ca thì bấm **Mở ca**, gõ `500000`, bấm **Mở ca** trong hộp. Bấm vào ô **Tìm sản phẩm** rồi gõ `SP`, chưa nhấn Enter.",
+   "anh": "start",
+   "thay": "Danh sách hiện ra hai mặt hàng. Cột **Tồn kho bán** của Sản phẩm A ghi 100. Vậy là bạn trả lời khách được rồi, không cần chạy ra kho. Ghi số này ra giấy."
+  },
+  {
+   "tieu_de": "Bán 2 cái",
+   "lam": "Gõ lại cho đủ `SP-A`, nhấn **Enter**, làm hai lần. Nhấn **F7**, ô **Khách đưa** gõ `300000`, bấm **Xác nhận (Enter)**.",
+   "anh": "ban-hai",
+   "thay": "Hộp **Đã chốt đơn** có số đơn bắt đầu bằng `HD-` và dòng “Đơn đã lưu, tồn đã trừ.” Ghi số đơn, rồi bấm **Bán đơn mới (Enter)**."
+  },
+  {
+   "tieu_de": "Xem kho sau khi bán",
+   "lam": "Trên thanh đầu trang, bấm **Kho**, chọn **Báo cáo tồn kho**. Tìm dòng `SP-A`, đọc cột **Số lượng (ĐVT nhỏ nhất)**.",
+   "anh": "result",
+   "thay": "Sản phẩm A còn 98 cái. Túi đựng mẫu B không bán nên vẫn 100.",
+   "neu_sai": "Số chưa đổi thì bấm **Làm mới**. Số giảm nhiều hơn 2 là có đơn khác cũng bán mặt hàng này, bước sau chỉ cho bạn từng đơn."
+  },
+  {
+   "tieu_de": "Tìm đơn đã lấy hàng đi",
+   "lam": "Bấm **Kho**, chọn **Thẻ kho chi tiết**. Ở ô **Tìm mã hàng** gõ `SP-A`, rồi bấm **Sản phẩm A** trong danh sách hiện ra.",
+   "anh": "check",
+   "thay": "Dòng **Xuất bán** ghi đúng số đơn bạn vừa bán, cột **Xuất** là 2, cột **Tồn lũy kế** còn 98."
+  }
+ ],
+ "expected": [
+  {"id": "ton-truoc", "nhan": "Sản phẩm A trước khi bán", "value": 100, "unit": "cái"},
+  {"id": "ton-sau", "nhan": "Sản phẩm A sau khi bán", "value": 98, "unit": "cái"},
+  {"id": "ton-b", "nhan": "Túi đựng mẫu B, không bán", "value": 100, "unit": "cái"},
+  {"id": "xuat-ban", "nhan": "Số xuất ghi theo đúng đơn vừa bán", "value": 2, "unit": "cái"}
+ ],
+ "ca_sai": {
+  "tieu_de": "nhận bán 99 cái khi kho chỉ còn 98",
+  "lam": "Bấm **Bán hàng**, đưa `SP-A` vào giỏ, sửa ô số lượng thành `99` rồi nhấn **F7**. Xem xong bấm **Đã hiểu**, bấm **Xóa giỏ** và xác nhận **Xoá giỏ**.",
+  "anh": "ban-qua-ton",
+  "thay": "Hộp thanh toán không mở. Phần mềm báo **99 → 98 Cái (tồn chỉ còn 98)** và hạ số lượng trong giỏ xuống 98, tiền hàng cũng tính lại theo 98 cái. Chưa có đơn nào được tạo, kho vẫn 98. Bạn biết thiếu hàng trước khi nhận tiền của khách."
+ },
+ "tu_lam": {
+  "de": "Khách mua **3 cái** Túi đựng mẫu B (`SP-B`, kho đang có 100) và đưa `150000`. Trước khi xem kho, tự tính còn bao nhiêu. Bán xong, gõ `SP-B` ở ô **Tìm sản phẩm** để kiểm.\n\nSau đó thử nhận một khách muốn mua **98 cái**: đưa `SP-B` vào giỏ, sửa số lượng thành `98`, nhấn **F7**. Phần mềm nói gì, và bạn sẽ trả lời khách thế nào?",
+  "dap_an": "Còn 97 cái. Gõ 98 thì phần mềm báo tồn chỉ còn 97 và hạ xuống 97. Bạn báo khách còn 97 cái, hỏi có lấy trước số này không. Bấm **Đã hiểu**, **Xóa giỏ** rồi xác nhận, kho vẫn 97."
+ },
+ "giu_lai": "Số đơn vừa bán và ảnh Thẻ kho có số đơn đó. Khi kho lệch, bạn lần từ đây ra.",
+ "dieu_kien_dat": [
+  "Bạn đọc được số còn lại ngay ở màn bán hàng.",
+  "Bạn tính đúng số còn lại trước khi mở kho, và chỉ ra được đơn nào làm kho giảm.",
+  "Bạn thử bán quá số còn và thấy phần mềm chặn."
+ ],
+ "luu_y": [
+  "Số trên phần mềm chỉ đúng khi mọi lần nhập, bán và trả hàng đều được ghi vào. Hàng hỏng hay thất lạc phải đếm kho mới biết.",
+  "Đây là hàng mẫu, không phải kho thật."
+ ],
+ "lop_phu": [
+  {"hoi": "Số trên máy còn 5 mà kệ chỉ có 3, tin số nào?", "dap": "Tin số đếm được trên kệ. Rồi mở **Thẻ kho chi tiết** của mặt hàng đó, xem từng lần nhập và bán để tìm lần ghi thiếu."},
+  {"hoi": "Hai khách cùng hỏi cái cuối cùng thì sao?", "dap": "Hỏi giá hay bỏ vào giỏ chưa giữ hàng cho ai. Kho chỉ trừ khi đơn đã chốt, nên nhìn lại số còn ngay trước khi nhận tiền."},
+  {"hoi": "Bán trên mạng xã hội thì kho này có tự trừ không?", "dap": "Trong bài này thì không. Đơn bán ở chỗ khác phải được nhập vào Open Kiot thì số còn lại mới đúng."}
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}
