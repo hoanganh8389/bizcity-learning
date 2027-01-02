@@ -2,7 +2,6 @@
  "title": "Phiếu đối chiếu một đơn: quầy và sổ kế toán",
  "dau": [1, 8],
  "nhap": ["B2", "C2", "B3", "C3", "B4", "C4", "B5", "C5", "C6"],
- "gop": {"A8:E8": 24},
  "rows": [
   ["Đối chiếu", "Ở quầy (Open Kiot)", "Trong sổ (Open Kế Toán)", "Lệch", "Đọc ở đâu"],
   ["Số đơn / số chứng từ", "", "", "", "Kiot: hộp Đã chốt đơn. Kế Toán: đầu phiếu bán"],

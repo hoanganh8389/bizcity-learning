@@ -28,7 +28,7 @@ Bạn có phiếu đối chiếu một đơn 300.000đ: số đơn ở quầy, s
 
 Trong Open Kiot, chọn quầy **Q1**, bấm **Mở ca** với tiền đầu ca `500000`. Gõ `SP-A` rồi nhấn **Enter**, làm hai lần. Nhấn **F7**, gõ `300000` vào ô **Khách đưa**, bấm **Xác nhận (Enter)**. Ghi số đơn vào cột **Ở quầy** của phiếu, cùng số lượng `2`, tiền hàng `300000`, tiền đã thu `300000`.
 
-![Open Kiot vừa chốt đơn 300.000 đồng, hộp hiện số đơn](evidence/20270102T141312Z-chinh/01-start.png)
+![Open Kiot vừa chốt đơn 300.000 đồng, hộp hiện số đơn](evidence/20270102T143200Z-chinh/01-start.png)
 
 **Bạn sẽ thấy:** Hộp **Đã chốt đơn** hiện **Tổng** 300.000 và số đơn bắt đầu bằng `HD-`. Số này là sợi dây để lần theo đơn.
 
@@ -38,7 +38,7 @@ Sang Open Kế Toán. Rê chuột vào **Bán hàng** ở cột trái, bấm dò
 
 Xem ô **Phải thu khách** ở góc trên ra 300.000 thì bấm **Duyệt (ghi sổ)**, rồi bấm **OK** ở hộp hỏi lại.
 
-![Phiếu bán hàng trên Open Kế Toán: ghi chú mang số đơn ở quầy, 2 Sản phẩm A giá 150.000, phải thu khách 300.000](evidence/20270102T141312Z-chinh/02-lap-phieu.png)
+![Phiếu bán hàng trên Open Kế Toán: ghi chú mang số đơn ở quầy, 2 Sản phẩm A giá 150.000, phải thu khách 300.000](evidence/20270102T143200Z-chinh/02-lap-phieu.png)
 
 **Bạn sẽ thấy:** Phiếu đổi từ **Nháp** sang **Đã duyệt** và có số bắt đầu bằng `BH`. Ghi số này vào cột **Trong sổ** của phiếu, rồi bấm **Thoát**.
 
@@ -48,7 +48,7 @@ Xem ô **Phải thu khách** ở góc trên ra 300.000 thì bấm **Duyệt (ghi
 
 Rê chuột vào **Tổng hợp**, bấm **Chứng từ chờ vào sổ**. Tích ô ở đầu dòng mang số `BH` của bạn, rồi bấm **Định khoản 1 chứng từ đã chọn**.
 
-![Chứng từ vừa lập đang Chờ định khoản, đã tích chọn để đưa vào sổ](evidence/20270102T141312Z-chinh/03-cho-vao-so.png)
+![Chứng từ vừa lập đang Chờ định khoản, đã tích chọn để đưa vào sổ](evidence/20270102T143200Z-chinh/03-cho-vao-so.png)
 
 **Bạn sẽ thấy:** Trước khi bấm, trạng thái là **Chờ định khoản**: phiếu có rồi nhưng sổ chưa có. Bấm xong, dòng xanh báo **Đã định khoản 1 chứng từ**. Định khoản là ghi phiếu đó vào sổ kế toán.
 
@@ -56,7 +56,7 @@ Rê chuột vào **Tổng hợp**, bấm **Chứng từ chờ vào sổ**. Tích
 
 Bấm **Báo cáo** ở trên cùng, gõ `nhật ký chung` vào ô tìm, bấm **Sổ nhật ký chung**. Gõ số `BH` của bạn vào ô kính lúp dưới cột **Số chứng từ**.
 
-![Sổ nhật ký chung có chứng từ BH2701000001: tiền hàng 300.000 và thu tiền bán hàng 300.000](evidence/20270102T141312Z-chinh/04-so-nhat-ky.png)
+![Sổ nhật ký chung có chứng từ BH2701000001: tiền hàng 300.000 và thu tiền bán hàng 300.000](evidence/20270102T143200Z-chinh/04-so-nhat-ky.png)
 
 **Bạn sẽ thấy:** Bốn dòng, đều mang số chứng từ của bạn. Hai dòng **Đơn Kiot** là tiền hàng 300.000. Hai dòng **Thu tiền bán hàng** là tiền khách trả 300.000. Sổ kế toán luôn ghi mỗi khoản hai lần, một bên **Nợ** một bên **Có**, nên đừng cộng thành 600.000.
 
@@ -66,7 +66,7 @@ Gõ vào phiếu, cột **Trong sổ**: số lượng `2`, tiền hàng `300000`
 
 Trở lại màn **Bán hàng** của Open Kế Toán. Gõ số đơn ở quầy (số `HD-`) vào ô tìm bên phải rồi bấm **Tìm**. Đếm số dòng hiện ra, gõ vào dòng **Số chứng từ mang số đơn này** trên phiếu.
 
-![Phiếu đối chiếu: số lượng, tiền hàng, tiền đã thu đều lệch 0, ô Kiểm báo Khớp](evidence/20270102T141312Z-chinh/06-check.png)
+![Phiếu đối chiếu: số lượng, tiền hàng, tiền đã thu đều lệch 0, ô Kiểm báo Khớp](evidence/20270102T143200Z-chinh/06-check.png)
 
 **Bạn sẽ thấy:** Tìm ra đúng 1 phiếu. Trên phiếu đối chiếu, cột **Lệch** toàn số 0 và ô **Kiểm** báo **Khớp**.
 
@@ -87,7 +87,7 @@ Trở lại màn **Bán hàng** của Open Kế Toán. Gõ số đơn ở quầy
 
 Làm lại bước 2 thêm một lần với **cùng số đơn**, như thể buổi chiều có người khác nhập tiếp. Rồi tìm số đơn đó như ở bước 5 và đếm số dòng.
 
-![Một số đơn HD-2027-0001 ra hai phiếu bán: BH2701000001 và BH2701000002](evidence/20270102T141312Z-chinh/07-trung-phieu.png)
+![Một số đơn HD-2027-0001 ra hai phiếu bán: BH2701000001 và BH2701000002](evidence/20270102T143200Z-chinh/07-trung-phieu.png)
 
 **Điều đúng phải xảy ra:** Ra hai phiếu `BH` khác số cho cùng một đơn. Phần mềm không chặn, vì với nó đây là hai phiếu riêng. Trên phiếu, gõ `2` vào dòng **Số chứng từ mang số đơn này** thì cột **Lệch** của dòng đó ra −1, ô **Kiểm** đổi từ **Khớp** sang **Trùng chứng từ**. Các dòng khác vẫn lệch 0, nên chỉ nhìn tiền thì không thấy. Phiếu thừa vẫn đang ở **Chờ định khoản**: đừng đưa nó vào sổ.
 

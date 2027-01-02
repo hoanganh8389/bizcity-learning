@@ -1,5 +1,5 @@
 {
-  "run_id": "20270102T141633Z-lam-lai",
+  "run_id": "20270102T143445Z-lam-lai",
   "chapter_id": "V3.1.B4.C01",
   "kind": "lam-lai",
   "curriculum_version": "V3.1",
@@ -10,9 +10,9 @@
     "ban_goc": "an-viet"
   },
   "fixture": "Open Kiot: quầy Q1, SP-A giá 150.000đ, tồn 100. Open Kế Toán: An Việt tháng 01/2027; chuan-bi.mjs khai loại thuế bán ra cho SP-A",
-  "phieu_sha": "04547a90afa25be3f1b38b1ee5feeb0b7d8b2c56cb4af5ae61dfaf186b72d6d1",
+  "phieu_sha": "a523c86adf3a44a7edb856bae9aa9a7414de80a29b6bef7b124691ea06f1ed48",
   "kich_ban_sha": "46e651ec87f1d7551f9cb64516a3244da8037cc58b0d7dea8a2b7afa2b496e7d",
-  "started_at": "2027-01-02T14:16:33.379Z",
+  "started_at": "2027-01-02T14:34:45.900Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "viewport": "1440x900",
   "expected": [
@@ -107,7 +107,7 @@
   ],
   "shots": [
     {
-      "id": "20270102T141633Z-lam-lai/06-check.png",
+      "id": "20270102T143445Z-lam-lai/06-check.png",
       "step": 5,
       "file": "06-check.png",
       "sha256": "a9641722dd1847d8d319cf2ec653c1e72e52306db23d8cb3397b87f016dcc7db",
@@ -117,21 +117,21 @@
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T14:18:46.017Z",
+      "at": "2027-01-02T14:36:06.860Z",
       "alt": "Phiếu đối chiếu: số lượng, tiền hàng, tiền đã thu đều lệch 0, ô Kiểm báo Khớp"
     },
     {
-      "id": "20270102T141633Z-lam-lai/07-trung-phieu.png",
+      "id": "20270102T143445Z-lam-lai/07-trung-phieu.png",
       "step": "ca-sai",
       "file": "07-trung-phieu.png",
-      "sha256": "6d1e101b0f853d18ecb2867828ea3e421aeabc1502d986935b824a6382751d01",
-      "raw_sha256": "ecb3095af28d1edc869872508c818ca34cd34ec96820b0563bf42956dfc360dc",
+      "sha256": "a1dadb15d539e7f99e3be8fa2e4a8f0bd4aa590e5e83d6a52e4e368b05c8945d",
+      "raw_sha256": "e869df26289ab6773e6b11c48b74d5cdd466cf4eb21904dfbe475278c19e8427",
       "phien": "ca sai",
       "khoanh": true,
       "source_kind": "APP_UI",
       "scope": "LAB",
       "route": "/ban-hang/phieu-ban",
-      "at": "2027-01-02T14:20:43.397Z",
+      "at": "2027-01-02T14:37:20.317Z",
       "alt": "Một số đơn HD-2027-0001 ra hai phiếu bán: BH2701000001 và BH2701000002"
     }
   ],
@@ -153,6 +153,6 @@
   },
   "ghi_chu": [],
   "result": "PASS",
-  "ended_at": "2027-01-02T14:20:45.674Z",
-  "elapsed_sec": 252
+  "ended_at": "2027-01-02T14:37:22.074Z",
+  "elapsed_sec": 156
 }
