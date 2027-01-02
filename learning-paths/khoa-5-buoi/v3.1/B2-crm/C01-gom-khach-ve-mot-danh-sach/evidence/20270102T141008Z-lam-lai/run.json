@@ -1,5 +1,5 @@
 {
-  "run_id": "20270102T132415Z-lam-lai",
+  "run_id": "20270102T141008Z-lam-lai",
   "chapter_id": "V3.1.B2.C01",
   "kind": "lam-lai",
   "curriculum_version": "V3.1",
@@ -10,9 +10,9 @@
     "ban_goc": "an-viet"
   },
   "fixture": "Shop Hoa Mai: 2 khách mẫu có sẵn trên phần mềm, 2 khách ngoài sổ tay do người học thêm",
-  "phieu_sha": "775c2e0f7d0bebbcfd4612a88d190566e3526125a406589ecede2f5ee43077de",
-  "kich_ban_sha": "9c682ff51c58ae065fc3502f989e5a429d3d7acaad643709cbf5163568380a01",
-  "started_at": "2027-01-02T13:24:15.919Z",
+  "phieu_sha": "ecb504cdc14d2e2264128d833416f44e41d0f4bbfdff14cbfb616e0e202d2211",
+  "kich_ban_sha": "ab71ef2eb164e64b86b3c4c86b24da77e4f1f314dc54ab625a25603086192ca6",
+  "started_at": "2027-01-02T14:10:08.999Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "viewport": "1440x900",
   "expected": [
@@ -119,7 +119,7 @@
   ],
   "shots": [
     {
-      "id": "20270102T132415Z-lam-lai/05-result.png",
+      "id": "20270102T141008Z-lam-lai/05-result.png",
       "step": 5,
       "file": "05-result.png",
       "sha256": "b2ff42e3d6a2641da3cfcf9bbb7773789ec54befd25256fb815233a0484132d7",
@@ -129,21 +129,21 @@
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:24:55.114Z",
+      "at": "2027-01-02T14:10:46.288Z",
       "alt": "Phiếu có 4 khách đủ nguồn, nhóm và quyền nhắn tin, kết quả Danh sách dùng được"
     },
     {
-      "id": "20270102T132415Z-lam-lai/06-trung-so.png",
+      "id": "20270102T141008Z-lam-lai/06-trung-so.png",
       "step": "ca-sai",
       "file": "06-trung-so.png",
-      "sha256": "81b31bf6f14233e859073e4ba7dea9c3b88ee4a8108b97f10120f0aad41d28db",
-      "raw_sha256": "2e69794f74bee31ff447e81cfcf7b3c82d97ada48087dcccc1d9fc392aef9844",
+      "sha256": "523bdbc9dfb004dce5f50e7e2a4ae26b04d1e9c2f89010ff70b99dd5d12dac3e",
+      "raw_sha256": "7494c691d4db0652fe0922bc7f5e4bad85e26149b36675254abe95210d61ab3d",
       "phien": "ca sai",
       "khoanh": true,
       "source_kind": "APP_UI",
       "scope": "LAB",
       "route": "#/contacts",
-      "at": "2027-01-02T13:25:13.375Z",
+      "at": "2027-01-02T14:11:05.890Z",
       "alt": "Thêm lại số của Chị Dung dưới tên khác, phần mềm báo số đã là của một khách"
     }
   ],
@@ -151,7 +151,7 @@
     {
       "mo_ta": "Thêm một khách hai lần bằng cùng số điện thoại",
       "dat": true,
-      "thay": "nút Thêm mờ đi, danh bạ vẫn 3 liên hệ"
+      "thay": "nút Thêm mờ đi, danh bạ vẫn 4 liên hệ"
     },
     {
       "mo_ta": "Xếp vào Đã mua khi chưa có căn cứ",
@@ -170,6 +170,6 @@
   },
   "ghi_chu": [],
   "result": "PASS",
-  "ended_at": "2027-01-02T13:25:20.856Z",
-  "elapsed_sec": 65
+  "ended_at": "2027-01-02T14:11:10.537Z",
+  "elapsed_sec": 62
 }

@@ -27,7 +27,7 @@ Bạn có 4 khách trong danh bạ của shop và một phiếu ghi rõ từng n
 
 Ở cột biểu tượng bên trái, bấm **Danh bạ** (tấm thẻ). Nhìn dòng đếm dưới danh sách.
 
-![Danh bạ ban đầu có 2 liên hệ là hai khách đã nhắn tin cho shop](evidence/20270102T132303Z-chinh/01-start.png)
+![Danh bạ ban đầu có 2 liên hệ là hai khách đã nhắn tin cho shop](evidence/20270102T140849Z-chinh/01-start.png)
 
 **Bạn sẽ thấy:** Có **2 liên hệ**: Anh Khoa và Nguyễn Thu Hương. Hai người này từng nhắn cho shop nên phần mềm tự ghi vào.
 
@@ -35,9 +35,9 @@ Bạn có 4 khách trong danh bạ của shop và một phiếu ghi rõ từng n
 
 Bấm **Thêm khách**. Ô **Tên khách** gõ `Chị Dung`, ô **Số điện thoại** gõ `0909 000 101`, ô **Email** để trống. Bấm **Thêm**.
 
-![Phiếu Thêm khách đã gõ tên và số điện thoại của Chị Dung](evidence/20270102T132303Z-chinh/02-them-khach.png)
+![Phiếu Thêm khách đã gõ tên và số điện thoại của Chị Dung](evidence/20270102T140849Z-chinh/02-them-khach.png)
 
-**Bạn sẽ thấy:** Hồ sơ **Chị Dung** mở ra, có số 0909000101.
+**Bạn sẽ thấy:** Trước khi bấm **Thêm**, hộp thoại giống ảnh. Bấm xong, hồ sơ **Chị Dung** mở ra, có số 0909000101.
 
 **Nếu chưa đúng:** Nút **Thêm** còn mờ thì đọc dòng chữ nhỏ dưới ô Email: thường là thiếu số, hoặc số gõ chưa đủ 10 chữ số.
 
@@ -45,7 +45,7 @@ Bấm **Thêm khách**. Ô **Tên khách** gõ `Chị Dung`, ô **Số điện t
 
 Ngay trong hồ sơ Chị Dung, tìm mục **Nhận tin chào hàng** ở cột trái, bấm **Khách đồng ý nhận tin**.
 
-![Hồ sơ Chị Dung: mục Nhận tin chào hàng ghi Đồng ý nhận](evidence/20270102T132303Z-chinh/03-quyen-nhan.png)
+![Hồ sơ Chị Dung: mục Nhận tin chào hàng ghi Đồng ý nhận](evidence/20270102T140849Z-chinh/03-quyen-nhan.png)
 
 **Bạn sẽ thấy:** Chữ **Chưa rõ** đổi thành **Đồng ý nhận**. Với khách thật, chỉ bấm nút này sau khi bạn đã hỏi họ.
 
@@ -53,7 +53,7 @@ Ngay trong hồ sơ Chị Dung, tìm mục **Nhận tin chào hàng** ở cột 
 
 Bấm **Danh bạ**, bấm **Thêm khách**, gõ `Anh Phong` và `0909 000 102`, bấm **Thêm**. Trong hồ sơ, bấm **Khách từ chối nhận tin**. Bấm **Danh bạ** để quay lại.
 
-![Danh bạ có 4 liên hệ, Anh Phong mang dấu Không nhận tin chào hàng](evidence/20270102T132303Z-chinh/04-danh-ba.png)
+![Danh bạ có 4 liên hệ, Anh Phong mang dấu Không nhận tin chào hàng](evidence/20270102T140849Z-chinh/04-danh-ba.png)
 
 **Bạn sẽ thấy:** Danh bạ có **4 liên hệ**. Cạnh tên Anh Phong có dấu **Không nhận tin chào hàng**. Bạn vẫn giữ anh trong danh sách để không ai nhắn nhầm.
 
@@ -68,7 +68,7 @@ Mở phiếu, gõ 4 dòng, mỗi dòng theo thứ tự các cột:
 
 Gõ số điện thoại có dấu cách như trên để Excel không xóa mất số 0 ở đầu.
 
-![Phiếu có 4 khách đủ nguồn, nhóm và quyền nhắn tin, kết quả Danh sách dùng được](evidence/20270102T132303Z-chinh/05-result.png)
+![Phiếu có 4 khách đủ nguồn, nhóm và quyền nhắn tin, kết quả Danh sách dùng được](evidence/20270102T140849Z-chinh/05-result.png)
 
 **Bạn sẽ thấy:** Cả 4 dòng báo **Đủ**: 3 người đang hỏi, 1 người đã mua. Hiện chỉ **1 người** được nhắn chào hàng, còn 2 người phải hỏi. Chưa hỏi thì chưa phải là đồng ý.
 
@@ -90,9 +90,9 @@ Gõ số điện thoại có dấu cách như trên để Excel không xóa mấ
 
 Trong cuốn sổ còn một dòng “Dung áo len”, cùng số với Chị Dung. Ở **Danh bạ**, bấm **Thêm khách**, gõ `Dung áo len` và `0909000101`, rồi bấm **Thêm**.
 
-![Thêm lại số của Chị Dung dưới tên khác, phần mềm báo số đã là của một khách](evidence/20270102T132303Z-chinh/06-trung-so.png)
+![Thêm lại số của Chị Dung dưới tên khác, phần mềm báo số đã là của một khách](evidence/20270102T140849Z-chinh/06-trung-so.png)
 
-**Điều đúng phải xảy ra:** Phần mềm báo số này **đã là của một khách trong danh bạ, nên không tạo thêm**, và nút **Thêm** mờ đi. Bấm **Mở khách đó** sẽ ra đúng hồ sơ Chị Dung. Hai cái tên, một con người: nếu thêm được, bạn sẽ nhắn chị hai lần. Bấm **Huỷ**.
+**Điều đúng phải xảy ra:** Phần mềm báo số này **đã là của một khách trong danh bạ, nên không tạo thêm**, và nút **Thêm** mờ đi. Bấm **Mở khách đó** sẽ ra đúng hồ sơ Chị Dung. Hai cái tên, một con người: nếu thêm được, bạn sẽ nhắn chị hai lần. Bấm **Huỷ**, danh bạ vẫn **4 liên hệ**.
 
 ## Đến lượt bạn (7 phút)
 
@@ -134,6 +134,6 @@ Lưu phiếu vào thư mục của shop. Mỗi lần gặp khách mới ở qu�
 
 ---
 
-[Mục lục](../../README.md) · [Bài sau →: Tiếp cận nhiều khách hơn mà không phải làm từng việc từ đầu](../../B2-crm/C02-tiep-can-nhieu-khach-hon/README.md)
+[← Bài trước: Tôi có thực sự làm chủ công nghệ và dữ liệu?](../../B1-lam-chu-cong-nghe/C05-lam-chu-cong-nghe-va-du-lieu/README.md) · [Mục lục](../../README.md) · [Bài sau →: Tiếp cận nhiều khách hơn mà không phải làm từng việc từ đầu](../../B2-crm/C02-tiep-can-nhieu-khach-hon/README.md)
 
 <sub>V3.1.B2.C01 · chạy trên Open Cake bản [a4ee35f4](https://github.com/hoanganh8389/open-cake/tree/a4ee35f4eaf4c01142bc7c3fccafc042d9769b71) · cập nhật 2027-01-02 · dữ liệu mẫu, không phải khách thật</sub>
