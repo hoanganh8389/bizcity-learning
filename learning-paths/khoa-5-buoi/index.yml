@@ -1,0 +1,62 @@
+# Khóa ngắn 5 buổi, 20 giờ. Dùng lại Small Win có sẵn; không thay 6 volume, 36 chapter, 60 giờ.
+# Mỗi phần: [phút, nghiệp vụ, quản trị, thực hành, kỹ thuật, nội dung]. Cài đặt, kết nối, sao lưu tính vào kỹ thuật.
+schema: bizcity_learning_course@1
+status: DRAFT
+approved_by_owner: false
+total_minutes: { business: 360, management: 360, practical: 330, technical: 150 }
+sessions:
+  - id: B1
+    file: buoi-1.md
+    title: "Phần mềm của chính mình"
+    smallwins: [SW-001, SW-003, SW-007, SW-008, SW-011]
+    parts:
+      - [15, 0, 15, 0, 0, "Ai đang giữ phần mềm và dữ liệu của bạn?"]
+      - [60, 0, 0, 10, 50, "Dựng bản thử, đăng nhập, đổi mật khẩu"]
+      - [30, 0, 0, 30, 0, "Khai cửa hàng, kho, khách, mặt hàng mẫu"]
+      - [60, 45, 0, 15, 0, "Mua, bán, thu tiền; xem tồn và sổ"]
+      - [45, 15, 30, 0, 0, "Vì sao lãi không phải tiền? Có địa chỉ riêng đã là làm chủ chưa?"]
+      - [30, 0, 15, 15, 0, "Kiểm quyền, nơi giữ dữ liệu, chọn việc cho buổi 2"]
+  - id: B2
+    file: buoi-2.md
+    title: "Mở thêm cửa hàng, không làm lại từ đầu"
+    smallwins: [SW-009, SW-010, SW-013, SW-017]
+    parts:
+      - [30, 15, 15, 0, 0, "Cửa hàng thứ hai: cái gì lặp lại, cái gì dùng chung"]
+      - [45, 0, 0, 15, 30, "Mở bản thử quầy bán; chuẩn bị hồ sơ khách mẫu"]
+      - [60, 35, 0, 25, 0, "Tạo hàng, giá, một đơn; kiểm số lượng và tiền"]
+      - [45, 15, 15, 15, 0, "Hai khách trùng tên và bàn giao người phụ trách"]
+      - [35, 10, 25, 0, 0, "Bản đồ dữ liệu: nơi nào giữ bản gốc"]
+      - [25, 0, 5, 20, 0, "Bạn bên cạnh làm lại; kế hoạch mở rộng"]
+  - id: B3
+    file: buoi-3.md
+    title: "Lãi 3 triệu, tiền giảm 7 triệu"
+    smallwins: [SW-003, SW-019, SW-020, SW-021, SW-022, SW-023, SW-024]
+    parts:
+      - [45, 35, 5, 5, 0, "Tự tính F-001 trước khi xem lời giải"]
+      - [50, 40, 0, 10, 0, "Đặt 100, nhận 98, hóa đơn 100"]
+      - [45, 35, 0, 10, 0, "Lô, tồn, giá vốn; chuyển 10 nhận 9"]
+      - [45, 30, 0, 15, 0, "Bán, trả hàng, công nợ, tiền thực thu"]
+      - [35, 10, 20, 5, 0, "Chốt ca, báo cáo và người giải trình"]
+      - [20, 0, 5, 10, 5, "Mở từ con số về chứng từ, nói lại bằng lời"]
+  - id: B4
+    file: buoi-4.md
+    title: "Hôm qua tiền về bao nhiêu?"
+    smallwins: [SW-014, SW-015, SW-016, SW-018, SW-025, SW-026, SW-028, SW-029]
+    parts:
+      - [35, 20, 15, 0, 0, "Mỗi sáng chủ cần biết bảy con số nào"]
+      - [45, 0, 5, 0, 40, "AI đọc dữ liệu thử bằng khóa chỉ đọc"]
+      - [45, 20, 5, 20, 0, "Hỏi AI rồi mở chứng từ kiểm lại"]
+      - [45, 20, 10, 15, 0, "Số trùng, sai kỳ, thiếu dữ liệu"]
+      - [45, 0, 25, 20, 0, "Bảng điều hành và một lời nhắc nợ có người duyệt"]
+      - [25, 0, 15, 10, 0, "Thử vượt quyền và chốt giới hạn"]
+  - id: B5
+    file: buoi-5.md
+    title: "Phần mềm phải phục vụ cách mình kinh doanh"
+    smallwins: [SW-011, SW-012, SW-030, SW-031, SW-032, SW-034, SW-035, SW-036]
+    parts:
+      - [45, 15, 30, 0, 0, "Chọn một thay đổi nhỏ, viết thế nào là đạt"]
+      - [45, 0, 25, 20, 0, "Một trang giá trị, một quy trình; hỏi AI theo tài liệu"]
+      - [45, 0, 10, 10, 25, "AI lập kế hoạch thay đổi; thử trên bản thử hoặc dừng ở bản yêu cầu"]
+      - [40, 0, 25, 15, 0, "Kiểm đúng, kiểm sai, đường lùi, bằng chứng khôi phục"]
+      - [40, 0, 30, 10, 0, "Gói bàn giao, chi phí, phương án đổi nhà cung cấp"]
+      - [25, 0, 15, 10, 0, "Trình diễn một việc, kế hoạch chín mươi ngày"]

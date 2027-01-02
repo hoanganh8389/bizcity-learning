@@ -1,5 +1,5 @@
 id: SW-030
-status: NOT_RUN
+status: AUTHOR_RUN
 pass:
   - "Ghi được thời gian dừng và lượng dữ liệu mất thực tế của lần tập"
   - "Số giao dịch sau khôi phục khớp danh sách đối chiếu"

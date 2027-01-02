@@ -30,3 +30,4 @@ test('bắt liên kết hỏng', () => assert.match(broken('README.md', 'smallwi
 test('bắt sửa câu tầm nhìn', () => assert.match(broken('CANON/VISION.md', 'nhiều doanh nghiệp', 'mọi doanh nghiệp'), /tầm nhìn/));
 test('bắt chuỗi giống khóa', () => assert.match(broken('README.md', '# BizCity', 'ghp_' + 'a'.repeat(36) + ' # BizCity'), /khóa bí mật/));
 test('bắt nguồn không ghim commit', () => assert.match(broken('sources/repo-registry.yml', 'ref: 8f2340d449bb38ca2dccb3b59f2f0f732bb947e3', 'ref: main'), /40 ký tự/));
+test('bắt sai phút khóa 5 buổi', () => assert.match(broken('learning-paths/khoa-5-buoi/index.yml', '[60, 0, 0, 10, 50,', '[60, 0, 0, 20, 40,'), /khóa 5 buổi technical/));

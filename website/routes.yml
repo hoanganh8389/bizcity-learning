@@ -2,6 +2,7 @@
 status: PROPOSED
 routes:
   - { path: /dao-tao/, source: website/public-copy.md }
+  - { path: /dao-tao/khoa-5-buoi/, source: website/khoa-5-buoi.md }
   - { path: /dao-tao/lam-chu-cong-nghe/, source: curriculum/index.yml }
   - { path: /dao-tao/ownership/, source: curriculum/V00-ownership/README.md }
   - { path: /dao-tao/setup/, source: curriculum/V01-setup/README.md }

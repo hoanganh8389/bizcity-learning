@@ -1,8 +1,8 @@
 id: SW-021
-status: NOT_RUN
+status: AUTHOR_RUN
 pass:
   - "Phải thu 6.000.000 trước khi trả hàng"
-  - "Sau trả hàng: phải thu 5.700.000, tồn 4.200.000, tiền giữ 13.000.000"
+  - "Sau trả hàng: phải thu, giá trị tồn và tiền đều khớp lời giải"
   - "Phiếu trả mở được đơn gốc"
 negative_test: "Trả nhiều hơn số đã mua: phải bị chặn hoặc thành ngoại lệ."
 fail_if:

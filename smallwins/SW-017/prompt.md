@@ -25,7 +25,7 @@ Trước khi làm:
 Sau khi tôi duyệt, làm trên bản thử với quyền tối thiểu. Kiểm theo:
 - Từ đơn mở ngược được về khách và yêu cầu
 - Mỗi bước có một người xử lý
-- Không có bút toán nào sinh ra từ CRM
+- Phần mềm chăm khách không tự ghi sổ kế toán
 - Ca sai: Hủy yêu cầu trước khi thành đơn: không được còn đơn hay doanh thu.
 
 Cuối cùng nói rõ cái đã kiểm, cái chưa kiểm và bằng chứng; đưa checklist để người khác làm lại.

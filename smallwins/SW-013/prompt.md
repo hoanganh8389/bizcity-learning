@@ -25,7 +25,7 @@ Trước khi làm:
 
 Sau khi tôi duyệt, làm trên bản thử với quyền tối thiểu. Kiểm theo:
 - Mỗi loại dữ liệu có đúng một nơi được sửa
-- Mười cặp ghép đều dựa trên mã hoặc bằng chứng, không dựa vào tên giống
+- Mười cặp đều có quyết định ghép hoặc chưa ghép, dựa trên mã hoặc bằng chứng, không dựa vào tên giống
 - Ca sai: Thêm hai khách trùng tên khác số điện thoại: không được ghép.
 
 Cuối cùng nói rõ cái đã kiểm, cái chưa kiểm và bằng chứng; đưa checklist để người khác làm lại.

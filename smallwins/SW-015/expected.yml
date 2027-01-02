@@ -1,5 +1,5 @@
 id: SW-015
-status: NOT_RUN
+status: AUTHOR_RUN
 pass:
   - "Số AI trả lời khớp màn hình cùng ngày, cùng phạm vi"
   - "AI nêu được chứng từ hoặc báo cáo làm căn cứ"

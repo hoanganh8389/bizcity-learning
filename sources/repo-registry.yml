@@ -15,7 +15,7 @@ repositories:
     latest_release: v0.6.1
     license: GPL-2.0-or-later
     role: "Bản phát hành dùng cho các bài cài đặt"
-    note: "Commit của thẻ v0.6.1. Đã cài và chạy thử ngày 2027-01-01 cho SW-008 và SW-011. Bản này không có màn bán tại quầy."
+    note: "Commit của thẻ v0.6.1. Đã cài và chạy thử ngày 2027-01-01 cho SW-008 và SW-011; ngày 2027-01-02 cho SW-014, 015, 016, 018, 020, 021, 023, 027, 030. Bản này không có màn bán tại quầy."
   - id: open-kiot
     url: https://github.com/hoanganh8389/open-kiot
     ref: eddc26a5c2913b447e62a91cc75995603c2c21df

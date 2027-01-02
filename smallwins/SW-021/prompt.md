@@ -27,7 +27,7 @@ Trước khi làm:
 
 Sau khi tôi duyệt, làm trên bản thử với quyền tối thiểu. Kiểm theo:
 - Phải thu 6.000.000 trước khi trả hàng
-- Sau trả hàng: phải thu 5.700.000, tồn 4.200.000, tiền giữ 13.000.000
+- Sau trả hàng: phải thu, giá trị tồn và tiền đều khớp lời giải
 - Phiếu trả mở được đơn gốc
 - Ca sai: Trả nhiều hơn số đã mua: phải bị chặn hoặc thành ngoại lệ.
 

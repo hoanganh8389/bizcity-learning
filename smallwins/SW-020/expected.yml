@@ -1,5 +1,5 @@
 id: SW-020
-status: NOT_RUN
+status: AUTHOR_RUN
 pass:
   - "Lô hết hạn sớm hơn được xuất trước"
   - "Tồn từng lô và tổng tồn đúng sau khi xuất"

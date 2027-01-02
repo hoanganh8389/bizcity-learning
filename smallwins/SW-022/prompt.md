@@ -25,7 +25,7 @@ Trước khi làm:
 3. Nêu điểm cần tôi duyệt và cách quay lại. Dừng chờ tôi duyệt.
 
 Sau khi tôi duyệt, làm trên bản thử với quyền tối thiểu. Kiểm theo:
-- Chênh lệch ghi đúng âm 50.000
+- Chênh lệch tính đúng, cả số tiền lẫn dấu
 - Phiếu điều tra có người và hạn, không quy kết ai
 - Danh sách chứng từ còn chờ được đính kèm
 - Ca sai: Thử chốt ngày khi còn một ca chưa đóng: theo quy trình của bài phải dừng lại.

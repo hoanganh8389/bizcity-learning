@@ -27,8 +27,8 @@ Trước khi làm:
 Sau khi tôi duyệt, làm trên bản thử với quyền tối thiểu. Kiểm theo:
 - Chỉ có một giao dịch hợp lệ
 - Doanh thu và giá vốn không đổi sau lần gửi lại
-- Lần gửi lỗi có trạng thái và người theo dõi
-- Ca sai: Gửi cùng mã nhưng khác số tiền: không được âm thầm ghi đè, phải thành ngoại lệ.
+- Lần gửi lệch được ghi thành một dòng ngoại lệ có trạng thái và người theo dõi
+- Ca sai: Gửi cùng mã nhưng khác số tiền: không được âm thầm ghi đè, phải có một dòng ngoại lệ do người đối chiếu mở.
 
 Cuối cùng nói rõ cái đã kiểm, cái chưa kiểm và bằng chứng; đưa checklist để người khác làm lại.
 Không tự ghi sổ, chuyển tiền, nộp thuế, phát hành hóa đơn, nhắn khách hay xóa dữ liệu thật.

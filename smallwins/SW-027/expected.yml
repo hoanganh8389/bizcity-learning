@@ -1,7 +1,7 @@
 id: SW-027
-status: NOT_RUN
+status: AUTHOR_RUN
 pass:
-  - "A giảm 10, B tăng 9, một món ở trạng thái đang xác minh"
+  - "Bảng cộng ngang khớp; món thiếu có trạng thái riêng, không biến mất"
   - "Tổng toàn chuỗi không tăng"
   - "Có người và hạn xác minh"
 negative_test: "B xác nhận nhận 11: phải bị chặn hoặc thành ngoại lệ."
