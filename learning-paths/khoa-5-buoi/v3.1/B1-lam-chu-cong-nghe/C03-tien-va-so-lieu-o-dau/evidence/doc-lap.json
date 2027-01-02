@@ -1,0 +1,29 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T14:59:29.193Z",
+  "ket_qua": {
+    "tien": 13000000,
+    "phai_thu": 6000000,
+    "dau_ky": 20000000,
+    "thu_BH0001": 3000000,
+    "chi_PC0001": 10000000,
+    "cuoi_ky": 13000000,
+    "so_luong_BH0001": 60,
+    "tien_hang_BH0001": 9000000,
+    "da_thanh_toan": 3000000,
+    "binh_con_no": 6000000,
+    "thang_12_2026": "không có bản ghi, đầu kỳ 0, cuối kỳ 0",
+    "tu_lam": "chi 10.000.000 trả nhà cung cấp; 15.000.000 và 4.000.000; tổng 19.000.000 không đổi"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Ô ngày có sẵn số cũ: bấm một lần rồi gõ 31/01/2027 thì ra 02/01/2032 (bấm đúp cũng hỏng). Phải bấm ba lần để bôi đen hết rồi gõ; trang không nói."
+  ],
+  "gop_y": [
+    "Nút Thu gọn được phần mềm nhớ: lần đăng nhập sau cột trái chỉ còn hình, không còn tên, nên các bài buổi 4 bảo rê vào Bán hàng, Tổng hợp, Quỹ sẽ khó tìm. Cuối bài nên dặn bấm lại nút dưới cùng để mở cột ra.",
+    "Ở 1366×768 chưa Thu gọn thì ô Tiền hiện 13.000…; lời dặn Thu gọn là cần và đủ.",
+    "Ảnh 01 có khung quảng cáo BTsoft ERP, không thuộc bài; nên cắt ảnh hoặc che."
+  ]
+}

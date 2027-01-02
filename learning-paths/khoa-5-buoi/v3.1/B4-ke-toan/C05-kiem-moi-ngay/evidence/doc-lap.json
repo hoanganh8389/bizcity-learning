@@ -1,0 +1,36 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T14:59:29.193Z",
+  "ket_qua": {
+    "so_don": 3,
+    "tien_ban": 500000,
+    "ket_phai_co": 1000000,
+    "san_pham_A": 97,
+    "tui_dung": 99,
+    "so_chung_tu": 2,
+    "tien_ban_ke_toan": 450000,
+    "don_chua_co_chung_tu": 50000,
+    "lech_tien_ban": 50000,
+    "ket_thieu": 20000,
+    "so_muc_lech": 3,
+    "ket_luan_truoc_khi_giao": "Còn mục chưa giao",
+    "ket_luan": "Đã giao hết việc",
+    "quen_tien_dau_ca": {
+      "lech": -480000,
+      "ket_luan": "Đã giao hết việc"
+    },
+    "tu_lam": {
+      "ket_phai_co": 1350000,
+      "so_muc_lech": 1,
+      "muc": "Sản phẩm A thiếu 1"
+    }
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [],
+  "gop_y": [
+    "Đến lượt bạn: nên dặn xóa tên cũ ở cột Ai xử lý trên bản sao, vì Hoa và Nam vẫn còn ở các dòng nay đã Khớp.",
+    "Ô ngày của Open Kế Toán nhớ lựa chọn của bài trước (Cả tháng này); câu Ô ngày để Hôm nay nên thêm: chưa phải thì chọn Hôm nay rồi bấm Tìm kiếm."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T14:59:29.193Z",
+  "ket_qua": {
+    "o_go_moi": 9,
+    "o_chep": 3,
+    "bot": 6,
+    "giam_phan_tram": 67,
+    "tong_go_moi": 500000,
+    "tong_sau_hai_cach": 1000000,
+    "tong_chep": 500000,
+    "kiem": "Hai cách ra cùng số",
+    "quen_sua": {
+      "lech": 130000,
+      "kiem": "Có cách ra số sai"
+    },
+    "tu_lam": {
+      "mot_ngay": 8,
+      "mot_thang": 208,
+      "van_phai_lam": "sửa đúng số tiền và so tổng với giấy"
+    }
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Bước 3: sau khi Ghi, dấu tích ở phiếu cũ vẫn còn. Làm đúng câu Lại tích dòng trên cùng thì thành hai dòng tích, bấm Copy báo đỏ Tích ô Chọn ở đúng một phiếu. Phải bỏ tích dòng cũ hoặc cứ bấm Copy tiếp.",
+    "Bước 3: ô Số tiền còn số cũ, bấm một lần rồi gõ 120000 thì ra 120.000.250.000. Phải bấm đúp để bôi đen số cũ.",
+    "Bước 2: không nói gõ số phút thế nào. Gõ 2,5 trên Excel tiếng Anh thì cột Bớt được ra #VALUE!."
+  ],
+  "gop_y": [
+    "Đo bằng giây, số nguyên, sẽ tránh được dấu phẩy, dấu chấm.",
+    "Phần chuẩn bị nói Tổng chi phải là 0, nhưng bảng Thu, chi từ chứng từ khác ngay dưới vẫn có khoản chi 10.000.000; nên nói bỏ qua bảng đó.",
+    "Số phút của phiên này do máy bấm nên không ghi làm kết quả."
+  ]
+}

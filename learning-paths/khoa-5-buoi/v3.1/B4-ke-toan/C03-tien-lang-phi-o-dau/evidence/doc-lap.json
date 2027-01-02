@@ -1,0 +1,36 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T14:59:29.193Z",
+  "ket_qua": {
+    "thue": 1200000,
+    "dien_nuoc": 300000,
+    "giao_hang": 1000000,
+    "tui_dung": 100000,
+    "cong": 2600000,
+    "giao_hang_vuot": 500000,
+    "so_khoan_xem_lai": 1,
+    "so_phieu_giao_hang": 2,
+    "moi_phieu": 500000,
+    "kiem": "Đã có việc để kiểm",
+    "sai": {
+      "so_khoan_xem_lai": 0,
+      "cong_muc": 2600000,
+      "kiem": "Không có khoản vượt"
+    },
+    "tu_lam": {
+      "chi": 2260000,
+      "vuot": 160000,
+      "xem_lai": "Điện nước (vượt 40%)"
+    }
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Ô ngày có sẵn số cũ: bấm một lần rồi gõ 31/01/2027 thì ra 02/01/2032 (bấm đúp cũng hỏng). Phải bấm ba lần để bôi đen hết rồi gõ; trang không nói.",
+    "Đến lượt bạn: bản sao còn nguyên phần Việc cần làm của Giao hàng, nên ô Kiểm báo Đã có việc để kiểm dù khoản phải xem lại là Điện nước. Trang không dặn xóa phần này."
+  ],
+  "gop_y": [
+    "Ảnh 05 khoanh gần hết bảng; chỉ cần khoanh dòng Giao hàng, ô Số khoản cần xem lại và ô Kiểm."
+  ]
+}

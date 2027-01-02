@@ -1,0 +1,42 @@
+{
+  "result": "FAIL",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T14:59:29.193Z",
+  "ket_qua": {
+    "so_don": "HD-2027-0001",
+    "so_chung_tu": "BH2701000001",
+    "so_luong": 2,
+    "tong_don": 300000,
+    "truoc_khi_vao_so": "Chờ định khoản",
+    "tien_hang_trong_so": 300000,
+    "tien_da_thu_trong_so": 300000,
+    "so_chung_tu_mang_so_don": 1,
+    "lech": 0,
+    "kiem": "Khớp",
+    "trung": {
+      "so_phieu": 2,
+      "lech": -1,
+      "kiem": "Trùng chứng từ"
+    },
+    "tu_lam": {
+      "so_don": "HD-2027-0002",
+      "so_chung_tu": "BH2701000003",
+      "tien_hang": 150000,
+      "quen_dinh_khoan": "màn Bán hàng có phiếu Đã duyệt, Sổ nhật ký chung không có dòng nào"
+    }
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Phần Thử làm sai và Đến lượt bạn: trở lại Chứng từ chờ vào sổ thì màn vẫn ghi Không có chứng từ nào chờ định khoản và dòng xanh cũ, trong khi đã có hai phiếu mới. Phải tự mò bấm Tìm kiếm thì BH2701000002 và BH2701000003 mới hiện; trang không nói.",
+    "Bước 2: ô SL có sẵn số 1, bấm vào gõ 2 ra 21, Phải thu khách thành 3.150.000. Phải bôi đen số 1 trước khi gõ. Câu xem ô Phải thu khách ra 300.000 giúp phát hiện.",
+    "Bước 4 ở 1366×768: cột Phát sinh Có nằm ngoài màn hình, hai trong bốn dòng nhìn như không có tiền, không thấy cặp Nợ/Có như lời trang.",
+    "Bước 2: hộp hỏi lại có thêm đoạn Cảnh báo kiểm chuẩn về hồ sơ kế toán; trang không báo trước nên dễ sợ bấm nhầm.",
+    "Bước 2 và 3 trái lời phần mềm: nút ghi Duyệt (ghi sổ), phiếu báo Phiếu đã duyệt (đã ghi sổ), rồi trang lại nói sổ chưa có."
+  ],
+  "gop_y": [
+    "Đến lượt bạn: ô lọc Số chứng từ trong Sổ nhật ký chung còn giữ số BH của đơn trước, nên dặn xóa đi.",
+    "Đáp án nói màn Bán hàng ghi đã duyệt, nhưng ở 1366×768 cột trạng thái nằm ngoài, phải kéo sang phải.",
+    "Người vừa học B1.C03 có cột trái đang thu gọn, chỉ thấy hình chứ không thấy chữ Bán hàng, Tổng hợp."
+  ]
+}
