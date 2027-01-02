@@ -43,7 +43,7 @@
    "tieu_de": "Xem tiền đổi chỗ thế nào",
    "lam": "Gõ **Tiền mặt** `13000000` và **Hàng trong kho** `4000000` ở cột **Hôm nay**. Hai số này lấy từ phiếu của [bài trước](../C02-dong-tien-va-von-o-dau/README.md).",
    "anh": "result",
-   "thay": "Cột **Theo kế hoạch**: tiền lên 17.000.000, khách còn nợ 5.000.000. **Cộng ba chỗ** vẫn 26.000.000 và **Tăng thêm** là 0. Bạn có thêm tiền để nhập hàng, nhưng không lãi thêm và vốn của bạn cũng không tăng."
+   "thay": "Cột **Theo kế hoạch**: tiền lên 17.000.000, khách còn nợ 5.000.000. **Cộng ba chỗ** vẫn 26.000.000 và **Tăng thêm** là 0. Bài trước cộng ra 23.000.000; ở đây nhiều hơn 3.000.000 vì có thêm nợ của Lan và Hoa ở cửa hàng thứ hai. Bạn có thêm tiền để nhập hàng, nhưng không lãi thêm và vốn của bạn cũng không tăng."
   },
   {
    "tieu_de": "Soạn câu nhắc dễ nghe",
