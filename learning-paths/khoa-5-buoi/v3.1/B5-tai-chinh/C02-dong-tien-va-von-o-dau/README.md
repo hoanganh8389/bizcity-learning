@@ -27,7 +27,7 @@ Bạn có một phiếu gồm hai phần: bảng tiền vào, tiền ra của th
 
 ### 1. Xem tiền vào, tiền ra trong tháng
 
-Bấm **Báo cáo** ở trên cùng, bấm vào ô **Tìm báo cáo theo tên hoặc mã**, gõ `sổ quỹ`, bấm **Sổ quỹ tiền mặt**. Gõ `01/01/2027` vào ô ngày đầu, `31/01/2027` vào ô ngày cuối, rồi bấm **Tìm kiếm**.
+Bấm **Báo cáo** ở trên cùng, bấm vào ô **Tìm báo cáo theo tên hoặc mã**, gõ `sổ quỹ`, bấm **Sổ quỹ tiền mặt**. Bấm nhanh ba lần vào ô ngày đầu cho ngày cũ bôi đen hết rồi gõ `01/01/2027`. Làm vậy với ô ngày cuối, gõ `31/01/2027`. Rồi bấm **Tìm kiếm**.
 
 ![Sổ quỹ tiền mặt tháng 01/2027: đầu kỳ 20.000.000, thu 3.000.000, chi 10.000.000, cuối kỳ 13.000.000](evidence/20270102T144233Z-chinh/01-start.png)
 

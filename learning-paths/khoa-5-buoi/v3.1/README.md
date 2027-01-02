@@ -13,7 +13,7 @@ Bản này đang được soạn. Muốn học đủ 26 bài ngay, mở [khóa V
 
 1. [Khách hàng của tôi được lưu ở đâu?](B1-lam-chu-cong-nghe/C01-khach-hang-luu-o-dau/README.md)
 2. [Đơn hàng của tôi được quản ở đâu?](B1-lam-chu-cong-nghe/C02-don-hang-quan-o-dau/README.md)
-3. Tiền và số liệu của tôi được quản ở đâu? (đang soạn)
+3. [Tiền và số liệu của tôi được quản ở đâu?](B1-lam-chu-cong-nghe/C03-tien-va-so-lieu-o-dau/README.md)
 4. [Dữ liệu từ CRM đến POS và Kế toán liền mạch thế nào?](B1-lam-chu-cong-nghe/C04-du-lieu-lien-mach/README.md)
 5. [Tôi có thực sự làm chủ công nghệ và dữ liệu?](B1-lam-chu-cong-nghe/C05-lam-chu-cong-nghe-va-du-lieu/README.md)
 
@@ -43,9 +43,9 @@ Bản này đang được soạn. Muốn học đủ 26 bài ngay, mở [khóa V
 
 1. Một đơn hàng đi từ quầy tới sổ sách thế nào? (đang soạn)
 2. [Bán nhiều nhưng thực sự lãi bao nhiêu?](B4-ke-toan/C02-thuc-su-lai-bao-nhieu/README.md)
-3. Tiền đang bị lãng phí ở đâu? (đang soạn)
-4. Bớt nhập lại và đối chiếu thủ công mỗi ngày (đang soạn)
-5. Mỗi ngày kiểm một lần, không đợi cuối tháng (đang soạn)
+3. [Tiền đang bị lãng phí ở đâu?](B4-ke-toan/C03-tien-lang-phi-o-dau/README.md)
+4. [Bớt nhập lại và đối chiếu thủ công mỗi ngày](B4-ke-toan/C04-bot-nhap-lai/README.md)
+5. [Mỗi ngày kiểm một lần, không đợi cuối tháng](B4-ke-toan/C05-kiem-moi-ngay/README.md)
 
 ## Buổi 5. Tăng sức mạnh tài chính
 

@@ -28,7 +28,7 @@ Bạn có phiếu so hai cách: bây giờ tiền đi một vòng mất 40 ngày
 
 ### 1. Lấy tiền bán được và giá vốn
 
-Bấm **Báo cáo** ở trên cùng, bấm vào ô **Tìm báo cáo theo tên hoặc mã**, gõ `lãi gộp`, bấm **Lãi gộp theo mặt hàng**. Gõ `01/01/2027` vào ô ngày đầu, `31/01/2027` vào ô ngày cuối, rồi bấm **Tìm kiếm**.
+Bấm **Báo cáo** ở trên cùng, bấm vào ô **Tìm báo cáo theo tên hoặc mã**, gõ `lãi gộp`, bấm **Lãi gộp theo mặt hàng**. Bấm nhanh ba lần vào ô ngày đầu cho ngày cũ bôi đen hết rồi gõ `01/01/2027`. Làm vậy với ô ngày cuối, gõ `31/01/2027`. Rồi bấm **Tìm kiếm**.
 
 ![Báo cáo Lãi gộp theo mặt hàng tháng 01/2027: doanh thu thuần 9.000.000, giá vốn 6.000.000](evidence/20270102T143832Z-chinh/01-start.png)
 

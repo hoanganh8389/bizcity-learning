@@ -23,7 +23,7 @@
  "steps": [
   {
    "tieu_de": "Xem bán được bao nhiêu, vốn của hàng đã bán bao nhiêu",
-   "lam": "Bấm **Báo cáo** ở trên cùng, bấm vào ô **Tìm báo cáo theo tên hoặc mã**, gõ `lãi gộp`, bấm **Lãi gộp theo mặt hàng**. Gõ `01/01/2027` vào ô ngày đầu, `31/01/2027` vào ô ngày cuối, rồi bấm **Tìm kiếm**.\n\nSang phiếu, gõ **Bán được** `9000000` và **Giá vốn** `6000000`.",
+   "lam": "Bấm **Báo cáo** ở trên cùng, bấm vào ô **Tìm báo cáo theo tên hoặc mã**, gõ `lãi gộp`, bấm **Lãi gộp theo mặt hàng**. Bấm nhanh ba lần vào ô ngày đầu cho ngày cũ bôi đen hết rồi gõ `01/01/2027`. Làm vậy với ô ngày cuối, gõ `31/01/2027`. Rồi bấm **Tìm kiếm**.\n\nSang phiếu, gõ **Bán được** `9000000` và **Giá vốn** `6000000`.",
    "anh": "start",
    "thay": "**Doanh thu thuần** 9.000.000 là tiền bán 60 cái. **Giá vốn** 6.000.000 là tiền đã bỏ ra mua 60 cái đó. Đừng lấy ô **Lợi nhuận** ở trang **Tổng quan**: trước ngày cuối tháng ô đó chưa trừ giá vốn nên cao hơn thật.",
    "neu_sai": "Các ô là 0 thì xem lại hai ô ngày và nút chi nhánh ở trên cùng."

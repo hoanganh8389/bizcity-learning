@@ -8,10 +8,10 @@ Chỉ đếm bài có URL mở được không cần đăng nhập, đủ ảnh,
 | Chỉ số | Kết quả |
 |---|---:|
 | Chạy đúng và chạy lại đúng từ dữ liệu gốc | 26/26 |
-| Phiên AI độc lập làm theo trang và đạt | 21/26 |
-| Trang đủ điều kiện công khai | 21/26 |
+| Phiên AI độc lập làm theo trang và đạt | 25/26 |
+| Trang đủ điều kiện công khai | 25/26 |
 | **Trang công khai đã kiểm URL** | **0/26** |
-| Lỗi đã đóng / đã ghi | 0/16 |
+| Lỗi đã đóng / đã ghi | 0/19 |
 | Video (Giai đoạn 2) | 0/26 |
 | Người học thật đã làm đạt (G06) | 0/26 |
 
@@ -19,10 +19,10 @@ Chỉ đếm bài có URL mở được không cần đăng nhập, đủ ảnh,
 
 | Buổi | Trang công khai | Đủ điều kiện | Tổng |
 |---|---:|---:|---:|
-| B1 Làm chủ công nghệ | 0 | 4 | 5 |
+| B1 Làm chủ công nghệ | 0 | 5 | 5 |
 | B2 CRM: X10 năng lực tiếp cận và chăm sóc khách hàng | 0 | 5 | 5 |
 | B3 POS: Tối đa hóa doanh số | 0 | 5 | 5 |
-| B4 Kế toán: Tối ưu chi phí, tự động hóa hệ thống | 0 | 1 | 5 |
+| B4 Kế toán: Tối ưu chi phí, tự động hóa hệ thống | 0 | 4 | 5 |
 | B5 Tăng sức mạnh tài chính | 0 | 6 | 6 |
 
 ## Trợ lý AI và gói (đếm riêng, không cộng vào 26 bài)
@@ -47,7 +47,7 @@ Chi tiết: [trợ lý AI](AI.md) · [gói](GOI.md).
 |---|---|---:|---:|---|---|---|---|---|---|---|
 | B1.C01 [Khách hàng của tôi được lưu ở đâu?](B1-lam-chu-cong-nghe/C01-khach-hang-luu-o-dau/) | A | 3 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |
 | B1.C02 [Đơn hàng của tôi được quản ở đâu?](B1-lam-chu-cong-nghe/C02-don-hang-quan-o-dau/) | A | 3 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |
-| B1.C03 [Tiền và số liệu của tôi được quản ở đâu?](B1-lam-chu-cong-nghe/C03-tien-va-so-lieu-o-dau/) | A | 3 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
+| B1.C03 [Tiền và số liệu của tôi được quản ở đâu?](B1-lam-chu-cong-nghe/C03-tien-va-so-lieu-o-dau/) | A | 3 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |
 | B1.C04 [Dữ liệu từ CRM đến POS và Kế toán liền mạch thế nào?](B1-lam-chu-cong-nghe/C04-du-lieu-lien-mach/) | C | N/A | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |
 | B1.C05 [Tôi có thực sự làm chủ công nghệ và dữ liệu?](B1-lam-chu-cong-nghe/C05-lam-chu-cong-nghe-va-du-lieu/) | B | 2 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |
 | B2.C01 [Gom khách hàng về một danh sách của doanh nghiệp](B2-crm/C01-gom-khach-ve-mot-danh-sach/) | B | 2 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |
@@ -62,9 +62,9 @@ Chi tiết: [trợ lý AI](AI.md) · [gói](GOI.md).
 | B3.C05 [Chốt ca để biết hôm nay bán được bao nhiêu](B3-pos/C05-chot-ca/) | A | 3 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |
 | B4.C01 [Một đơn hàng đi từ quầy tới sổ sách thế nào?](B4-ke-toan/C01-don-hang-tu-quay-toi-so/) | B | 2 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
 | B4.C02 [Bán nhiều nhưng thực sự lãi bao nhiêu?](B4-ke-toan/C02-thuc-su-lai-bao-nhieu/) | B | 2 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |
-| B4.C03 [Tiền đang bị lãng phí ở đâu?](B4-ke-toan/C03-tien-lang-phi-o-dau/) | B | 2 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
-| B4.C04 [Bớt nhập lại và đối chiếu thủ công mỗi ngày](B4-ke-toan/C04-bot-nhap-lai/) | B | 2 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
-| B4.C05 [Mỗi ngày kiểm một lần, không đợi cuối tháng](B4-ke-toan/C05-kiem-moi-ngay/) | B | 2 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
+| B4.C03 [Tiền đang bị lãng phí ở đâu?](B4-ke-toan/C03-tien-lang-phi-o-dau/) | B | 2 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |
+| B4.C04 [Bớt nhập lại và đối chiếu thủ công mỗi ngày](B4-ke-toan/C04-bot-nhap-lai/) | B | 2 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |
+| B4.C05 [Mỗi ngày kiểm một lần, không đợi cuối tháng](B4-ke-toan/C05-kiem-moi-ngay/) | B | 2 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |
 | B5.C01 [Làm sao để doanh nghiệp có hồ sơ tài chính đáng tin?](B5-tai-chinh/C01-ho-so-tai-chinh-dang-tin/) | B | 3 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |
 | B5.C02 [Dòng tiền và vốn của tôi đang nằm ở đâu?](B5-tai-chinh/C02-dong-tien-va-von-o-dau/) | B | 2 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |
 | B5.C03 [Thu hồi tiền của mình trước khi tìm vốn mới](B5-tai-chinh/C03-thu-hoi-tien-cua-minh/) | B | 1 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |

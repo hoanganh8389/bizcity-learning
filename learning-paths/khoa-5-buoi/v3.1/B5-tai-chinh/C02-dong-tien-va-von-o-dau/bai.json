@@ -23,7 +23,7 @@
  "steps": [
   {
    "tieu_de": "Xem tiền vào, tiền ra trong tháng",
-   "lam": "Bấm **Báo cáo** ở trên cùng, bấm vào ô **Tìm báo cáo theo tên hoặc mã**, gõ `sổ quỹ`, bấm **Sổ quỹ tiền mặt**. Gõ `01/01/2027` vào ô ngày đầu, `31/01/2027` vào ô ngày cuối, rồi bấm **Tìm kiếm**.",
+   "lam": "Bấm **Báo cáo** ở trên cùng, bấm vào ô **Tìm báo cáo theo tên hoặc mã**, gõ `sổ quỹ`, bấm **Sổ quỹ tiền mặt**. Bấm nhanh ba lần vào ô ngày đầu cho ngày cũ bôi đen hết rồi gõ `01/01/2027`. Làm vậy với ô ngày cuối, gõ `31/01/2027`. Rồi bấm **Tìm kiếm**.",
    "anh": "start",
    "thay": "Bốn số cần ghi. **Số tồn đầu kỳ** 20.000.000 là tiền chủ góp. Dưới nhóm **Số tiền**, cột **Thu** có 3.000.000 khách trả, cột **Chi** có 10.000.000 trả nhà cung cấp. **Số tồn cuối kỳ** 13.000.000 là tiền đang có.",
    "neu_sai": "Ra 11.000.000 là ba khoản chi mẫu của bài tính lãi còn nằm trong máy, nhờ người phụ trách gỡ ra. Ra số khác thì kiểm lại hai ô ngày."
