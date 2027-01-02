@@ -16,6 +16,7 @@
  "chuan_bi": [
   "Mở bản thử Open Kế Toán, đăng nhập bằng thông tin lớp học mà người phụ trách lớp đưa cho bạn: **đơn vị**, **email** và **mật khẩu**.",
   "Bấm nút vàng **Chọn chi nhánh** ở trên cùng, chọn **An Việt - Cửa hàng 1**. Nút đổi thành **AV01** là đúng.",
+  "Bấm **Thu gọn** ở cuối cột bên trái cho bảng rộng ra, khỏi phải kéo ngang.",
   "Mở phiếu bằng Excel hoặc Google Trang tính, để sẵn bên cạnh. Số từ phần mềm sang phiếu là bạn tự gõ tay.",
   "Học ngay sau bài [Bán nhiều nhưng thực sự lãi bao nhiêu?](../../B4-ke-toan/C02-thuc-su-lai-bao-nhieu/README.md) thì nhắc người phụ trách lớp gỡ ba khoản chi mẫu của bài đó ra trước."
  ],
@@ -29,21 +30,24 @@
   },
   {
    "tieu_de": "Tìm phần vốn nằm trong kho",
-   "lam": "Bấm **Báo cáo**, gõ `tổng hợp tồn kho` vào ô tìm, bấm **Tổng hợp tồn kho**. Kiểm hai ô ngày vẫn là 01/01/2027 và 31/01/2027. Giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải, tới cột **Cuối kỳ**.",
+   "lam": "Bấm **Báo cáo**, gõ `tổng hợp tồn kho` vào ô tìm, bấm **Tổng hợp tồn kho**. Kiểm hai ô ngày vẫn là 01/01/2027 và 31/01/2027. Bấm nút **Cột** ở góc phải bảng, bỏ dấu ở bốn dòng có chữ **chuyển kho**, rồi bấm **Cột** lần nữa để đóng.",
    "anh": "ton-kho",
-   "thay": "Dòng **Sản phẩm A**, cột **Cuối kỳ**: còn 40 cái, giá trị 4.000.000."
+   "thay": "Dòng **Sản phẩm A**, cột **Cuối kỳ**: còn 40 cái, giá trị 4.000.000.",
+   "neu_sai": "Màn hình nhỏ nên vẫn chưa thấy cột cần đọc thì giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải."
   },
   {
    "tieu_de": "Tìm phần vốn khách đang giữ",
-   "lam": "Bấm **Báo cáo**, gõ `công nợ phải thu` vào ô tìm, bấm **Tổng hợp công nợ phải thu khách hàng**. Hai ô ngày vẫn là cả tháng 01. Giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải, tới cột **Số dư cuối kỳ**.",
+   "lam": "Bấm **Báo cáo**, gõ `công nợ phải thu` vào ô tìm, bấm **Tổng hợp công nợ phải thu khách hàng**. Hai ô ngày vẫn là cả tháng 01. Nhìn cột **Số dư cuối kỳ**.",
    "anh": "khach-no",
-   "thay": "Dòng **Khách mẫu Bình**, cột **Số dư cuối kỳ**, ô **Nợ**: 6.000.000. Ở báo cáo này, **Nợ** là khách còn nợ bạn."
+   "thay": "Dòng **Khách mẫu Bình**, cột **Số dư cuối kỳ**, ô **Nợ**: 6.000.000. Ở báo cáo này, **Nợ** là khách còn nợ bạn.",
+   "neu_sai": "Màn hình nhỏ nên vẫn chưa thấy cột cần đọc thì giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải."
   },
   {
    "tieu_de": "Xem mình có đang nợ ai không",
-   "lam": "Bấm **Báo cáo**, gõ `công nợ phải trả` vào ô tìm, bấm **Tổng hợp công nợ phải trả nhà cung cấp**. Hai ô ngày vẫn là cả tháng 01. Giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải, tới cột **Số dư cuối kỳ**.",
+   "lam": "Bấm **Báo cáo**, gõ `công nợ phải trả` vào ô tìm, bấm **Tổng hợp công nợ phải trả nhà cung cấp**. Hai ô ngày vẫn là cả tháng 01. Nhìn cột **Số dư cuối kỳ**.",
    "anh": "minh-no",
-   "thay": "Dòng **Nhà cung cấp mẫu** có 10.000.000 ở **Phát sinh Có** là tiền hàng đã mua, và 10.000.000 ở **Phát sinh Nợ** là tiền đã trả. Hai ô **Số dư cuối kỳ** để trống, nghĩa là không còn nợ: 0đ."
+   "thay": "Dòng **Nhà cung cấp mẫu** có 10.000.000 ở **Phát sinh Có** là tiền hàng đã mua, và 10.000.000 ở **Phát sinh Nợ** là tiền đã trả. Hai ô **Số dư cuối kỳ** để trống, nghĩa là không còn nợ: 0đ.",
+   "neu_sai": "Màn hình nhỏ nên vẫn chưa thấy cột cần đọc thì giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải."
   },
   {
    "tieu_de": "Lập bảng tiền vào, tiền ra",
@@ -53,7 +57,7 @@
   },
   {
    "tieu_de": "Ghép thành bản đồ vốn",
-   "lam": "Gõ tiếp **Hàng trong kho** `4000000`, **Khách còn nợ mình** `6000000`, **Mình nợ người khác** `0`, **Lãi của tháng** `3000000`.\n\nSố 3.000.000 đọc ở báo cáo **Lãi gộp theo mặt hàng**, chọn từ 01/01/2027 đến 31/01/2027. Dữ liệu của bài này chưa ghi khoản chi nào nên lãi của tháng đúng bằng lãi gộp. Ở cửa hàng của bạn, lấy lãi gộp trừ hết các khoản chi rồi mới điền.",
+   "lam": "Lấy nốt số lãi: quay lại phần mềm, bấm **Báo cáo**, gõ `lãi gộp` vào ô tìm, bấm **Lãi gộp theo mặt hàng**. Kiểm hai ô ngày là 01/01/2027 và 31/01/2027, rồi đọc ô **Lãi gộp**: 3.000.000.\n\nSang phiếu, gõ tiếp **Hàng trong kho** `4000000`, **Khách còn nợ mình** `6000000`, **Mình nợ người khác** `0`, **Lãi của tháng** `3000000`.\n\nDữ liệu của bài này chưa ghi khoản chi nào nên lãi của tháng đúng bằng lãi gộp. Ở cửa hàng của bạn, lấy lãi gộp trừ hết các khoản chi rồi mới điền.",
    "anh": "check",
    "thay": "**Cộng ba chỗ** ra 23.000.000, trong đó chỉ 13.000.000 là tiền mặt. **Vốn đang quay vòng** = hàng + khách nợ − mình nợ = 10.000.000. Ô **Kiểm bản đồ** báo **Khớp**: chủ góp 20 triệu, thêm 3 triệu lãi của tháng, vừa đúng 23 triệu."
   }
