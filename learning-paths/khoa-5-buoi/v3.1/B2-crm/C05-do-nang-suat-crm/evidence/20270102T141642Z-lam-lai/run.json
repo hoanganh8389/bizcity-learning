@@ -1,5 +1,5 @@
 {
-  "run_id": "20270102T135315Z-lam-lai",
+  "run_id": "20270102T141642Z-lam-lai",
   "chapter_id": "V3.1.B2.C05",
   "kind": "lam-lai",
   "curriculum_version": "V3.1",
@@ -10,9 +10,9 @@
     "ban_goc": "an-viet"
   },
   "fixture": "Shop Hoa Mai: 5 khách mẫu đã gắn nhãn, 1 khách từ chối nhận tin, nạp bằng chuan-bi.mjs của bài B2.C04; số phút trên phiếu là số ví dụ",
-  "phieu_sha": "4058fae19bfe10a38f87c5e673002d17aece5c8d35bad7181eef142ddcc7eff1",
-  "kich_ban_sha": "9d7fc0140242ea5b563940c9125027b3b4dfd4b8da4e469aa08dd341910143b5",
-  "started_at": "2027-01-02T13:53:15.402Z",
+  "phieu_sha": "52ecb2ab2bcbf123c0214c8647775302647a8f1540f646242b4f17bef72f3723",
+  "kich_ban_sha": "595da5681d2bc969212200d0d17197aa1d4f86486db50fa74787c5bcf06d0799",
+  "started_at": "2027-01-02T14:16:42.455Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "viewport": "1440x900",
   "expected": [
@@ -141,31 +141,31 @@
   ],
   "shots": [
     {
-      "id": "20270102T135315Z-lam-lai/05-result.png",
+      "id": "20270102T141642Z-lam-lai/05-result.png",
       "step": 5,
       "file": "05-result.png",
-      "sha256": "fa4ce5057e5feec62e368a29323af221f1c50a96731345f6d0ae13a15b27dcf4",
-      "raw_sha256": "ba642f274ea3281b3a289fc42b7c8e77598e1472d61f147837fd9cb4dd51481d",
+      "sha256": "2d48dd0aaf8e58d2d2d386bca82e1b5157b6a22290d4b0b10c4bc86d52332f44",
+      "raw_sha256": "14ad52828f93c6384f65690cb1adf4f718deb2f5ee750170347c14db5e49aaba",
       "phien": "bài",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:54:00.160Z",
+      "at": "2027-01-02T14:17:36.549Z",
       "alt": "Phần đo của phiếu với số phút ví dụ 5 và 2: hệ số 2,5 và 3 cơ hội bán hàng"
     },
     {
-      "id": "20270102T135315Z-lam-lai/06-nhanh-ma-sai.png",
+      "id": "20270102T141642Z-lam-lai/06-nhanh-ma-sai.png",
       "step": "ca-sai",
       "file": "06-nhanh-ma-sai.png",
-      "sha256": "6707a8d658b02e5b4396b6413d7b2ce86dfbdd9b4025d907016d0770aa08b8d5",
-      "raw_sha256": "73ab3499ca3c9b36711b73a36123b1a508884c622cd83b7ba64309f268fd738d",
+      "sha256": "42c65bbd34a1bf40eeb352e245c35c27cd5aacab12e384151599854d755689d3",
+      "raw_sha256": "c6f3cb1ec7588ab9f04a583a6222ecec773c0050935945a88998bc6467c0c8ff",
       "phien": "ca sai",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:54:53.182Z",
+      "at": "2027-01-02T14:18:21.501Z",
       "alt": "Cách mới chỉ mất 1 phút nhưng xếp sai Anh Bình, phiếu không cho tính hệ số"
     }
   ],
@@ -178,7 +178,7 @@
     {
       "mo_ta": "Quên bỏ khách từ chối khi lọc",
       "dat": true,
-      "thay": "lọc ra 4 khách; Cách mới xếp sai; Sửa lỗi trước; Cách mới còn xếp sai"
+      "thay": "lọc ra 4 khách; Cách mới xếp sai; đúng 4, sai 1, mỗi phút 4; Sửa lỗi trước; Cách mới còn xếp sai"
     },
     {
       "mo_ta": "Quên bấm giờ cách mới",
@@ -192,6 +192,6 @@
   },
   "ghi_chu": [],
   "result": "PASS",
-  "ended_at": "2027-01-02T13:54:54.366Z",
-  "elapsed_sec": 99
+  "ended_at": "2027-01-02T14:18:24.418Z",
+  "elapsed_sec": 102
 }

@@ -29,7 +29,7 @@ Bấm giờ. Mở **Hộp thư** (bong bóng chat), bấm vào từng khách, đ
 
 Đủ 5 khách thì dừng đồng hồ, ghi lại số phút. **Nguyễn Thu Hương** có hai dòng trong Hộp thư nhưng chỉ là một khách.
 
-![Cách cũ: mở Hộp thư và đọc từng tin, đang đọc tin của Cô Chi](evidence/20270102T135154Z-chinh/01-cach-cu.png)
+![Cách cũ: mở Hộp thư và đọc từng tin, đang đọc tin của Cô Chi](evidence/20270102T141520Z-chinh/01-cach-cu.png)
 
 **Bạn sẽ thấy:** Cô Chi viết “Cô nhận được áo rồi” nên vào nhóm **Đã mua**. Làm vậy với cả 5 người, cột **Cách cũ** không còn ô trống.
 
@@ -37,7 +37,7 @@ Bấm giờ. Mở **Hộp thư** (bong bóng chat), bấm vào từng khách, đ
 
 Bấm giờ lại từ đầu. Mở **Danh bạ**, bấm nhãn **Đang hỏi**, rồi bấm **Bỏ khách từ chối nhận tin**. Gõ `Cơ hội` cho những khách còn lại, ở cột **Cách mới**.
 
-![Danh bạ bật Đang hỏi và Bỏ khách từ chối nhận tin: còn 3 khách](evidence/20270102T135154Z-chinh/02-co-hoi.png)
+![Danh bạ bật Đang hỏi và Bỏ khách từ chối nhận tin: còn 3 khách](evidence/20270102T141520Z-chinh/02-co-hoi.png)
 
 **Bạn sẽ thấy:** Còn **3 liên hệ**: Nguyễn Thu Hương, Anh Khoa và Chị An.
 
@@ -47,9 +47,9 @@ Bấm lại hai nút vừa bật để tắt. Bấm **Đã mua**, gõ `Đã mua`
 
 Bấm **Khách từ chối nhận tin**, gõ `Không mời` cho người hiện ra. Dừng đồng hồ, ghi số phút.
 
-![Danh bạ bật Khách từ chối nhận tin: còn một mình Anh Bình](evidence/20270102T135154Z-chinh/03-khong-moi.png)
+![Danh bạ bật Khách từ chối nhận tin: còn một mình Anh Bình](evidence/20270102T141520Z-chinh/03-khong-moi.png)
 
-**Bạn sẽ thấy:** **Đã mua** có 1 người là Cô Chi. **Khách từ chối nhận tin** có 1 người là Anh Bình.
+**Bạn sẽ thấy:** **Đã mua** có 1 người là Cô Chi. **Khách từ chối nhận tin** có 1 người là Anh Bình, như trong ảnh.
 
 ### 4. Soát lại và ghi việc tiếp theo
 
@@ -57,17 +57,17 @@ Bấm **Khách từ chối nhận tin**, gõ `Không mời` cho người hiện 
 
 Với ba khách **Cơ hội**, ghi thêm một việc ở cột **Việc tiếp theo**.
 
-![Phiếu đã xếp 5 khách theo hai cách, soát lại và ghi việc tiếp theo cho 3 cơ hội](evidence/20270102T135154Z-chinh/04-bang-co-hoi.png)
+![Phiếu đã xếp 5 khách theo hai cách, soát lại và ghi việc tiếp theo cho 3 cơ hội](evidence/20270102T141520Z-chinh/04-bang-co-hoi.png)
 
 **Bạn sẽ thấy:** Cả 5 dòng báo **Đủ**. Đây là bảng cơ hội: ba người đang hỏi, mỗi người một việc để làm ngay.
 
 ### 5. Điền số phút và đọc hệ số
 
-Ở dòng **Số phút bạn bấm giờ**, điền số phút của hai cách. Một phút rưỡi thì gõ `1,5`.
+Ở dòng **Số phút bấm giờ**, điền số phút của hai cách. Một phút rưỡi thì gõ `1,5`.
 
 Ảnh dưới dùng **số ví dụ** là 5 phút và 2 phút để xem phiếu tính thế nào. Bạn điền số của mình.
 
-![Phần đo của phiếu với số phút ví dụ 5 và 2: hệ số 2,5 và 3 cơ hội bán hàng](evidence/20270102T135154Z-chinh/05-result.png)
+![Phần đo của phiếu với số phút ví dụ 5 và 2: hệ số 2,5 và 3 cơ hội bán hàng](evidence/20270102T141520Z-chinh/05-result.png)
 
 **Bạn sẽ thấy:** Với số ví dụ: cách cũ 5 khách ÷ 5 phút = **1**, cách mới 5 khách ÷ 2 phút = **2,5**. Hệ số là **2,5**. Hệ số của bạn sẽ khác, có khi dưới 1, và vẫn là kết quả đúng.
 
@@ -95,9 +95,9 @@ Giả sử bạn vội, ở **Danh bạ** chỉ bấm **Đang hỏi** mà quên 
 
 Trên phiếu, đổi **Cách mới** của Anh Bình thành `Cơ hội`, số phút cách mới thành `1`.
 
-![Cách mới chỉ mất 1 phút nhưng xếp sai Anh Bình, phiếu không cho tính hệ số](evidence/20270102T135154Z-chinh/06-nhanh-ma-sai.png)
+![Cách mới chỉ mất 1 phút nhưng xếp sai Anh Bình, phiếu không cho tính hệ số](evidence/20270102T141520Z-chinh/06-nhanh-ma-sai.png)
 
-**Điều đúng phải xảy ra:** Mất có 1 phút, nhưng dòng Anh Bình báo **Cách mới xếp sai** và hệ số báo **Sửa lỗi trước**. Nhanh mà mời nhầm người đã từ chối thì không tính. Sửa lại thành `Không mời`.
+**Điều đúng phải xảy ra:** Mất có 1 phút, nhưng dòng Anh Bình báo **Cách mới xếp sai**. Ở cột **Cách mới**, khách xếp đúng còn 4, xếp sai thành 1. Khách đúng mỗi phút lên 4, trông nhanh hơn hẳn, nhưng hệ số chỉ báo **Sửa lỗi trước** và kết quả là **Cách mới còn xếp sai**. Nhanh mà mời nhầm người đã từ chối thì không tính. Sửa lại thành `Không mời` và trả lại số phút của bạn.
 
 ## Đến lượt bạn (7 phút)
 
