@@ -1,0 +1,115 @@
+{
+ "title": "Dòng tiền và bản đồ vốn của cửa hàng",
+ "dau": [
+  1,
+  9,
+  17
+ ],
+ "nhap": [
+  "B2",
+  "B3",
+  "B4",
+  "B6",
+  "B11",
+  "B12",
+  "B14",
+  "B18"
+ ],
+ "rows": [
+  [
+   "Dòng tiền trong tháng",
+   "Số tiền (đ)",
+   "Đọc ở đâu"
+  ],
+  [
+   "Có sẵn đầu tháng (tiền chủ góp)",
+   "",
+   "Sổ quỹ tiền mặt, Số tồn đầu kỳ"
+  ],
+  [
+   "Tiền vào: khách trả",
+   "",
+   "Sổ quỹ tiền mặt, cột Thu"
+  ],
+  [
+   "Tiền ra: trả nhà cung cấp",
+   "",
+   "Sổ quỹ tiền mặt, cột Chi"
+  ],
+  [
+   "Tiền mặt còn lại",
+   "=B2+B3-B4",
+   "Có sẵn + vào − ra"
+  ],
+  [
+   "Số tồn cuối kỳ trên sổ quỹ",
+   "",
+   "Sổ quỹ tiền mặt, dòng cuối"
+  ],
+  [
+   "Kiểm dòng tiền",
+   "=IF(OR(B2=0,B6=0),\"Chưa điền đủ\",IF(B5=B6,\"Khớp\",\"Lệch\"))",
+   ""
+  ],
+  [
+   "",
+   "",
+   ""
+  ],
+  [
+   "Vốn đang nằm ở đâu",
+   "Số tiền (đ)",
+   "Đọc ở đâu"
+  ],
+  [
+   "Tiền mặt",
+   "=B5",
+   "Lấy từ bảng trên"
+  ],
+  [
+   "Hàng trong kho",
+   "",
+   "Tổng hợp tồn kho"
+  ],
+  [
+   "Khách còn nợ mình",
+   "",
+   "Tổng hợp công nợ phải thu khách hàng"
+  ],
+  [
+   "Cộng ba chỗ (không phải toàn tiền mặt)",
+   "=B10+B11+B12",
+   "Tiền + hàng + khách nợ"
+  ],
+  [
+   "Mình nợ người khác",
+   "",
+   "Tổng hợp công nợ phải trả nhà cung cấp"
+  ],
+  [
+   "Vốn đang quay vòng",
+   "=B11+B12-B14",
+   "Hàng + khách nợ − mình nợ"
+  ],
+  [
+   "",
+   "",
+   ""
+  ],
+  [
+   "Kiểm xem có sót chỗ nào",
+   "Số tiền (đ)",
+   "Đọc ở đâu"
+  ],
+  [
+   "Lãi gộp",
+   "",
+   "Lãi gộp theo mặt hàng"
+  ],
+  [
+   "Kiểm bản đồ",
+   "=IF(OR(B13=0,B18=0),\"Chưa điền đủ\",IF(B13-B14=B2+B18,\"Khớp\",\"Lệch\"))",
+   "Cộng ba chỗ − mình nợ = tiền chủ góp + lãi gộp"
+  ]
+ ]
+}
