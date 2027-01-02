@@ -1,0 +1,44 @@
+{
+ "app": "cake", "phieu": true, "fixture": "Shop Hoa Mai: 2 khách mẫu có sẵn và 3 khách nạp bằng nap-khach.mjs của bài B2.C02, cả 5 người đang chờ trả lời", "FE": 2,
+ "tra_loi": "Mở mục Chờ trả lời để thấy ai đang chờ, người chờ lâu nhất nằm trên cùng. Giao mỗi khách cho một người, ghi giờ hẹn, rồi dò giờ hẹn bằng phiếu vì phần mềm chưa tự nhắc.",
+ "mo_ta": "Thấy ngay khách nào đang chờ trả lời, giao cho một người, ghi giờ hẹn và dò việc quá hẹn. Bài thực hành 15 phút trên CRM, có phiếu tính sẵn.",
+ "cot_loi": ["dang-cho", "nguoi-lo", "qua-hen"],
+ "mo_dau": "Khách hỏi “còn size M không shop?”. Hai nhân viên cùng thấy tin, ai cũng tưởng người kia đã trả lời. Đến tối khách mua chỗ khác mất rồi. Làm sao để biết ngay tin nào đang bị bỏ quên?",
+ "claim": "Tôi biết khách nào đang chờ, ai lo và phải xong trước mấy giờ.",
+ "ket_qua": "Bạn có một khách đã có người giữ, một lời nháp chờ duyệt, và phiếu 3 việc báo được việc nào quá hẹn.",
+ "chuan_bi": [
+  "Mở **Open Cake** bản thử, bấm **Danh bạ** (tấm thẻ). Thấy **5 liên hệ** là đúng. Khác số này thì báo người phụ trách lớp nạp lại khách mẫu.",
+  "Bài này chỉ soạn, không gửi. Trong ô soạn tin, **Enter là gửi**, nên đừng bấm Enter và đừng bấm nút **Gửi**.",
+  "Trên bản thử chỉ có một nhân viên tên **Chủ shop (dev)**. Coi đó là bạn."
+ ],
+ "steps": [
+  {"tieu_de": "Tìm người chờ lâu nhất", "lam": "Ở cột biểu tượng bên trái, bấm **Hộp thư** (bong bóng chat), rồi bấm **Chờ trả lời**. Bấm vào người trên cùng.", "anh": "start", "thay": "Có **5 khách** đang chờ, dưới tên ghi đã chờ bao lâu. Trên cùng là **Nguyễn Thu Hương** với tin “Còn size M không shop?”."},
+  {"tieu_de": "Giao cho một người", "lam": "Bấm **Chưa ai giữ** ở góc trên khung chat. Trong hộp **Giao hội thoại**, bấm **Chủ shop (dev)**.", "anh": "giao-viec", "thay": "Nút đổi thành **Giữ: Chủ shop (dev)**. Từ lúc này, ai mở ra cũng biết đã có người lo."},
+  {"tieu_de": "Ghi việc và giờ hẹn", "lam": "Bấm **Ghi chú nội bộ** ngay trên ô soạn, gõ:\n\n`Việc: báo chị Hương còn size M không. Hẹn: trước 16 giờ hôm nay.`\n\nBấm **Lưu ghi chú**.", "anh": "ghi-chu", "thay": "Một khung vàng hiện trong khung chat. Chỉ người trong shop thấy, khách không nhận được."},
+  {"tieu_de": "Soạn nháp rồi dừng lại", "lam": "Bấm **Trả lời khách**, gõ vào ô soạn:\n\n`Dạ chị Hương ơi, váy hoa giá 390.000đ ạ. Size M em xem kho rồi báo chị trước 16 giờ hôm nay nhé!`\n\nĐừng bấm Enter. Giá lấy từ bình luận cũ của shop. Còn size M thì bạn chưa xem kho, nên chỉ hẹn chứ không hứa còn hàng.", "anh": "ban-nhap", "thay": "Lời nháp nằm trong ô soạn, chưa thành bong bóng bên phải."},
+  {"tieu_de": "Đóng trang, mở lại để kiểm", "lam": "Đóng hẳn thẻ Open Cake trên trình duyệt, rồi mở lại. Bấm **Hộp thư**, bấm **Của tôi**, bấm vào chị Hương.", "anh": "check", "thay": "**Của tôi** có 1 khách. Lời nháp vẫn còn nguyên, và khung chat không có tin nào vừa gửi."},
+  {"tieu_de": "Dò giờ hẹn trên phiếu", "lam": "Mở phiếu, gõ 3 dòng, mỗi dòng bốn cột đầu. Giờ hẹn chỉ gõ số giờ:\n\n- `Chị Hương` · `Xem kho size M rồi báo` · `Chủ shop` · `16`\n- `Anh Khoa` · `Gửi bảng giá sỉ 20 bộ` · `Chủ shop` · `17`\n- `Chị An` · `Trả lời áo len màu be` · `Chủ shop` · `17`\n\nÔ **Bây giờ là mấy giờ?** gõ `15`, nhìn cột **Kiểm**. Rồi đổi thành `17`, như thể đã hai giờ trôi qua.", "anh": "result", "thay": "Lúc 15 giờ, chị Hương báo **Sắp tới hẹn**. Lúc 17 giờ, chị Hương báo **Quá hẹn** và phiếu nhắc **Có việc quá hẹn, làm trước**."}
+ ],
+ "expected": [
+  {"id": "dang-cho", "nhan": "Khách đang chờ trả lời", "value": 5, "unit": "khách"},
+  {"id": "nguoi-lo", "nhan": "Người giữ hội thoại của chị Hương", "value": "Chủ shop (dev)"},
+  {"id": "cua-toi", "nhan": "Khách trong mục Của tôi", "value": 1, "unit": "khách"},
+  {"id": "con-nhap", "nhan": "Lời nháp sau khi đóng trang và mở lại", "value": "Còn nguyên"},
+  {"id": "da-gui", "nhan": "Tin đã gửi cho chị Hương", "value": 0, "unit": "tin"},
+  {"id": "viec-du", "nhan": "Việc ghi đủ trên phiếu", "value": 3, "unit": "việc"},
+  {"id": "sap-toi", "nhan": "Lúc 15 giờ: việc sắp tới hẹn", "value": 1, "unit": "việc"},
+  {"id": "qua-hen", "nhan": "Lúc 17 giờ: việc quá hẹn", "value": 1, "unit": "việc"},
+  {"id": "ket-qua", "nhan": "Lúc 17 giờ: kết quả của phiếu", "value": "Có việc quá hẹn, làm trước"}
+ ],
+ "ca_sai": {"tieu_de": "giao việc mà quên giờ hẹn", "lam": "Trên phiếu, xóa số `16` ở dòng chị Hương, vẫn để ô giờ là `17`.", "anh": "thieu-hen", "thay": "Dòng chị Hương báo **Thiếu giờ hẹn**, và phiếu nhắc **Còn việc chưa đủ**. Để ý: số việc quá hẹn tụt về 0. Việc không có giờ hẹn thì không bao giờ báo trễ, nên nó chính là việc dễ bị quên nhất. Gõ lại `16` để sửa."},
+ "tu_lam": {"de": "1. Trên phần mềm, tự làm cho **Anh Khoa - sỉ HN**: giao cho mình, ghi chú việc với giờ hẹn 17 giờ, soạn nháp một câu hẹn lúc nào gửi bảng giá sỉ. Shop chưa chốt giá sỉ nên đừng tự nghĩ ra con số.\n2. Trên phiếu, chị Hương đã được trả lời: gõ `x` vào cột **Xong chưa?**.\n3. Thêm hai khách còn lại. Mở tin của họ trong **Hộp thư** để biết cần làm gì: **Anh Bình** hẹn 17 giờ, **Cô Chi** hẹn 18 giờ.\n4. Đổi ô giờ thành `16`. Đoán trước: mục **Của tôi** có mấy khách, phiếu có mấy việc đủ, mấy việc sắp tới hẹn, mấy việc quá hẹn?", "dap_an": "Mục **Của tôi** có **2 khách**. Phiếu có **5 việc đủ**, **3 việc sắp tới hẹn** (anh Khoa, chị An, anh Bình), **0 việc quá hẹn**. Chị Hương báo **Xong**, cô Chi báo **Còn giờ**.\n\nLời nháp ví dụ: “Dạ anh Khoa, em gửi bảng giá sỉ cho 20 bộ trước 17 giờ hôm nay ạ.”\n\nAnh Bình không muốn nhận quảng cáo, nhưng anh đang hỏi áo khoác nên shop vẫn trả lời đúng câu hỏi đó. Cô Chi báo đã nhận áo: một câu cảm ơn là đủ."},
+ "giu_lai": "Giữ phiếu việc trong ngày. Chọn hai giờ cố định, ví dụ 11 giờ và 16 giờ: mở mục **Chờ trả lời**, mở phiếu, gõ giờ hiện tại và làm việc quá hẹn trước.",
+ "dieu_kien_dat": ["Khách đang chờ nào cũng có tên trên phiếu, có một người lo và một giờ hẹn.", "Lời nháp chỉ nói điều bạn có căn cứ, chưa chắc thì hẹn giờ báo lại.", "Không có tin nào bị gửi đi.", "Bạn nói được vì sao việc thiếu giờ hẹn nguy hiểm hơn việc trễ."],
+ "luu_y": ["Phần mềm chưa tự nhắc khi tới giờ. Giờ hẹn nằm trong ghi chú và trên phiếu, bạn phải tự mở ra xem. Hãy đặt thêm chuông điện thoại cho việc gấp.", "Phiếu không tự lấy giờ và không tự nối với phần mềm. Mỗi lần dò, bạn gõ giờ hiện tại.", "Lời nháp được giữ trên đúng máy và trình duyệt bạn đang dùng, tối đa 7 ngày. Sang máy khác sẽ không thấy."],
+ "lop_phu": [
+  {"hoi": "Giờ hẹn lẻ phút thì gõ sao?", "dap": "Làm tròn xuống cho chắc: hẹn 16 giờ 30 thì gõ `16`. Gõ `16:30` thì Excel hiểu thành kiểu giờ khác và phiếu tính sai."},
+  {"hoi": "Tin vừa gửi xong có tự rời mục Chờ trả lời không?", "dap": "Mục này gom những khách nhắn sau cùng mà shop chưa đáp. Trong bài, tin chỉ là nháp nên chị Hương vẫn nằm đó. Giao người giữ chưa phải là trả lời."},
+  {"hoi": "Shop chỉ có mình tôi thì giao việc làm gì?", "dap": "Bạn vẫn cần giờ hẹn. Việc giao cho chính mình giúp mục **Của tôi** thành danh sách việc đã nhận, tách khỏi những khách bạn chưa kịp xem."}
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}
