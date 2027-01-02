@@ -1,0 +1,49 @@
+{
+  "bai": "V3.1.B2.C02",
+  "do_bang_may": {
+    "n_ho_so": 3,
+    "don_vi": "lần bấm chuột và số ký tự gõ vào ô, cho cả n hồ sơ",
+    "cach_cu": {
+      "bam": 7,
+      "ky_tu": 273
+    },
+    "cach_moi": {
+      "viet_mau_lam_mot_lan": {
+        "bam": 6,
+        "ky_tu": 114
+      },
+      "chen_mau_cho_n_ho_so": {
+        "bam": 11,
+        "ky_tu": 0,
+        "lan_sua_ten": 1
+      },
+      "tong": {
+        "bam": 17,
+        "ky_tu": 114
+      }
+    },
+    "cach_dem": "Kịch bản bấm và gõ trên trình duyệt thật; trang đếm sự kiện click và input do trình duyệt phát ra. Xóa trắng ô soạn giữa hai cách không tính. Sửa tên ghi riêng ở lan_sua_ten, không tính phím di chuyển, chọn và xóa.",
+    "dieu_kien": "Cùng 3 khách, cùng lời nhắn, cùng tiêu chí đúng; cả hai cách đều để tin trong ô soạn, không gửi. Ký tự là ký tự tiếng Việt hoàn chỉnh, gõ Telex hoặc VNI cần nhiều phím hơn.",
+    "luot_chay": [
+      "20270102T110059Z-chinh",
+      "20270102T110320Z-lam-lai"
+    ],
+    "hai_luot_giong_nhau": true,
+    "phan_mem": {
+      "ten": "open-cake",
+      "commit": "d0a34f13022d60b3a2a4dbbcefee4dfac3aa58dd"
+    }
+  },
+  "can_nguoi_that_do": [
+    "số phút của mỗi cách",
+    "số lỗi khi người thật soạn",
+    "năng suất = hồ sơ đúng ÷ phút",
+    "hệ số = năng suất mới ÷ năng suất cũ"
+  ],
+  "he_so_nang_suat": null,
+  "gioi_han": [
+    "Số thao tác không phải thời gian, không dùng để suy ra hệ số năng suất.",
+    "6 phút và 4 phút trong ảnh phiếu là số ví dụ để kiểm công thức.",
+    "n = 3 hồ sơ mẫu, không đại diện cho một cửa hàng."
+  ]
+}

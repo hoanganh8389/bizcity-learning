@@ -1,0 +1,183 @@
+{
+  "run_id": "20270102T110320Z-lam-lai",
+  "chapter_id": "V3.1.B2.C02",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.1",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "cake",
+    "commit": "d0a34f13022d60b3a2a4dbbcefee4dfac3aa58dd",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "Shop Hoa Mai: 2 khách mẫu có sẵn và 3 khách nạp bằng nap-khach.mjs; phiếu có cùng 5 khách",
+  "phieu_sha": "9f00df9bb85f6684bf9ddcd6486695380775ed35616ce50381970a32fb51118b",
+  "kich_ban_sha": "7ca0e2b7b65b7f90e260b7794b45542f0620a20e0b91b9aab204073915d28d0e",
+  "started_at": "2027-01-02T11:03:20.982Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "nhom-dang-hoi",
+      "nhan": "Khách mang nhãn Đang hỏi trên phần mềm",
+      "value": 4,
+      "unit": "khách"
+    },
+    {
+      "id": "du-dieu-kien",
+      "nhan": "Khách được soạn tin",
+      "value": 3,
+      "unit": "khách"
+    },
+    {
+      "id": "bi-loai",
+      "nhan": "Khách bị loại (1 từ chối, 1 khác nhóm)",
+      "value": 2,
+      "unit": "khách"
+    },
+    {
+      "id": "so-mau",
+      "nhan": "Mẫu tin đã lưu",
+      "value": 1,
+      "unit": "mẫu"
+    },
+    {
+      "id": "nhap-moi",
+      "nhan": "Tin soạn bằng mẫu, đúng tên, đang nằm trong ô soạn",
+      "value": 3,
+      "unit": "tin"
+    },
+    {
+      "id": "da-gui",
+      "nhan": "Tin đã gửi cho khách",
+      "value": 0,
+      "unit": "tin"
+    },
+    {
+      "id": "ns-cu",
+      "nhan": "Ví dụ 6 phút: năng suất cách cũ",
+      "value": 0.5,
+      "unit": "hồ sơ đúng mỗi phút"
+    },
+    {
+      "id": "ns-moi",
+      "nhan": "Ví dụ 4 phút: năng suất cách mới",
+      "value": 0.75,
+      "unit": "hồ sơ đúng mỗi phút"
+    },
+    {
+      "id": "he-so",
+      "nhan": "Hệ số của ví dụ (mới ÷ cũ)",
+      "value": 1.5,
+      "unit": "lần"
+    },
+    {
+      "id": "ket-luan",
+      "nhan": "Kết luận của phiếu",
+      "value": "Hai cách cùng đủ chuẩn, so được"
+    }
+  ],
+  "actual": [
+    {
+      "id": "nhom-dang-hoi",
+      "value": 4,
+      "khop": true
+    },
+    {
+      "id": "so-mau",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "nhap-moi",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "da-gui",
+      "value": 0,
+      "khop": true
+    },
+    {
+      "id": "du-dieu-kien",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "bi-loai",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "ns-cu",
+      "value": 0.5,
+      "khop": true
+    },
+    {
+      "id": "ns-moi",
+      "value": 0.75,
+      "khop": true
+    },
+    {
+      "id": "he-so",
+      "value": 1.5,
+      "khop": true
+    },
+    {
+      "id": "ket-luan",
+      "value": "Hai cách cùng đủ chuẩn, so được",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T110320Z-lam-lai/05-result.png",
+      "step": 5,
+      "file": "05-result.png",
+      "sha256": "1ca7c823fecf7319b3c68a7ed83132ff657dbf5395efd3a5a14e2256bac631ac",
+      "raw_sha256": "df13168d3009a0fdbea8b336b7398474675f6f1d1571a1bb78bb8be10cc5a075",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T11:04:48.427Z",
+      "alt": "Phiếu với số phút ví dụ 6 và 4: cả hai cách đúng 3 hồ sơ, hệ số 1,5"
+    },
+    {
+      "id": "20270102T110320Z-lam-lai/06-nhan-nguoi-tu-choi.png",
+      "step": "ca-sai",
+      "file": "06-nhan-nguoi-tu-choi.png",
+      "sha256": "7841cdc52a3684aede5b35ba499d674fb0220e4d97ef2967578293841369e773",
+      "raw_sha256": "a8de336ebf71a33a8a50be2b16c9622d680877b8df0cb84c3d1d61eaa6cb8aa1",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T11:05:13.850Z",
+      "alt": "Soạn nhanh cho cả Anh Bình đã từ chối, phiếu báo Sai và không tính hồ sơ đó"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Soạn cho người đã từ chối không được tính vào năng suất",
+      "dat": true,
+      "thay": "Sai: khách đã từ chối; đúng 3, lỗi 1, năng suất 0.75; Có hồ sơ sai, sửa rồi mới so"
+    },
+    {
+      "mo_ta": "Dùng mẫu của khách đang hỏi cho khách đã mua không được tính",
+      "dat": true,
+      "thay": "Sai nhóm; đúng 3, lỗi 1, năng suất 0.75; Có hồ sơ sai, sửa rồi mới so"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [
+    "thao-tac {\"n\":3,\"cach_cu\":{\"bam\":7,\"ky_tu\":273},\"cach_moi\":{\"viet_mau\":{\"bam\":6,\"ky_tu\":114},\"dung_mau\":{\"bam\":11,\"ky_tu\":0,\"lan_sua_ten\":1}}}"
+  ],
+  "result": "PASS",
+  "ended_at": "2027-01-02T11:05:38.741Z",
+  "elapsed_sec": 138
+}
