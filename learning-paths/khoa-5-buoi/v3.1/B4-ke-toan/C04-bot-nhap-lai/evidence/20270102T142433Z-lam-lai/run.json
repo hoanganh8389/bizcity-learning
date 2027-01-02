@@ -1,0 +1,143 @@
+{
+  "run_id": "20270102T142433Z-lam-lai",
+  "chapter_id": "V3.1.B4.C04",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.1",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt tháng 01/2027, chưa có phiếu chi chi phí nào; ba khoản giao hàng 120.000đ, 130.000đ, 250.000đ",
+  "phieu_sha": "cffcdf8c9878482c11d5f35ddd7d08c356672fa988b0251209d2b78c9c33b8ef",
+  "kich_ban_sha": "8b9cf3fb24ac6cf7b3341eee1b56b2822988cb2c1011b4f8d8f5b087768681b1",
+  "started_at": "2027-01-02T14:24:33.956Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "o-go",
+      "nhan": "Số ô phải gõ khi gõ mới ba phiếu",
+      "value": 9,
+      "unit": "ô"
+    },
+    {
+      "id": "o-chep",
+      "nhan": "Số ô phải gõ khi chép phiếu cũ",
+      "value": 3,
+      "unit": "ô"
+    },
+    {
+      "id": "bot",
+      "nhan": "Số ô bớt được",
+      "value": 6,
+      "unit": "ô"
+    },
+    {
+      "id": "phan-tram",
+      "nhan": "Số ô gõ giảm",
+      "value": 67,
+      "unit": "%"
+    },
+    {
+      "id": "tong-1",
+      "nhan": "Tổng tiền ba phiếu gõ mới",
+      "value": 500000,
+      "unit": "đ"
+    },
+    {
+      "id": "tong-2",
+      "nhan": "Tổng tiền ba phiếu chép",
+      "value": 500000,
+      "unit": "đ"
+    },
+    {
+      "id": "kiem",
+      "nhan": "Ô Kiểm",
+      "value": "Hai cách ra cùng số"
+    }
+  ],
+  "actual": [
+    {
+      "id": "o-go",
+      "value": 9,
+      "khop": true
+    },
+    {
+      "id": "o-chep",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "tong-1",
+      "value": 500000,
+      "khop": true
+    },
+    {
+      "id": "tong-2",
+      "value": 500000,
+      "khop": true
+    },
+    {
+      "id": "bot",
+      "value": 6,
+      "khop": true
+    },
+    {
+      "id": "phan-tram",
+      "value": 67,
+      "khop": true
+    },
+    {
+      "id": "kiem",
+      "value": "Hai cách ra cùng số",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T142433Z-lam-lai/05-check.png",
+      "step": 5,
+      "file": "05-check.png",
+      "sha256": "4037d0575ac9c1ed22fe69eb46b01a02abaa40b5a152f8eda0066b8a871c0d92",
+      "raw_sha256": "cc1a686c78635f957f17764dba90bfc5d5af9b12c338e0dfdfba2de34adff1d6",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:25:27.294Z",
+      "alt": "Phiếu so hai cách: 9 ô còn 3 ô, hai cách cùng ra 500.000, ô phút để trống cho bạn tự đo"
+    },
+    {
+      "id": "20270102T142433Z-lam-lai/06-quen-sua-tien.png",
+      "step": "ca-sai",
+      "file": "06-quen-sua-tien.png",
+      "sha256": "958fbb24a59a09e2569f827c131b2c5f66a79ddf01bdb866568c8c05a8813ab0",
+      "raw_sha256": "aece3373dce6000aaf510bf5d3e5730b0c30ea3a4551b414325d3d775dea6879",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:26:11.768Z",
+      "alt": "Chép phiếu 250.000 mà quên sửa thành 120.000: lệch tiền 130.000, ô Kiểm báo Có cách ra số sai"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Chép phiếu cũ mà quên sửa số tiền",
+      "dat": true,
+      "thay": "phần mềm nhận phiếu, tổng lệch 130000; Có cách ra số sai"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:26:12.234Z",
+  "elapsed_sec": 98
+}

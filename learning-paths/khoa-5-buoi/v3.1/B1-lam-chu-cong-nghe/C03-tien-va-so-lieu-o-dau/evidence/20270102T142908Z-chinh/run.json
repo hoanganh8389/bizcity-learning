@@ -1,0 +1,218 @@
+{
+  "run_id": "20270102T142908Z-chinh",
+  "chapter_id": "V3.1.B1.C03",
+  "kind": "chinh",
+  "curriculum_version": "V3.1",
+  "mode": "APP_LAB",
+  "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt tháng 01/2027: góp 20.000.000đ, mua hàng trả 10.000.000đ, bán 60 cái × 150.000đ cho Khách mẫu Bình, khách trả 3.000.000đ",
+  "kich_ban_sha": "c7be51c4e5db51d4837951e75dfbcd9e657b644d445c76dd24a69cc09d55c61e",
+  "started_at": "2027-01-02T14:29:08.496Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "tien",
+      "nhan": "Ô Tiền ở trang Tổng quan",
+      "value": 13000000,
+      "unit": "đ"
+    },
+    {
+      "id": "phai-thu",
+      "nhan": "Ô Phải thu ở trang Tổng quan",
+      "value": 6000000,
+      "unit": "đ"
+    },
+    {
+      "id": "dau-ky",
+      "nhan": "Tiền mặt đầu kỳ",
+      "value": 20000000,
+      "unit": "đ"
+    },
+    {
+      "id": "thu",
+      "nhan": "Tiền thu từ BH0001",
+      "value": 3000000,
+      "unit": "đ"
+    },
+    {
+      "id": "chi",
+      "nhan": "Tiền chi ở PC0001",
+      "value": 10000000,
+      "unit": "đ"
+    },
+    {
+      "id": "cuoi-ky",
+      "nhan": "Tiền mặt cuối kỳ",
+      "value": 13000000,
+      "unit": "đ"
+    },
+    {
+      "id": "so-cai",
+      "nhan": "Số lượng trên hóa đơn BH0001",
+      "value": 60,
+      "unit": "cái"
+    },
+    {
+      "id": "tien-hang",
+      "nhan": "Tiền hàng trên hóa đơn BH0001",
+      "value": 9000000,
+      "unit": "đ"
+    },
+    {
+      "id": "da-tra",
+      "nhan": "Khách đã trả",
+      "value": 3000000,
+      "unit": "đ"
+    },
+    {
+      "id": "khach-no",
+      "nhan": "Khách mẫu Bình còn nợ",
+      "value": 6000000,
+      "unit": "đ"
+    }
+  ],
+  "actual": [
+    {
+      "id": "tien",
+      "value": 13000000,
+      "khop": true
+    },
+    {
+      "id": "phai-thu",
+      "value": 6000000,
+      "khop": true
+    },
+    {
+      "id": "dau-ky",
+      "value": 20000000,
+      "khop": true
+    },
+    {
+      "id": "thu",
+      "value": 3000000,
+      "khop": true
+    },
+    {
+      "id": "chi",
+      "value": 10000000,
+      "khop": true
+    },
+    {
+      "id": "cuoi-ky",
+      "value": 13000000,
+      "khop": true
+    },
+    {
+      "id": "so-cai",
+      "value": 60,
+      "khop": true
+    },
+    {
+      "id": "tien-hang",
+      "value": 9000000,
+      "khop": true
+    },
+    {
+      "id": "da-tra",
+      "value": 3000000,
+      "khop": true
+    },
+    {
+      "id": "khach-no",
+      "value": 6000000,
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T142908Z-chinh/01-tong-quan.png",
+      "step": 1,
+      "file": "01-tong-quan.png",
+      "sha256": "23bdc95b85dd2c434298bc722c61c2389427c9d5af25e4d08b23bfd104106994",
+      "raw_sha256": "04393bc9623f247b651451fdf4b39bf51187da3a7585e03a7a5b8757f48641a6",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/",
+      "at": "2027-01-02T14:29:38.508Z",
+      "alt": "Trang Tổng quan: ô Tiền 13.000.000 và ô Phải thu 6.000.000"
+    },
+    {
+      "id": "20270102T142908Z-chinh/02-so-quy.png",
+      "step": 2,
+      "file": "02-so-quy.png",
+      "sha256": "697225dca49a2961ff837ac45dedc5cddc41bd664a19e43d22ed1f5df2fc7311",
+      "raw_sha256": "a1289f2d89011b610ff6199d2ff52c00be8cfcd84f10bd260901fb2602d33da0",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/quy/so-quy-tien-mat",
+      "at": "2027-01-02T14:29:44.003Z",
+      "alt": "Sổ quỹ tiền mặt tháng 01/2027: đầu kỳ 20.000.000, thu 3.000.000, chi 10.000.000, cuối kỳ 13.000.000"
+    },
+    {
+      "id": "20270102T142908Z-chinh/03-chung-tu.png",
+      "step": 3,
+      "file": "03-chung-tu.png",
+      "sha256": "fbbc5b65522653ce1b83961bd33b7b2fc81cb14904f3bca700fd5a3396839376",
+      "raw_sha256": "cc4b0485d1ea68471c83f9ce41a5acf15d3ed89aa8a064a9e6e96acf1dffab96",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/quy/so-quy-tien-mat",
+      "at": "2027-01-02T14:29:46.893Z",
+      "alt": "Hoá đơn bán lẻ BH0001: 60 Sản phẩm A, thành tiền 9.000.000, đã thanh toán 3.000.000"
+    },
+    {
+      "id": "20270102T142908Z-chinh/04-cong-no.png",
+      "step": 4,
+      "file": "04-cong-no.png",
+      "sha256": "550f80b13dcd1b8b82d6feb92c4ee42fc90a0f9b66cf0377d04e2213e02ad4f4",
+      "raw_sha256": "392511c13aba519a9f66fa8a3f1a16cc913d3a32ef5259c5c08ff1a6568520b5",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/bao-cao/cong-no-phai-thu",
+      "at": "2027-01-02T14:29:51.915Z",
+      "alt": "Tổng hợp công nợ phải thu: Khách mẫu Bình còn nợ 6.000.000"
+    },
+    {
+      "id": "20270102T142908Z-chinh/05-nham-thang.png",
+      "step": "ca-sai",
+      "file": "05-nham-thang.png",
+      "sha256": "77d4a73db02ba0646bb44dd6014b8e5e9c2eeb9b32c8731f5dee083bc34eaa43",
+      "raw_sha256": "8ee1727c99019162c6f4c69cc385fe6b193ec7f007fc60e3e8b3d705c07579ec",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/quy/so-quy-tien-mat",
+      "at": "2027-01-02T14:30:17.740Z",
+      "alt": "Sổ quỹ xem nhầm tháng 12/2026: không có dòng thu chi nào"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Xem nhầm tháng 12/2026",
+      "dat": true,
+      "thay": "không có phiếu nào; Số tồn cuối kỳ 0"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:30:18.117Z",
+  "elapsed_sec": 70
+}

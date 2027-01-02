@@ -1,0 +1,122 @@
+{
+ "title": "Phiếu tìm khoản chi cần xem lại",
+ "dau": [
+  1,
+  8
+ ],
+ "nhap": [
+  "B2",
+  "C2",
+  "B3",
+  "C3",
+  "B4",
+  "C4",
+  "B5",
+  "C5",
+  "B9",
+  "B10",
+  "B11",
+  "B12",
+  "B13"
+ ],
+ "rows": [
+  [
+   "Khoản chi",
+   "Đã chi tháng này (đ)",
+   "Mức bình thường (đ)",
+   "Chênh (đ)",
+   "Nhận xét"
+  ],
+  [
+   "Thuê cửa hàng",
+   "",
+   "",
+   "=B2-C2",
+   "=IF(OR(B2=0,C2=0),\"Chưa điền đủ\",IF(B2>C2*1.2,\"Xem lại\",\"Bình thường\"))"
+  ],
+  [
+   "Điện nước",
+   "",
+   "",
+   "=B3-C3",
+   "=IF(OR(B3=0,C3=0),\"Chưa điền đủ\",IF(B3>C3*1.2,\"Xem lại\",\"Bình thường\"))"
+  ],
+  [
+   "Giao hàng",
+   "",
+   "",
+   "=B4-C4",
+   "=IF(OR(B4=0,C4=0),\"Chưa điền đủ\",IF(B4>C4*1.2,\"Xem lại\",\"Bình thường\"))"
+  ],
+  [
+   "Túi đựng hàng",
+   "",
+   "",
+   "=B5-C5",
+   "=IF(OR(B5=0,C5=0),\"Chưa điền đủ\",IF(B5>C5*1.2,\"Xem lại\",\"Bình thường\"))"
+  ],
+  [
+   "Cộng",
+   "=SUM(B2:B5)",
+   "=SUM(C2:C5)",
+   "=B6-C6",
+   ""
+  ],
+  [
+   "Số khoản cần xem lại",
+   "=COUNTIF(E2:E5,\"Xem lại\")",
+   "",
+   "",
+   "Vượt mức bình thường hơn 20%"
+  ],
+  [
+   "Việc cần làm",
+   "Điền vào đây",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Khoản nào",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Có mấy phiếu chi cho khoản đó",
+   "",
+   "",
+   "",
+   "Mở màn Thu, chi tiền để đếm"
+  ],
+  [
+   "Số tiền đang nghi (đ)",
+   "",
+   "",
+   "",
+   "Chưa phải kết luận"
+  ],
+  [
+   "Hỏi ai, xem giấy gì",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Mức đặt cho tháng sau (đ)",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Kiểm",
+   "=IF(OR(B6=0,C6=0),\"Chưa điền đủ\",IF(B7=0,\"Không có khoản vượt\",IF(AND(B10>0,B11>0,B13>0),\"Đã có việc để kiểm\",\"Chưa ghi việc\")))",
+   "",
+   "",
+   ""
+  ]
+ ]
+}

@@ -1,0 +1,203 @@
+{
+  "run_id": "20270102T142737Z-lam-lai",
+  "chapter_id": "V3.1.B4.C05",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.1",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "chuan-bi.mjs nạp một ngày bán: Open Kiot quầy Q1 đầu ca 500.000đ, ba đơn tiền mặt 300.000đ, 150.000đ, 50.000đ; Open Kế Toán có chứng từ của hai đơn đầu. Số đếm mẫu: két 980.000đ, Sản phẩm A 97 cái, túi đựng 99 cái",
+  "phieu_sha": "e5839720edb360dc90bac902c5dd80d12488d247f9314c2148e04d3288f10e80",
+  "kich_ban_sha": "b427e9c8278da89ea810a8a9fd9067b63cab53f66129ed89961eb1267eea8041",
+  "started_at": "2027-01-02T14:27:37.816Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "so-don",
+      "nhan": "Số đơn ở quầy",
+      "value": 3,
+      "unit": "đơn"
+    },
+    {
+      "id": "tien-ban",
+      "nhan": "Tiền bán ở quầy",
+      "value": 500000,
+      "unit": "đ"
+    },
+    {
+      "id": "ket-phai-co",
+      "nhan": "Két phải có",
+      "value": 1000000,
+      "unit": "đ"
+    },
+    {
+      "id": "ton-a",
+      "nhan": "Sản phẩm A còn lại",
+      "value": 97,
+      "unit": "cái"
+    },
+    {
+      "id": "ton-b",
+      "nhan": "Túi đựng còn lại",
+      "value": 99,
+      "unit": "cái"
+    },
+    {
+      "id": "so-chung-tu",
+      "nhan": "Số chứng từ bên kế toán",
+      "value": 2,
+      "unit": "chứng từ"
+    },
+    {
+      "id": "tien-so",
+      "nhan": "Tiền bán bên kế toán",
+      "value": 450000,
+      "unit": "đ"
+    },
+    {
+      "id": "don-thieu",
+      "nhan": "Đơn chưa có chứng từ",
+      "value": 50000,
+      "unit": "đ"
+    },
+    {
+      "id": "lech-tien",
+      "nhan": "Lệch tiền bán",
+      "value": 50000,
+      "unit": "đ"
+    },
+    {
+      "id": "lech-ket",
+      "nhan": "Két thiếu",
+      "value": 20000,
+      "unit": "đ"
+    },
+    {
+      "id": "so-muc",
+      "nhan": "Số mục lệch",
+      "value": 3,
+      "unit": "mục"
+    },
+    {
+      "id": "ket-luan",
+      "nhan": "Ô Kết luận",
+      "value": "Đã giao hết việc"
+    }
+  ],
+  "actual": [
+    {
+      "id": "so-don",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "tien-ban",
+      "value": 500000,
+      "khop": true
+    },
+    {
+      "id": "ket-phai-co",
+      "value": 1000000,
+      "khop": true
+    },
+    {
+      "id": "ton-a",
+      "value": 97,
+      "khop": true
+    },
+    {
+      "id": "ton-b",
+      "value": 99,
+      "khop": true
+    },
+    {
+      "id": "so-chung-tu",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "tien-so",
+      "value": 450000,
+      "khop": true
+    },
+    {
+      "id": "don-thieu",
+      "value": 50000,
+      "khop": true
+    },
+    {
+      "id": "lech-tien",
+      "value": 50000,
+      "khop": true
+    },
+    {
+      "id": "lech-ket",
+      "value": 20000,
+      "khop": true
+    },
+    {
+      "id": "so-muc",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "ket-luan",
+      "value": "Đã giao hết việc",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T142737Z-lam-lai/06-check.png",
+      "step": 6,
+      "file": "06-check.png",
+      "sha256": "bba7c0d19c239bf9cdacd3a6a81ec8d98c8bcc8fac7ade4473551f6cd2a6efd2",
+      "raw_sha256": "e66776eeb392038c02ec943389a4299e8bebf285c6b9ce5db47e1b32bb5cde15",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:28:47.223Z",
+      "alt": "Mỗi mục lệch đã có người xử lý, kết luận Đã giao hết việc"
+    },
+    {
+      "id": "20270102T142737Z-lam-lai/07-quen-tien-dau-ca.png",
+      "step": "ca-sai",
+      "file": "07-quen-tien-dau-ca.png",
+      "sha256": "650ce1759d537ca1143b609aa5ef687e5f34062642cce3a4bf103e54191d5c1e",
+      "raw_sha256": "ea2edf5b2c3a5dce4e05ae086f30627fada4092307b779c24e04d0fe9877ed1e",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:29:06.752Z",
+      "alt": "Lấy tiền bán 500.000 làm số tiền két phải có: bảng báo lệch âm 480.000"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Quên tiền đầu ca khi kiểm két",
+      "dat": true,
+      "thay": "lệch -480000"
+    },
+    {
+      "mo_ta": "Có mục lệch mà chưa ghi ai xử lý",
+      "dat": true,
+      "thay": "Còn mục chưa giao"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:29:07.316Z",
+  "elapsed_sec": 90
+}
