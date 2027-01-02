@@ -1,0 +1,516 @@
+{
+ "curriculum_version": "V3.1",
+ "ke_thua": {
+  "curriculum_version": "V3.0",
+  "commit": "3da3de6beec6cabc6a9e7442b571c960e7047784",
+  "dir": "../v3"
+ },
+ "modules": [
+  {
+   "id": "B1",
+   "dir": "B1-lam-chu-cong-nghe",
+   "slug": "lam-chu-cong-nghe",
+   "title": "Làm chủ công nghệ",
+   "minutes": 75,
+   "app": "Open Cake, Open Kiot, Open Kế Toán"
+  },
+  {
+   "id": "B2",
+   "dir": "B2-crm",
+   "slug": "crm",
+   "title": "CRM: X10 năng lực tiếp cận và chăm sóc khách hàng",
+   "minutes": 75,
+   "app": "Open Cake"
+  },
+  {
+   "id": "B3",
+   "dir": "B3-pos",
+   "slug": "pos",
+   "title": "POS: Tối đa hóa doanh số",
+   "minutes": 75,
+   "app": "Open Kiot"
+  },
+  {
+   "id": "B4",
+   "dir": "B4-ke-toan",
+   "slug": "ke-toan",
+   "title": "Kế toán: Tối ưu chi phí, tự động hóa hệ thống",
+   "minutes": 75,
+   "app": "Open Kế Toán, Open Kiot"
+  },
+  {
+   "id": "B5",
+   "dir": "B5-tai-chinh",
+   "slug": "tai-chinh",
+   "title": "Tăng sức mạnh tài chính",
+   "minutes": 90,
+   "app": "Open Kế Toán và phiếu mẫu"
+  }
+ ],
+ "bai": [
+  {
+   "id": "V3.1.B1.C01",
+   "mode": "APP_LAB",
+   "minutes": 15,
+   "dir": "B1-lam-chu-cong-nghe/C01-khach-hang-luu-o-dau",
+   "slug": "khach-hang-luu-o-dau",
+   "title": "Khách hàng của tôi được lưu ở đâu?",
+   "seo_title": "Danh sách khách hàng của cửa hàng được lưu ở đâu?",
+   "change_type": "RETEST",
+   "old": [
+    {
+     "id": "V3.B2.C01",
+     "dir": "B2-khach-hang/C01-so-khach-hang"
+    }
+   ],
+   "feature_gap": null
+  },
+  {
+   "id": "V3.1.B1.C02",
+   "mode": "APP_LAB",
+   "minutes": 15,
+   "dir": "B1-lam-chu-cong-nghe/C02-don-hang-quan-o-dau",
+   "slug": "don-hang-quan-o-dau",
+   "title": "Đơn hàng của tôi được quản ở đâu?",
+   "seo_title": "Xem lại đơn hàng đã bán trên phần mềm bán hàng",
+   "change_type": "RETEST",
+   "old": [
+    {
+     "id": "V3.B3.C01",
+     "dir": "B3-ban-hang/C01-ban-don-dau-tien"
+    }
+   ],
+   "feature_gap": null
+  },
+  {
+   "id": "V3.1.B1.C03",
+   "mode": "APP_LAB",
+   "minutes": 15,
+   "dir": "B1-lam-chu-cong-nghe/C03-tien-va-so-lieu-o-dau",
+   "slug": "tien-va-so-lieu-o-dau",
+   "title": "Tiền và số liệu của tôi được quản ở đâu?",
+   "seo_title": "Xem tiền và số liệu cửa hàng trên phần mềm kế toán",
+   "change_type": "RETEST",
+   "old": [
+    {
+     "id": "V3.B1.C01",
+     "dir": "B1-cong-nghe/C01-mo-phan-mem"
+    },
+    {
+     "id": "V3.B5.C01",
+     "dir": "B5-nguon-von/C01-ban-va-con-tien"
+    }
+   ],
+   "feature_gap": null
+  },
+  {
+   "id": "V3.1.B1.C04",
+   "mode": "SIMULATED_WORKSHEET",
+   "minutes": 15,
+   "dir": "B1-lam-chu-cong-nghe/C04-ba-phan-mem-phoi-hop",
+   "slug": "ba-phan-mem-phoi-hop",
+   "title": "Ba phần mềm phối hợp với nhau thế nào?",
+   "seo_title": "CRM, phần mềm bán hàng và kế toán phối hợp thế nào?",
+   "change_type": "RETEST",
+   "old": [
+    {
+     "id": "V3.B1.C04",
+     "dir": "B1-cong-nghe/C04-ban-do-phan-mem"
+    }
+   ],
+   "feature_gap": "Ba bản thử chạy riêng, chưa tự trao đổi dữ liệu: mọi đường nối trong bài ghi là chuyển tay."
+  },
+  {
+   "id": "V3.1.B1.C05",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B1-lam-chu-cong-nghe/C05-lam-chu-cong-nghe-va-du-lieu",
+   "slug": "lam-chu-cong-nghe-va-du-lieu",
+   "title": "Tôi có thực sự làm chủ công nghệ và dữ liệu?",
+   "seo_title": "Kiểm tra quyền sở hữu tên miền, máy chủ và dữ liệu",
+   "change_type": "RETEST",
+   "old": [
+    {
+     "id": "V3.B1.C02",
+     "dir": "B1-cong-nghe/C02-toi-dang-so-huu-gi"
+    },
+    {
+     "id": "V3.B1.C05",
+     "dir": "B1-cong-nghe/C05-lay-lai-tai-san"
+    }
+   ],
+   "feature_gap": "Xuất Excel danh sách đơn không phải sao lưu cả hệ thống."
+  },
+  {
+   "id": "V3.1.B2.C01",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B2-crm/C01-gom-khach-ve-mot-danh-sach",
+   "slug": "gom-khach-ve-mot-danh-sach",
+   "title": "Gom khách hàng về một danh sách của doanh nghiệp",
+   "seo_title": "Cách gom khách hàng về một danh sách chung",
+   "change_type": "RETEST",
+   "old": [
+    {
+     "id": "V3.B2.C01",
+     "dir": "B2-khach-hang/C01-so-khach-hang"
+    }
+   ],
+   "feature_gap": null
+  },
+  {
+   "id": "V3.1.B2.C02",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B2-crm/C02-tiep-can-nhieu-khach-hon",
+   "slug": "tiep-can-nhieu-khach-hon",
+   "title": "Tiếp cận nhiều khách hơn mà không phải làm từng việc từ đầu",
+   "seo_title": "Cách tăng năng suất tiếp cận khách hàng bằng CRM",
+   "change_type": "NEW",
+   "old": [
+    {
+     "id": "V3.B2.C04",
+     "dir": "B2-khach-hang/C04-cham-dung-khach"
+    }
+   ],
+   "feature_gap": "Bản đã ghim chưa tự chặn khách từ chối nhận tin; hệ số năng suất cần người học đo."
+  },
+  {
+   "id": "V3.1.B2.C03",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B2-crm/C03-khong-bo-sot-tin-nhan",
+   "slug": "khong-bo-sot-tin-nhan",
+   "title": "Không bỏ sót tin nhắn, không quên lịch hẹn",
+   "seo_title": "Cách quản lý tin nhắn khách hàng không bị bỏ sót",
+   "change_type": "RETEST",
+   "old": [
+    {
+     "id": "V3.B2.C03",
+     "dir": "B2-khach-hang/C03-khong-quen-khach"
+    }
+   ],
+   "feature_gap": "Phần mềm chưa tự nhắc hạn: hạn trả lời giữ trên phiếu."
+  },
+  {
+   "id": "V3.1.B2.C04",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B2-crm/C04-cham-khach-quay-lai",
+   "slug": "cham-khach-quay-lai",
+   "title": "Chăm đúng khách, đúng lúc để họ quay lại",
+   "seo_title": "Cách chăm sóc khách hàng cũ để họ quay lại",
+   "change_type": "RETEST",
+   "old": [
+    {
+     "id": "V3.B2.C04",
+     "dir": "B2-khach-hang/C04-cham-dung-khach"
+    },
+    {
+     "id": "V3.B4.C01",
+     "dir": "B4-tang-truong/C01-khach-cu-quay-lai"
+    }
+   ],
+   "feature_gap": "Không tự gửi tin: chỉ lưu lời nháp và danh sách chờ."
+  },
+  {
+   "id": "V3.1.B2.C05",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B2-crm/C05-do-nang-suat-crm",
+   "slug": "do-nang-suat-crm",
+   "title": "Đo năng suất CRM và nhìn thấy cơ hội bán hàng",
+   "seo_title": "Cách đo năng suất chăm sóc khách hàng bằng CRM",
+   "change_type": "RETEST",
+   "old": [
+    {
+     "id": "V3.B2.C05",
+     "dir": "B2-khach-hang/C05-bang-co-hoi"
+    }
+   ],
+   "feature_gap": "Chưa có báo cáo thời gian xử lý trong phần mềm: đo bằng phiếu."
+  },
+  {
+   "id": "V3.1.B3.C01",
+   "mode": "APP_LAB",
+   "minutes": 15,
+   "dir": "B3-pos/C01-ban-don-dau-tien",
+   "slug": "ban-don-dau-tien",
+   "title": "Tự bán được đơn hàng đầu tiên",
+   "seo_title": "Cách bán đơn hàng đầu tiên trên phần mềm bán hàng",
+   "change_type": "COPY_ONLY",
+   "old": [
+    {
+     "id": "V3.B3.C01",
+     "dir": "B3-ban-hang/C01-ban-don-dau-tien"
+    }
+   ],
+   "feature_gap": null
+  },
+  {
+   "id": "V3.1.B3.C02",
+   "mode": "APP_LAB",
+   "minutes": 15,
+   "dir": "B3-pos/C02-con-bao-nhieu-hang",
+   "slug": "con-bao-nhieu-hang",
+   "title": "Biết hàng nào còn để không bỏ lỡ đơn",
+   "seo_title": "Cách kiểm tồn kho sau khi bán hàng trên POS",
+   "change_type": "RETEST",
+   "old": [
+    {
+     "id": "V3.B3.C02",
+     "dir": "B3-ban-hang/C02-con-bao-nhieu-hang"
+    }
+   ],
+   "feature_gap": null
+  },
+  {
+   "id": "V3.1.B3.C03",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B3-pos/C03-tang-gia-tri-moi-don",
+   "slug": "tang-gia-tri-moi-don",
+   "title": "Tăng giá trị mỗi đơn và tạo cơ hội khách quay lại",
+   "seo_title": "Cách tăng giá trị mỗi đơn hàng tại cửa hàng",
+   "change_type": "RETEST",
+   "old": [
+    {
+     "id": "V3.B3.C03",
+     "dir": "B3-ban-hang/C03-khach-mua-gi"
+    },
+    {
+     "id": "V3.B4.C02",
+     "dir": "B4-tang-truong/C02-ban-them"
+    },
+    {
+     "id": "V3.B4.C03",
+     "dir": "B4-tang-truong/C03-ly-do-mua-lai"
+    }
+   ],
+   "feature_gap": "Gợi ý mua kèm là danh sách do cửa hàng tự soạn trên phiếu."
+  },
+  {
+   "id": "V3.1.B3.C04",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B3-pos/C04-khong-that-thoat-khi-doi-tra",
+   "slug": "khong-that-thoat-khi-doi-tra",
+   "title": "Không thất thoát tiền khi đổi trả",
+   "seo_title": "Cách xử lý đổi trả hàng để tiền và kho không lệch",
+   "change_type": "COPY_ONLY",
+   "old": [
+    {
+     "id": "V3.B3.C04",
+     "dir": "B3-ban-hang/C04-doi-tra"
+    }
+   ],
+   "feature_gap": null
+  },
+  {
+   "id": "V3.1.B3.C05",
+   "mode": "APP_LAB",
+   "minutes": 15,
+   "dir": "B3-pos/C05-chot-ca",
+   "slug": "chot-ca",
+   "title": "Chốt ca để biết hôm nay bán được bao nhiêu",
+   "seo_title": "Cách chốt ca bán hàng và kiểm tiền mặt tại quầy",
+   "change_type": "COPY_ONLY",
+   "old": [
+    {
+     "id": "V3.B3.C05",
+     "dir": "B3-ban-hang/C05-chot-ca"
+    }
+   ],
+   "feature_gap": null
+  },
+  {
+   "id": "V3.1.B4.C01",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B4-ke-toan/C01-don-hang-tu-quay-toi-so",
+   "slug": "don-hang-tu-quay-toi-so",
+   "title": "Một đơn hàng đi từ quầy tới sổ sách thế nào?",
+   "seo_title": "Một đơn bán hàng đi vào sổ kế toán thế nào?",
+   "change_type": "NEW",
+   "old": [],
+   "feature_gap": "Chưa có đường tự chuyển đơn từ Open Kiot sang Open Kế Toán đã được nghiệm thu: đối chiếu hai nguồn bằng phiếu."
+  },
+  {
+   "id": "V3.1.B4.C02",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B4-ke-toan/C02-thuc-su-lai-bao-nhieu",
+   "slug": "thuc-su-lai-bao-nhieu",
+   "title": "Bán nhiều nhưng thực sự lãi bao nhiêu?",
+   "seo_title": "Cách tính lợi nhuận từ doanh thu, giá vốn và chi phí",
+   "change_type": "NEW",
+   "old": [
+    {
+     "id": "V3.B5.C01",
+     "dir": "B5-nguon-von/C01-ban-va-con-tien"
+    }
+   ],
+   "feature_gap": "Ở bản 0.6.1, ô Lợi nhuận trên Tổng quan chưa trừ giá vốn khi chưa tới cuối tháng: không đọc số ở đó."
+  },
+  {
+   "id": "V3.1.B4.C03",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B4-ke-toan/C03-tien-lang-phi-o-dau",
+   "slug": "tien-lang-phi-o-dau",
+   "title": "Tiền đang bị lãng phí ở đâu?",
+   "seo_title": "Cách tìm khoản chi lãng phí trong cửa hàng",
+   "change_type": "NEW",
+   "old": [],
+   "feature_gap": null
+  },
+  {
+   "id": "V3.1.B4.C04",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B4-ke-toan/C04-bot-nhap-lai",
+   "slug": "bot-nhap-lai",
+   "title": "Bớt nhập lại và đối chiếu thủ công mỗi ngày",
+   "seo_title": "Cách giảm nhập liệu và đối chiếu thủ công mỗi ngày",
+   "change_type": "NEW",
+   "old": [],
+   "feature_gap": "Phải tìm trước một luồng lặp lại có thật (nhân bản chứng từ, nhập Excel); không có thì làm quy trình mẫu."
+  },
+  {
+   "id": "V3.1.B4.C05",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B4-ke-toan/C05-kiem-moi-ngay",
+   "slug": "kiem-moi-ngay",
+   "title": "Mỗi ngày kiểm một lần, không đợi cuối tháng",
+   "seo_title": "Bảng kiểm cuối ngày cho chủ cửa hàng",
+   "change_type": "NEW",
+   "old": [],
+   "feature_gap": "Cổng chốt ngày trước khi ghi sổ chưa bật: bài chỉ đối chiếu, không ghi sổ."
+  },
+  {
+   "id": "V3.1.B5.C01",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B5-tai-chinh/C01-ho-so-tai-chinh-dang-tin",
+   "slug": "ho-so-tai-chinh-dang-tin",
+   "title": "Làm sao để doanh nghiệp có hồ sơ tài chính đáng tin?",
+   "seo_title": "Cách lập hồ sơ tài chính minh bạch cho doanh nghiệp nhỏ",
+   "change_type": "RETEST",
+   "old": [
+    {
+     "id": "V3.B5.C01",
+     "dir": "B5-nguon-von/C01-ban-va-con-tien"
+    }
+   ],
+   "feature_gap": null
+  },
+  {
+   "id": "V3.1.B5.C02",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B5-tai-chinh/C02-dong-tien-va-von-o-dau",
+   "slug": "dong-tien-va-von-o-dau",
+   "title": "Dòng tiền và vốn của tôi đang nằm ở đâu?",
+   "seo_title": "Cách xem vốn nằm trong tiền, hàng tồn và công nợ",
+   "change_type": "RETEST",
+   "old": [
+    {
+     "id": "V3.B5.C02",
+     "dir": "B5-nguon-von/C02-von-nam-o-dau"
+    }
+   ],
+   "feature_gap": null
+  },
+  {
+   "id": "V3.1.B5.C03",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B5-tai-chinh/C03-thu-hoi-tien-cua-minh",
+   "slug": "thu-hoi-tien-cua-minh",
+   "title": "Thu hồi tiền của mình trước khi tìm vốn mới",
+   "seo_title": "Cách lập kế hoạch thu hồi công nợ để cải thiện dòng tiền",
+   "change_type": "RETEST",
+   "old": [
+    {
+     "id": "V3.B5.C03",
+     "dir": "B5-nguon-von/C03-thu-tien-ve"
+    }
+   ],
+   "feature_gap": null
+  },
+  {
+   "id": "V3.1.B5.C04",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B5-tai-chinh/C04-quay-vong-von",
+   "slug": "quay-vong-von",
+   "title": "Làm thế nào để cùng số vốn quay vòng hiệu quả hơn?",
+   "seo_title": "Cách tính vòng quay vốn cho cửa hàng nhỏ",
+   "change_type": "RETEST",
+   "old": [
+    {
+     "id": "V3.B5.C04",
+     "dir": "B5-nguon-von/C04-quay-vong-von"
+    }
+   ],
+   "feature_gap": null
+  },
+  {
+   "id": "V3.1.B5.C05",
+   "mode": "SIMULATED_WORKSHEET",
+   "minutes": 15,
+   "dir": "B5-tai-chinh/C05-cach-huy-dong-von",
+   "slug": "cach-huy-dong-von",
+   "title": "Tôi có những cách huy động vốn nào?",
+   "seo_title": "So sánh các cách huy động vốn cho doanh nghiệp nhỏ",
+   "change_type": "RETEST",
+   "old": [
+    {
+     "id": "V3.B5.C05",
+     "dir": "B5-nguon-von/C05-huy-dong-von"
+    }
+   ],
+   "feature_gap": "Cần người có chuyên môn rà."
+  },
+  {
+   "id": "V3.1.B5.C06",
+   "mode": "SIMULATED_WORKSHEET",
+   "minutes": 15,
+   "dir": "B5-tai-chinh/C06-tan-dung-nguon-von",
+   "slug": "tan-dung-nguon-von",
+   "title": "Tận dụng nguồn vốn để doanh nghiệp mạnh hơn",
+   "seo_title": "Kế hoạch sử dụng vốn 30 ngày cho doanh nghiệp nhỏ",
+   "change_type": "RETEST",
+   "old": [
+    {
+     "id": "V3.B5.C06",
+     "dir": "B5-nguon-von/C06-ke-hoach-30-ngay"
+    }
+   ],
+   "feature_gap": "Cần người có chuyên môn rà."
+  }
+ ],
+ "luu_kho": [
+  {
+   "id": "V3.B1.C03",
+   "dir": "B1-cong-nghe/C03-san-pham-dau-tien",
+   "title": "Tạo sản phẩm đầu tiên của tôi"
+  },
+  {
+   "id": "V3.B2.C02",
+   "dir": "B2-khach-hang/C02-khach-can-gi",
+   "title": "Khách nào đang muốn mua gì?"
+  },
+  {
+   "id": "V3.B4.C04",
+   "dir": "B4-tang-truong/C04-giao-viec",
+   "title": "Tôi không ở cửa hàng, nhân viên vẫn làm đúng"
+  },
+  {
+   "id": "V3.B4.C05",
+   "dir": "B4-tang-truong/C05-mo-diem-ban",
+   "title": "Mở thêm một điểm bán cần điều gì?"
+  }
+ ]
+}

@@ -1,0 +1,553 @@
+{
+ "curriculum_version": "V3.1",
+ "muc_tieu": "PUBLIC_VERIFIED/26",
+ "dat": 0,
+ "bai": [
+  {
+   "id": "V3.1.B1.C01",
+   "title": "Khách hàng của tôi được lưu ở đâu?",
+   "mode": "APP_LAB",
+   "dir": "B1-lam-chu-cong-nghe/C01-khach-hang-luu-o-dau",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B1-lam-chu-cong-nghe/C01-khach-hang-luu-o-dau/README.md"
+  },
+  {
+   "id": "V3.1.B1.C02",
+   "title": "Đơn hàng của tôi được quản ở đâu?",
+   "mode": "APP_LAB",
+   "dir": "B1-lam-chu-cong-nghe/C02-don-hang-quan-o-dau",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B1-lam-chu-cong-nghe/C02-don-hang-quan-o-dau/README.md"
+  },
+  {
+   "id": "V3.1.B1.C03",
+   "title": "Tiền và số liệu của tôi được quản ở đâu?",
+   "mode": "APP_LAB",
+   "dir": "B1-lam-chu-cong-nghe/C03-tien-va-so-lieu-o-dau",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B1-lam-chu-cong-nghe/C03-tien-va-so-lieu-o-dau/README.md"
+  },
+  {
+   "id": "V3.1.B1.C04",
+   "title": "Ba phần mềm phối hợp với nhau thế nào?",
+   "mode": "SIMULATED_WORKSHEET",
+   "dir": "B1-lam-chu-cong-nghe/C04-ba-phan-mem-phoi-hop",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B1-lam-chu-cong-nghe/C04-ba-phan-mem-phoi-hop/README.md"
+  },
+  {
+   "id": "V3.1.B1.C05",
+   "title": "Tôi có thực sự làm chủ công nghệ và dữ liệu?",
+   "mode": "HYBRID_LAB",
+   "dir": "B1-lam-chu-cong-nghe/C05-lam-chu-cong-nghe-va-du-lieu",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B1-lam-chu-cong-nghe/C05-lam-chu-cong-nghe-va-du-lieu/README.md"
+  },
+  {
+   "id": "V3.1.B2.C01",
+   "title": "Gom khách hàng về một danh sách của doanh nghiệp",
+   "mode": "HYBRID_LAB",
+   "dir": "B2-crm/C01-gom-khach-ve-mot-danh-sach",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B2-crm/C01-gom-khach-ve-mot-danh-sach/README.md"
+  },
+  {
+   "id": "V3.1.B2.C02",
+   "title": "Tiếp cận nhiều khách hơn mà không phải làm từng việc từ đầu",
+   "mode": "HYBRID_LAB",
+   "dir": "B2-crm/C02-tiep-can-nhieu-khach-hon",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B2-crm/C02-tiep-can-nhieu-khach-hon/README.md"
+  },
+  {
+   "id": "V3.1.B2.C03",
+   "title": "Không bỏ sót tin nhắn, không quên lịch hẹn",
+   "mode": "HYBRID_LAB",
+   "dir": "B2-crm/C03-khong-bo-sot-tin-nhan",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B2-crm/C03-khong-bo-sot-tin-nhan/README.md"
+  },
+  {
+   "id": "V3.1.B2.C04",
+   "title": "Chăm đúng khách, đúng lúc để họ quay lại",
+   "mode": "HYBRID_LAB",
+   "dir": "B2-crm/C04-cham-khach-quay-lai",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B2-crm/C04-cham-khach-quay-lai/README.md"
+  },
+  {
+   "id": "V3.1.B2.C05",
+   "title": "Đo năng suất CRM và nhìn thấy cơ hội bán hàng",
+   "mode": "HYBRID_LAB",
+   "dir": "B2-crm/C05-do-nang-suat-crm",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B2-crm/C05-do-nang-suat-crm/README.md"
+  },
+  {
+   "id": "V3.1.B3.C01",
+   "title": "Tự bán được đơn hàng đầu tiên",
+   "mode": "APP_LAB",
+   "dir": "B3-pos/C01-ban-don-dau-tien",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B3-pos/C01-ban-don-dau-tien/README.md"
+  },
+  {
+   "id": "V3.1.B3.C02",
+   "title": "Biết hàng nào còn để không bỏ lỡ đơn",
+   "mode": "APP_LAB",
+   "dir": "B3-pos/C02-con-bao-nhieu-hang",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B3-pos/C02-con-bao-nhieu-hang/README.md"
+  },
+  {
+   "id": "V3.1.B3.C03",
+   "title": "Tăng giá trị mỗi đơn và tạo cơ hội khách quay lại",
+   "mode": "HYBRID_LAB",
+   "dir": "B3-pos/C03-tang-gia-tri-moi-don",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B3-pos/C03-tang-gia-tri-moi-don/README.md"
+  },
+  {
+   "id": "V3.1.B3.C04",
+   "title": "Không thất thoát tiền khi đổi trả",
+   "mode": "HYBRID_LAB",
+   "dir": "B3-pos/C04-khong-that-thoat-khi-doi-tra",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B3-pos/C04-khong-that-thoat-khi-doi-tra/README.md"
+  },
+  {
+   "id": "V3.1.B3.C05",
+   "title": "Chốt ca để biết hôm nay bán được bao nhiêu",
+   "mode": "APP_LAB",
+   "dir": "B3-pos/C05-chot-ca",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B3-pos/C05-chot-ca/README.md"
+  },
+  {
+   "id": "V3.1.B4.C01",
+   "title": "Một đơn hàng đi từ quầy tới sổ sách thế nào?",
+   "mode": "HYBRID_LAB",
+   "dir": "B4-ke-toan/C01-don-hang-tu-quay-toi-so",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B4-ke-toan/C01-don-hang-tu-quay-toi-so/README.md"
+  },
+  {
+   "id": "V3.1.B4.C02",
+   "title": "Bán nhiều nhưng thực sự lãi bao nhiêu?",
+   "mode": "HYBRID_LAB",
+   "dir": "B4-ke-toan/C02-thuc-su-lai-bao-nhieu",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B4-ke-toan/C02-thuc-su-lai-bao-nhieu/README.md"
+  },
+  {
+   "id": "V3.1.B4.C03",
+   "title": "Tiền đang bị lãng phí ở đâu?",
+   "mode": "HYBRID_LAB",
+   "dir": "B4-ke-toan/C03-tien-lang-phi-o-dau",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B4-ke-toan/C03-tien-lang-phi-o-dau/README.md"
+  },
+  {
+   "id": "V3.1.B4.C04",
+   "title": "Bớt nhập lại và đối chiếu thủ công mỗi ngày",
+   "mode": "HYBRID_LAB",
+   "dir": "B4-ke-toan/C04-bot-nhap-lai",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B4-ke-toan/C04-bot-nhap-lai/README.md"
+  },
+  {
+   "id": "V3.1.B4.C05",
+   "title": "Mỗi ngày kiểm một lần, không đợi cuối tháng",
+   "mode": "HYBRID_LAB",
+   "dir": "B4-ke-toan/C05-kiem-moi-ngay",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B4-ke-toan/C05-kiem-moi-ngay/README.md"
+  },
+  {
+   "id": "V3.1.B5.C01",
+   "title": "Làm sao để doanh nghiệp có hồ sơ tài chính đáng tin?",
+   "mode": "HYBRID_LAB",
+   "dir": "B5-tai-chinh/C01-ho-so-tai-chinh-dang-tin",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B5-tai-chinh/C01-ho-so-tai-chinh-dang-tin/README.md"
+  },
+  {
+   "id": "V3.1.B5.C02",
+   "title": "Dòng tiền và vốn của tôi đang nằm ở đâu?",
+   "mode": "HYBRID_LAB",
+   "dir": "B5-tai-chinh/C02-dong-tien-va-von-o-dau",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B5-tai-chinh/C02-dong-tien-va-von-o-dau/README.md"
+  },
+  {
+   "id": "V3.1.B5.C03",
+   "title": "Thu hồi tiền của mình trước khi tìm vốn mới",
+   "mode": "HYBRID_LAB",
+   "dir": "B5-tai-chinh/C03-thu-hoi-tien-cua-minh",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B5-tai-chinh/C03-thu-hoi-tien-cua-minh/README.md"
+  },
+  {
+   "id": "V3.1.B5.C04",
+   "title": "Làm thế nào để cùng số vốn quay vòng hiệu quả hơn?",
+   "mode": "HYBRID_LAB",
+   "dir": "B5-tai-chinh/C04-quay-vong-von",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B5-tai-chinh/C04-quay-vong-von/README.md"
+  },
+  {
+   "id": "V3.1.B5.C05",
+   "title": "Tôi có những cách huy động vốn nào?",
+   "mode": "SIMULATED_WORKSHEET",
+   "dir": "B5-tai-chinh/C05-cach-huy-dong-von",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B5-tai-chinh/C05-cach-huy-dong-von/README.md"
+  },
+  {
+   "id": "V3.1.B5.C06",
+   "title": "Tận dụng nguồn vốn để doanh nghiệp mạnh hơn",
+   "mode": "SIMULATED_WORKSHEET",
+   "dir": "B5-tai-chinh/C06-tan-dung-nguon-von",
+   "learner_status": "UNKNOWN",
+   "production_status": "UNKNOWN",
+   "external_recognition_status": "UNKNOWN",
+   "stage": "QUEUED",
+   "FE": null,
+   "VR": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "gates": {},
+   "next_action": "Soạn bài và chạy thử",
+   "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B5-tai-chinh/C06-tan-dung-nguon-von/README.md"
+  }
+ ]
+}

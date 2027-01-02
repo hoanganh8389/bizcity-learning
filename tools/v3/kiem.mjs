@@ -1,7 +1,7 @@
 // Kiểm khóa V3: 26 mã, 390 phút, khuôn bài, ảnh và băm, không khai đạt khi thiếu bằng chứng, không lộ khoá.
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { GOC, V3, bam, danhMuc, docJson, luotChay, thuMuc, tinhPhieu } from './chung.mjs';
+import { GOC, MA, V3, bam, danhMuc, docJson, luotChay, thuMuc, tinhPhieu } from './chung.mjs';
 import { trangThai } from './sinh.mjs';
 
 const KHOA = ['fixture', 'FE', 'mo_dau', 'claim', 'ket_qua', 'chuan_bi', 'steps', 'expected', 'ca_sai', 'tu_lam', 'giu_lai', 'dieu_kien_dat'];
@@ -9,7 +9,7 @@ const LO = /(eyJ[\w-]{20,}\.|Bearer\s+[\w.-]{12,}|postgres(ql)?:\/\/\S+:\S+@|ghp
 const NOI_BO = /\b(TODO|sandbox|fixture|cohort|AOV|DOM|API|UNKNOWN|PENDING|SIMULATED|chưa kiểm chứng|chưa phải con số)\b/i;
 export function kiemV3(goc = GOC) {
   const loi = [], R = danhMuc(goc), ok = (c, m) => { if (!c) loi.push(m); };
-  const ma = R.modules.flatMap((m, i) => Array.from({ length: [5, 5, 5, 5, 6][i] }, (_, k) => `V3.${m.id}.C0${k + 1}`));
+  const ma = R.modules.flatMap((m, i) => Array.from({ length: [5, 5, 5, 5, 6][i] }, (_, k) => `${MA}.${m.id}.C0${k + 1}`));
   ok(JSON.stringify(R.bai.map((b) => b.id)) === JSON.stringify(ma), 'V3: danh mục phải đúng 26 mã theo thứ tự');
   ok(new Set(R.bai.map((b) => b.dir)).size === 26, 'V3: thư mục bài trùng');
   ok(R.bai.reduce((s, b) => s + b.minutes, 0) === 390 && R.modules.reduce((s, m) => s + m.minutes, 0) === 390, 'V3: tổng phải là 390 phút');

@@ -6,7 +6,7 @@ import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { chromium } from 'playwright-core';
-import { GOC, V3, bam, danhMuc, docJson, thuMuc, tinhPhieu } from './chung.mjs';
+import { BAN, GOC, V3, bam, danhMuc, docJson, thuMuc, tinhPhieu } from './chung.mjs';
 import { ROOT, commit, diaChi, env, reset } from './lab.mjs';
 
 const a = process.argv.slice(2), ma = a.find((x) => x.startsWith('V3.')), co = (k) => a.includes(k), ban = Number(a[a.indexOf('--ban') + 1]) || 1;
@@ -19,7 +19,7 @@ if (co('--nhap')) rmSync(ra, { recursive: true, force: true });
 for (const x of [ra, tho]) mkdirSync(x, { recursive: true });
 
 const br = await chromium.launch({ channel: existsSync('C:/Program Files/Google/Chrome/Application/chrome.exe') ? 'chrome' : undefined });
-const run = { run_id, chapter_id: ma, kind: lamLai ? 'lam-lai' : 'chinh', curriculum_version: 'V3.0', mode: b.mode, app: bai.app ? { ten: bai.app, commit: commit(bai.app), ban_goc: 'an-viet' } : null, fixture: bai.fixture, phieu_sha: existsSync(join(d, 'phieu.json')) ? bam(readFileSync(join(d, 'phieu.json'), 'utf8').replace(/\r/g, '')) : undefined, kich_ban_sha: bam(readFileSync(join(d, 'kich-ban.mjs'), 'utf8').replace(/\r/g, '')), started_at: bd.toISOString(), timezone: 'Asia/Ho_Chi_Minh', viewport: '1440x900', expected: bai.expected, actual: [], shots: [], ca_sai: [], vai: { bai: kb.vai ?? null, ca_sai: kb.vaiCaSai ?? null }, ghi_chu: [], result: 'FAIL' };
+const run = { run_id, chapter_id: ma, kind: lamLai ? 'lam-lai' : 'chinh', curriculum_version: BAN, mode: b.mode, app: bai.app ? { ten: bai.app, commit: commit(bai.app), ban_goc: 'an-viet' } : null, fixture: bai.fixture, phieu_sha: existsSync(join(d, 'phieu.json')) ? bam(readFileSync(join(d, 'phieu.json'), 'utf8').replace(/\r/g, '')) : undefined, kich_ban_sha: bam(readFileSync(join(d, 'kich-ban.mjs'), 'utf8').replace(/\r/g, '')), started_at: bd.toISOString(), timezone: 'Asia/Ho_Chi_Minh', viewport: '1440x900', expected: bai.expected, actual: [], shots: [], ca_sai: [], vai: { bai: kb.vai ?? null, ca_sai: kb.vaiCaSai ?? null }, ghi_chu: [], result: 'FAIL' };
 const LO = /(eyJ[\w-]{20,}|Bearer\s+\S{12,}|postgres:\/\/|password\s*[:=]\s*\S+|[\w.]+@gmail\.com)/i;
 let stt = 0;
 

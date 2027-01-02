@@ -1,0 +1,61 @@
+<!-- Sinh bằng tools/v3/sinh.mjs, không sửa tay. -->
+# Bảng tiến độ khóa V3.1
+
+## Đích Giai đoạn 1: 0/26 trang công khai đã kiểm
+
+Chỉ đếm bài có URL mở được không cần đăng nhập, đủ ảnh, đã chạy, đã chạy lại và đã có một phiên độc lập làm theo trang. Trạng thái tính từ bằng chứng, không khai tay.
+
+| Chỉ số | Kết quả |
+|---|---:|
+| Chạy đúng và chạy lại đúng từ dữ liệu gốc | 0/26 |
+| Phiên AI độc lập làm theo trang và đạt | 0/26 |
+| Trang đủ điều kiện công khai | 0/26 |
+| **Trang công khai đã kiểm URL** | **0/26** |
+| Lỗi đã đóng / đã ghi | 0/0 |
+| Video (Giai đoạn 2) | 0/26 |
+| Người học thật đã làm đạt (G06) | 0/26 |
+
+## Theo buổi
+
+| Buổi | Trang công khai | Đủ điều kiện | Tổng |
+|---|---:|---:|---:|
+| B1 Làm chủ công nghệ | 0 | 0 | 5 |
+| B2 CRM: X10 năng lực tiếp cận và chăm sóc khách hàng | 0 | 0 | 5 |
+| B3 POS: Tối đa hóa doanh số | 0 | 0 | 5 |
+| B4 Kế toán: Tối ưu chi phí, tự động hóa hệ thống | 0 | 0 | 5 |
+| B5 Tăng sức mạnh tài chính | 0 | 0 | 6 |
+
+## 26 bài
+
+| Bài | Kiểu | FE | VR /10 | Chạy | Chạy lại | Làm độc lập | G01–05, G07 | Trạng thái | URL | Việc tiếp |
+|---|---|---:|---:|---|---|---|---|---|---|---|
+| B1.C01 Khách hàng của tôi được lưu ở đâu? | A | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B1.C02 Đơn hàng của tôi được quản ở đâu? | A | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B1.C03 Tiền và số liệu của tôi được quản ở đâu? | A | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B1.C04 Ba phần mềm phối hợp với nhau thế nào? | C | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B1.C05 Tôi có thực sự làm chủ công nghệ và dữ liệu? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B2.C01 Gom khách hàng về một danh sách của doanh nghiệp | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B2.C02 Tiếp cận nhiều khách hơn mà không phải làm từng việc từ đầu | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B2.C03 Không bỏ sót tin nhắn, không quên lịch hẹn | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B2.C04 Chăm đúng khách, đúng lúc để họ quay lại | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B2.C05 Đo năng suất CRM và nhìn thấy cơ hội bán hàng | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B3.C01 Tự bán được đơn hàng đầu tiên | A | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B3.C02 Biết hàng nào còn để không bỏ lỡ đơn | A | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B3.C03 Tăng giá trị mỗi đơn và tạo cơ hội khách quay lại | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B3.C04 Không thất thoát tiền khi đổi trả | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B3.C05 Chốt ca để biết hôm nay bán được bao nhiêu | A | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B4.C01 Một đơn hàng đi từ quầy tới sổ sách thế nào? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B4.C02 Bán nhiều nhưng thực sự lãi bao nhiêu? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B4.C03 Tiền đang bị lãng phí ở đâu? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B4.C04 Bớt nhập lại và đối chiếu thủ công mỗi ngày | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B4.C05 Mỗi ngày kiểm một lần, không đợi cuối tháng | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B5.C01 Làm sao để doanh nghiệp có hồ sơ tài chính đáng tin? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B5.C02 Dòng tiền và vốn của tôi đang nằm ở đâu? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B5.C03 Thu hồi tiền của mình trước khi tìm vốn mới | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B5.C04 Làm thế nào để cùng số vốn quay vòng hiệu quả hơn? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B5.C05 Tôi có những cách huy động vốn nào? | C | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B5.C06 Tận dụng nguồn vốn để doanh nghiệp mạnh hơn | C | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+
+Kiểu A: làm trên phần mềm thử. B: phần mềm thử kèm phiếu mẫu. C: phiếu mẫu. Ý nghĩa FE, VR và G01–08 ở [Cách chấm](../v3/CACH-CHAM.md).
+
+Bài có ô “Làm độc lập” ✅ nghĩa là một phiên AI mới, chỉ được xem trang học, đã làm ra đúng kết quả. Đó không phải người học thật: trạng thái người học, vận hành thật và công nhận bên ngoài của cả 26 bài vẫn là chưa biết.

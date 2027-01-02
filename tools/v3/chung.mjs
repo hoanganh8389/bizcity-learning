@@ -5,7 +5,9 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export const GOC = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
-export const V3 = 'learning-paths/khoa-5-buoi/v3';
+// KHOA=v3.1 đổi cả bộ công cụ sang khóa V3.1; để trống là V3.0.
+export const KHOA = process.env.KHOA === 'v3.1' ? 'v3.1' : 'v3', MA = KHOA === 'v3.1' ? 'V3.1' : 'V3', BAN = KHOA === 'v3.1' ? 'V3.1' : 'V3.0';
+export const V3 = `learning-paths/khoa-5-buoi/${KHOA}`;
 export const docJson = (p) => JSON.parse(readFileSync(p, 'utf8'));
 export const bam = (d) => createHash('sha256').update(d).digest('hex');
 export const danhMuc = (goc = GOC) => docJson(join(goc, V3, 'registry.json'));

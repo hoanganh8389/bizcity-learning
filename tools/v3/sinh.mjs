@@ -2,7 +2,7 @@
 //   node tools/v3/sinh.mjs [--check]
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { GOC, V3, bam, danhMuc, docJson, luotChay, thuMuc, tinhPhieu } from './chung.mjs';
+import { BAN, GOC, KHOA, MA, V3, bam, danhMuc, docJson, luotChay, thuMuc, tinhPhieu } from './chung.mjs';
 
 const GITHUB = 'https://github.com/hoanganh8389/bizcity-learning/blob/main';
 const CHE_DO = { APP_LAB: 'Làm trên phần mềm thử', HYBRID_LAB: 'Phần mềm thử và phiếu mẫu', SIMULATED_WORKSHEET: 'Phiếu mẫu, số liệu giả' };
@@ -25,6 +25,16 @@ export function trangThai(b, goc = GOC) {
   return { ...c, stage, FE: bai.FE, VR, gates, run_id: ch?.run_id ?? null, replay_run_id: lai ? ll.run_id : null, doc_lap: dl ? dl.result : null, elapsed_sec: ch?.elapsed_sec ?? null, app: ch?.app ?? null, so_anh: ch?.shots.length ?? 0, public_url: P?.ok ? P.url : null, public_checked_at: P?.ok ? P.checked_at : null, hold_reason: bai.hold ?? null, next_action: bai.hold ? bai.next_action ?? null : { PREFLIGHT: 'Chạy lượt đầu', TESTED_FAIL: 'Sửa rồi chạy lại', RETEST_PENDING: 'Chạy lại từ dữ liệu gốc', EVIDENCE_REVIEW: docLap ? 'Rà ảnh và lời hứa' : 'Phiên độc lập làm theo trang', PAGE_READY: 'Công khai rồi kiểm URL', PUBLIC_VERIFIED: 'Người học thật làm thử' }[stage] };
 }
 
+/** Tài liệu dùng chung hai bản khóa nằm ở v3. */
+const CHUNG = KHOA === 'v3' ? '' : '../v3/';
+function anhXa(R, T) {
+  const k = { COPY_ONLY: 'Giữ nguyên thao tác và đáp án', RETEST: 'Sửa từ bài cũ, chạy lại', NEW: 'Bài mới, kiểm từ đầu' };
+  return ['<!-- Sinh từ registry.json bằng tools/v3/sinh.mjs, không sửa tay. -->', '# Ánh xạ V3.0 sang V3.1', '', `Bài cũ lấy ở commit [${R.ke_thua.commit.slice(0, 8)}](https://github.com/hoanganh8389/bizcity-learning/tree/${R.ke_thua.commit}/learning-paths/khoa-5-buoi/v3). Bài “sửa” và “mới” không được dùng lượt chạy V3.0 làm bằng chứng đạt.`, '',
+    '| Bài V3.1 | Bài V3.0 nguồn | Kiểu đổi | Cách học | Trạng thái | Khoảng trống phần mềm |', '|---|---|---|---|---|---|',
+    ...R.bai.map((b) => `| ${b.id.slice(MA.length + 1)} ${b.title} | ${b.old.map((o) => `[${o.id}](../v3/${o.dir}/README.md)`).join(', ') || '—'} | ${k[b.change_type]} | ${CHE_DO[b.mode]} | ${T.find((t) => t.id === b.id).stage} | ${kw(b.feature_gap ?? '—')} |`), '',
+    '## Bài V3.0 không chuyển sang', '', 'Giữ trong bản V3.0 cùng toàn bộ bằng chứng.', '', ...R.luu_kho.map((b) => `- ${b.id} [${b.title}](../v3/${b.dir}/README.md)`), ''].join('\n');
+}
+
 const kw = (s) => s.replace(/\|/g, '\\|');
 function trang(b, i, R) {
   const d = thuMuc(b); if (!existsSync(join(d, 'bai.json'))) return null;
@@ -32,7 +42,7 @@ function trang(b, i, R) {
   const anh = (k) => { const s = run?.shots.find((y) => y.file.slice(3, -4) === k); return s ? `\n![${s.alt}](${run.dir}/${s.file})\n` : ''; };
   const canh = (j, nhan) => (R.bai[j] ? `[${nhan}: ${R.bai[j].title}](../../${R.bai[j].dir}/README.md)` : '');
   const L = [`<!-- Sinh từ bai.json bằng tools/v3/sinh.mjs, không sửa tay. -->`, `[Khóa học](../../README.md) › ${m.title} › Bài ${Number(b.id.slice(-2))}`, '', `# ${b.title}`, '', x.mo_dau, '', `**15 phút · ${CHE_DO[b.mode === "APP_LAB" && x.phieu ? "HYBRID_LAB" : b.mode]}**`, '',
-    '## Sau bài này', '', `**“${x.claim}”**`, '', x.ket_qua, '', '## Chuẩn bị', '', ...x.chuan_bi.map((s) => `- ${s}`), ...(x.app ? [`- Chưa có bản thử? Nhờ người phụ trách máy làm theo [trang dựng bản thử](../../CHUAN-BI.md).`] : []), ...(x.phieu ? [`- Tải phiếu: [phieu.xlsx](phieu.xlsx). Ô vàng để điền, ô xanh tự tính.`] : []), '',
+    '## Sau bài này', '', `**“${x.claim}”**`, '', x.ket_qua, '', '## Chuẩn bị', '', ...x.chuan_bi.map((s) => `- ${s}`), ...(x.app ? [`- Chưa có bản thử? Nhờ người phụ trách máy làm theo [trang dựng bản thử](../../${CHUNG}CHUAN-BI.md).`] : []), ...(x.phieu ? [`- Tải phiếu: [phieu.xlsx](phieu.xlsx). Ô vàng để điền, ô xanh tự tính.`] : []), '',
     '## Làm theo từng bước', ''];
   x.steps.forEach((s, k) => L.push(`### ${k + 1}. ${s.tieu_de}`, '', s.lam, anh(s.anh), `**Bạn sẽ thấy:** ${s.thay}`, ...(s.neu_sai ? ['', `**Nếu chưa đúng:** ${s.neu_sai}`] : []), ''));
   L.push('## Kiểm kết quả', '', '| Kiểm gì | Con số đúng | Lần chạy mẫu |', '|---|---:|---:|', ...x.expected.map((e) => `| ${kw(e.nhan)} | ${vn(e.value, e.unit)} | ${vn(run?.actual.find((y) => y.id === e.id)?.value ?? '', run ? e.unit : '')} |`), '',
@@ -46,20 +56,20 @@ function trang(b, i, R) {
 function mucLuc(R, T) {
   const L = ['<!-- Sinh bằng tools/v3/sinh.mjs, không sửa tay. -->', '# Khóa 5 buổi: làm chủ phần mềm, khách hàng, doanh số và nguồn vốn', '', 'Dành cho chủ cửa hàng và chủ doanh nghiệp nhỏ. Không cần biết lập trình hay kế toán.', '', '5 buổi, 26 bài, mỗi bài 15 phút và mang về một kết quả tự tay làm được. Cả khóa 390 phút (6 giờ 30 phút).', '', '**Hệ sinh thái giúp nhiều doanh nghiệp Việt Nam nhất có khả năng tự làm chủ công nghệ.**', '', 'Lần đầu học, nhờ người phụ trách máy [dựng bản thử](CHUAN-BI.md), rồi bắt đầu từ bài 1. Muốn bán thử ngay, mở [Bán đơn hàng đầu tiên](B3-ban-hang/C01-ban-don-dau-tien/README.md).', ''];
   for (const m of R.modules) { L.push(`## Buổi ${m.id[1]}. ${m.title}`, '', `${m.minutes} phút · ${m.app}`, '', ...R.bai.filter((b) => b.dir.startsWith(m.dir)).map((b) => { const t = T.find((x) => x.id === b.id); return `${Number(b.id.slice(-2))}. ${['PAGE_READY', 'PUBLIC_VERIFIED'].includes(t.stage) ? `[${b.title}](${b.dir}/README.md)` : `${b.title} (đang soạn)`}`; }), ''); }
-  L.push('---', '', '<sub>Cho người biên soạn: [tiến độ](SCOREBOARD.md) · [điều phối](DIEU-PHOI.md) · [đánh giá khả thi](DANH-GIA-KHA-THI.md) · [khung chương trình V3.0](curriculum.md) · [cách chấm](CACH-CHAM.md) · [sổ lỗi](SO-LOI.md)</sub>', '');
+  L.push('---', '', KHOA === 'v3' ? '<sub>Cho người biên soạn: [tiến độ](SCOREBOARD.md) · [điều phối](DIEU-PHOI.md) · [đánh giá khả thi](DANH-GIA-KHA-THI.md) · [khung chương trình V3.0](curriculum.md) · [cách chấm](CACH-CHAM.md) · [sổ lỗi](SO-LOI.md)</sub>' : '<sub>Cho người biên soạn: [tiến độ](SCOREBOARD.md) · [ánh xạ từ V3.0](ANH-XA.md) · [khung chương trình V3.1](curriculum.md) · [cách chấm](../v3/CACH-CHAM.md) · [sổ lỗi](SO-LOI.md)</sub>', '');
   return L.join('\n');
 }
 function bangDiem(R, T, F) {
   const dem = (f) => T.filter(f).length, pub = dem((t) => t.stage === 'PUBLIC_VERIFIED'), on = (s) => ['PAGE_READY', 'PUBLIC_VERIFIED'].includes(s.stage), dx = (v) => (v ? '✅' : '—');
-  return ['<!-- Sinh bằng tools/v3/sinh.mjs, không sửa tay. -->', '# Bảng tiến độ khóa V3.0', '', `## Đích Giai đoạn 1: ${pub}/26 trang công khai đã kiểm`, '', 'Chỉ đếm bài có URL mở được không cần đăng nhập, đủ ảnh, đã chạy, đã chạy lại và đã có một phiên độc lập làm theo trang. Trạng thái tính từ bằng chứng, không khai tay.', '',
+  return ['<!-- Sinh bằng tools/v3/sinh.mjs, không sửa tay. -->', `# Bảng tiến độ khóa ${BAN}`, '', `## Đích Giai đoạn 1: ${pub}/26 trang công khai đã kiểm`, '', 'Chỉ đếm bài có URL mở được không cần đăng nhập, đủ ảnh, đã chạy, đã chạy lại và đã có một phiên độc lập làm theo trang. Trạng thái tính từ bằng chứng, không khai tay.', '',
     '| Chỉ số | Kết quả |', '|---|---:|', `| Chạy đúng và chạy lại đúng từ dữ liệu gốc | ${dem((t) => t.replay_run_id)}/26 |`, `| Phiên AI độc lập làm theo trang và đạt | ${dem((t) => t.doc_lap === 'PASS')}/26 |`, `| Trang đủ điều kiện công khai | ${dem(on)}/26 |`, `| **Trang công khai đã kiểm URL** | **${pub}/26** |`, `| Lỗi đã đóng / đã ghi | ${F.filter((f) => f.trang_thai === 'DONG').length}/${F.length} |`, '| Video (Giai đoạn 2) | 0/26 |', '| Người học thật đã làm đạt (G06) | 0/26 |', '',
     '## Theo buổi', '', '| Buổi | Trang công khai | Đủ điều kiện | Tổng |', '|---|---:|---:|---:|', ...R.modules.map((m) => { const k = T.filter((t) => t.dir.startsWith(m.dir)); return `| ${m.id} ${m.title} | ${k.filter((t) => t.stage === 'PUBLIC_VERIFIED').length} | ${k.filter(on).length} | ${k.length} |`; }), '',
     '## 26 bài', '', '| Bài | Kiểu | FE | VR /10 | Chạy | Chạy lại | Làm độc lập | G01–05, G07 | Trạng thái | URL | Việc tiếp |', '|---|---|---:|---:|---|---|---|---|---|---|---|',
-    ...T.map((t) => `| ${t.id.slice(3)} [${t.title}](${t.dir}/) | ${{ APP_LAB: 'A', HYBRID_LAB: 'B', SIMULATED_WORKSHEET: 'C' }[t.mode]} | ${t.FE ?? '—'} | ${t.VR.reduce((a, b) => a + b)} | ${dx(t.run_id && t.gates.G03 === 'PASS')} | ${dx(t.replay_run_id)} | ${dx(t.doc_lap === 'PASS')} | ${['G01', 'G02', 'G03', 'G04', 'G05', 'G07'].filter((g) => t.gates[g] === 'PASS').length}/6 | ${t.stage} | ${t.public_url ? `[mở](${t.public_url})` : '—'} | ${kw(t.hold_reason ?? t.next_action ?? '')} |`), '',
-    'Kiểu A: làm trên phần mềm thử. B: phần mềm thử kèm phiếu mẫu. C: phiếu mẫu. Ý nghĩa FE, VR và G01–08 ở [Cách chấm](CACH-CHAM.md).', '', 'Bài có ô “Làm độc lập” ✅ nghĩa là một phiên AI mới, chỉ được xem trang học, đã làm ra đúng kết quả. Đó không phải người học thật: trạng thái người học, vận hành thật và công nhận bên ngoài của cả 26 bài vẫn là chưa biết.', ''].join('\n');
+    ...T.map((t) => `| ${t.id.slice(MA.length + 1)} ${t.stage === 'QUEUED' ? t.title : `[${t.title}](${t.dir}/)`} | ${{ APP_LAB: 'A', HYBRID_LAB: 'B', SIMULATED_WORKSHEET: 'C' }[t.mode]} | ${t.FE ?? '—'} | ${t.VR.reduce((a, b) => a + b)} | ${dx(t.run_id && t.gates.G03 === 'PASS')} | ${dx(t.replay_run_id)} | ${dx(t.doc_lap === 'PASS')} | ${['G01', 'G02', 'G03', 'G04', 'G05', 'G07'].filter((g) => t.gates[g] === 'PASS').length}/6 | ${t.stage} | ${t.public_url ? `[mở](${t.public_url})` : '—'} | ${kw(t.hold_reason ?? t.next_action ?? '')} |`), '',
+    `Kiểu A: làm trên phần mềm thử. B: phần mềm thử kèm phiếu mẫu. C: phiếu mẫu. Ý nghĩa FE, VR và G01–08 ở [Cách chấm](${CHUNG}CACH-CHAM.md).`, '', 'Bài có ô “Làm độc lập” ✅ nghĩa là một phiên AI mới, chỉ được xem trang học, đã làm ra đúng kết quả. Đó không phải người học thật: trạng thái người học, vận hành thật và công nhận bên ngoài của cả 26 bài vẫn là chưa biết.', ''].join('\n');
 }
 function soLoi(F) {
-  return ['<!-- Sinh từ failures.jsonl bằng tools/v3/sinh.mjs, không sửa tay. -->', '# Sổ lỗi khóa V3.0', '', 'Mỗi lỗi gặp khi tự chạy bài một dòng, kể cả lỗi đã sửa. Lỗi của phần mềm sửa ở repo phần mềm đó; ở đây chỉ ghi cách bài học xử lý.', '', '| Mã | Bài | Loại | Mức | Gặp gì | Đúng ra | Xử lý | Trạng thái |', '|---|---|---|---|---|---|---|---|', ...F.map((f) => `| ${[f.id, f.bai.join(', '), f.loai, f.muc, f.thuc_te, f.dung_ra, f.xu_ly, { DONG: 'Đã đóng', MO: 'Còn mở' }[f.trang_thai]].map(kw).join(' | ')} |`), ''].join('\n');
+  return ['<!-- Sinh từ failures.jsonl bằng tools/v3/sinh.mjs, không sửa tay. -->', `# Sổ lỗi khóa ${BAN}`, '', 'Mỗi lỗi gặp khi tự chạy bài một dòng, kể cả lỗi đã sửa. Lỗi của phần mềm sửa ở repo phần mềm đó; ở đây chỉ ghi cách bài học xử lý.', '', '| Mã | Bài | Loại | Mức | Gặp gì | Đúng ra | Xử lý | Trạng thái |', '|---|---|---|---|---|---|---|---|', ...F.map((f) => `| ${[f.id, f.bai.join(', '), f.loai, f.muc, f.thuc_te, f.dung_ra, f.xu_ly, { DONG: 'Đã đóng', MO: 'Còn mở' }[f.trang_thai]].map(kw).join(' | ')} |`), ''].join('\n');
 }
 
 async function phieuXlsx(check, loi) {
@@ -80,8 +90,8 @@ if (process.argv[1]?.replace(/\\/g, '/').endsWith('/v3/sinh.mjs')) {
   const check = process.argv.includes('--check'), loi = [], R = danhMuc(), T = R.bai.map((b) => trangThai(b)), F = existsSync(join(GOC, V3, 'failures.jsonl')) ? readFileSync(join(GOC, V3, 'failures.jsonl'), 'utf8').split('\n').filter((l) => l.trim()).map((l) => JSON.parse(l)) : [];
   const ghi = (f, s) => { const p = join(GOC, V3, f), cu = existsSync(p) ? readFileSync(p, 'utf8').replace(/\r/g, '') : null; if (cu === s) return; if (check) loi.push(`${f} cũ: chạy npm run v3`); else { writeFileSync(p, s); console.log('ghi', f); } };
   R.bai.forEach((b, i) => { const s = trang(b, i, R); if (s) ghi(`${b.dir}/README.md`, s); });
-  ghi('README.md', mucLuc(R, T)); ghi('SCOREBOARD.md', bangDiem(R, T, F)); ghi('SO-LOI.md', soLoi(F)); ghi('scoreboard.json', JSON.stringify({ curriculum_version: 'V3.0', muc_tieu: 'PUBLIC_VERIFIED/26', dat: T.filter((t) => t.stage === 'PUBLIC_VERIFIED').length, bai: T.map((t) => ({ ...t, url_du_kien: `${GITHUB}/${V3}/${t.dir}/README.md` })) }, null, 1) + '\n');
+  ghi('README.md', mucLuc(R, T)); ghi('SCOREBOARD.md', bangDiem(R, T, F)); ghi('SO-LOI.md', soLoi(F)); if (R.luu_kho) ghi('ANH-XA.md', anhXa(R, T)); ghi('scoreboard.json', JSON.stringify({ curriculum_version: BAN, muc_tieu: 'PUBLIC_VERIFIED/26', dat: T.filter((t) => t.stage === 'PUBLIC_VERIFIED').length, bai: T.map((t) => ({ ...t, url_du_kien: `${GITHUB}/${V3}/${t.dir}/README.md` })) }, null, 1) + '\n');
   await phieuXlsx(check, loi);
   if (loi.length) { console.error(loi.join('\n')); process.exit(1); }
-  console.log(`V3: ${T.filter((t) => t.stage === 'PUBLIC_VERIFIED').length}/26 công khai · ${T.filter((t) => t.stage === 'PAGE_READY').length} đủ điều kiện · ${T.filter((t) => t.stage === 'HOLD').length} giữ lại`);
+  console.log(`${BAN}: ${T.filter((t) => t.stage === 'PUBLIC_VERIFIED').length}/26 công khai · ${T.filter((t) => t.stage === 'PAGE_READY').length} đủ điều kiện · ${T.filter((t) => t.stage === 'HOLD').length} giữ lại`);
 }
