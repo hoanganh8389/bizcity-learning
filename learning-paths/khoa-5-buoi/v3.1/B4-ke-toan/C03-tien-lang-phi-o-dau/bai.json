@@ -1,0 +1,84 @@
+{
+ "app": "ketoan",
+ "phieu": true,
+ "fixture": "An Việt tháng 01/2027; chuan-bi.mjs lập năm phiếu chi: thuê cửa hàng 1.200.000đ, điện nước 300.000đ, giao hàng 500.000đ hai phiếu, túi đựng 100.000đ",
+ "FE": 2,
+ "tra_loi": "Xếp các khoản chi thành từng nhóm, so mỗi nhóm với mức bình thường của cửa hàng, rồi mở phiếu chi của nhóm vượt mức ra xem. Khoản vượt mới là chỗ cần hỏi, chưa chắc đã là lãng phí.",
+ "mo_ta": "Tìm khoản chi đáng ngờ trong cửa hàng: xếp các khoản chi, so với mức bình thường, mở đúng phiếu chi của khoản vượt và ghi việc cần kiểm. Có ảnh thật.",
+ "mo_dau": "Cuối tháng cộng lại thấy chi nhiều hơn mọi khi, mà hỏi ai cũng bảo khoản nào cũng cần. Cắt đại thì dễ cắt nhầm tiền điện, tiền thuê. Bài này chỉ bạn cách để số liệu chỉ ra một khoản đáng hỏi trước.",
+ "claim": "Tôi tìm được khoản chi cần xem lại và biết phải hỏi ai.",
+ "ket_qua": "Bạn có một phiếu so bốn khoản chi với mức bình thường, chỉ ra một khoản vượt 500.000đ kèm việc cần kiểm.",
+ "cot_loi": ["cong", "vuot", "so-phieu"],
+ "chuan_bi": [
+  "Mở bản thử Open Kế Toán, đăng nhập bằng thông tin lớp học mà người phụ trách lớp đưa cho bạn: **đơn vị**, **email** và **mật khẩu**.",
+  "Bài này dùng năm phiếu chi mẫu do người phụ trách lớp nạp sẵn. Bước 1 không ra tổng 2.600.000 thì báo người đó.",
+  "Bấm nút vàng **Chọn chi nhánh** ở trên cùng, chọn **An Việt - Cửa hàng 1**. Nút đổi thành **AV01** là đúng.",
+  "Mở phiếu bằng Excel hoặc Google Trang tính, để sẵn bên cạnh."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Xem tháng này đã chi những gì",
+   "lam": "Bấm **Báo cáo**, gõ `chi phí` vào ô tìm, bấm **Chi tiết chi phí theo khoản mục, đơn vị**. Gõ `01/01/2027` vào ô ngày đầu, `31/01/2027` vào ô ngày cuối, rồi bấm **Tìm kiếm**.",
+   "anh": "khoan-chi",
+   "thay": "Năm dòng, **Tổng cộng** 2.600.000. Nhìn riêng từng dòng thì không có gì lạ. Để ý: **Trả tiền giao hàng** xuất hiện hai lần.",
+   "neu_sai": "Chỉ có ba dòng, tổng 2.000.000 là lớp mới nạp dữ liệu của bài tính lãi. Nhờ người phụ trách nạp thêm."
+  },
+  {
+   "tieu_de": "Gom nhóm và so với mức bình thường",
+   "lam": "Sang phiếu, gõ cột **Đã chi tháng này**: thuê cửa hàng `1200000`, điện nước `300000`, giao hàng `1000000` (cộng hai dòng), túi đựng hàng `100000`.\n\nCột **Mức bình thường** là số bạn biết cửa hàng mình hay chi. Ở cửa hàng mẫu: `1200000`, `300000`, `500000`, `100000`.",
+   "anh": "so-muc",
+   "thay": "Ba khoản ghi **Bình thường**. **Giao hàng** chênh 500.000 và ghi **Xem lại**, vì vượt mức hơn 20%. Tiền thuê là khoản lớn nhất nhưng không phải khoản đáng hỏi."
+  },
+  {
+   "tieu_de": "Mở phiếu chi của khoản vượt mức",
+   "lam": "Quay lại phần mềm. Rê chuột vào **Quỹ** ở cột trái, bấm **Thu, chi tiền**. Kiểm hai ô ngày vẫn bao gồm ngày 02/01/2027. Gõ `giao hàng` vào ô kính lúp dưới cột **Diễn giải**.",
+   "anh": "hai-phieu",
+   "thay": "Hai phiếu chi khác số, nhưng cùng ngày 02/01/2027, cùng nội dung, cùng 500.000. Có thể là trả hai lần cho một chuyến. Cũng có thể hôm đó giao hai chuyến thật. Phần mềm không biết, chỉ người trong cuộc mới biết."
+  },
+  {
+   "tieu_de": "Ghi việc cần kiểm",
+   "lam": "Trên phiếu, phần **Việc cần làm**: khoản `Giao hàng`, có `2` phiếu chi, số tiền đang nghi `500000`, hỏi `Bên giao, 2 biên nhận`, mức đặt cho tháng sau `500000`.",
+   "anh": "check",
+   "thay": "Ô **Kiểm** báo **Đã có việc để kiểm**. Bạn có một câu hỏi cụ thể để đi hỏi, thay vì bảo mọi người “chi ít lại”."
+  }
+ ],
+ "expected": [
+  {"id": "thue", "nhan": "Thuê cửa hàng", "value": 1200000, "unit": "đ"},
+  {"id": "dien-nuoc", "nhan": "Điện nước", "value": 300000, "unit": "đ"},
+  {"id": "giao-hang", "nhan": "Giao hàng, cộng hai dòng", "value": 1000000, "unit": "đ"},
+  {"id": "tui", "nhan": "Túi đựng hàng", "value": 100000, "unit": "đ"},
+  {"id": "cong", "nhan": "Cộng các khoản chi", "value": 2600000, "unit": "đ"},
+  {"id": "vuot", "nhan": "Giao hàng vượt mức bình thường", "value": 500000, "unit": "đ"},
+  {"id": "so-khoan", "nhan": "Số khoản cần xem lại", "value": 1, "unit": "khoản"},
+  {"id": "so-phieu", "nhan": "Số phiếu chi giao hàng", "value": 2, "unit": "phiếu"},
+  {"id": "moi-phieu", "nhan": "Số tiền mỗi phiếu chi giao hàng", "value": 500000, "unit": "đ"},
+  {"id": "kiem", "nhan": "Ô Kiểm", "value": "Đã có việc để kiểm"}
+ ],
+ "ca_sai": {
+  "tieu_de": "lấy số vừa chi làm mức bình thường",
+  "lam": "Trên phiếu, đổi **Mức bình thường** của giao hàng thành `1000000`, đúng bằng số đã chi.",
+  "anh": "lay-so-da-chi",
+  "thay": "Giao hàng đổi thành **Bình thường**, **Chênh** về 0, dòng **Cộng** của mức bình thường thành 2.600.000. **Số khoản cần xem lại** về 0 và ô **Kiểm** báo **Không có khoản vượt**. Khoản vượt vẫn còn đó, chỉ là phiếu không chỉ ra nữa. Mức bình thường phải lấy từ các tháng trước hoặc từ giá đã thỏa thuận. Gõ lại `500000` để sửa."
+ },
+ "tu_lam": {
+  "de": "Tháng sau (số mẫu): thuê cửa hàng 1.200.000đ, điện nước 420.000đ, giao hàng 550.000đ, túi đựng 90.000đ. Mức bình thường giữ như cũ. Điền vào một bản sao của phiếu rồi trả lời: (1) cộng lại chi bao nhiêu, vượt mức bao nhiêu; (2) khoản nào cần xem lại; (3) nêu hai lý do khiến khoản đó tăng mà không phải lãng phí.",
+  "dap_an": "(1) Chi 2.260.000đ, vượt 160.000đ. (2) Điện nước: 420.000đ vượt mức 300.000đ tới 40%. Giao hàng có vượt nhưng dưới 20%. (3) Ví dụ: tháng nóng nên bật máy lạnh nhiều hơn, hoặc hóa đơn lần này gộp thêm mấy ngày của tháng trước. Phải xem hóa đơn mới biết."
+ },
+ "giu_lai": "Phiếu đã điền, có tên khoản cần hỏi và mức đặt cho tháng sau. Tháng sau mở lại để xem khoản đó đã về mức chưa.",
+ "dieu_kien_dat": [
+  "Đủ bốn khoản, cộng đúng 2.600.000đ, cùng tháng 01/2027.",
+  "Chỉ ra được khoản vượt bằng số, không phải bằng cảm giác.",
+  "Việc cần kiểm có tên người phải hỏi và giấy tờ phải xem."
+ ],
+ "luu_y": [
+  "Khoản vượt mức chỉ là chỗ cần hỏi. Đừng trách ai trước khi xem biên nhận.",
+  "Nếu đúng là trả hai lần, đừng tự xóa phiếu chi. Nhờ người làm kế toán hủy phiếu sai và đòi lại tiền, để sổ còn dấu vết.",
+  "Mức 20% là mức gợi ý của phiếu. Khoản nhỏ thì nới ra, khoản lớn thì siết lại."
+ ],
+ "lop_phu": [
+  {"hoi": "Cửa hàng mới mở, chưa có mức bình thường thì sao?", "dap": "Dùng giá đã thỏa thuận: tiền thuê theo hợp đồng, tiền giao theo giá mỗi chuyến nhân số chuyến. Chưa có gì thì ghi số tháng này lại, tháng sau mới so."},
+  {"hoi": "Hao hụt hàng có nằm trong báo cáo này không?", "dap": "Không. Báo cáo chỉ có khoản đã lập phiếu chi. Hàng mất, hàng hỏng phải đếm kho mới thấy."},
+  {"hoi": "Sao không lấy khoản chi lớn nhất để cắt?", "dap": "Khoản lớn thường là khoản cố định như tiền thuê, tháng nào cũng vậy. Tiền thừa hay nằm ở khoản vừa và nhỏ tự nhiên tăng lên."}
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}
