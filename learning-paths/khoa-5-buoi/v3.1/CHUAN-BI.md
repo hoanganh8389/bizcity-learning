@@ -14,6 +14,17 @@ node learning-paths/khoa-5-buoi/v3.1/B2-crm/C02-tiep-can-nhieu-khach-hon/nap-kha
 
 Thấy “Đã đủ 5 khách mẫu và 3 nhãn.” là xong. Chạy lại không tạo trùng. Tệp này chỉ dùng cho bản thử: nó đổi khóa nối kênh sang một địa chỉ không có ai nghe, và tự dừng nếu bản đó đã nối kênh thật.
 
+## Các bài B2.C03, B2.C04, B2.C05
+
+Sau bài B2.C01, trả Open Cake về dữ liệu ban đầu: bài đó thêm khách, còn các bài sau cần đúng 5 khách mẫu.
+
+- **B2.C03:** chạy lại lệnh `nap-khach.mjs` ở trên.
+- **B2.C04 và B2.C05:** chạy đúng ngày học, vì đơn mẫu mang ngày chạy lệnh:
+
+  ```bash
+  node learning-paths/khoa-5-buoi/v3.1/B2-crm/C04-cham-khach-quay-lai/chuan-bi.mjs http://127.0.0.1:18120
+  ```
+
 ## Bài B4.C02: ba khoản chi mẫu trong Open Kế Toán
 
 Chạy sau khi đã nạp dữ liệu An Việt, trước giờ học. `KT_PASSWORD` là mật khẩu quản trị của bản thử trên máy bạn.

@@ -173,7 +173,7 @@
      "dir": "B2-khach-hang/C04-cham-dung-khach"
     }
    ],
-   "feature_gap": "Bản đã ghim chưa tự chặn khách từ chối nhận tin; hệ số năng suất cần người học đo."
+   "feature_gap": "Nhãn “Từ chối nhận tin” chỉ để nhìn: phần mềm chặn theo mục ý muốn nhận tin trong hồ sơ, và chỉ với tin đánh dấu là tin chào hàng. Hệ số năng suất cần người học đo."
   },
   {
    "id": "V3.1.B2.C03",

@@ -111,6 +111,6 @@ Số đơn bạn vừa tạo và một ảnh chụp hóa đơn. Bài sau dùng l
 
 ---
 
-[Mục lục](../../README.md)
+[← Bài trước: Đo năng suất CRM và nhìn thấy cơ hội bán hàng](../../B2-crm/C05-do-nang-suat-crm/README.md) · [Mục lục](../../README.md)
 
 <sub>V3.1.B3.C01 · chạy trên Open Kiot bản [eddc26a5](https://github.com/hoanganh8389/open-kiot/tree/eddc26a5c2913b447e62a91cc75995603c2c21df) · cập nhật 2027-01-02 · dữ liệu mẫu, không phải khách thật</sub>

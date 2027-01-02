@@ -22,7 +22,7 @@ Trạng thái tính từ [bằng chứng](ai/evidence/): đổi câu lệnh sau 
 |---|---|---|---|---|
 | B2.C01 Gom khách hàng về một danh sách của doanh nghiệp | Đọc | Chưa thử | Chưa chạy trợ lý với câu lệnh này. | — |
 | B2.C02 Tiếp cận nhiều khách hơn mà không phải làm từng việc từ đầu | Đọc, soạn nháp | Chờ phát hành | [Đúng trên nhánh feat/mcp-doc, PR open-cake 80; chờ gộp và phát hành.](ai/evidence/B2.C02.json) | — |
-| B2.C03 Không bỏ sót tin nhắn, không quên lịch hẹn | Đọc | Chưa thử | Việc chăm sóc có hạn và người phụ trách chưa có trong phần mềm. | Việc chăm sóc có hạn và người phụ trách chưa có trong phần mềm. |
+| B2.C03 Không bỏ sót tin nhắn, không quên lịch hẹn | Đọc | Chưa thử | Phần mềm chưa có giờ hẹn và nhắc hẹn. | Phần mềm chưa có giờ hẹn và nhắc hẹn. |
 | B2.C04 Chăm đúng khách, đúng lúc để họ quay lại | Đọc, soạn nháp | Chưa thử | Chưa nối được khách ở Open Cake với đơn bán ở Open Kiot. | Chưa nối được khách ở Open Cake với đơn bán ở Open Kiot. |
 | B2.C05 Đo năng suất CRM và nhìn thấy cơ hội bán hàng | Đọc | Chưa thử | Chưa chạy trợ lý với câu lệnh này. | — |
 | B3.C01 Tự bán được đơn hàng đầu tiên | Đọc | Chờ phát hành | [Đúng trên nhánh feat/mcp-doc, PR open-kiot 354; chờ gộp và phát hành.](ai/evidence/B3.C01.json) | — |

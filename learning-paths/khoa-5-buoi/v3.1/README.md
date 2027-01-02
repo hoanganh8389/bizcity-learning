@@ -51,12 +51,12 @@ Bản này đang được soạn. Muốn học đủ 26 bài ngay, mở [khóa V
 
 90 phút · Open Kế Toán và phiếu mẫu
 
-1. Làm sao để doanh nghiệp có hồ sơ tài chính đáng tin? (đang soạn)
+1. [Làm sao để doanh nghiệp có hồ sơ tài chính đáng tin?](B5-tai-chinh/C01-ho-so-tai-chinh-dang-tin/README.md)
 2. [Dòng tiền và vốn của tôi đang nằm ở đâu?](B5-tai-chinh/C02-dong-tien-va-von-o-dau/README.md)
 3. Thu hồi tiền của mình trước khi tìm vốn mới (đang soạn)
 4. Làm thế nào để cùng số vốn quay vòng hiệu quả hơn? (đang soạn)
-5. Tôi có những cách huy động vốn nào? (đang soạn)
-6. Tận dụng nguồn vốn để doanh nghiệp mạnh hơn (đang soạn)
+5. [Tôi có những cách huy động vốn nào?](B5-tai-chinh/C05-cach-huy-dong-von/README.md)
+6. [Tận dụng nguồn vốn để doanh nghiệp mạnh hơn](B5-tai-chinh/C06-tan-dung-nguon-von/README.md)
 
 ---
 

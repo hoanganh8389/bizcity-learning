@@ -27,7 +27,7 @@ Bạn có 1 mẫu tin lưu trong phần mềm, 3 tin đang chờ bạn duyệt c
 
 Ở cột biểu tượng bên trái, bấm **Danh bạ** (tấm thẻ), rồi bấm nhãn **Đang hỏi** ở hàng nhãn ngay trên danh sách. Nhìn nhãn dưới tên từng khách: ai có thêm nhãn **Từ chối nhận tin** thì bỏ qua.
 
-![Danh bạ lọc nhãn Đang hỏi còn 4 liên hệ, Anh Bình có thêm nhãn Từ chối nhận tin](evidence/20270102T112044Z-chinh/01-loc-nhom.png)
+![Danh bạ lọc nhãn Đang hỏi còn 4 liên hệ, Anh Bình có thêm nhãn Từ chối nhận tin](evidence/20270102T142051Z-chinh/01-loc-nhom.png)
 
 **Bạn sẽ thấy:** Danh sách còn **4 liên hệ**. Anh Bình có nhãn **Từ chối nhận tin**, vậy bạn soạn cho 3 người: Anh Khoa, chị Hương, chị An.
 
@@ -43,7 +43,7 @@ Gõ lại từ đầu cho **Nguyễn Thu Hương** (tin “Còn size M không sh
 
 Xong thì xóa chữ trong cả ba ô soạn (bấm vào ô, **Ctrl + A**, rồi **Delete**) để cách mới cũng bắt đầu từ ô trống.
 
-![Tin viết tay từ đầu cho Anh Khoa nằm trong ô soạn, chưa gửi](evidence/20270102T112044Z-chinh/02-cach-cu.png)
+![Tin viết tay từ đầu cho Anh Khoa nằm trong ô soạn, chưa gửi](evidence/20270102T142051Z-chinh/02-cach-cu.png)
 
 **Bạn sẽ thấy:** Mỗi khách có một tin nằm trong ô soạn. Chưa tin nào thành bong bóng trong khung chat, nghĩa là chưa gửi.
 
@@ -56,7 +56,7 @@ Bấm **Cài đặt** (bánh răng), kéo xuống mục **Danh mục nhỏ**, b�
 
 Gõ nguyên chữ `{ten_khach}` kể cả hai dấu ngoặc nhọn. Ô **Phím tắt** để trống. Bấm **Lưu**.
 
-![Danh mục Tin nhắn nhanh có một mẫu cho khách đang hỏi](evidence/20270102T112044Z-chinh/03-mau.png)
+![Danh mục Tin nhắn nhanh có một mẫu cho khách đang hỏi](evidence/20270102T142051Z-chinh/03-mau.png)
 
 **Bạn sẽ thấy:** Danh sách có dòng **Mẫu 1 - Khách đang hỏi**. Mẫu này viết một lần, lần sau dùng lại.
 
@@ -66,7 +66,7 @@ Bấm **Hộp thư**, bấm tin của **Chị An**, bấm nút **tia sét** cạ
 
 Đọc lại từng tin. Ở tin của Anh Khoa, xóa phần ` - sỉ HN` cho đúng cách gọi.
 
-![Mẫu đã chèn vào ô soạn của Chị An, tên khách được điền sẵn, chưa gửi](evidence/20270102T112044Z-chinh/04-cach-moi.png)
+![Mẫu đã chèn vào ô soạn của Chị An, tên khách được điền sẵn, chưa gửi](evidence/20270102T142051Z-chinh/04-cach-moi.png)
 
 **Bạn sẽ thấy:** Phần mềm tự thay `{ten_khach}` bằng tên khách. Tin nằm yên trong ô soạn, bấm sang khách khác rồi quay lại vẫn còn.
 
@@ -76,7 +76,7 @@ Mở phiếu. Ở hai cột **Cách cũ** và **Cách mới**, đọc lại tin 
 
 Ở dòng **Số phút bạn bấm giờ**, lần này gõ `6` cho cách cũ và `4` cho cách mới để thử công thức. Đó là số ví dụ, không phải kết quả đo được; số phút thật của bạn điền ở phần **Đến lượt bạn**. Năng suất là số hồ sơ đúng làm được trong một phút, tức số hồ sơ đúng ÷ số phút. Hệ số = năng suất cách mới ÷ năng suất cách cũ.
 
-![Phiếu với số phút ví dụ 6 và 4: cả hai cách đúng 3 hồ sơ, hệ số 1,5](evidence/20270102T112044Z-chinh/05-result.png)
+![Phiếu với số phút ví dụ 6 và 4: cả hai cách đúng 3 hồ sơ, hệ số 1,5](evidence/20270102T142051Z-chinh/05-result.png)
 
 **Bạn sẽ thấy:** Với số ví dụ: cách cũ 3 ÷ 6 = **0,5**, cách mới 3 ÷ 4 = **0,75**, hệ số **1,5**.
 
@@ -99,7 +99,7 @@ Mở phiếu. Ở hai cột **Cách cũ** và **Cách mới**, đọc lại tin 
 
 Trên phiếu, gõ thêm `Đ` vào cột **Cách mới** ở dòng Anh Bình, như thể bạn vừa soạn luôn cho anh ấy trong cùng 4 phút.
 
-![Soạn nhanh cho cả Anh Bình đã từ chối, phiếu báo Sai và không tính hồ sơ đó](evidence/20270102T112044Z-chinh/06-nhan-nguoi-tu-choi.png)
+![Soạn nhanh cho cả Anh Bình đã từ chối, phiếu báo Sai và không tính hồ sơ đó](evidence/20270102T142051Z-chinh/06-nhan-nguoi-tu-choi.png)
 
 **Điều đúng phải xảy ra:** Dòng Anh Bình báo **Sai: khách đã từ chối**. Số hồ sơ đúng vẫn là 3, năng suất vẫn là 0,75, còn ô hệ số báo **Sửa lỗi trước**. Soạn 4 tin trong 4 phút không được tính thành 4 hồ sơ. Xóa chữ `Đ` để sửa.
 
@@ -147,6 +147,6 @@ Giữ **Mẫu 1** trong **Tin nhắn nhanh** và lưu phiếu kèm ngày đo. L�
 
 ---
 
-[Mục lục](../../README.md)
+[← Bài trước: Gom khách hàng về một danh sách của doanh nghiệp](../../B2-crm/C01-gom-khach-ve-mot-danh-sach/README.md) · [Mục lục](../../README.md) · [Bài sau →: Không bỏ sót tin nhắn, không quên lịch hẹn](../../B2-crm/C03-khong-bo-sot-tin-nhan/README.md)
 
-<sub>V3.1.B2.C02 · chạy trên Open Cake bản [d0a34f13](https://github.com/hoanganh8389/open-cake/tree/d0a34f13022d60b3a2a4dbbcefee4dfac3aa58dd) · cập nhật 2027-01-02 · dữ liệu mẫu, không phải khách thật</sub>
+<sub>V3.1.B2.C02 · chạy trên Open Cake bản [a4ee35f4](https://github.com/hoanganh8389/open-cake/tree/a4ee35f4eaf4c01142bc7c3fccafc042d9769b71) · cập nhật 2027-01-02 · dữ liệu mẫu, không phải khách thật</sub>

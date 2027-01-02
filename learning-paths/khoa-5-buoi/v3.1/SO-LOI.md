@@ -10,3 +10,8 @@ Mỗi lỗi gặp khi tự chạy bài một dòng, kể cả lỗi đã sửa. 
 | L31-03 | V3.1.B2.C02 | BUG | vừa | Open Cake: chỗ trống {ten_khach} lấy cả phần ghi chú trong tên khách. | Chỉ gọi tên khách. | Người học đọc lại từng lời nhắn trước khi dùng. | Còn mở |
 | L31-04 | V3.1.B2.C02 | UI_UX | vừa | Open Cake: bấm Enter trong ô soạn là gửi ngay. | Có cách xuống dòng dễ thấy, hoặc hỏi lại trước khi gửi. | Bài chỉ soạn nháp, không đặt con trỏ vào ô gửi. | Còn mở |
 | L31-05 | V3.1.B2.C02 | UI_UX | thấp | Open Cake: Hộp thư không lọc theo nhãn; Danh bạ hiện chữ “PHASE-011 Send Guard”. | Lọc được theo nhãn; không hiện mã nội bộ. | Bài lọc ở Danh bạ. | Còn mở |
+| L31-06 | V3.1.B5.C03 | BUG | vừa | Open Kế Toán v0.6.1: hoá đơn không có hạn bị màn Khoản công nợ tính quá hạn, còn ACC67, ACC67A, ACC67B xếp vào “Không có hạn nợ”. | Hai nơi hiểu hạn nợ như nhau. | Bài ghi hạn trên phiếu và không dùng báo cáo tuổi nợ. | Còn mở |
+| L31-07 | V3.1.B5.C01, V3.1.B5.C03 | UI_UX | thấp | Open Kế Toán v0.6.1: ở cửa sổ rộng 1440, nút Tìm kiếm đè lên thẻ lọc bên cạnh ở nhiều báo cáo. | Nút và thẻ lọc không đè nhau. | Bài chỉ rõ tên nút. | Còn mở |
+| L31-08 | V3.1.B2.C01 | UI_UX | vừa | Open Cake: logo đầu trang ghi “Open CRM”. | Ghi đúng tên Open Cake. | Lời bài chỉ dùng tên Open Cake. | Còn mở |
+| L31-09 | V3.1.B2.C04 | BUG | vừa | Open Cake: đổi bộ lọc Lần mua cuối sang “Chọn khoảng ngày” còn giữ ngày kết thúc cũ nên danh sách trống. | Đổi kiểu lọc thì xoá ngày cũ. | Bài dặn đổi cả hai ô ngày. | Còn mở |
+| L31-10 | V3.1.B2.C04 | BUG | cao | Open Cake: tin mời soạn tay mà không đánh dấu “Tin chào hàng” không bị chặn với khách đã từ chối (đọc từ mã, chưa gửi thử). | Khách đã từ chối thì hỏi lại trước khi gửi tin không đánh dấu. | Bài nói rõ giới hạn, chỉ lưu nháp. | Còn mở |
