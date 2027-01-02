@@ -1,0 +1,117 @@
+{
+ "title": "So hai cách quay vòng vốn",
+ "dau": [
+  1,
+  7
+ ],
+ "nhap": [
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "B6",
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C6"
+ ],
+ "rows": [
+  [
+   "Số của một tháng (tính tròn 30 ngày)",
+   "Bây giờ (đ)",
+   "Cách mới (đ)",
+   "Đọc ở đâu, hoặc định làm gì"
+  ],
+  [
+   "Bán được",
+   "",
+   "",
+   "Lãi gộp theo mặt hàng, ô Doanh thu thuần"
+  ],
+  [
+   "Giá vốn của hàng đã bán",
+   "",
+   "",
+   "Lãi gộp theo mặt hàng, ô Giá vốn"
+  ],
+  [
+   "Hàng trong kho",
+   "",
+   "",
+   "Cách mới: nhập ít hơn, nhập nhiều lần hơn"
+  ],
+  [
+   "Khách còn nợ",
+   "",
+   "",
+   "Cách mới: nhắc đúng hẹn, bớt bán chịu"
+  ],
+  [
+   "Mình nợ nhà cung cấp",
+   "",
+   "",
+   "Cách mới: xin trả chậm vài ngày"
+  ],
+  [
+   "Tiền bị giữ bao lâu",
+   "Bây giờ",
+   "Cách mới",
+   "Cách tính"
+  ],
+  [
+   "Số ngày hàng nằm trong kho",
+   "=IF(B3=0,0,ROUND(B4/B3*30,1))",
+   "=IF(C3=0,0,ROUND(C4/C3*30,1))",
+   "Hàng trong kho ÷ giá vốn × 30"
+  ],
+  [
+   "Số ngày chờ khách trả",
+   "=IF(B2=0,0,ROUND(B5/B2*30,1))",
+   "=IF(C2=0,0,ROUND(C5/C2*30,1))",
+   "Khách còn nợ ÷ bán được × 30"
+  ],
+  [
+   "Số ngày nhà cung cấp cho chờ",
+   "=IF(B3=0,0,ROUND(B6/B3*30,1))",
+   "=IF(C3=0,0,ROUND(C6/C3*30,1))",
+   "Mình nợ ÷ giá vốn × 30"
+  ],
+  [
+   "Tiền đi một vòng mất mấy ngày",
+   "=ROUND(B8+B9-B10,1)",
+   "=ROUND(C8+C9-C10,1)",
+   "Nằm kho + chờ khách − được chờ"
+  ],
+  [
+   "Một tháng quay được mấy vòng",
+   "=IF(B11<=0,0,ROUND(30/B11,2))",
+   "=IF(C11<=0,0,ROUND(30/C11,2))",
+   "30 ÷ số ngày một vòng"
+  ],
+  [
+   "Vốn đang quay vòng (đ)",
+   "=B4+B5-B6",
+   "=C4+C5-C6",
+   "Hàng + khách nợ − mình nợ"
+  ],
+  [
+   "Tiền được nhả ra (đ)",
+   "",
+   "=IF(COUNTIF(C2:C6,\"\")>0,0,B13-C13)",
+   "Vốn bây giờ − vốn theo cách mới"
+  ],
+  [
+   "Trong đó là tiền mình nợ thêm (đ)",
+   "",
+   "=MAX(C6-B6,0)",
+   "Phần này tới hạn phải trả"
+  ],
+  [
+   "Kết luận",
+   "",
+   "=IF(COUNTIF(B2:C6,\"\")>0,\"Chưa điền đủ\",IF(OR(C11<=0,B11<=0),\"Số chưa hợp lý, xem lại\",IF(C11>=B11,\"Chưa nhanh hơn\",IF(C2<B2,\"Nhanh hơn nhưng bán ít đi, cân lại\",\"Vốn quay nhanh hơn\"))))",
+   ""
+  ]
+ ]
+}

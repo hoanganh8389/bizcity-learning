@@ -1,0 +1,142 @@
+{
+ "app": null,
+ "phieu": true,
+ "fixture": "Phiếu năm cách có thêm 5.000.000đ và một khoản vay thử: 5.000.000đ, 5 tháng, lãi và phí 100.000đ mỗi tháng, tiền dư 1.500.000đ mỗi tháng. Số giả.",
+ "FE": "N/A",
+ "tra_loi": "Cửa hàng nhỏ thường có năm cách: giữ lại lãi, góp thêm, xin nhà cung cấp cho trả chậm, vay, và thu tiền khách đang nợ. Vay và trả chậm làm bạn nợ thêm; góp thêm làm vốn tăng nhưng phải chia quyền; thu nợ chỉ là lấy lại tiền của mình.",
+ "mo_ta": "Cần thêm 5 triệu nhập hàng: góp, vay, trả chậm hay thu nợ? So năm cách trên một phiếu, thử xem tháng nào cũng trả nổi không trước khi ký.",
+ "mo_dau": "Mối sỉ báo có lô hàng tốt, bạn còn thiếu 5 triệu. Người quen bảo góp chung, chỗ khác bảo vay đi, nhà cung cấp thì nói lấy hàng trước trả sau cũng được. Cách nào nghe cũng ổn cho tới ngày phải trả. Bài này đặt các cách cạnh nhau để bạn thấy mỗi cách đổi lấy điều gì.",
+ "claim": "Tôi biết mỗi cách có thêm vốn làm mình nợ thêm gì, và phải hỏi gì trước khi ký.",
+ "ket_qua": "Bạn có một phiếu so năm cách, hai cách đã chọn để tìm hiểu tiếp, phép thử mỗi tháng có trả nổi không, và danh sách giấy tờ còn thiếu.",
+ "cot_loi": [
+  "no-tang",
+  "moi-thang",
+  "con-lai"
+ ],
+ "chuan_bi": [
+  "Mở phiếu bằng Excel hoặc Google Trang tính. Bài này làm hoàn toàn trên phiếu, không cần mở phần mềm.",
+  "Số tiền, lãi và phí trong bài là **số mẫu để tập**, không phải giá ngoài thị trường. Khi làm thật, chép số từ giấy mà nơi cho vay hoặc nhà cung cấp đưa cho bạn.",
+  "Ô nào không thay đổi thì để trống."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Ghi ba cách mang tiền hoặc hàng từ ngoài vào",
+   "lam": "Ở bảng đầu, mỗi dòng gõ hai ô.\n\nDòng **2. Góp thêm**: **Tiền mặt** `5000000`, **Vốn của chủ** `5000000`.\n\nDòng **3. Trả chậm**: **Hàng trong kho** `5000000`, **Mình nợ người khác** `5000000`.\n\nDòng **4. Vay tiền**: **Tiền mặt** `5000000`, **Mình nợ người khác** `5000000`.",
+   "anh": "start",
+   "thay": "Cột **Kiểm** của ba dòng đều báo **Khớp**. Dòng 1 đã ghi sẵn số 0: lãi giữ lại vốn đang nằm trong cửa hàng, chỉ là bạn không rút ra.",
+   "neu_sai": "Báo **Lệch** nghĩa là có thêm tiền hoặc hàng mà chưa ghi nó từ đâu ra. Xem lại cột **Mình nợ người khác** và **Vốn của chủ**."
+  },
+  {
+   "tieu_de": "Ghi cách thu tiền khách nợ, rồi so",
+   "lam": "Dòng **5. Thu tiền khách đang nợ**: **Tiền mặt** `5000000`, **Khách nợ mình** `-5000000` (gõ cả dấu trừ). Rồi nhìn dòng **Mấy cách làm số này tăng lên**.",
+   "anh": "thu-no",
+   "thay": "Ba cách làm tiền mặt tăng, nhưng hai cách làm bạn nợ thêm, và chỉ một cách làm vốn của chủ tăng. Thu nợ làm tiền tăng mà vốn không tăng: tiền của bạn đổi chỗ thôi."
+  },
+  {
+   "tieu_de": "Đọc mỗi cách đổi lấy gì, chọn hai cách",
+   "lam": "Đọc bảng **Mỗi cách đổi lấy gì**. Gõ `x` vào ô **Chọn** của đúng hai cách bạn muốn tìm hiểu tiếp. Bài mẫu chọn **4. Vay tiền** và **5. Thu tiền khách đang nợ** để tập tính, không phải vì hai cách đó tốt hơn.",
+   "anh": "chon",
+   "thay": "Mỗi cách đã chọn có sẵn một câu ở cột **Phải hỏi trước**. Chép hai câu đó vào sổ của bạn."
+  },
+  {
+   "tieu_de": "Thử xem tháng nào cũng trả nổi không",
+   "lam": "Ở bảng **Nếu vay, thử trả xem sao**, gõ **Số tiền vay** `5000000`, **Trả trong mấy tháng** `5`, **Lãi và phí mỗi tháng** `100000`, **Tiền dư mỗi tháng của cửa hàng** `1500000`.",
+   "anh": "thu-tra",
+   "thay": "**Mỗi tháng phải trả** 1.100.000đ, **Tổng lãi và phí** 500.000đ, **Còn lại sau khi trả nợ** 400.000đ. Ô cuối ghi **Trả được mỗi tháng**. Tiền dư ở đây là tiền mặt còn lại sau mọi khoản chi, không phải lãi trên sổ: lãi mà khách chưa trả thì không đem trả nợ được."
+  },
+  {
+   "tieu_de": "Soát hồ sơ trước khi đi hỏi",
+   "lam": "Ở bảng **Hồ sơ để đi hỏi**, gõ `x` vào thứ bạn đã có. Bài mẫu có ba thứ: bảy số của tháng, danh sách khách nợ, giấy đăng ký kinh doanh.",
+   "anh": "check",
+   "thay": "Kết luận: **Đã chọn 2 cách, còn thiếu 2 thứ**. Hai thứ thiếu là kế hoạch dùng tiền, làm ở bài sau, và bản thoả thuận phải xin về đọc trước khi ký."
+  }
+ ],
+ "expected": [
+  {
+   "id": "tien-tang",
+   "nhan": "Số cách làm tiền mặt tăng",
+   "value": 3,
+   "unit": "cách"
+  },
+  {
+   "id": "no-tang",
+   "nhan": "Số cách làm mình nợ thêm",
+   "value": 2,
+   "unit": "cách"
+  },
+  {
+   "id": "von-tang",
+   "nhan": "Số cách làm vốn của chủ tăng",
+   "value": 1,
+   "unit": "cách"
+  },
+  {
+   "id": "moi-thang",
+   "nhan": "Mỗi tháng phải trả nếu vay (số mẫu)",
+   "value": 1100000,
+   "unit": "đ"
+  },
+  {
+   "id": "tong-phi",
+   "nhan": "Tổng lãi và phí (số mẫu)",
+   "value": 500000,
+   "unit": "đ"
+  },
+  {
+   "id": "con-lai",
+   "nhan": "Còn lại mỗi tháng sau khi trả nợ",
+   "value": 400000,
+   "unit": "đ"
+  },
+  {
+   "id": "tra-noi",
+   "nhan": "Trả nổi không",
+   "value": "Trả được mỗi tháng"
+  },
+  {
+   "id": "ket-luan",
+   "nhan": "Kết luận của phiếu",
+   "value": "Đã chọn 2 cách, còn thiếu 2 thứ"
+  }
+ ],
+ "ca_sai": {
+  "tieu_de": "chỉ tính theo tháng bán chạy",
+  "lam": "Tháng vắng khách, cửa hàng chỉ dư 800 nghìn. Đổi **Tiền dư mỗi tháng của cửa hàng** thành `800000`.",
+  "anh": "thang-e",
+  "thay": "**Còn lại sau khi trả nợ** xuống −300.000 và ô cuối ghi **Không đủ trả, đừng ký**. Khoản phải trả không giảm theo doanh số. Hãy thử bằng tháng bán chậm nhất của bạn, rồi mới thử tháng bình thường. Gõ lại `1500000` để sửa."
+ },
+ "tu_lam": {
+  "de": "Thử cách pha trộn (số mẫu): vay 3.000.000đ và chủ góp 2.000.000đ cùng lúc. Lưu một bản sao của phiếu rồi làm hai việc. (1) Ở dòng **4. Vay tiền** của bảng đầu, gõ đè: tiền mặt, mình nợ, vốn của chủ mỗi ô bao nhiêu thì cột Kiểm báo Khớp? (2) Vay 3.000.000đ trả trong 6 tháng, lãi và phí 80.000đ mỗi tháng, cửa hàng dư 500.000đ mỗi tháng: trả nổi không? Kéo ra 10 tháng, lãi và phí mỗi tháng vẫn vậy, thì sao?",
+  "dap_an": "(1) Tiền mặt 5.000.000, mình nợ 3.000.000, vốn của chủ 2.000.000: **Khớp**. (2) Trả trong 6 tháng: mỗi tháng 580.000đ, thiếu 80.000đ, **Không đủ trả**. Kéo ra 10 tháng: mỗi tháng 380.000đ, còn dư 120.000đ, nhưng tổng lãi và phí tăng từ 480.000đ lên 800.000đ. Trả nhẹ hơn mỗi tháng thì tốn hơn về tổng."
+ },
+ "giu_lai": "Phiếu so năm cách, hai câu phải hỏi trước, và danh sách giấy tờ còn thiếu. Bài cuối dùng số phải trả mỗi tháng để lập kế hoạch 30 ngày.",
+ "dieu_kien_dat": [
+  "Bốn dòng bạn tự điền đều báo Khớp.",
+  "Bạn nói được vì sao tiền vay và tiền góp không phải doanh thu, cũng không phải lãi.",
+  "Bạn đã thử trả nợ với cả tháng bán chậm, không chỉ tháng bán chạy.",
+  "Mỗi cách được chọn có ít nhất một câu phải hỏi trước."
+ ],
+ "luu_y": [
+  "Bài này giúp bạn so sánh và chuẩn bị câu hỏi, không khuyên bạn vay hay nhận góp vốn. Hồ sơ đủ cũng không có nghĩa là sẽ được duyệt.",
+  "Trước khi ký, nhờ người có chuyên môn đọc giúp: cách tính lãi, phí trả trước hạn, phạt trễ hạn, tài sản bảo đảm, quyền của người góp vốn. Phần thuế thì hỏi người làm kế toán.",
+  "Ai bắt đóng tiền trước mới cho vay, hoặc giục ký mà không đưa bản thoả thuận, thì dừng lại."
+ ],
+ "lop_phu": [
+  {
+   "hoi": "Nhận 5 triệu tiền vay, tháng này cửa hàng có lãi thêm 5 triệu không?",
+   "dap": "Không. Tiền vay vào két nhưng bạn nợ đúng chừng đó. Chỉ bán hàng có lời, sau khi trừ cả lãi vay và các chi phí khác, mới tạo ra lãi."
+  },
+  {
+   "hoi": "Tiền người khác góp có phải trả lại không?",
+   "dap": "Tuỳ thoả thuận. Góp vốn thường không có lịch trả hằng tháng như vay, nhưng người góp có quyền chia lời, tham gia quyết định và rút ra theo giấy đã ký. Ghi rõ từ đầu để khỏi khó nói về sau."
+  },
+  {
+   "hoi": "Phiếu tính lãi có giống nơi cho vay tính không?",
+   "dap": "Chưa chắc. Phiếu chia đều tiền gốc và dùng một số lãi, phí cố định mỗi tháng. Có nơi tính lãi trên số nợ còn lại nên tháng đầu trả nhiều, tháng sau ít dần. Hãy xin bảng trả nợ từng tháng, lấy tháng phải trả cao nhất mà thử."
+  }
+ ],
+ "ra_soat": {
+  "anh": true,
+  "loi_hua": true
+ }
+}

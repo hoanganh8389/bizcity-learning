@@ -1,0 +1,174 @@
+{
+ "app": "ketoan",
+ "phieu": true,
+ "fixture": "An Việt tháng 01/2027: góp 20.000.000đ, mua 100 cái × 100.000đ trả đủ, bán 60 cái × 150.000đ, khách trả 3.000.000đ",
+ "FE": 3,
+ "tra_loi": "Hồ sơ đáng tin là hồ sơ mà mỗi con số đều chỉ ra được nó lấy từ đâu, có giấy tờ nào đi kèm, và các số khớp với nhau. Cửa hàng nhỏ chỉ cần bắt đầu với bảy số của một tháng.",
+ "mo_ta": "Ai hỏi cửa hàng làm ăn ra sao, bạn đưa gì? Làm theo ảnh thật: gom bảy số của một tháng, mở hoá đơn gốc và kiểm các số có khớp nhau không.",
+ "mo_dau": "Có người ngỏ ý góp vốn và hỏi: “Tháng rồi cửa hàng làm ăn thế nào?” Bạn đọc một con số trong đầu, họ hỏi tiếp “số đó ở đâu ra?”, và bạn khựng lại. Bài này giúp bạn có câu trả lời bằng giấy: bảy con số, mỗi số chỉ được chỗ lấy, và số nào còn thiếu giấy tờ thì ghi rõ là thiếu.",
+ "claim": "Tôi có bộ bảy số của cửa hàng, số nào cũng chỉ ra được lấy từ đâu.",
+ "ket_qua": "Bạn có một phiếu bảy số của tháng 01/2027: bán 9.000.000đ, khách đã trả 3.000.000đ, lãi gộp 3.000.000đ, cùng ba phép kiểm đều khớp và danh sách giấy tờ còn thiếu.",
+ "cot_loi": [
+  "doanh-thu",
+  "thuc-thu",
+  "lai-gop"
+ ],
+ "chuan_bi": [
+  "Mở bản thử Open Kế Toán, đăng nhập bằng thông tin lớp học mà người phụ trách lớp đưa cho bạn: **đơn vị**, **email** và **mật khẩu**.",
+  "Bấm nút vàng **Chọn chi nhánh** ở trên cùng, chọn **An Việt - Cửa hàng 1**. Nút đổi thành **AV01** là đúng.",
+  "Mở phiếu bằng Excel hoặc Google Trang tính, để sẵn bên cạnh. Số từ phần mềm sang phiếu là bạn tự gõ tay.",
+  "Học ngay sau bài [Bán nhiều nhưng thực sự lãi bao nhiêu?](../../B4-ke-toan/C02-thuc-su-lai-bao-nhieu/README.md) thì nhắc người phụ trách lớp gỡ ba khoản chi mẫu của bài đó ra trước."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Xem bán được bao nhiêu, vốn của hàng đã bán bao nhiêu",
+   "lam": "Bấm **Báo cáo** ở trên cùng, bấm vào ô **Tìm báo cáo theo tên hoặc mã**, gõ `lãi gộp`, bấm **Lãi gộp theo mặt hàng**. Gõ `01/01/2027` vào ô ngày đầu, `31/01/2027` vào ô ngày cuối, rồi bấm **Tìm kiếm**.\n\nSang phiếu, gõ **Bán được** `9000000` và **Giá vốn** `6000000`.",
+   "anh": "start",
+   "thay": "**Doanh thu thuần** 9.000.000 là tiền bán 60 cái. **Giá vốn** 6.000.000 là tiền đã bỏ ra mua 60 cái đó.",
+   "neu_sai": "Các ô là 0 thì xem lại hai ô ngày và nút chi nhánh ở trên cùng."
+  },
+  {
+   "tieu_de": "Xem khách đã trả bao nhiêu, trong két còn bao nhiêu",
+   "lam": "Bấm **Báo cáo**, gõ `sổ quỹ` vào ô tìm, bấm **Sổ quỹ tiền mặt**. Kiểm hai ô ngày vẫn là cả tháng 01.\n\nSang phiếu, gõ **Tiền khách đã trả** `3000000` và **Tiền đang có** `13000000`.",
+   "anh": "so-quy",
+   "thay": "Dòng **BH0001**, cột **Thu**: 3.000.000 khách đã trả. Dòng **Số tồn cuối kỳ**: 13.000.000 đang có.",
+   "neu_sai": "Ra 11.000.000 là ba khoản chi mẫu của bài tính lãi còn nằm trong máy, nhờ người phụ trách gỡ ra."
+  },
+  {
+   "tieu_de": "Xem hàng nhập vào và hàng còn lại",
+   "lam": "Bấm **Báo cáo**, gõ `tổng hợp tồn kho` vào ô tìm, bấm **Tổng hợp tồn kho**. Nhìn cột **Nhập mua / khác** trước. Sau đó giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải, tới cột **Cuối kỳ**.\n\nSang phiếu, gõ **Hàng nhập trong tháng** `10000000` và **Hàng còn trong kho** `4000000`.",
+   "anh": "ton-kho",
+   "thay": "Dòng **Sản phẩm A**: nhập 100 cái, giá trị 10.000.000; cuối kỳ còn 40 cái, giá trị 4.000.000."
+  },
+  {
+   "tieu_de": "Xem ai nợ mình, mình nợ ai",
+   "lam": "Bấm **Báo cáo**, gõ `công nợ phải thu` vào ô tìm, bấm **Tổng hợp công nợ phải thu khách hàng**. Giữ **Shift** rồi lăn chuột để kéo tới cột **Số dư cuối kỳ**.\n\nLàm lại y như vậy với `công nợ phải trả`, báo cáo **Tổng hợp công nợ phải trả nhà cung cấp**.\n\nSang phiếu, gõ **Khách còn nợ** `6000000` và **Mình nợ người khác** `0`.",
+   "anh": "khach-no",
+   "thay": "Dòng **Khách mẫu Bình**, cột **Số dư cuối kỳ**, ô **Nợ**: 6.000.000. Bên báo cáo nhà cung cấp, hai ô **Số dư cuối kỳ** để trống, nghĩa là không còn nợ: 0đ."
+  },
+  {
+   "tieu_de": "Mở tờ hoá đơn nằm sau con số",
+   "lam": "Bấm lại thẻ **Sổ quỹ tiền mặt** ở hàng thẻ phía trên, rồi bấm vào dòng **BH0001**.",
+   "anh": "hoa-don",
+   "thay": "Hoá đơn **BH0001** mở ra: bán 60 cái × 150.000, **Tổng tiền** 9.000.000, **Đã thanh toán** 3.000.000. Một tờ này chứng minh được ba số trên phiếu: bán được, khách đã trả, và 6.000.000 khách còn nợ. Xem xong bấm dấu **×** để đóng, đừng bấm nút nào khác."
+  },
+  {
+   "tieu_de": "Kiểm các số và ghi chỗ còn thiếu",
+   "lam": "Trên phiếu, gõ **Đếm két được** `13000000` (bài mẫu cho là bạn vừa đếm két). Ở cột **Đã có (x)**, gõ `x` vào mọi dòng, trừ dòng **Khách còn nợ**: phần mềm ghi khách nợ 6 triệu, nhưng chưa có giấy hay tin nhắn nào khách xác nhận.",
+   "anh": "check",
+   "thay": "Ba dòng kiểm đều báo **Khớp**. **Lãi gộp** ra 3.000.000. Kết luận: **Số khớp, còn thiếu 1 giấy tờ**. Việc tiếp theo của bạn là nhờ khách nhắn một câu xác nhận số nợ."
+  }
+ ],
+ "expected": [
+  {
+   "id": "doanh-thu",
+   "nhan": "Bán được (doanh thu)",
+   "value": 9000000,
+   "unit": "đ"
+  },
+  {
+   "id": "gia-von",
+   "nhan": "Giá vốn của hàng đã bán",
+   "value": 6000000,
+   "unit": "đ"
+  },
+  {
+   "id": "thuc-thu",
+   "nhan": "Tiền khách đã trả",
+   "value": 3000000,
+   "unit": "đ"
+  },
+  {
+   "id": "khach-no",
+   "nhan": "Khách còn nợ",
+   "value": 6000000,
+   "unit": "đ"
+  },
+  {
+   "id": "ton",
+   "nhan": "Hàng còn trong kho",
+   "value": 4000000,
+   "unit": "đ"
+  },
+  {
+   "id": "minh-no",
+   "nhan": "Mình nợ người khác",
+   "value": 0,
+   "unit": "đ"
+  },
+  {
+   "id": "tien",
+   "nhan": "Tiền đang có",
+   "value": 13000000,
+   "unit": "đ"
+  },
+  {
+   "id": "nhap",
+   "nhan": "Hàng nhập trong tháng",
+   "value": 10000000,
+   "unit": "đ"
+  },
+  {
+   "id": "hoa-don",
+   "nhan": "Tổng tiền trên hoá đơn BH0001",
+   "value": 9000000,
+   "unit": "đ"
+  },
+  {
+   "id": "lai-gop",
+   "nhan": "Lãi gộp (chưa trừ chi phí)",
+   "value": 3000000,
+   "unit": "đ"
+  },
+  {
+   "id": "khop",
+   "nhan": "Số phép kiểm báo Khớp",
+   "value": 3,
+   "unit": "phép"
+  },
+  {
+   "id": "ket-luan",
+   "nhan": "Kết luận của phiếu",
+   "value": "Số khớp, còn thiếu 1 giấy tờ"
+  }
+ ],
+ "ca_sai": {
+  "tieu_de": "sửa một số cho đẹp",
+  "lam": "Trên phiếu, đổi **Bán được** thành `12000000`, như thể muốn khoe tháng này bán tốt hơn.",
+  "anh": "to-hong",
+  "thay": "Dòng kiểm **Khách còn nợ** báo **Lệch** ngay: bán 12 triệu, thu 3 triệu thì khách phải nợ 9 triệu, trong khi sổ nợ chỉ có 6 triệu. Kết luận đổi thành **Có chỗ lệch, tìm nguyên nhân**. Người đọc kỹ cũng tìm ra chỗ này bằng đúng phép trừ đó. Gõ lại `9000000` để sửa."
+ },
+ "tu_lam": {
+  "de": "Một cửa hàng khác, tháng đầu mở cửa (số mẫu): bán 12.000.000đ, giá vốn 8.000.000đ, khách đã trả 7.000.000đ, khách còn nợ 5.000.000đ, nhập hàng 9.000.000đ, hàng còn 1.000.000đ, mình nợ nhà cung cấp 2.000.000đ, sổ quỹ ghi còn 5.500.000đ. Đếm két chỉ có 5.200.000đ. Giấy tờ đã có đủ, trừ giấy xác nhận của nhà cung cấp. Lưu phiếu tháng 01/2027 lại, điền số mới vào một bản sao rồi trả lời: (1) phép kiểm nào lệch, lệch bao nhiêu; (2) có nên sửa số trên sổ thành 5.200.000 cho khớp không; (3) lãi gộp bao nhiêu?",
+  "dap_an": "(1) Dòng **Tiền đang có** báo **Lệch**: két thiếu 300.000đ so với sổ. Hai dòng kia **Khớp**: 12 − 7 = 5 triệu và 9 − 8 = 1 triệu. (2) Không. Hãy tìm khoản chi quên ghi hoặc lần thối nhầm tiền, lập đúng phiếu cho khoản đó; chưa tìm ra thì ghi rõ là đang lệch 300.000đ. (3) 12 − 8 = 4.000.000đ, chưa trừ chi phí. Kết luận của phiếu là **Có chỗ lệch, tìm nguyên nhân**."
+ },
+ "giu_lai": "Phiếu bảy số, ghi rõ tháng 01/2027, ngày lập và người lập. Cất cùng ảnh chụp hoặc bản in các báo cáo. Ba bài sau dùng lại đúng những số này.",
+ "dieu_kien_dat": [
+  "Bảy số đều đọc từ báo cáo, cùng tháng 01/2027, cùng một cửa hàng.",
+  "Ba phép kiểm đều báo Khớp, và bạn mở được hoá đơn gốc của ít nhất một số.",
+  "Giấy tờ nào chưa có thì phiếu ghi là thiếu, không đánh dấu x cho đủ."
+ ],
+ "luu_y": [
+  "Hồ sơ rõ ràng giúp người khác kiểm được số của bạn. Nó không phải giấy chứng nhận uy tín, cũng không bảo đảm ai sẽ góp vốn hay cho vay.",
+  "Lãi gộp 3.000.000đ chưa trừ tiền thuê, lương, điện và thuế. Khi ai hỏi “lãi bao nhiêu”, dùng phiếu tính lãi của bài [Bán nhiều nhưng thực sự lãi bao nhiêu?](../../B4-ke-toan/C02-thuc-su-lai-bao-nhieu/README.md).",
+  "Trước khi đưa hồ sơ cho người ngoài, che tên và số điện thoại khách. Hồ sơ nộp cho cơ quan thuế hay nơi cho vay thì hỏi người làm kế toán: họ có mẫu và yêu cầu riêng."
+ ],
+ "lop_phu": [
+  {
+   "hoi": "Vì sao không chép số ở trang Tổng quan cho nhanh?",
+   "dap": "Ở bản 0.6.1, phần mềm ghi giá vốn vào ngày cuối tháng. Xem Tổng quan trước ngày đó, ô Lợi nhuận chưa trừ giá vốn nên cao hơn thật. Đọc từ từng báo cáo và chọn đủ cả tháng thì số mới đúng, và bạn biết luôn số đó lấy ở đâu."
+  },
+  {
+   "hoi": "Ba phép kiểm này dùng cho tháng nào cũng được à?",
+   "dap": "Dùng thẳng được cho tháng đầu mở cửa hàng như trong bài. Từ tháng sau, đầu tháng đã có sẵn nợ và hàng, nên phải cộng thêm số đầu tháng: nợ đầu tháng + bán được − khách đã trả, và hàng đầu tháng + hàng nhập − giá vốn. Nếu có thuế, giảm giá hay trả hàng thì nhờ người làm kế toán xem cùng."
+  },
+  {
+   "hoi": "Chưa có giấy tờ cho số nào đó thì làm sao?",
+   "dap": "Cứ để trống dấu x và ghi việc cần làm. Hồ sơ nói thật là thiếu một tờ vẫn dùng được; hồ sơ ghi đủ mà hỏi tới không có mới mất lòng tin."
+  }
+ ],
+ "ra_soat": {
+  "anh": true,
+  "loi_hua": true
+ }
+}

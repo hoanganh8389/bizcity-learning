@@ -24,6 +24,16 @@ KT_PASSWORD='...' node learning-paths/khoa-5-buoi/v3.1/B4-ke-toan/C02-thuc-su-la
 
 Tiền mặt còn 11.000.000đ là đúng. Dạy xong, chạy lại với `go` thay cho `nap` để hủy ba phiếu chi, tiền mặt về 13.000.000đ cho các bài buổi 5. Muốn dạy lại bài này sau khi đã gỡ thì trả bản thử về dữ liệu ban đầu trước, vì phiếu đã hủy vẫn để lại dòng ghi âm trong báo cáo chi phí.
 
+## Bài B5.C03: hai khách mẫu đang nợ trong Open Kế Toán
+
+Chạy sau khi đã nạp dữ liệu An Việt:
+
+```bash
+KT_PASSWORD='...' node learning-paths/khoa-5-buoi/v3.1/B5-tai-chinh/C03-thu-hoi-tien-cua-minh/chuan-bi.mjs nap http://127.0.0.1:18088
+```
+
+Thấy “hai khách mẫu nợ 3000000” là xong. Chạy lại không tạo trùng; thay `nap` bằng `go` để hủy. Hai khách nằm ở chi nhánh AV02 nên các bài chọn AV01 không đổi số.
+
 ## Nối trợ lý AI chỉ đọc vào Open Kế Toán
 
 Đã chạy với Open Kế Toán v0.6.1 và Claude Code. Trợ lý khác chưa thử.

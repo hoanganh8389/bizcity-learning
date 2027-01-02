@@ -1,0 +1,185 @@
+{
+ "app": "ketoan",
+ "phieu": true,
+ "fixture": "An Việt tháng 01/2027: góp 20.000.000đ, mua 100 cái × 100.000đ trả đủ, bán 60 cái × 150.000đ, khách trả 3.000.000đ; cách mới trên phiếu: hàng còn 2.000.000đ, khách nợ 3.000.000đ, nợ nhà cung cấp 1.000.000đ",
+ "FE": 2,
+ "tra_loi": "Tiền bỏ ra mua hàng phải đợi bán xong rồi đợi khách trả mới quay về. Rút ngắn hai đoạn đợi đó thì cùng số vốn làm được nhiều vòng hơn, không cần bỏ thêm tiền.",
+ "mo_ta": "Bỏ tiền mua hàng, bao lâu thì tiền quay về? Lấy bốn số trong sổ, tính số ngày vốn bị giữ rồi so cách làm bây giờ với một cách làm mới.",
+ "mo_dau": "Bạn bỏ tiền nhập hàng từ đầu tháng. Hàng nằm trên kệ, bán xong khách lại hẹn vài tuần nữa trả. Tới lúc cần nhập lô mới thì tiền vẫn chưa về. Không phải bạn thiếu vốn, mà là vốn đi chậm. Bài này đo xem nó chậm ở đoạn nào, và nếu rút ngắn thì được gì.",
+ "claim": "Tôi biết một đồng vốn của mình đi mấy ngày mới về, và nên rút ngắn đoạn nào.",
+ "ket_qua": "Bạn có phiếu so hai cách: bây giờ tiền đi một vòng mất 40 ngày, theo cách mới còn 15 ngày, cùng danh sách ba việc phải làm để được như vậy.",
+ "cot_loi": [
+  "vong-cu",
+  "vong-moi",
+  "nha-ra"
+ ],
+ "chuan_bi": [
+  "Mở bản thử Open Kế Toán, đăng nhập bằng thông tin lớp học mà người phụ trách lớp đưa cho bạn: **đơn vị**, **email** và **mật khẩu**.",
+  "Bấm nút vàng **Chọn chi nhánh** ở trên cùng, chọn **An Việt - Cửa hàng 1**. Nút đổi thành **AV01** là đúng.",
+  "Mở phiếu bằng Excel hoặc Google Trang tính, để sẵn bên cạnh. Số từ phần mềm sang phiếu là bạn tự gõ tay.",
+  "Học ngay sau bài [Bán nhiều nhưng thực sự lãi bao nhiêu?](../../B4-ke-toan/C02-thuc-su-lai-bao-nhieu/README.md) thì nhắc người phụ trách lớp gỡ ba khoản chi mẫu của bài đó ra trước.",
+  "Số của cột **Bây giờ** đọc trong phần mềm. Cột **Cách mới** là tính thử trên phiếu, không đơn hàng nào được tạo."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Lấy tiền bán được và giá vốn",
+   "lam": "Bấm **Báo cáo** ở trên cùng, bấm vào ô **Tìm báo cáo theo tên hoặc mã**, gõ `lãi gộp`, bấm **Lãi gộp theo mặt hàng**. Gõ `01/01/2027` vào ô ngày đầu, `31/01/2027` vào ô ngày cuối, rồi bấm **Tìm kiếm**.",
+   "anh": "start",
+   "thay": "**Doanh thu thuần** 9.000.000 và **Giá vốn** 6.000.000. Gõ hai số này vào cột **Bây giờ** của phiếu.",
+   "neu_sai": "Các ô là 0 thì xem lại hai ô ngày và nút chi nhánh ở trên cùng."
+  },
+  {
+   "tieu_de": "Lấy số hàng còn nằm trong kho",
+   "lam": "Bấm **Báo cáo**, gõ `tổng hợp tồn kho` vào ô tìm, bấm **Tổng hợp tồn kho**. Kiểm hai ô ngày vẫn là cả tháng 01. Giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải, tới cột **Cuối kỳ**.",
+   "anh": "ton-kho",
+   "thay": "Dòng **Sản phẩm A**, cột **Cuối kỳ**: còn 40 cái, giá trị 4.000.000. Gõ `4000000` vào ô **Hàng trong kho**."
+  },
+  {
+   "tieu_de": "Lấy số khách còn nợ và số mình nợ",
+   "lam": "Bấm **Báo cáo**, gõ `công nợ phải thu` vào ô tìm, bấm **Tổng hợp công nợ phải thu khách hàng**. Giữ **Shift** rồi lăn chuột để kéo tới cột **Số dư cuối kỳ**.\n\nLàm lại y như vậy với `công nợ phải trả`, báo cáo **Tổng hợp công nợ phải trả nhà cung cấp**.",
+   "anh": "khach-no",
+   "thay": "**Khách mẫu Bình** còn nợ 6.000.000. Bên nhà cung cấp, hai ô **Số dư cuối kỳ** để trống, nghĩa là 0đ. Gõ `6000000` và `0` vào phiếu."
+  },
+  {
+   "tieu_de": "Đọc xem tiền chậm ở đoạn nào",
+   "lam": "Trên phiếu, nhìn cột **Bây giờ** của bảng **Tiền bị giữ bao lâu**.",
+   "anh": "bay-gio",
+   "thay": "Hàng nằm kho 20 ngày, chờ khách trả thêm 20 ngày, nhà cung cấp không cho chờ ngày nào. **Tiền đi một vòng** mất 40 ngày, nên một tháng chưa quay trọn được một vòng: 0,75."
+  },
+  {
+   "tieu_de": "Tính thử một cách làm mới",
+   "lam": "Ở cột **Cách mới**, giữ nguyên **Bán được** `9000000` và **Giá vốn** `6000000`. Đổi ba số: **Hàng trong kho** `2000000`, **Khách còn nợ** `3000000`, **Mình nợ nhà cung cấp** `1000000`.",
+   "anh": "cach-moi",
+   "thay": "Một vòng còn 15 ngày, một tháng quay được 2 vòng. Kết luận ghi **Vốn quay nhanh hơn**. Cột cuối nói mỗi số đổi được nhờ việc gì: nhập ít mà nhập nhiều lần, nhắc khách đúng hẹn, xin nhà cung cấp cho trả chậm."
+  },
+  {
+   "tieu_de": "Đọc đúng số tiền được nhả ra",
+   "lam": "Nhìn hai dòng **Tiền được nhả ra** và **Trong đó là tiền mình nợ thêm**. Viết xuống dưới phiếu một việc bạn sẽ làm trước trong tuần này.",
+   "anh": "check",
+   "thay": "Tiền được nhả ra 6.000.000đ: bớt nằm trong hàng 2 triệu, bớt nằm ở khách 3 triệu, và 1 triệu là tiền mình nợ nhà cung cấp thêm, tới hẹn phải trả. 6 triệu này là tiền về sớm hơn, không phải lãi."
+  }
+ ],
+ "expected": [
+  {
+   "id": "ban",
+   "nhan": "Bán được trong tháng",
+   "value": 9000000,
+   "unit": "đ"
+  },
+  {
+   "id": "gia-von",
+   "nhan": "Giá vốn của hàng đã bán",
+   "value": 6000000,
+   "unit": "đ"
+  },
+  {
+   "id": "ton",
+   "nhan": "Hàng trong kho",
+   "value": 4000000,
+   "unit": "đ"
+  },
+  {
+   "id": "khach-no",
+   "nhan": "Khách còn nợ",
+   "value": 6000000,
+   "unit": "đ"
+  },
+  {
+   "id": "minh-no",
+   "nhan": "Mình nợ nhà cung cấp",
+   "value": 0,
+   "unit": "đ"
+  },
+  {
+   "id": "ngay-kho",
+   "nhan": "Hàng nằm trong kho, bây giờ",
+   "value": 20,
+   "unit": "ngày"
+  },
+  {
+   "id": "ngay-khach",
+   "nhan": "Chờ khách trả, bây giờ",
+   "value": 20,
+   "unit": "ngày"
+  },
+  {
+   "id": "vong-cu",
+   "nhan": "Tiền đi một vòng, bây giờ",
+   "value": 40,
+   "unit": "ngày"
+  },
+  {
+   "id": "so-vong-cu",
+   "nhan": "Một tháng quay được, bây giờ",
+   "value": 0.75,
+   "unit": "vòng"
+  },
+  {
+   "id": "vong-moi",
+   "nhan": "Tiền đi một vòng, cách mới",
+   "value": 15,
+   "unit": "ngày"
+  },
+  {
+   "id": "so-vong-moi",
+   "nhan": "Một tháng quay được, cách mới",
+   "value": 2,
+   "unit": "vòng"
+  },
+  {
+   "id": "nha-ra",
+   "nhan": "Tiền được nhả ra",
+   "value": 6000000,
+   "unit": "đ"
+  },
+  {
+   "id": "no-them",
+   "nhan": "Trong đó là tiền mình nợ thêm",
+   "value": 1000000,
+   "unit": "đ"
+  }
+ ],
+ "ca_sai": {
+  "tieu_de": "cắt hàng quá tay, bán hụt",
+  "lam": "Giả sử nhập ít quá nên nhiều lúc hết hàng để bán. Ở cột **Cách mới**, đổi **Bán được** thành `6000000` và **Giá vốn** thành `4000000`.",
+  "anh": "ban-hut",
+  "thay": "Một vòng vẫn nhanh hơn bây giờ: 22,5 ngày so với 40. Nhưng kết luận nhắc **Nhanh hơn nhưng bán ít đi, cân lại**: lãi gộp tụt từ 3.000.000 còn 2.000.000. Quay nhanh mà mất khách thì không phải cách hay. Gõ lại `9000000` và `6000000` để sửa."
+ },
+ "tu_lam": {
+  "de": "Một cửa hàng khác (số mẫu, một tháng): bán 12.000.000đ, giá vốn 8.000.000đ, hàng trong kho 8.000.000đ, khách nợ 4.000.000đ, mình nợ nhà cung cấp 2.000.000đ. Cách mới: dọn bớt hàng bán chậm để kho còn 4.000.000đ, các số khác giữ nguyên. Đoán trước: tiền chậm nhất ở đoạn nào? Rồi điền vào một bản sao của phiếu và trả lời: (1) bây giờ một vòng mấy ngày; (2) cách mới một vòng mấy ngày; (3) nhả ra bao nhiêu tiền, trong đó bao nhiêu là nợ thêm?",
+  "dap_an": "Chậm nhất là hàng nằm kho: 30 ngày. (1) 30 + 10 − 7,5 = 32,5 ngày. (2) 15 + 10 − 7,5 = 17,5 ngày. (3) Nhả ra 4.000.000đ, không có đồng nào là nợ thêm. Kết luận: **Vốn quay nhanh hơn**."
+ },
+ "giu_lai": "Phiếu so hai cách và một việc bạn chọn làm trước. Cuối tháng sau lấy số mới điền vào cột **Bây giờ** để xem vòng tiền có ngắn lại thật không.",
+ "dieu_kien_dat": [
+  "Năm số của cột Bây giờ đều đọc từ báo cáo, cùng tháng 01/2027, cùng một cửa hàng.",
+  "Bạn chỉ ra được tiền đang chậm ở đoạn nào: nằm trong kho hay ở chỗ khách.",
+  "Bạn nói được vì sao 6 triệu được nhả ra không phải là lãi, và vì sao 1 triệu trong đó phải trả lại."
+ ],
+ "luu_y": [
+  "Cột Cách mới là giả định. Hàng chỉ vơi khi có người mua, khách chỉ trả sớm khi họ đồng ý.",
+  "Đừng bán dưới giá vốn chỉ để dọn kho cho nhanh. Tiền về sớm nhưng mỗi cái bán ra là một lần lỗ.",
+  "Xin trả chậm thì nhớ hỏi: giá có cao hơn không, trễ hẹn thì sao. Trả nhà cung cấp trễ mà không xin trước dễ mất nguồn hàng."
+ ],
+ "lop_phu": [
+  {
+   "hoi": "Vòng quay vốn bao nhiêu là tốt?",
+   "dap": "Không có con số chung cho mọi cửa hàng. Hàng tươi quay vài ngày một vòng, đồ nội thất có thể mất vài tháng. Cách dễ dùng nhất là so với chính mình tháng trước."
+  },
+  {
+   "hoi": "Quay hai vòng thì lãi có gấp đôi không?",
+   "dap": "Không tự nhiên gấp đôi. Vốn quay nhanh giúp bạn có tiền nhập hàng sớm hơn, nhưng muốn lãi thêm thì vẫn phải bán thêm được hàng với giá có lời."
+  },
+  {
+   "hoi": "Sao tính tròn 30 ngày mà không phải 31?",
+   "dap": "Để dễ so các tháng với nhau. Tính đúng 31 ngày thì số ngày nhích lên một chút, còn cách nào nhanh hơn thì vẫn vậy. Điều cần giữ là hai cột tính cùng một kiểu."
+  },
+  {
+   "hoi": "Phép tính này có chính xác không?",
+   "dap": "Đây là cách ước lượng từ số cuối tháng. Cửa hàng có mùa cao điểm hoặc số cuối tháng khác hẳn giữa tháng thì nên lấy trung bình đầu và cuối tháng. Cần số dùng để báo cáo thì hỏi người làm kế toán."
+  }
+ ],
+ "ra_soat": {
+  "anh": true,
+  "loi_hua": true
+ }
+}
