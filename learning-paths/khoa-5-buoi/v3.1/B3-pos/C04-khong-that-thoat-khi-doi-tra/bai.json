@@ -17,7 +17,7 @@
  "steps": [
   {
    "tieu_de": "Bán đơn gốc",
-   "lam": "Bán 2 cái `SP-A`, nhấn **F7**, ô **Khách đưa** gõ `300000`, bấm **Xác nhận (Enter)**. Ghi số đơn, rồi bấm **Bán đơn mới (Enter)**.\n\nXem kho ở **Kho**, **Báo cáo tồn kho**. Xem két ở **Tổng quan**, **Ca bán**. Lúc này kho còn 98 cái, **Két phải có** 800.000đ. Ghi hai số này vào phiếu.",
+   "lam": "Bán 2 cái `SP-A`, nhấn **F7**, ô **Khách đưa** gõ `300000`, bấm **Xác nhận (Enter)**. Ghi số đơn, rồi bấm **Bán đơn mới (Enter)**.\n\nBấm **Kho**, chọn **Báo cáo tồn kho**: dòng `SP-A`, cột **Số lượng (ĐVT nhỏ nhất)** là 98. Bấm **Tổng quan**, chọn **Ca bán**: ô **Két phải có** là 800.000. Ghi hai số này vào phiếu.",
    "anh": "start",
    "thay": "Hộp **Đã chốt đơn** ghi **Tổng** 300.000. Đây là đơn gốc, mọi việc trả hàng đều dựa vào nó."
   },
@@ -63,7 +63,7 @@
  ],
  "ca_sai": {
   "tieu_de": "trả nhiều hơn số còn được trả",
-  "lam": "Mở lại đơn vừa rồi, bấm **Hoàn hàng**. Khách chỉ còn giữ 1 cái, nhưng bạn gõ `2` rồi bấm sang ô **Lý do**. Xem xong bấm **Huỷ (Esc)**.",
+  "lam": "Bấm **Tổng quan**, chọn **Đơn hàng**. Hộp đơn cũ thường còn mở sẵn; nếu không thì bấm vào số đơn. Rồi bấm **Hoàn hàng**. Khách chỉ còn giữ 1 cái, nhưng bạn gõ `2` rồi bấm sang ô **Lý do**. Xem xong bấm **Huỷ (Esc)**.",
   "anh": "hoan-qua",
   "thay": "Ô số lượng tự hạ từ 2 xuống **1**, bên dưới có câu “Chỉ còn trả được 1, đã lấy 1.”, **Tiền hoàn** và **Trả khách** chỉ còn 150.000. Không có phiếu hoàn thứ hai nào được tạo."
  },

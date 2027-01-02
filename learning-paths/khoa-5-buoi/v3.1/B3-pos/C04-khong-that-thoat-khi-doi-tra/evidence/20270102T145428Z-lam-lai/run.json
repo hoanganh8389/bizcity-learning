@@ -1,5 +1,5 @@
 {
-  "run_id": "20270102T141528Z-lam-lai",
+  "run_id": "20270102T145428Z-lam-lai",
   "chapter_id": "V3.1.B3.C04",
   "kind": "lam-lai",
   "curriculum_version": "V3.1",
@@ -11,8 +11,8 @@
   },
   "fixture": "An Việt: SP-A giá 150.000đ, tồn 100, quầy Q1, tài khoản quản lý cửa hàng",
   "phieu_sha": "d8a075d180a2ba8b92fa6fa6b557ddca8ade88c48d6a22231e86f5cb59ad68a2",
-  "kich_ban_sha": "361023a37b8ca9b9384913f9fb80f47bfbf0dfddf3c43de14eab6db1a035c040",
-  "started_at": "2027-01-02T14:15:28.505Z",
+  "kich_ban_sha": "d7c996b69d93c1771ae01886f2d66b5d245d1471d43963f98e51c5349b335a1b",
+  "started_at": "2027-01-02T14:54:28.420Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "viewport": "1440x900",
   "expected": [
@@ -87,7 +87,7 @@
   ],
   "shots": [
     {
-      "id": "20270102T141528Z-lam-lai/06-check.png",
+      "id": "20270102T145428Z-lam-lai/06-check.png",
       "step": 6,
       "file": "06-check.png",
       "sha256": "37c4d80ab09a5542cbfc08e28677e64bb5371e248bda13ed203f8a799262ac89",
@@ -97,21 +97,21 @@
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T14:16:50.216Z",
+      "at": "2027-01-02T14:55:25.046Z",
       "alt": "Phiếu so ba dòng: tiền trả khách, hàng trong kho, tiền trong két đều Khớp"
     },
     {
-      "id": "20270102T141528Z-lam-lai/07-hoan-qua.png",
+      "id": "20270102T145428Z-lam-lai/07-hoan-qua.png",
       "step": "ca-sai",
       "file": "07-hoan-qua.png",
-      "sha256": "a8d8004d29b14dd783fe204174210d34e852efc96538d61b44d9b91ce727452f",
-      "raw_sha256": "4c53d610e4ab598fcdf46b349ddce21b9a917619d052b6389f591451f5c3c1b5",
+      "sha256": "ec7fd2248ea64271eb4d78c7179b20045539c31e3c7b95b7d95e6a6947c9f319",
+      "raw_sha256": "8884e7a2e5c855e515fb1e94441a52955847c642f21746708d17b60206345b34",
       "phien": "ca sai",
       "khoanh": true,
       "source_kind": "APP_UI",
       "scope": "LAB",
-      "route": "#/hoan-hang?don=HD-2027-0001&ma=kiot.sale%3A01MBBC71WTRYBJH7014S95ZZ62",
-      "at": "2027-01-02T14:18:01.027Z",
+      "route": "#/hoan-hang?don=HD-2027-0001&ma=kiot.sale%3A01MBBECTG2PNDZZPWM1TQ4QRRY",
+      "at": "2027-01-02T14:56:02.043Z",
       "alt": "Gõ trả 2 cái khi chỉ còn 1 cái trả được: phần mềm hạ xuống 1 và báo Chỉ còn trả được 1"
     }
   ],
@@ -133,6 +133,6 @@
   },
   "ghi_chu": [],
   "result": "PASS",
-  "ended_at": "2027-01-02T14:18:16.752Z",
-  "elapsed_sec": 168
+  "ended_at": "2027-01-02T14:56:09.244Z",
+  "elapsed_sec": 101
 }

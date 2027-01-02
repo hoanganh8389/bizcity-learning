@@ -27,9 +27,9 @@ Bạn có một phiếu hoàn 150.000đ gắn với đơn gốc, kho tăng lại
 
 Bán 2 cái `SP-A`, nhấn **F7**, ô **Khách đưa** gõ `300000`, bấm **Xác nhận (Enter)**. Ghi số đơn, rồi bấm **Bán đơn mới (Enter)**.
 
-Xem kho ở **Kho**, **Báo cáo tồn kho**. Xem két ở **Tổng quan**, **Ca bán**. Lúc này kho còn 98 cái, **Két phải có** 800.000đ. Ghi hai số này vào phiếu.
+Bấm **Kho**, chọn **Báo cáo tồn kho**: dòng `SP-A`, cột **Số lượng (ĐVT nhỏ nhất)** là 98. Bấm **Tổng quan**, chọn **Ca bán**: ô **Két phải có** là 800.000. Ghi hai số này vào phiếu.
 
-![Đơn gốc bán 2 Sản phẩm A, tổng 300.000 đồng](evidence/20270102T141318Z-chinh/01-start.png)
+![Đơn gốc bán 2 Sản phẩm A, tổng 300.000 đồng](evidence/20270102T145241Z-chinh/01-start.png)
 
 **Bạn sẽ thấy:** Hộp **Đã chốt đơn** ghi **Tổng** 300.000. Đây là đơn gốc, mọi việc trả hàng đều dựa vào nó.
 
@@ -39,7 +39,7 @@ Bấm **Tổng quan**, chọn **Đơn hàng**, bấm vào số đơn, rồi bấ
 
 Nhìn lại số lượng và số tiền, rồi bấm **Xác nhận hoàn**.
 
-![Hộp hoàn hàng: trả 1 cái, trả khách 150.000 đồng](evidence/20270102T141318Z-chinh/02-hoan-mot.png)
+![Hộp hoàn hàng: trả 1 cái, trả khách 150.000 đồng](evidence/20270102T145241Z-chinh/02-hoan-mot.png)
 
 **Bạn sẽ thấy:** Trước khi xác nhận, **Trả khách** tự ra 150.000, đúng giá một cái. Xác nhận xong, hộp báo số phiếu bắt đầu bằng `TH-`. Ghi số phiếu, bấm **Đóng**.
 
@@ -49,7 +49,7 @@ Nhìn lại số lượng và số tiền, rồi bấm **Xác nhận hoàn**.
 
 Bấm **Kho**, chọn **Thẻ kho chi tiết**. Gõ `SP-A` vào **Tìm mã hàng** rồi bấm **Sản phẩm A**.
 
-![Thẻ kho: phiếu hoàn nhập lại 1 cái, tồn 99](evidence/20270102T141318Z-chinh/03-kho.png)
+![Thẻ kho: phiếu hoàn nhập lại 1 cái, tồn 99](evidence/20270102T145241Z-chinh/03-kho.png)
 
 **Bạn sẽ thấy:** Dòng **Nhập lại (hoàn)** mang số phiếu vừa ghi, nhập 1 cái, tồn lên 99.
 
@@ -57,7 +57,7 @@ Bấm **Kho**, chọn **Thẻ kho chi tiết**. Gõ `SP-A` vào **Tìm mã hàng
 
 Bấm **Tổng quan**, chọn **Ca bán**.
 
-![Ca bán: tiền mặt hoàn 150.000, két phải có 650.000](evidence/20270102T141318Z-chinh/04-ket.png)
+![Ca bán: tiền mặt hoàn 150.000, két phải có 650.000](evidence/20270102T145241Z-chinh/04-ket.png)
 
 **Bạn sẽ thấy:** **Tiền mặt hoàn (1 phiếu)** là 150.000. **Két phải có** từ 800.000 xuống 650.000. Ô **Doanh thu** ở màn này vẫn ghi 300.000 vì chưa trừ hàng trả lại, bước sau mới là số đã trừ.
 
@@ -65,7 +65,7 @@ Bấm **Tổng quan**, chọn **Ca bán**.
 
 Bấm **Tổng quan**, rồi chọn dòng **Tổng quan**. Để khoảng ngày là **Hôm nay**.
 
-![Tổng quan: trừ hàng trả lại 150.000, tổng doanh thu còn 150.000](evidence/20270102T141318Z-chinh/05-doanh-thu.png)
+![Tổng quan: trừ hàng trả lại 150.000, tổng doanh thu còn 150.000](evidence/20270102T145241Z-chinh/05-doanh-thu.png)
 
 **Bạn sẽ thấy:** **Trừ hàng trả lại (1 phiếu)** là −150.000, **Tổng doanh thu** còn 150.000. Đây mới là tiền hàng bán được thật. Hôm nay có đơn khác thì tổng lớn hơn, nhưng dòng trừ vẫn phải có.
 
@@ -73,7 +73,7 @@ Bấm **Tổng quan**, rồi chọn dòng **Tổng quan**. Để khoảng ngày 
 
 Điền giá `150000`, số đã bán `2`, số khách trả `1`, số kho và số tiền két **trước** khi trả. Sau đó điền ba số phần mềm vừa ghi: tiền trả khách, kho, két.
 
-![Phiếu so ba dòng: tiền trả khách, hàng trong kho, tiền trong két đều Khớp](evidence/20270102T141318Z-chinh/06-check.png)
+![Phiếu so ba dòng: tiền trả khách, hàng trong kho, tiền trong két đều Khớp](evidence/20270102T145241Z-chinh/06-check.png)
 
 **Bạn sẽ thấy:** Ba dòng đều báo **Khớp**, **Kết quả** ghi **Đúng cả ba**.
 
@@ -90,9 +90,9 @@ Bấm **Tổng quan**, rồi chọn dòng **Tổng quan**. Để khoảng ngày 
 
 ## Thử làm sai: trả nhiều hơn số còn được trả
 
-Mở lại đơn vừa rồi, bấm **Hoàn hàng**. Khách chỉ còn giữ 1 cái, nhưng bạn gõ `2` rồi bấm sang ô **Lý do**. Xem xong bấm **Huỷ (Esc)**.
+Bấm **Tổng quan**, chọn **Đơn hàng**. Hộp đơn cũ thường còn mở sẵn; nếu không thì bấm vào số đơn. Rồi bấm **Hoàn hàng**. Khách chỉ còn giữ 1 cái, nhưng bạn gõ `2` rồi bấm sang ô **Lý do**. Xem xong bấm **Huỷ (Esc)**.
 
-![Gõ trả 2 cái khi chỉ còn 1 cái trả được: phần mềm hạ xuống 1 và báo Chỉ còn trả được 1](evidence/20270102T141318Z-chinh/07-hoan-qua.png)
+![Gõ trả 2 cái khi chỉ còn 1 cái trả được: phần mềm hạ xuống 1 và báo Chỉ còn trả được 1](evidence/20270102T145241Z-chinh/07-hoan-qua.png)
 
 **Điều đúng phải xảy ra:** Ô số lượng tự hạ từ 2 xuống **1**, bên dưới có câu “Chỉ còn trả được 1, đã lấy 1.”, **Tiền hoàn** và **Trả khách** chỉ còn 150.000. Không có phiếu hoàn thứ hai nào được tạo.
 
