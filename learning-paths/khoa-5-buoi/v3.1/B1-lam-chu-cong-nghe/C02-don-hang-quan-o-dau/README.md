@@ -34,7 +34,7 @@ Trên thanh đầu trang, bấm **Tổng quan**, chọn **Đơn hàng**. Ô **K�
 
 ### 2. Tìm đơn bằng số điện thoại
 
-Ngay dưới tên cột **SĐT** có một ô nhỏ. Gõ `0900000001` vào đó.
+Ngay dưới tên cột **SĐT** có một ô nhỏ. Gõ đủ `0900000001` vào đó. Ô này hẹp nên chữ số đầu có thể bị khuất; muốn chắc, nhìn số đầy đủ ở cột SĐT bên dưới.
 
 ![Gõ số điện thoại 0900000001 vào ô lọc: còn hai đơn của Khách Mẫu 01](evidence/20270102T140436Z-chinh/02-tim-don.png)
 
