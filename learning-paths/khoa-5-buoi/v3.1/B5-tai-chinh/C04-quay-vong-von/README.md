@@ -17,6 +17,7 @@ Bạn có phiếu so hai cách: bây giờ tiền đi một vòng mất 40 ngày
 
 - Mở bản thử Open Kế Toán, đăng nhập bằng thông tin lớp học mà người phụ trách lớp đưa cho bạn: **đơn vị**, **email** và **mật khẩu**.
 - Bấm nút vàng **Chọn chi nhánh** ở trên cùng, chọn **An Việt - Cửa hàng 1**. Nút đổi thành **AV01** là đúng.
+- Bấm **Thu gọn** ở cuối cột bên trái cho bảng rộng ra, khỏi phải kéo ngang.
 - Mở phiếu bằng Excel hoặc Google Trang tính, để sẵn bên cạnh. Số từ phần mềm sang phiếu là bạn tự gõ tay.
 - Học ngay sau bài [Bán nhiều nhưng thực sự lãi bao nhiêu?](../../B4-ke-toan/C02-thuc-su-lai-bao-nhieu/README.md) thì nhắc người phụ trách lớp gỡ ba khoản chi mẫu của bài đó ra trước.
 - Số của cột **Bây giờ** đọc trong phần mềm. Cột **Cách mới** là tính thử trên phiếu, không đơn hàng nào được tạo.
@@ -29,7 +30,7 @@ Bạn có phiếu so hai cách: bây giờ tiền đi một vòng mất 40 ngày
 
 Bấm **Báo cáo** ở trên cùng, bấm vào ô **Tìm báo cáo theo tên hoặc mã**, gõ `lãi gộp`, bấm **Lãi gộp theo mặt hàng**. Gõ `01/01/2027` vào ô ngày đầu, `31/01/2027` vào ô ngày cuối, rồi bấm **Tìm kiếm**.
 
-![Báo cáo Lãi gộp theo mặt hàng tháng 01/2027: doanh thu thuần 9.000.000, giá vốn 6.000.000](evidence/20270102T134152Z-chinh/01-start.png)
+![Báo cáo Lãi gộp theo mặt hàng tháng 01/2027: doanh thu thuần 9.000.000, giá vốn 6.000.000](evidence/20270102T141107Z-chinh/01-start.png)
 
 **Bạn sẽ thấy:** **Doanh thu thuần** 9.000.000 và **Giá vốn** 6.000.000. Gõ hai số này vào cột **Bây giờ** của phiếu.
 
@@ -37,27 +38,31 @@ Bấm **Báo cáo** ở trên cùng, bấm vào ô **Tìm báo cáo theo tên ho
 
 ### 2. Lấy số hàng còn nằm trong kho
 
-Bấm **Báo cáo**, gõ `tổng hợp tồn kho` vào ô tìm, bấm **Tổng hợp tồn kho**. Kiểm hai ô ngày vẫn là cả tháng 01. Giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải, tới cột **Cuối kỳ**.
+Bấm **Báo cáo**, gõ `tổng hợp tồn kho` vào ô tìm, bấm **Tổng hợp tồn kho**. Kiểm hai ô ngày vẫn là cả tháng 01. Bấm nút **Cột** ở góc phải bảng, bỏ dấu ở hai dòng có chữ **(Nhập chuyển kho)**, rồi bấm **Cột** lần nữa để đóng.
 
-![Tổng hợp tồn kho: Sản phẩm A còn 40 cái, giá trị cuối kỳ 4.000.000](evidence/20270102T134152Z-chinh/02-ton-kho.png)
+![Tổng hợp tồn kho: Sản phẩm A còn 40 cái, giá trị cuối kỳ 4.000.000](evidence/20270102T141107Z-chinh/02-ton-kho.png)
 
 **Bạn sẽ thấy:** Dòng **Sản phẩm A**, cột **Cuối kỳ**: còn 40 cái, giá trị 4.000.000. Gõ `4000000` vào ô **Hàng trong kho**.
 
+**Nếu chưa đúng:** Màn hình nhỏ nên vẫn chưa thấy cột cần đọc thì giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải.
+
 ### 3. Lấy số khách còn nợ và số mình nợ
 
-Bấm **Báo cáo**, gõ `công nợ phải thu` vào ô tìm, bấm **Tổng hợp công nợ phải thu khách hàng**. Giữ **Shift** rồi lăn chuột để kéo tới cột **Số dư cuối kỳ**.
+Bấm **Báo cáo**, gõ `công nợ phải thu` vào ô tìm, bấm **Tổng hợp công nợ phải thu khách hàng**. Nhìn cột **Số dư cuối kỳ**.
 
 Làm lại y như vậy với `công nợ phải trả`, báo cáo **Tổng hợp công nợ phải trả nhà cung cấp**.
 
-![Khách mẫu Bình còn nợ 6.000.000 ở cột Số dư cuối kỳ](evidence/20270102T134152Z-chinh/03-khach-no.png)
+![Khách mẫu Bình còn nợ 6.000.000 ở cột Số dư cuối kỳ](evidence/20270102T141107Z-chinh/03-khach-no.png)
 
 **Bạn sẽ thấy:** **Khách mẫu Bình** còn nợ 6.000.000. Bên nhà cung cấp, hai ô **Số dư cuối kỳ** để trống, nghĩa là 0đ. Gõ `6000000` và `0` vào phiếu.
+
+**Nếu chưa đúng:** Màn hình nhỏ nên vẫn chưa thấy cột cần đọc thì giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải.
 
 ### 4. Đọc xem tiền chậm ở đoạn nào
 
 Trên phiếu, nhìn cột **Bây giờ** của bảng **Tiền bị giữ bao lâu**.
 
-![Cột Bây giờ: hàng nằm kho 20 ngày, chờ khách trả 20 ngày, tiền đi một vòng 40 ngày](evidence/20270102T134152Z-chinh/04-bay-gio.png)
+![Cột Bây giờ: hàng nằm kho 20 ngày, chờ khách trả 20 ngày, tiền đi một vòng 40 ngày](evidence/20270102T141107Z-chinh/04-bay-gio.png)
 
 **Bạn sẽ thấy:** Hàng nằm kho 20 ngày, chờ khách trả thêm 20 ngày, nhà cung cấp không cho chờ ngày nào. **Tiền đi một vòng** mất 40 ngày, nên một tháng chưa quay trọn được một vòng: 0,75.
 
@@ -65,7 +70,7 @@ Trên phiếu, nhìn cột **Bây giờ** của bảng **Tiền bị giữ bao l
 
 Ở cột **Cách mới**, giữ nguyên **Bán được** `9000000` và **Giá vốn** `6000000`. Đổi ba số: **Hàng trong kho** `2000000`, **Khách còn nợ** `3000000`, **Mình nợ nhà cung cấp** `1000000`.
 
-![Cột Cách mới: tiền đi một vòng 15 ngày, một tháng quay được 2 vòng](evidence/20270102T134152Z-chinh/05-cach-moi.png)
+![Cột Cách mới: tiền đi một vòng 15 ngày, một tháng quay được 2 vòng](evidence/20270102T141107Z-chinh/05-cach-moi.png)
 
 **Bạn sẽ thấy:** Một vòng còn 15 ngày, một tháng quay được 2 vòng. Kết luận ghi **Vốn quay nhanh hơn**. Cột cuối nói mỗi số đổi được nhờ việc gì: nhập ít mà nhập nhiều lần, nhắc khách đúng hẹn, xin nhà cung cấp cho trả chậm.
 
@@ -73,7 +78,7 @@ Trên phiếu, nhìn cột **Bây giờ** của bảng **Tiền bị giữ bao l
 
 Nhìn hai dòng **Tiền được nhả ra** và **Trong đó là tiền mình nợ thêm**. Viết xuống dưới phiếu một việc bạn sẽ làm trước trong tuần này.
 
-![Tiền được nhả ra 6.000.000, trong đó 1.000.000 là tiền mình nợ thêm](evidence/20270102T134152Z-chinh/06-check.png)
+![Tiền được nhả ra 6.000.000, trong đó 1.000.000 là tiền mình nợ thêm](evidence/20270102T141107Z-chinh/06-check.png)
 
 **Bạn sẽ thấy:** Tiền được nhả ra 6.000.000đ: bớt nằm trong hàng 2 triệu, bớt nằm ở khách 3 triệu, và 1 triệu là tiền mình nợ nhà cung cấp thêm, tới hẹn phải trả. 6 triệu này là tiền về sớm hơn, không phải lãi.
 
@@ -99,7 +104,7 @@ Nhìn hai dòng **Tiền được nhả ra** và **Trong đó là tiền mình n
 
 Giả sử nhập ít quá nên nhiều lúc hết hàng để bán. Ở cột **Cách mới**, đổi **Bán được** thành `6000000` và **Giá vốn** thành `4000000`.
 
-![Cắt hàng quá tay: một vòng 22,5 ngày nhưng bán ít đi, kết luận nhắc cân lại](evidence/20270102T134152Z-chinh/07-ban-hut.png)
+![Cắt hàng quá tay: một vòng 22,5 ngày nhưng bán ít đi, kết luận nhắc cân lại](evidence/20270102T141107Z-chinh/07-ban-hut.png)
 
 **Điều đúng phải xảy ra:** Một vòng vẫn nhanh hơn bây giờ: 22,5 ngày so với 40. Nhưng kết luận nhắc **Nhanh hơn nhưng bán ít đi, cân lại**: lãi gộp tụt từ 3.000.000 còn 2.000.000. Quay nhanh mà mất khách thì không phải cách hay. Gõ lại `9000000` và `6000000` để sửa.
 

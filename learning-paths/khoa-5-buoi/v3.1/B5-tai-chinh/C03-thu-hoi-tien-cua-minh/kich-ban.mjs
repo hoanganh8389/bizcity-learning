@@ -7,7 +7,7 @@ const vao = async (t) => {
 };
 const dien = async (t, v) => { for (const [k, x] of Object.entries(v)) await t.dien(k, x); }, c = (t, k) => t.page.locator(`[data-o=${k}]`);
 const SO = { A2: 'Bình', B2: 6e6, C2: '01/01/2027', A3: 'Lan', B3: 1e6, C3: '15/01/2027', A4: 'Hoa', B4: 2e6, C4: '15/02/2027' };
-const XEP = { D2: 'có', E2: 'không', F2: 3e6, D3: 'có', E3: 'không', F3: 1e6, D4: 'không', E4: 'không', F4: 2e6 }, TIEN = { B6: 13e6, B8: 4e6 }, NHAC = { B12: 'anh Bình', B13: 'BH0001', B14: '3 triệu', B15: 'thứ Sáu này' };
+const XEP = { D2: 'có', E2: 'không', F2: 3e6, D3: 'có', E3: 'không', F3: 1e6, D4: 'không', E4: 'không', F4: 2e6 }, TIEN = { B6: 13e6, B8: 4e6 }, NHAC = { B12: 'Bình', D12: 'anh', B13: 'BH0001', B14: '3 triệu', B15: 'thứ Sáu này' };
 
 export default async (t) => {
   await chuanBi(t.goc, t.env('SEED_ADMIN_PASSWORD')); const p = t.page; await vao(t);
@@ -27,10 +27,10 @@ export default async (t) => {
   await t.chup('check', 6, 'Đã nhận thật 1.000.000: tiền mặt 14.000.000, khách còn nợ 8.000.000, khác với cột kế hoạch', [c(t, 'D6'), c(t, 'D7')]);
 };
 export const caSai = async (t) => {
-  await t.phieu(); await dien(t, { ...SO, ...XEP, ...TIEN, ...NHAC, E2: 'có' });
-  await t.chup('cai-nhau', 'ca-sai', 'Khoản của Bình đang cãi nhau: việc cần làm là gỡ vướng trước, tiền theo kế hoạch còn 14.000.000', [c(t, 'G2'), c(t, 'H2')]);
-  const a = [await t.o('H2'), await t.o('G2'), await t.o('C6')]; t.saiDung('Khoản đang cãi nhau không được tính vào kế hoạch', a.join() === 'Gỡ vướng trước,0,14000000', a.join('; '));
-  await dien(t, { E2: 'không', D2: 'không', D3: 'không' }); const n = await t.o('A16'); t.saiDung('Chưa khoản nào đến hạn thì không soạn câu nhắc', n === 'Chưa có khoản nào được nhắc trả', n);
+  await t.phieu(); await dien(t, { ...SO, ...XEP, ...TIEN, ...NHAC, I2: 1e6, E2: 'có' });
+  await t.chup('cai-nhau', 'ca-sai', 'Khoản của Bình đang cãi nhau: việc cần làm là gỡ vướng trước, Lan lên thu trước, tiền theo kế hoạch còn 14.000.000', [c(t, 'G2'), c(t, 'H3')]);
+  const a = [await t.o('H2'), await t.o('G2'), await t.o('C6'), await t.o('H3'), await t.o('A16')]; t.saiDung('Khoản đang cãi nhau không được tính vào kế hoạch', a.join() === 'Gỡ vướng trước,0,14000000,Thu trước,Khoản này đang cãi nhau: gỡ vướng trước, chưa nhắc tiền', a.join('; '));
+  await dien(t, { E2: 'không', D2: 'không', D3: 'không' }); const n = await t.o('A16'); t.saiDung('Khoản chưa đến hạn thì không soạn câu nhắc', n === 'Khoản này chưa tới hẹn: chưa nhắc trả', n);
   await dien(t, { A2: 'Mai', B2: 2e6, D2: 'có', F2: 2e6, A3: 'Nam', B3: 5e6, D3: 'có', F3: 3e6, A4: 'Tú', B4: 4e6, D4: 'có', E4: 'có', F4: 4e6, B6: 9e6, B8: 6e6 });
   const k = [await t.o('H2'), await t.o('H3'), await t.o('H4'), await t.o('C6'), await t.o('C7'), await t.o('C9')]; t.saiDung('Bài tự làm: Nam trước, Mai sau, Tú gỡ vướng', k.join() === 'Thu tiếp,Thu trước,Gỡ vướng trước,14000000,6000000,26000000', k.join('; '));
 };

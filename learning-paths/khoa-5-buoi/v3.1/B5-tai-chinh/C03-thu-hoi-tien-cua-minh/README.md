@@ -26,9 +26,9 @@ Bạn có danh sách ba khách nợ đã xếp việc cần làm, kế hoạch t
 
 ### 1. Mở sổ nợ, chỉ xem khách nợ mình
 
-Ở trang **Tổng quan**, khung **Hôm nay** bên phải, bấm dòng **Khoản phải thu quá hạn**. Trang **Khoản công nợ và đối trừ** mở ra. Ở ô **Bên**, chọn **Ghi Nợ**.
+Ở trang **Tổng quan**, khung **Hôm nay** bên phải, bấm dòng **Khoản phải thu quá hạn**. Trang **Khoản công nợ và đối trừ** mở ra. Ở ô **Bên**, chọn **Ghi Nợ**. Chỉ xem, đừng bấm **Tự đối trừ (cũ trước)**.
 
-![Khoản công nợ bên Ghi Nợ: Khách mẫu Bình 6.000.000, Khách mẫu Lan 1.000.000, Khách mẫu Hoa 2.000.000](evidence/20270102T134001Z-chinh/01-start.png)
+![Khoản công nợ bên Ghi Nợ: Khách mẫu Bình 6.000.000, Khách mẫu Lan 1.000.000, Khách mẫu Hoa 2.000.000](evidence/20270102T142017Z-chinh/01-start.png)
 
 **Bạn sẽ thấy:** Còn ba dòng: **Khách mẫu Bình** 6.000.000, **Khách mẫu Lan** 1.000.000, **Khách mẫu Hoa** 2.000.000. Dòng **Còn lại bên Nợ** ghi 9.000.000. Cột **Quá hạn (ngày)** tính theo ngày bạn mở máy nên có thể khác ảnh.
 
@@ -40,7 +40,7 @@ Sang phiếu, gõ ba dòng. Tên `Bình`, còn nợ `6000000`, hạn `01/01/2027
 
 Hạn trả nằm ở cột đầu tiên của phần mềm, **Hạn TT**.
 
-![Chép tên, số nợ và hạn trả của ba khách sang phiếu, tổng nợ ra 9.000.000](evidence/20270102T134001Z-chinh/02-chep-so.png)
+![Chép tên, số nợ và hạn trả của ba khách sang phiếu, tổng nợ ra 9.000.000](evidence/20270102T142017Z-chinh/02-chep-so.png)
 
 **Bạn sẽ thấy:** **Khách còn nợ mình** ở bảng dưới tự ra 9.000.000, đúng bằng phần mềm. Cột **Việc cần làm** còn ghi **Chưa điền đủ**.
 
@@ -50,7 +50,7 @@ Hôm nay là 01/02/2027, nên Bình và Lan **Đã đến hạn** gõ `có`, Hoa
 
 Cột **Dự định thu**: Bình `3000000` (bạn đoán tháng này họ xoay được một nửa), Lan `1000000`, Hoa `2000000`.
 
-![Việc cần làm: Bình thu trước, Lan thu tiếp, Hoa chờ tới hẹn](evidence/20270102T134001Z-chinh/03-xep-viec.png)
+![Việc cần làm: Bình thu trước, Lan thu tiếp, Hoa chờ tới hẹn](evidence/20270102T142017Z-chinh/03-xep-viec.png)
 
 **Bạn sẽ thấy:** **Việc cần làm**: Bình **Thu trước**, Lan **Thu tiếp**, Hoa **Chờ tới hẹn**. Ô **Tính vào kế hoạch** của Hoa là 0, vì chưa tới hẹn thì bạn chưa thể trông vào số tiền đó.
 
@@ -58,23 +58,23 @@ Cột **Dự định thu**: Bình `3000000` (bạn đoán tháng này họ xoay 
 
 Gõ **Tiền mặt** `13000000` và **Hàng trong kho** `4000000` ở cột **Hôm nay**. Hai số này lấy từ phiếu của [bài trước](../C02-dong-tien-va-von-o-dau/README.md).
 
-![Nếu thu đúng kế hoạch: tiền mặt 17.000.000, khách còn nợ 5.000.000, cộng ba chỗ vẫn 26.000.000](evidence/20270102T134001Z-chinh/04-result.png)
+![Nếu thu đúng kế hoạch: tiền mặt 17.000.000, khách còn nợ 5.000.000, cộng ba chỗ vẫn 26.000.000](evidence/20270102T142017Z-chinh/04-result.png)
 
 **Bạn sẽ thấy:** Cột **Theo kế hoạch**: tiền lên 17.000.000, khách còn nợ 5.000.000. **Cộng ba chỗ** vẫn 26.000.000 và **Tăng thêm** là 0. Bạn có thêm tiền để nhập hàng, nhưng không lãi thêm và vốn của bạn cũng không tăng.
 
 ### 5. Soạn câu nhắc dễ nghe
 
-Gõ **Gọi khách là** `anh Bình`, **Số hoá đơn** `BH0001`, **Số tiền nhắc** `3 triệu`, **Hẹn trả** `thứ Sáu này`.
+Gõ **Nhắc khách nào** `Bình` (đúng tên ở bảng trên), **Gọi là** `anh`, **Số hoá đơn** `BH0001`, **Số tiền nhắc** `3 triệu`, **Hẹn trả** `thứ Sáu này`.
 
-![Câu nhắc lịch sự đủ tên khách, số hoá đơn, số tiền và ngày hẹn](evidence/20270102T134001Z-chinh/05-cau-nhac.png)
+![Câu nhắc lịch sự đủ tên khách, số hoá đơn, số tiền và ngày hẹn](evidence/20270102T142017Z-chinh/05-cau-nhac.png)
 
-**Bạn sẽ thấy:** Câu nhắc hiện đủ tên, số hoá đơn, số tiền và ngày hẹn. Đọc to một lần, thấy gượng thì sửa lại theo cách bạn vẫn nói với khách.
+**Bạn sẽ thấy:** Câu nhắc hiện ở hàng cuối phiếu, đủ tên, số hoá đơn, số tiền và ngày hẹn. Đọc to một lần, thấy gượng thì sửa lại theo cách bạn vẫn nói với khách.
 
 ### 6. Khách trả thật mới ghi vào cột đã nhận
 
 Giả sử thứ Sáu anh Bình mới đưa 1 triệu. Ở dòng Bình, gõ **Đã nhận thật** `1000000`.
 
-![Đã nhận thật 1.000.000: tiền mặt 14.000.000, khách còn nợ 8.000.000, khác với cột kế hoạch](evidence/20270102T134001Z-chinh/06-check.png)
+![Đã nhận thật 1.000.000: tiền mặt 14.000.000, khách còn nợ 8.000.000, khác với cột kế hoạch](evidence/20270102T142017Z-chinh/06-check.png)
 
 **Bạn sẽ thấy:** Cột **Thật sự đã có**: tiền mặt 14.000.000, khách còn nợ 8.000.000. Cột kế hoạch vẫn là 17.000.000. Khi quyết định nhập hàng, nhìn cột thật, đừng nhìn cột kế hoạch.
 
@@ -98,9 +98,9 @@ Giả sử thứ Sáu anh Bình mới đưa 1 triệu. Ở dòng Bình, gõ **Đ
 
 Khách mẫu Bình bảo có vài cái hàng bị lỗi và chưa chịu trả. Ở dòng Bình, đổi **Đang cãi nhau** thành `có`.
 
-![Khoản của Bình đang cãi nhau: việc cần làm là gỡ vướng trước, tiền theo kế hoạch còn 14.000.000](evidence/20270102T134001Z-chinh/07-cai-nhau.png)
+![Khoản của Bình đang cãi nhau: việc cần làm là gỡ vướng trước, Lan lên thu trước, tiền theo kế hoạch còn 14.000.000](evidence/20270102T142017Z-chinh/07-cai-nhau.png)
 
-**Điều đúng phải xảy ra:** **Việc cần làm** đổi thành **Gỡ vướng trước**, phần của Bình trong kế hoạch về 0 và tiền mặt theo kế hoạch tụt từ 17.000.000 còn 14.000.000. Nhắc tiền lúc này chỉ làm khách bực thêm: xem lại hàng với họ trước đã. Gõ lại `không` để sửa.
+**Điều đúng phải xảy ra:** **Việc cần làm** đổi thành **Gỡ vướng trước**, phần của Bình trong kế hoạch về 0 và tiền mặt theo kế hoạch tụt từ 17.000.000 còn 14.000.000. Lan lên **Thu trước**, vì giờ đó là khoản lớn nhất thu được. Câu nhắc anh Bình cũng biến mất, thay bằng lời nhắc gỡ vướng. Nhắc tiền lúc này chỉ làm khách bực thêm: xem lại hàng với họ trước đã. Gõ lại `không` để sửa.
 
 ## Đến lượt bạn (7 phút)
 

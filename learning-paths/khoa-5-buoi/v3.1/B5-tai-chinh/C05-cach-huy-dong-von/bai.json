@@ -106,7 +106,7 @@
   "thay": "**Còn lại sau khi trả nợ** xuống −300.000 và ô cuối ghi **Không đủ trả, đừng ký**. Khoản phải trả không giảm theo doanh số. Hãy thử bằng tháng bán chậm nhất của bạn, rồi mới thử tháng bình thường. Gõ lại `1500000` để sửa."
  },
  "tu_lam": {
-  "de": "Thử cách pha trộn (số mẫu): vay 3.000.000đ và chủ góp 2.000.000đ cùng lúc. Lưu một bản sao của phiếu rồi làm hai việc. (1) Ở dòng **4. Vay tiền** của bảng đầu, gõ đè: tiền mặt, mình nợ, vốn của chủ mỗi ô bao nhiêu thì cột Kiểm báo Khớp? (2) Vay 3.000.000đ trả trong 6 tháng, lãi và phí 80.000đ mỗi tháng, cửa hàng dư 500.000đ mỗi tháng: trả nổi không? Kéo ra 10 tháng, lãi và phí mỗi tháng vẫn vậy, thì sao?",
+  "de": "Thử cách pha trộn (số mẫu): vay 3.000.000đ và chủ góp 2.000.000đ cùng lúc. Lưu một bản sao của phiếu rồi làm hai việc. (1) Ở dòng **4. Vay tiền** của bảng đầu, gõ đè: tiền mặt, mình nợ, vốn của chủ mỗi ô bao nhiêu thì cột Kiểm báo Khớp? Ô vốn của chủ ở dòng **Mấy cách làm số này tăng lên** sẽ thành 2, vậy là đúng. (2) Vay 3.000.000đ trả trong 6 tháng, lãi và phí 80.000đ mỗi tháng, cửa hàng dư 500.000đ mỗi tháng: trả nổi không? Kéo ra 10 tháng, lãi và phí mỗi tháng vẫn vậy, thì sao?",
   "dap_an": "(1) Tiền mặt 5.000.000, mình nợ 3.000.000, vốn của chủ 2.000.000: **Khớp**. (2) Trả trong 6 tháng: mỗi tháng 580.000đ, thiếu 80.000đ, **Không đủ trả**. Kéo ra 10 tháng: mỗi tháng 380.000đ, còn dư 120.000đ, nhưng tổng lãi và phí tăng từ 480.000đ lên 800.000đ. Trả nhẹ hơn mỗi tháng thì tốn hơn về tổng."
  },
  "giu_lai": "Phiếu so năm cách, hai câu phải hỏi trước, và danh sách giấy tờ còn thiếu. Bài cuối dùng số phải trả mỗi tháng để lập kế hoạch 30 ngày.",

@@ -24,9 +24,9 @@ Bạn có một trang kế hoạch bốn tuần: dùng vốn vào việc gì, ti
 
 ### 1. Viết rõ đang có gì, muốn làm gì
 
-Gõ **Dùng vốn vào việc gì** `Nhập 100 cái Sản phẩm A`, **Tiền đang có** `13000000`, **Khách đang nợ** `6000000`, **Khoản dự phòng phải giữ** `2000000`. Ô **Vốn huy động có phải trả lại không** gõ `có`.
+Gõ **Dùng vốn vào việc gì** `Nhập 100 cái Sản phẩm A`, **Tiền đang có** `13000000`, **Khách đang nợ** `6000000` (chỉ tính Khách mẫu Bình như bài 1, chưa tính hai khách thêm của bài 3), **Khoản dự phòng phải giữ** `2000000`. Ô **Vốn huy động có phải trả lại không** gõ `có`.
 
-![Phần đầu kế hoạch: nhập 100 cái, tiền 13.000.000, khách nợ 6.000.000, dự phòng 2.000.000](evidence/20270102T133906Z-chinh/01-start.png)
+![Phần đầu kế hoạch: nhập 100 cái, tiền 13.000.000, khách nợ 6.000.000, dự phòng 2.000.000](evidence/20270102T141333Z-chinh/01-start.png)
 
 **Bạn sẽ thấy:** Hai dòng **Còn lại** của cả bốn tuần đang ghi 13.000.000, vì chưa xếp khoản nào vào, ra. Dự phòng 2 triệu là số bạn tự đặt: đủ để xoay vài ngày khi có chuyện bất ngờ.
 
@@ -36,7 +36,7 @@ Gõ **Dùng vốn vào việc gì** `Nhập 100 cái Sản phẩm A`, **Tiền �
 
 Tuần 2 gõ thêm ba số: **Thu khách nợ cũ** `3000000`, **Vốn huy động** `5000000`, **Việc ở dòng 2** `10000000`. Tuần 4: **Trả gốc, lãi và phí** `1100000`.
 
-![Bốn tuần nếu đúng kế hoạch: còn lại 11.000.000, 7.000.000, 6.000.000, 2.900.000](evidence/20270102T133906Z-chinh/02-bon-tuan.png)
+![Bốn tuần nếu đúng kế hoạch: còn lại 11.000.000, 7.000.000, 6.000.000, 2.900.000](evidence/20270102T141333Z-chinh/02-bon-tuan.png)
 
 **Bạn sẽ thấy:** Dòng **Còn lại nếu đúng kế hoạch**: 11.000.000, 7.000.000, 6.000.000, rồi 2.900.000 ở tuần 4. Nhìn dòng này thì có vẻ ổn.
 
@@ -44,7 +44,7 @@ Tuần 2 gõ thêm ba số: **Thu khách nợ cũ** `3000000`, **Vốn huy độ
 
 Nhìn xuống dòng **Còn lại nếu khách chưa trả nợ** và dòng **Kết luận**.
 
-![Nếu khách chưa trả nợ, tuần 4 còn âm 100.000, kết luận Có tuần hết tiền](evidence/20270102T133906Z-chinh/03-khach-cham.png)
+![Nếu khách chưa trả nợ, tuần 4 còn âm 100.000, kết luận Có tuần hết tiền](evidence/20270102T141333Z-chinh/03-khach-cham.png)
 
 **Bạn sẽ thấy:** Tuần 4 còn −100.000. Kết luận: **Có tuần hết tiền, sửa lại kế hoạch**. Chỉ một khách khất nợ là bạn không đủ tiền trả lương hoặc trả nợ vay.
 
@@ -52,7 +52,7 @@ Nhìn xuống dòng **Còn lại nếu khách chưa trả nợ** và dòng **K�
 
 Nhập ít hơn: đổi **Việc ở dòng 2** của tuần 2 thành `7000000`, và sửa dòng 2 thành `Nhập 70 cái Sản phẩm A`.
 
-![Nhập 70 cái: khách chưa trả nợ thì tuần 4 vẫn còn 2.900.000, đủ chi và giữ được dự phòng](evidence/20270102T133906Z-chinh/04-result.png)
+![Nhập 70 cái: khách chưa trả nợ thì tuần 4 vẫn còn 2.900.000, đủ chi và giữ được dự phòng](evidence/20270102T141333Z-chinh/04-result.png)
 
 **Bạn sẽ thấy:** Nếu khách chưa trả, tuần 4 vẫn còn 2.900.000đ. Kết luận đổi thành **Đủ chi và giữ được dự phòng**. Bán hết 70 cái rồi nhập tiếp cũng chưa muộn.
 
@@ -62,7 +62,7 @@ Nhập ít hơn: đổi **Việc ở dòng 2** của tuần 2 thành `7000000`, 
 
 Ở bảng cuối, **Còn phải trả cho vốn huy động** gõ `4400000`: tổng phải trả 5.500.000 trừ 1.100.000 đã trả trong tháng. Cột **Thật sự** để trống tới ngày 02/03/2027.
 
-![Người lo, hạn của ba việc và ba con số nhìn lại vào ngày thứ 30](evidence/20270102T133906Z-chinh/05-check.png)
+![Người lo, hạn của ba việc và ba con số nhìn lại vào ngày thứ 30](evidence/20270102T141333Z-chinh/05-check.png)
 
 **Bạn sẽ thấy:** Ngày thứ 30, theo kế hoạch: tiền 5.900.000đ, khách cũ còn nợ 3.000.000đ, còn phải trả 4.400.000đ. Tiền ít hơn đầu tháng không có nghĩa là lỗ: một phần đang nằm trong lô hàng mới.
 
@@ -82,7 +82,7 @@ Nhập ít hơn: đổi **Việc ở dòng 2** của tuần 2 thành `7000000`, 
 
 Xoá số `1100000` ở dòng **Trả gốc, lãi và phí**, như thể tiền vay là tiền cho không.
 
-![Xoá khoản phải trả: tuần 4 tăng lên 7.000.000 nhưng kết luận nhắc chưa ghi tiền phải trả](evidence/20270102T133906Z-chinh/06-quen-tra.png)
+![Xoá khoản phải trả: tuần 4 tăng lên 7.000.000 nhưng kết luận nhắc chưa ghi tiền phải trả](evidence/20270102T141333Z-chinh/06-quen-tra.png)
 
 **Điều đúng phải xảy ra:** Tuần 4 đẹp lên thành 7.000.000, nhưng kết luận nhắc ngay **Chưa ghi tiền phải trả cho vốn huy động**. Tiền vay làm két đầy hơn hôm nay và làm bạn phải chi nhiều hơn những tháng sau. Gõ lại `1100000` để sửa.
 

@@ -1,0 +1,195 @@
+{
+  "run_id": "20270102T142139Z-lam-lai",
+  "chapter_id": "V3.1.B5.C03",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.1",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: Khách mẫu Bình còn nợ 6.000.000đ của đơn BH0001; chuan-bi.mjs thêm Khách mẫu Lan nợ 1.000.000đ hạn 15/01/2027, Khách mẫu Hoa nợ 2.000.000đ hạn 15/02/2027",
+  "phieu_sha": "8edd0ac2de004012962d617a43d6e0116d97688824a1b93f46b1a10d00d3baf1",
+  "kich_ban_sha": "2eaadfbd6d74cb4c05bb5d5a0ab16823bfc21eb59c3c57867f6b6ee31734e79d",
+  "started_at": "2027-01-02T14:21:39.707Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "tong-no",
+      "nhan": "Ba khách đang nợ",
+      "value": 9000000,
+      "unit": "đ"
+    },
+    {
+      "id": "no-binh",
+      "nhan": "Khách mẫu Bình còn nợ",
+      "value": 6000000,
+      "unit": "đ"
+    },
+    {
+      "id": "han-binh",
+      "nhan": "Hạn trả của Khách mẫu Bình",
+      "value": "01/01/2027"
+    },
+    {
+      "id": "viec-binh",
+      "nhan": "Việc cần làm với Bình",
+      "value": "Thu trước"
+    },
+    {
+      "id": "viec-hoa",
+      "nhan": "Việc cần làm với Hoa",
+      "value": "Chờ tới hẹn"
+    },
+    {
+      "id": "ke-hoach",
+      "nhan": "Số tiền trong kế hoạch thu",
+      "value": 4000000,
+      "unit": "đ"
+    },
+    {
+      "id": "tien-kh",
+      "nhan": "Tiền mặt nếu thu đúng kế hoạch",
+      "value": 17000000,
+      "unit": "đ"
+    },
+    {
+      "id": "no-kh",
+      "nhan": "Khách còn nợ nếu thu đúng kế hoạch",
+      "value": 5000000,
+      "unit": "đ"
+    },
+    {
+      "id": "tang-them",
+      "nhan": "Tăng thêm khi thu nợ",
+      "value": 0,
+      "unit": "đ"
+    },
+    {
+      "id": "tien-that",
+      "nhan": "Tiền mặt thật sự đã có",
+      "value": 14000000,
+      "unit": "đ"
+    },
+    {
+      "id": "no-that",
+      "nhan": "Khách còn nợ thật sự",
+      "value": 8000000,
+      "unit": "đ"
+    }
+  ],
+  "actual": [
+    {
+      "id": "no-binh",
+      "value": 6000000,
+      "khop": true
+    },
+    {
+      "id": "han-binh",
+      "value": "01/01/2027",
+      "khop": true
+    },
+    {
+      "id": "tong-no",
+      "value": 9000000,
+      "khop": true
+    },
+    {
+      "id": "viec-binh",
+      "value": "Thu trước",
+      "khop": true
+    },
+    {
+      "id": "viec-hoa",
+      "value": "Chờ tới hẹn",
+      "khop": true
+    },
+    {
+      "id": "ke-hoach",
+      "value": 4000000,
+      "khop": true
+    },
+    {
+      "id": "tien-kh",
+      "value": 17000000,
+      "khop": true
+    },
+    {
+      "id": "no-kh",
+      "value": 5000000,
+      "khop": true
+    },
+    {
+      "id": "tang-them",
+      "value": 0,
+      "khop": true
+    },
+    {
+      "id": "tien-that",
+      "value": 14000000,
+      "khop": true
+    },
+    {
+      "id": "no-that",
+      "value": 8000000,
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T142139Z-lam-lai/06-check.png",
+      "step": 6,
+      "file": "06-check.png",
+      "sha256": "b7ef76ca8671c519d9e7d05dcaec479471feeda72b50af5ccfbfb788ecbca7b0",
+      "raw_sha256": "e8b8512bfd5bb90e992b23fbbffe667865f97004278f8fe722cd966426c98284",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:22:17.912Z",
+      "alt": "Đã nhận thật 1.000.000: tiền mặt 14.000.000, khách còn nợ 8.000.000, khác với cột kế hoạch"
+    },
+    {
+      "id": "20270102T142139Z-lam-lai/07-cai-nhau.png",
+      "step": "ca-sai",
+      "file": "07-cai-nhau.png",
+      "sha256": "ef287de4fd58b8929464410fc698ebdeaf3ea13d0d59da59417a85ab62feebd5",
+      "raw_sha256": "470304cfa411a432f8aa59dec827969ee69353aad5142c4e64d257ecab23cb9a",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:22:42.628Z",
+      "alt": "Khoản của Bình đang cãi nhau: việc cần làm là gỡ vướng trước, Lan lên thu trước, tiền theo kế hoạch còn 14.000.000"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Khoản đang cãi nhau không được tính vào kế hoạch",
+      "dat": true,
+      "thay": "Gỡ vướng trước; 0; 14000000; Thu trước; Khoản này đang cãi nhau: gỡ vướng trước, chưa nhắc tiền"
+    },
+    {
+      "mo_ta": "Khoản chưa đến hạn thì không soạn câu nhắc",
+      "dat": true,
+      "thay": "Khoản này chưa tới hẹn: chưa nhắc trả"
+    },
+    {
+      "mo_ta": "Bài tự làm: Nam trước, Mai sau, Tú gỡ vướng",
+      "dat": true,
+      "thay": "Thu tiếp; Thu trước; Gỡ vướng trước; 14000000; 6000000; 26000000"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:22:46.304Z",
+  "elapsed_sec": 67
+}

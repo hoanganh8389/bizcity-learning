@@ -30,10 +30,19 @@
   "B6",
   "B8",
   "B12",
+  "D12",
   "B13",
   "B14",
   "B15"
  ],
+ "chu": [
+  "C2",
+  "C3",
+  "C4"
+ ],
+ "gop": {
+  "A16:I16": 34
+ },
  "rows": [
   [
    "Khách nợ",
@@ -157,9 +166,9 @@
    ""
   ],
   [
-   "Gọi khách là",
+   "Nhắc khách nào",
    "",
-   "",
+   "Gọi là (anh, chị…)",
    "",
    "",
    "",
@@ -201,15 +210,7 @@
    ""
   ],
   [
-   "=IF(COUNTIF(B12:B15,\"\")>0,\"Điền đủ 4 ô vàng ở trên để có câu nhắc\",IF(SUM(G2:G4)=0,\"Chưa có khoản nào được nhắc trả\",\"Em chào \"&B12&\". Hoá đơn \"&B13&\" đã tới hẹn, nhờ \"&B12&\" gửi giúp em \"&B14&\" vào \"&B15&\" nhé. Cần đổi ngày thì \"&B12&\" báo em một tiếng. Em cảm ơn ạ.\"))",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   ""
+   "=IF(COUNTIF(B12:B15,\"\")+COUNTIF(D12:D12,\"\")>0,\"Điền đủ 5 ô vàng ở trên để có câu nhắc\",IF(COUNTIF(A2:A4,B12)=0,\"Tên này không có trong bảng khách nợ ở trên\",IF(IF(B12=A2,E2,IF(B12=A3,E3,E4))=\"có\",\"Khoản này đang cãi nhau: gỡ vướng trước, chưa nhắc tiền\",IF(IF(B12=A2,G2,IF(B12=A3,G3,G4))=0,\"Khoản này chưa tới hẹn: chưa nhắc trả\",\"Em chào \"&D12&\" \"&B12&\". Hoá đơn \"&B13&\" đã tới hẹn, nhờ \"&D12&\" \"&B12&\" gửi giúp em \"&B14&\" vào \"&B15&\" nhé. Cần đổi ngày thì \"&D12&\" \"&B12&\" báo em một tiếng. Em cảm ơn ạ.\"))))"
   ]
  ]
 }

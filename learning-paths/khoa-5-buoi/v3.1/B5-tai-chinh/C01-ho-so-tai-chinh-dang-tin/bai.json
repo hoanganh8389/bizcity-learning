@@ -16,6 +16,7 @@
  "chuan_bi": [
   "Mở bản thử Open Kế Toán, đăng nhập bằng thông tin lớp học mà người phụ trách lớp đưa cho bạn: **đơn vị**, **email** và **mật khẩu**.",
   "Bấm nút vàng **Chọn chi nhánh** ở trên cùng, chọn **An Việt - Cửa hàng 1**. Nút đổi thành **AV01** là đúng.",
+  "Bấm **Thu gọn** ở cuối cột bên trái cho bảng rộng ra, khỏi phải kéo ngang.",
   "Mở phiếu bằng Excel hoặc Google Trang tính, để sẵn bên cạnh. Số từ phần mềm sang phiếu là bạn tự gõ tay.",
   "Học ngay sau bài [Bán nhiều nhưng thực sự lãi bao nhiêu?](../../B4-ke-toan/C02-thuc-su-lai-bao-nhieu/README.md) thì nhắc người phụ trách lớp gỡ ba khoản chi mẫu của bài đó ra trước."
  ],
@@ -24,27 +25,29 @@
    "tieu_de": "Xem bán được bao nhiêu, vốn của hàng đã bán bao nhiêu",
    "lam": "Bấm **Báo cáo** ở trên cùng, bấm vào ô **Tìm báo cáo theo tên hoặc mã**, gõ `lãi gộp`, bấm **Lãi gộp theo mặt hàng**. Gõ `01/01/2027` vào ô ngày đầu, `31/01/2027` vào ô ngày cuối, rồi bấm **Tìm kiếm**.\n\nSang phiếu, gõ **Bán được** `9000000` và **Giá vốn** `6000000`.",
    "anh": "start",
-   "thay": "**Doanh thu thuần** 9.000.000 là tiền bán 60 cái. **Giá vốn** 6.000.000 là tiền đã bỏ ra mua 60 cái đó.",
+   "thay": "**Doanh thu thuần** 9.000.000 là tiền bán 60 cái. **Giá vốn** 6.000.000 là tiền đã bỏ ra mua 60 cái đó. Đừng lấy ô **Lợi nhuận** ở trang **Tổng quan**: trước ngày cuối tháng ô đó chưa trừ giá vốn nên cao hơn thật.",
    "neu_sai": "Các ô là 0 thì xem lại hai ô ngày và nút chi nhánh ở trên cùng."
   },
   {
    "tieu_de": "Xem khách đã trả bao nhiêu, trong két còn bao nhiêu",
    "lam": "Bấm **Báo cáo**, gõ `sổ quỹ` vào ô tìm, bấm **Sổ quỹ tiền mặt**. Kiểm hai ô ngày vẫn là cả tháng 01.\n\nSang phiếu, gõ **Tiền khách đã trả** `3000000` và **Tiền đang có** `13000000`.",
    "anh": "so-quy",
-   "thay": "Dòng **BH0001**, cột **Thu**: 3.000.000 khách đã trả. Dòng **Số tồn cuối kỳ**: 13.000.000 đang có.",
+   "thay": "Dòng **BH0001**, cột **Thu**: 3.000.000 khách đã trả. Dòng **Số tồn cuối kỳ**: 13.000.000 đang có.\n\nSổ quỹ luôn tính chung mọi chi nhánh, không chọn riêng được. Ở bản thử, chỉ Cửa hàng 1 có tiền mặt nên số này vẫn đúng. Nếu bạn có nhiều cửa hàng, hãy nhớ đây là tiền của tất cả.",
    "neu_sai": "Ra 11.000.000 là ba khoản chi mẫu của bài tính lãi còn nằm trong máy, nhờ người phụ trách gỡ ra."
   },
   {
    "tieu_de": "Xem hàng nhập vào và hàng còn lại",
-   "lam": "Bấm **Báo cáo**, gõ `tổng hợp tồn kho` vào ô tìm, bấm **Tổng hợp tồn kho**. Nhìn cột **Nhập mua / khác** trước. Sau đó giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải, tới cột **Cuối kỳ**.\n\nSang phiếu, gõ **Hàng nhập trong tháng** `10000000` và **Hàng còn trong kho** `4000000`.",
+   "lam": "Bấm **Báo cáo**, gõ `tổng hợp tồn kho` vào ô tìm, bấm **Tổng hợp tồn kho**. Bấm nút **Cột** ở góc phải bảng, bỏ dấu ở hai dòng có chữ **(Nhập chuyển kho)**, rồi bấm **Cột** lần nữa để đóng.\n\nSang phiếu, gõ **Hàng nhập trong tháng** `10000000` và **Hàng còn trong kho** `4000000`.",
    "anh": "ton-kho",
-   "thay": "Dòng **Sản phẩm A**: nhập 100 cái, giá trị 10.000.000; cuối kỳ còn 40 cái, giá trị 4.000.000."
+   "thay": "Dòng **Sản phẩm A**: nhập 100 cái, giá trị 10.000.000; cuối kỳ còn 40 cái, giá trị 4.000.000.",
+   "neu_sai": "Màn hình nhỏ nên vẫn chưa thấy cột cần đọc thì giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải."
   },
   {
    "tieu_de": "Xem ai nợ mình, mình nợ ai",
-   "lam": "Bấm **Báo cáo**, gõ `công nợ phải thu` vào ô tìm, bấm **Tổng hợp công nợ phải thu khách hàng**. Giữ **Shift** rồi lăn chuột để kéo tới cột **Số dư cuối kỳ**.\n\nLàm lại y như vậy với `công nợ phải trả`, báo cáo **Tổng hợp công nợ phải trả nhà cung cấp**.\n\nSang phiếu, gõ **Khách còn nợ** `6000000` và **Mình nợ người khác** `0`.",
+   "lam": "Bấm **Báo cáo**, gõ `công nợ phải thu` vào ô tìm, bấm **Tổng hợp công nợ phải thu khách hàng**. Nhìn cột **Số dư cuối kỳ**.\n\nLàm lại y như vậy với `công nợ phải trả`, báo cáo **Tổng hợp công nợ phải trả nhà cung cấp**.\n\nSang phiếu, gõ **Khách còn nợ** `6000000` và **Mình nợ người khác** `0`.",
    "anh": "khach-no",
-   "thay": "Dòng **Khách mẫu Bình**, cột **Số dư cuối kỳ**, ô **Nợ**: 6.000.000. Bên báo cáo nhà cung cấp, hai ô **Số dư cuối kỳ** để trống, nghĩa là không còn nợ: 0đ."
+   "thay": "Dòng **Khách mẫu Bình**, cột **Số dư cuối kỳ**, ô **Nợ**: 6.000.000. Bên báo cáo nhà cung cấp, hai ô **Số dư cuối kỳ** để trống, nghĩa là không còn nợ: 0đ.",
+   "neu_sai": "Màn hình nhỏ nên vẫn chưa thấy cột cần đọc thì giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải."
   },
   {
    "tieu_de": "Mở tờ hoá đơn nằm sau con số",
@@ -54,7 +57,7 @@
   },
   {
    "tieu_de": "Kiểm các số và ghi chỗ còn thiếu",
-   "lam": "Trên phiếu, gõ **Đếm két được** `13000000` (bài mẫu cho là bạn vừa đếm két). Ở cột **Đã có (x)**, gõ `x` vào mọi dòng, trừ dòng **Khách còn nợ**: phần mềm ghi khách nợ 6 triệu, nhưng chưa có giấy hay tin nhắn nào khách xác nhận.",
+   "lam": "Trên phiếu, gõ **Đếm két được** `13000000` (bài mẫu cho là bạn vừa đếm két). Ở cột **Đã có (x)**, gõ `x` vào mọi dòng, trừ dòng **Khách còn nợ**: phần mềm ghi khách nợ 6 triệu, nhưng chưa có giấy hay tin nhắn nào khách xác nhận.\n\nBài mẫu coi như sáu giấy tờ kia đã có đủ. Khi làm cho cửa hàng mình, có giấy nào thì gõ `x` ở dòng đó, chưa có thì để trống.",
    "anh": "check",
    "thay": "Ba dòng kiểm đều báo **Khớp**. **Lãi gộp** ra 3.000.000. Kết luận: **Số khớp, còn thiếu 1 giấy tờ**. Việc tiếp theo của bạn là nhờ khách nhắn một câu xác nhận số nợ."
   }
@@ -144,7 +147,7 @@
  },
  "giu_lai": "Phiếu bảy số, ghi rõ tháng 01/2027, ngày lập và người lập. Cất cùng ảnh chụp hoặc bản in các báo cáo. Ba bài sau dùng lại đúng những số này.",
  "dieu_kien_dat": [
-  "Bảy số đều đọc từ báo cáo, cùng tháng 01/2027, cùng một cửa hàng.",
+  "Bảy số đều đọc từ báo cáo, cùng tháng 01/2027, cùng một cửa hàng; riêng tiền mặt là số chung mọi cửa hàng.",
   "Ba phép kiểm đều báo Khớp, và bạn mở được hoá đơn gốc của ít nhất một số.",
   "Giấy tờ nào chưa có thì phiếu ghi là thiếu, không đánh dấu x cho đủ."
  ],

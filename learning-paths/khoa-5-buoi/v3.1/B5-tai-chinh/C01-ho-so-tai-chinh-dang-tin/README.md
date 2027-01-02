@@ -17,6 +17,7 @@ Bạn có một phiếu bảy số của tháng 01/2027: bán 9.000.000đ, khác
 
 - Mở bản thử Open Kế Toán, đăng nhập bằng thông tin lớp học mà người phụ trách lớp đưa cho bạn: **đơn vị**, **email** và **mật khẩu**.
 - Bấm nút vàng **Chọn chi nhánh** ở trên cùng, chọn **An Việt - Cửa hàng 1**. Nút đổi thành **AV01** là đúng.
+- Bấm **Thu gọn** ở cuối cột bên trái cho bảng rộng ra, khỏi phải kéo ngang.
 - Mở phiếu bằng Excel hoặc Google Trang tính, để sẵn bên cạnh. Số từ phần mềm sang phiếu là bạn tự gõ tay.
 - Học ngay sau bài [Bán nhiều nhưng thực sự lãi bao nhiêu?](../../B4-ke-toan/C02-thuc-su-lai-bao-nhieu/README.md) thì nhắc người phụ trách lớp gỡ ba khoản chi mẫu của bài đó ra trước.
 - Chưa có bản thử? Nhờ người phụ trách máy làm theo [trang dựng bản thử](../../../v3/CHUAN-BI.md).
@@ -30,9 +31,9 @@ Bấm **Báo cáo** ở trên cùng, bấm vào ô **Tìm báo cáo theo tên ho
 
 Sang phiếu, gõ **Bán được** `9000000` và **Giá vốn** `6000000`.
 
-![Báo cáo Lãi gộp theo mặt hàng tháng 01/2027: doanh thu thuần 9.000.000, giá vốn 6.000.000](evidence/20270102T133014Z-chinh/01-start.png)
+![Báo cáo Lãi gộp theo mặt hàng tháng 01/2027: doanh thu thuần 9.000.000, giá vốn 6.000.000](evidence/20270102T140403Z-chinh/01-start.png)
 
-**Bạn sẽ thấy:** **Doanh thu thuần** 9.000.000 là tiền bán 60 cái. **Giá vốn** 6.000.000 là tiền đã bỏ ra mua 60 cái đó.
+**Bạn sẽ thấy:** **Doanh thu thuần** 9.000.000 là tiền bán 60 cái. **Giá vốn** 6.000.000 là tiền đã bỏ ra mua 60 cái đó. Đừng lấy ô **Lợi nhuận** ở trang **Tổng quan**: trước ngày cuối tháng ô đó chưa trừ giá vốn nên cao hơn thật.
 
 **Nếu chưa đúng:** Các ô là 0 thì xem lại hai ô ngày và nút chi nhánh ở trên cùng.
 
@@ -42,39 +43,45 @@ Bấm **Báo cáo**, gõ `sổ quỹ` vào ô tìm, bấm **Sổ quỹ tiền m�
 
 Sang phiếu, gõ **Tiền khách đã trả** `3000000` và **Tiền đang có** `13000000`.
 
-![Sổ quỹ tiền mặt tháng 01/2027: khách trả 3.000.000, số tồn cuối kỳ 13.000.000](evidence/20270102T133014Z-chinh/02-so-quy.png)
+![Sổ quỹ tiền mặt tháng 01/2027: khách trả 3.000.000, số tồn cuối kỳ 13.000.000](evidence/20270102T140403Z-chinh/02-so-quy.png)
 
 **Bạn sẽ thấy:** Dòng **BH0001**, cột **Thu**: 3.000.000 khách đã trả. Dòng **Số tồn cuối kỳ**: 13.000.000 đang có.
+
+Sổ quỹ luôn tính chung mọi chi nhánh, không chọn riêng được. Ở bản thử, chỉ Cửa hàng 1 có tiền mặt nên số này vẫn đúng. Nếu bạn có nhiều cửa hàng, hãy nhớ đây là tiền của tất cả.
 
 **Nếu chưa đúng:** Ra 11.000.000 là ba khoản chi mẫu của bài tính lãi còn nằm trong máy, nhờ người phụ trách gỡ ra.
 
 ### 3. Xem hàng nhập vào và hàng còn lại
 
-Bấm **Báo cáo**, gõ `tổng hợp tồn kho` vào ô tìm, bấm **Tổng hợp tồn kho**. Nhìn cột **Nhập mua / khác** trước. Sau đó giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải, tới cột **Cuối kỳ**.
+Bấm **Báo cáo**, gõ `tổng hợp tồn kho` vào ô tìm, bấm **Tổng hợp tồn kho**. Bấm nút **Cột** ở góc phải bảng, bỏ dấu ở hai dòng có chữ **(Nhập chuyển kho)**, rồi bấm **Cột** lần nữa để đóng.
 
 Sang phiếu, gõ **Hàng nhập trong tháng** `10000000` và **Hàng còn trong kho** `4000000`.
 
-![Tổng hợp tồn kho: Sản phẩm A nhập 10.000.000, cuối kỳ còn 40 cái, giá trị 4.000.000](evidence/20270102T133014Z-chinh/03-ton-kho.png)
+![Tổng hợp tồn kho: Sản phẩm A nhập 10.000.000, cuối kỳ còn 40 cái, giá trị 4.000.000](evidence/20270102T140403Z-chinh/03-ton-kho.png)
 
 **Bạn sẽ thấy:** Dòng **Sản phẩm A**: nhập 100 cái, giá trị 10.000.000; cuối kỳ còn 40 cái, giá trị 4.000.000.
 
+**Nếu chưa đúng:** Màn hình nhỏ nên vẫn chưa thấy cột cần đọc thì giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải.
+
 ### 4. Xem ai nợ mình, mình nợ ai
 
-Bấm **Báo cáo**, gõ `công nợ phải thu` vào ô tìm, bấm **Tổng hợp công nợ phải thu khách hàng**. Giữ **Shift** rồi lăn chuột để kéo tới cột **Số dư cuối kỳ**.
+Bấm **Báo cáo**, gõ `công nợ phải thu` vào ô tìm, bấm **Tổng hợp công nợ phải thu khách hàng**. Nhìn cột **Số dư cuối kỳ**.
 
 Làm lại y như vậy với `công nợ phải trả`, báo cáo **Tổng hợp công nợ phải trả nhà cung cấp**.
 
 Sang phiếu, gõ **Khách còn nợ** `6000000` và **Mình nợ người khác** `0`.
 
-![Khách mẫu Bình còn nợ 6.000.000 ở cột Số dư cuối kỳ](evidence/20270102T133014Z-chinh/04-khach-no.png)
+![Khách mẫu Bình còn nợ 6.000.000 ở cột Số dư cuối kỳ](evidence/20270102T140403Z-chinh/04-khach-no.png)
 
 **Bạn sẽ thấy:** Dòng **Khách mẫu Bình**, cột **Số dư cuối kỳ**, ô **Nợ**: 6.000.000. Bên báo cáo nhà cung cấp, hai ô **Số dư cuối kỳ** để trống, nghĩa là không còn nợ: 0đ.
+
+**Nếu chưa đúng:** Màn hình nhỏ nên vẫn chưa thấy cột cần đọc thì giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải.
 
 ### 5. Mở tờ hoá đơn nằm sau con số
 
 Bấm lại thẻ **Sổ quỹ tiền mặt** ở hàng thẻ phía trên, rồi bấm vào dòng **BH0001**.
 
-![Hoá đơn BH0001: 60 cái, tổng tiền 9.000.000, đã thanh toán 3.000.000](evidence/20270102T133014Z-chinh/05-hoa-don.png)
+![Hoá đơn BH0001: 60 cái, tổng tiền 9.000.000, đã thanh toán 3.000.000](evidence/20270102T140403Z-chinh/05-hoa-don.png)
 
 **Bạn sẽ thấy:** Hoá đơn **BH0001** mở ra: bán 60 cái × 150.000, **Tổng tiền** 9.000.000, **Đã thanh toán** 3.000.000. Một tờ này chứng minh được ba số trên phiếu: bán được, khách đã trả, và 6.000.000 khách còn nợ. Xem xong bấm dấu **×** để đóng, đừng bấm nút nào khác.
 
@@ -82,7 +89,9 @@ Bấm lại thẻ **Sổ quỹ tiền mặt** ở hàng thẻ phía trên, rồi
 
 Trên phiếu, gõ **Đếm két được** `13000000` (bài mẫu cho là bạn vừa đếm két). Ở cột **Đã có (x)**, gõ `x` vào mọi dòng, trừ dòng **Khách còn nợ**: phần mềm ghi khách nợ 6 triệu, nhưng chưa có giấy hay tin nhắn nào khách xác nhận.
 
-![Phiếu bảy số đã điền: ba phép kiểm báo Khớp, kết luận Số khớp, còn thiếu 1 giấy tờ](evidence/20270102T133014Z-chinh/06-check.png)
+Bài mẫu coi như sáu giấy tờ kia đã có đủ. Khi làm cho cửa hàng mình, có giấy nào thì gõ `x` ở dòng đó, chưa có thì để trống.
+
+![Phiếu bảy số đã điền: ba phép kiểm báo Khớp, kết luận Số khớp, còn thiếu 1 giấy tờ](evidence/20270102T140403Z-chinh/06-check.png)
 
 **Bạn sẽ thấy:** Ba dòng kiểm đều báo **Khớp**. **Lãi gộp** ra 3.000.000. Kết luận: **Số khớp, còn thiếu 1 giấy tờ**. Việc tiếp theo của bạn là nhờ khách nhắn một câu xác nhận số nợ.
 
@@ -107,7 +116,7 @@ Trên phiếu, gõ **Đếm két được** `13000000` (bài mẫu cho là bạn
 
 Trên phiếu, đổi **Bán được** thành `12000000`, như thể muốn khoe tháng này bán tốt hơn.
 
-![Sửa số bán được thành 12.000.000: dòng kiểm Khách còn nợ báo Lệch](evidence/20270102T133014Z-chinh/07-to-hong.png)
+![Sửa số bán được thành 12.000.000: dòng kiểm Khách còn nợ báo Lệch](evidence/20270102T140403Z-chinh/07-to-hong.png)
 
 **Điều đúng phải xảy ra:** Dòng kiểm **Khách còn nợ** báo **Lệch** ngay: bán 12 triệu, thu 3 triệu thì khách phải nợ 9 triệu, trong khi sổ nợ chỉ có 6 triệu. Kết luận đổi thành **Có chỗ lệch, tìm nguyên nhân**. Người đọc kỹ cũng tìm ra chỗ này bằng đúng phép trừ đó. Gõ lại `9000000` để sửa.
 
@@ -131,7 +140,7 @@ Phiếu bảy số, ghi rõ tháng 01/2027, ngày lập và người lập. Cấ
 
 ## Khi nào được nói “tôi làm được”
 
-- Bảy số đều đọc từ báo cáo, cùng tháng 01/2027, cùng một cửa hàng.
+- Bảy số đều đọc từ báo cáo, cùng tháng 01/2027, cùng một cửa hàng; riêng tiền mặt là số chung mọi cửa hàng.
 - Ba phép kiểm đều báo Khớp, và bạn mở được hoá đơn gốc của ít nhất một số.
 - Giấy tờ nào chưa có thì phiếu ghi là thiếu, không đánh dấu x cho đủ.
 

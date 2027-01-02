@@ -21,7 +21,7 @@
  "steps": [
   {
    "tieu_de": "Viết rõ đang có gì, muốn làm gì",
-   "lam": "Gõ **Dùng vốn vào việc gì** `Nhập 100 cái Sản phẩm A`, **Tiền đang có** `13000000`, **Khách đang nợ** `6000000`, **Khoản dự phòng phải giữ** `2000000`. Ô **Vốn huy động có phải trả lại không** gõ `có`.",
+   "lam": "Gõ **Dùng vốn vào việc gì** `Nhập 100 cái Sản phẩm A`, **Tiền đang có** `13000000`, **Khách đang nợ** `6000000` (chỉ tính Khách mẫu Bình như bài 1, chưa tính hai khách thêm của bài 3), **Khoản dự phòng phải giữ** `2000000`. Ô **Vốn huy động có phải trả lại không** gõ `có`.",
    "anh": "start",
    "thay": "Hai dòng **Còn lại** của cả bốn tuần đang ghi 13.000.000, vì chưa xếp khoản nào vào, ra. Dự phòng 2 triệu là số bạn tự đặt: đủ để xoay vài ngày khi có chuyện bất ngờ."
   },
