@@ -44,7 +44,7 @@ Lấy giấy tự tính trước: tổng hai đơn là bao nhiêu, két phải c
 
 ![Hộp chốt ca: doanh thu 350.000, tiền mặt 300.000, chuyển khoản 50.000, két phải có 800.000](evidence/20270102T141018Z-chinh/03-phai-co.png)
 
-**Bạn sẽ thấy:** **Doanh thu** 350.000, gồm **Tiền mặt** 300.000 và **Chuyển khoản** 50.000. **Két phải có** 800.000, là 500.000 đầu ca cộng 300.000 tiền mặt. 50.000đ chuyển khoản nằm ở ngân hàng, không có trong két.
+**Bạn sẽ thấy:** **Doanh thu** 350.000, gồm **Tiền mặt** 300.000 và **Chuyển khoản** 50.000. **Két phải có** 800.000, là 500.000 đầu ca cộng 300.000 tiền mặt. **Tiền mặt bán** và dòng **Tiền mặt** bên dưới là cùng một khoản. 50.000đ chuyển khoản nằm ở ngân hàng, không có trong két.
 
 ### 4. Đếm sót để xem phần mềm báo gì
 

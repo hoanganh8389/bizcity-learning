@@ -30,7 +30,7 @@
    "tieu_de": "Xem hôm nay bán được bao nhiêu",
    "lam": "Lấy giấy tự tính trước: tổng hai đơn là bao nhiêu, két phải có bao nhiêu? Rồi bấm **Chốt ca** ở góc trên.",
    "anh": "phai-co",
-   "thay": "**Doanh thu** 350.000, gồm **Tiền mặt** 300.000 và **Chuyển khoản** 50.000. **Két phải có** 800.000, là 500.000 đầu ca cộng 300.000 tiền mặt. 50.000đ chuyển khoản nằm ở ngân hàng, không có trong két."
+   "thay": "**Doanh thu** 350.000, gồm **Tiền mặt** 300.000 và **Chuyển khoản** 50.000. **Két phải có** 800.000, là 500.000 đầu ca cộng 300.000 tiền mặt. **Tiền mặt bán** và dòng **Tiền mặt** bên dưới là cùng một khoản. 50.000đ chuyển khoản nằm ở ngân hàng, không có trong két."
   },
   {
    "tieu_de": "Đếm sót để xem phần mềm báo gì",
