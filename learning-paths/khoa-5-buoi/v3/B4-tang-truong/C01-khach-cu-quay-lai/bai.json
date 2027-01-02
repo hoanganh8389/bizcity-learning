@@ -1,0 +1,30 @@
+{
+ "app": "cake", "phieu": true, "fixture": "Phiếu 5 khách cũ, số ngày giả; 2 khách mẫu trên phần mềm", "FE": 1,
+ "mo_dau": "Ai cũng lo tìm khách mới, trong khi có khách từng mua rồi lặng lẽ không quay lại. Bài này tìm ra đúng những người đó và viết cho họ một lời mời tử tế.",
+ "claim": "Tôi xác định được nhóm khách cũ cần chăm.",
+ "ket_qua": "Bạn có danh sách 2 trong 5 khách lâu chưa mua, một lời mời nháp, và một mục tiêu có ngày đếm lại.",
+ "chuan_bi": ["Phiếu có 5 khách với số ngày chưa mua lại. Đó là số mẫu, không khớp tin nhắn của anh Khoa trên phần mềm. Với cửa hàng thật, khách đang chờ bạn trả lời thì trả lời trước, đừng gửi lời mời này.", "Mở bản thử Open Cake. Góc trên bên trái màn hình ghi **Open CRM**, vậy là đúng chỗ.", "Trong hai khách cần mời, anh Khoa có trên phần mềm, cô Chi chỉ có trên phiếu."],
+ "steps": [
+  {"tieu_de": "Chọn mốc ngày", "lam": "Mở phiếu. Ô **Quá bao nhiêu ngày là lâu?** gõ `30`.", "anh": "start", "thay": "Phiếu đếm **2 khách** quá mốc: anh Khoa 42 ngày, cô Chi 65 ngày. Anh Bình đã từ chối nhận tin nên báo **Loại, không nhắn**. Ô **Kết quả** ghi **Xem lại cột Mời**, bước 2 sẽ làm."},
+  {"tieu_de": "Đánh dấu người được mời", "lam": "Cột **Mời** gõ `x` cho anh Khoa và cô Chi. Các dòng khác để trống.", "anh": "chon-moi", "thay": "Hai dòng báo **Mời quay lại**. Số khách được mời là 2, số khách bị loại là 1.", "neu_sai": "Dòng báo **Mới mua, chưa cần mời** nghĩa là khách chưa tới mốc. Xóa dấu `x` ở dòng đó."},
+  {"tieu_de": "Đặt mục tiêu và ngày đếm lại", "lam": "Ô **Mong mấy khách quay lại?** gõ `1`. Ô **Đếm lại sau mấy ngày?** gõ `14`.", "anh": "result", "thay": "Tỷ lệ quay lại mong muốn là **50%**, tức 1 trong 2 người được mời. Kết quả ghi **Danh sách và mục tiêu đã rõ**."},
+  {"tieu_de": "Gắn nhãn khách trên phần mềm", "lam": "Trên Open Cake, bấm **Cài đặt** (bánh răng), kéo xuống mục **Danh mục nhỏ**, bấm ô **Nhãn**, bấm **Thêm**. **Tên nhãn** gõ `Mời quay lại`, **Màu** chọn **warn** (cam), bấm **Lưu**. Bấm **Hộp thư**, mở **Anh Khoa - sỉ HN**, bấm nhãn **Mời quay lại**. Cuối cùng bấm **Danh bạ** rồi bấm nhãn đó ở hàng trên.", "anh": "loc-nhan", "thay": "Danh bạ còn **1 liên hệ** là anh Khoa. Cô Chi chưa từng nhắn tin cho shop nên chưa có ở đây."},
+  {"tieu_de": "Viết sẵn lời mời", "lam": "Bấm **Cài đặt**, kéo xuống mục **Danh mục nhỏ**, bấm ô **Tin nhắn nhanh**, bấm **Thêm**. **Tên** gõ `Mời khách cũ quay lại`. **Nội dung** gõ `Chào {ten_khach}, lâu rồi shop chưa gặp bạn. Shop có vài mẫu mới, bạn muốn xem ảnh thì nhắn lại nhé. Không tiện nhận tin thì báo shop, shop sẽ dừng.` Gõ nguyên chữ `{ten_khach}` kể cả hai dấu ngoặc.", "anh": "loi-moi", "thay": "Nút **Lưu** sáng lên. Lời này mời chứ không ép, và cho khách đường từ chối.", "neu_sai": "Nút **Lưu** còn mờ là do một trong hai ô **Tên**, **Nội dung** đang trống."},
+  {"tieu_de": "Lưu để dành, chưa gửi", "lam": "Bấm **Lưu**.", "anh": "check", "thay": "Danh sách **Tin nhắn nhanh** có dòng **Mời khách cũ quay lại**. Chưa có gì được gửi cho ai. Nếu còn lời nhắn của bài trước thì cũng không sao."}
+ ],
+ "expected": [
+  {"id": "qua-moc", "nhan": "Khách quá 30 ngày chưa mua (trong 5 khách)", "value": 2, "unit": "khách"},
+  {"id": "duoc-moi", "nhan": "Khách được mời", "value": 2, "unit": "khách"},
+  {"id": "bi-loai", "nhan": "Khách bị loại vì từ chối", "value": 1, "unit": "khách"},
+  {"id": "ty-le", "nhan": "Tỷ lệ quay lại mong muốn", "value": 50, "unit": "%"},
+  {"id": "ket-qua", "nhan": "Kết quả của phiếu", "value": "Danh sách và mục tiêu đã rõ"},
+  {"id": "nhan-app", "nhan": "Khách mang nhãn Mời quay lại trên phần mềm", "value": 1, "unit": "khách"},
+  {"id": "loi-moi", "nhan": "Lời mời đã lưu", "value": 1, "unit": "lời"}
+ ],
+ "ca_sai": {"tieu_de": "khách lâu chưa mua nhưng đã từ chối", "lam": "Cô Chi vừa báo không muốn nhận tin. Sửa ô **Cho phép nhắn tin?** của cô thành `Từ chối` nhưng vẫn để dấu `x`.", "anh": "moi-nguoi-tu-choi", "thay": "Phiếu báo **Sai: khách đã từ chối**. Xóa dấu `x` thì danh sách mời chỉ còn 1 người. Dù lâu chưa mua, khách đã nói không thì mình không nhắn."},
+ "tu_lam": {"de": "Shop bạn bán đồ dùng hằng ngày nên 30 ngày là quá lâu. Sửa ô **Cho phép nhắn tin?** của cô Chi về `Đồng ý` và xóa các dấu `x` ở cột **Mời**. Đổi mốc thành **15 ngày** rồi chọn lại người được mời. Lần này mong **2 khách** quay lại, đếm sau **7 ngày**. Đoán trước: mấy khách quá mốc, mấy khách được mời, tỷ lệ bao nhiêu?", "dap_an": "**3 khách** quá mốc: anh Khoa, anh Bình, cô Chi. Anh Bình đã từ chối nên chỉ **mời 2**. Tỷ lệ mong muốn là **100%**, tức cả hai cùng quay lại. Con số đó khó đạt, bạn nên cân nhắc đặt thấp hơn."},
+ "giu_lai": "Phiếu khách cũ với mục tiêu và ngày đếm lại. Đến ngày đó, mở phiếu đếm xem mấy người trong danh sách đã thật sự mua lại.",
+ "dieu_kien_dat": ["Danh sách lấy theo một mốc ngày rõ ràng, không theo cảm giác.", "Người từ chối không có trong danh sách mời.", "Mục tiêu có số khách và có ngày đếm lại."],
+ "luu_y": ["50% là điều mình mong, chưa phải kết quả. Chỉ biết kết quả khi tới ngày đếm lại.", "Ở bản này, phần mềm chưa lọc được theo ngày mua cuối, nên phần đó làm trên phiếu."],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

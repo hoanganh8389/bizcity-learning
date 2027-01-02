@@ -1,0 +1,35 @@
+{
+ "result": "PASS",
+ "by": "phiên AI độc lập",
+ "at": "2027-01-02T09:21:35.987Z",
+ "ket_qua": {
+  "khach_tren_phan_mem": 2,
+  "ghi_chu_anh_khoa": "KH01 … Đồng ý nhận tin",
+  "khach_ghi_du": 3,
+  "cho_phep_nhan_tin": 3,
+  "ket_qua_phieu": "Sổ đã đủ từ 3 khách",
+  "ca_sai": "Trùng mã ở dòng 3 và 4; Có mã bị trùng, sửa lại",
+  "tu_lam": "ghi chú KH02 đã lưu; 4 khách ghi đủ, 3 được nhắn"
+ },
+ "ca_sai": true,
+ "tu_lam": true,
+ "ket": [
+  "Làm đúng chữ \"bấm Ghi chú nội bộ … Gõ\" thì chữ không vào ô: con trỏ vẫn ở nút. Phải tự bấm vào ô trống rồi mới gõ. Trong câu mẫu có dấu \"/\" (2/1/2027) là phím tắt mở ô tìm kiếm: chữ nhảy lên ô tìm và hội thoại biến mất (\"Không có hội thoại\")."
+ ],
+ "gop_y": [
+  "Ảnh 01-start: bước bảo nhìn dòng đếm nhưng khung đỏ không bao dòng \"2 liên hệ\".",
+  "Chưa nói cách hỏi khách để có câu \"Đồng ý nhận tin\"; trong tin mẫu không thấy anh Khoa đồng ý."
+ ],
+ "gioi_han": [
+  "Trang được đọc trọn một lượt nên phần đáp án đã lọt vào mắt trước khi làm \"Đến lượt bạn\"; kết quả vẫn được làm thật trên phần mềm và phiếu rồi mới đối chiếu, nhưng không phải đoán mù.",
+  "Phiếu tính lại bằng tinhPhieu từ công thức trong phieu.xlsx, chưa mở bằng Excel thật.",
+  "Người làm là AI điều khiển trình duyệt bằng Playwright, màn 1366x768, không phải chủ cửa hàng."
+ ],
+ "tu_lam_khong_thay_dap_an": {
+  "by": "phiên AI khác, chỉ được đưa bản trang đã cắt đáp án",
+  "at": "2027-01-02",
+  "cach": "cả hai",
+  "ket_qua": "Excel (KH04, Anh Bình, Facebook, Từ chối): dòng 5 = Đủ; Số khách ghi đủ = 4; Số khách cho phép nhắn tin = 3; Kết quả = Sổ đã đủ từ 3 khách. Suy ra trên phần mềm: 1 ghi chú nội bộ KH02 trong hội thoại chị Hương, Danh bạ vẫn 2 liên hệ.",
+  "khop_dap_an": true
+ }
+}

@@ -1,0 +1,178 @@
+{
+  "run_id": "20270102T092623Z-chinh",
+  "chapter_id": "V3.B1.C03",
+  "kind": "chinh",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "Cửa hàng An Việt (mẫu): mới có SP-A Sản phẩm A, chưa có nhóm hàng và bảng giá",
+  "phieu_sha": "3835d044ae7ece59c92701b637fef16387bc8d0d955ea849d689550e4e95c815",
+  "kich_ban_sha": "53cbc0bcc92f5a3f2fe38ca7509c835a0b5a36cfa4ca31a393dc31d2ea323fc3",
+  "started_at": "2027-01-02T09:26:23.602Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "ma-tu-sinh",
+      "nhan": "Mã hàng phần mềm tự cấp",
+      "value": "100011001"
+    },
+    {
+      "id": "ma-mo-lai",
+      "nhan": "Mã và tên khi mở lại",
+      "value": "100011001 — Túi giấy mẫu C"
+    },
+    {
+      "id": "gia-mo-lai",
+      "nhan": "Giá bán khi mở lại",
+      "value": 30000,
+      "unit": "đ"
+    },
+    {
+      "id": "the-hang",
+      "nhan": "Kết quả thẻ hàng",
+      "value": "Thẻ hàng đủ thông tin"
+    }
+  ],
+  "actual": [
+    {
+      "id": "ma-tu-sinh",
+      "value": "100011001",
+      "khop": true
+    },
+    {
+      "id": "ma-mo-lai",
+      "value": "100011001 — Túi giấy mẫu C",
+      "khop": true
+    },
+    {
+      "id": "gia-mo-lai",
+      "value": 30000,
+      "khop": true
+    },
+    {
+      "id": "the-hang",
+      "value": "Thẻ hàng đủ thông tin",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T092623Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "07a139576ff5dd8393ae8591ca35aa112bf51b18a0842b8989b59b156cbb9c9a",
+      "raw_sha256": "cafc8735ebbf518c6ede906ccca1df578274e0af713a07d5e5e8a5005f01ed09",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/danh-muc/phan-loai-hang",
+      "at": "2027-01-02T09:26:45.298Z",
+      "alt": "Hộp thêm ngành hàng với tên Bao bì, mã hoá 10 do máy gợi ý"
+    },
+    {
+      "id": "20270102T092623Z-chinh/02-nhom.png",
+      "step": 2,
+      "file": "02-nhom.png",
+      "sha256": "247bae5b0d366d3fa6cf71087c767dad8663c62122005995bc2c55ac0c171ff9",
+      "raw_sha256": "68dc0157afb05c9f8ea0e2d863c7eb56e5f2f4fffd486fe598cb7349c896e5c3",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/danh-muc/phan-loai-hang",
+      "at": "2027-01-02T09:26:50.429Z",
+      "alt": "Ba cột đã có Bao bì, Túi giấy và Túi cỡ nhỏ"
+    },
+    {
+      "id": "20270102T092623Z-chinh/03-ma-tu-sinh.png",
+      "step": 3,
+      "file": "03-ma-tu-sinh.png",
+      "sha256": "7a67dc5f3adeecdacf3a5bae5cef3e905dbcd8cdfca4376c343d52d2ab445e08",
+      "raw_sha256": "be785ba44dec38112f3e3390c55fe44b12efdfc0fea6b2feb05a91e857df4549",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/danh-muc/phan-loai-hang",
+      "at": "2027-01-02T09:26:53.528Z",
+      "alt": "Món Túi giấy mẫu C, mã 100011001 do phần mềm tự sinh theo nhóm"
+    },
+    {
+      "id": "20270102T092623Z-chinh/04-gia-ban.png",
+      "step": 4,
+      "file": "04-gia-ban.png",
+      "sha256": "54ad0bf45a7fb2b69da74aed346121dadd52e77b5678777121d8739e71baa09e",
+      "raw_sha256": "89f3a5f41a39ccd5d0c928bbfdb68b719e6dd799f27f92fe880766263d6896ed",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/danh-muc/phan-loai-hang",
+      "at": "2027-01-02T09:26:57.799Z",
+      "alt": "Giá bán 30.000 ở dòng Bảng giá công ty, cột Cái"
+    },
+    {
+      "id": "20270102T092623Z-chinh/05-check.png",
+      "step": 5,
+      "file": "05-check.png",
+      "sha256": "ba00ac804db081204616c4e3715e97b9efa2555e49ca77f7d7fa541b50e1e337",
+      "raw_sha256": "d8cc8091891664aa346be496018521a22ac4e1652a5422a436b839528c3b14b8",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/danh-muc/phan-loai-hang",
+      "at": "2027-01-02T09:27:07.133Z",
+      "alt": "Mở lại món 100011001 Túi giấy mẫu C, giá bán 30.000"
+    },
+    {
+      "id": "20270102T092623Z-chinh/06-result.png",
+      "step": 6,
+      "file": "06-result.png",
+      "sha256": "b12d6da914526b6410df74ff7ad371548257921c9a1430fa480ba06a89ffe795",
+      "raw_sha256": "7b2a1dab97d57220c9ebf888952d3dedf24ba54f1631cf3e12ae0ad765140431",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:27:09.049Z",
+      "alt": "Thẻ hàng đã điền đủ mã, tên, đơn vị, giá, kho và người được sửa giá"
+    },
+    {
+      "id": "20270102T092623Z-chinh/07-trung-ten.png",
+      "step": "ca-sai",
+      "file": "07-trung-ten.png",
+      "sha256": "e5473f763299d786dc4098f10e569344f483d9e3cf8cd0153ca207a1a7a0a81a",
+      "raw_sha256": "9accc9282860c992697d43f80a2bb27d99097cec9bc0f7c3e6bce5066f75aa26",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/danh-muc/phan-loai-hang",
+      "at": "2027-01-02T09:27:38.132Z",
+      "alt": "Gõ tên Sản phẩm A đã có: phần mềm báo trùng với mã SP-A và không cho sang bước sau"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Đặt tên trùng món đã có",
+      "dat": true,
+      "thay": "Tên hàng trùng với mã SP-A. (ITEM-BLOCK-005) Không sang bước sau; danh sách có 1 món tên Sản phẩm A"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:27:42.522Z",
+  "elapsed_sec": 79
+}

@@ -1,0 +1,143 @@
+{
+  "run_id": "20270102T095058Z-lam-lai",
+  "chapter_id": "V3.B5.C02",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.0",
+  "mode": "APP_LAB",
+  "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt tháng 01/2027: góp 20.000.000đ, mua 100 cái × 100.000đ trả đủ, bán 60 cái × 150.000đ, khách trả 3.000.000đ",
+  "phieu_sha": "79cc86c2de0f0584a40660d5717d37669258b8dd6bfea9d92924430770bedd87",
+  "kich_ban_sha": "d8844766cfdafb26a232115301c799f7fa4c3a2857bc57ea1cbd908d795fca3e",
+  "started_at": "2027-01-02T09:50:58.594Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "tien",
+      "nhan": "Tiền mặt",
+      "value": 13000000,
+      "unit": "đ"
+    },
+    {
+      "id": "ton",
+      "nhan": "Hàng trong kho",
+      "value": 4000000,
+      "unit": "đ"
+    },
+    {
+      "id": "khach-no",
+      "nhan": "Khách còn nợ mình",
+      "value": 6000000,
+      "unit": "đ"
+    },
+    {
+      "id": "minh-no",
+      "nhan": "Mình nợ người khác",
+      "value": 0,
+      "unit": "đ"
+    },
+    {
+      "id": "tong",
+      "nhan": "Cộng tiền, hàng và khách nợ",
+      "value": 23000000,
+      "unit": "đ"
+    },
+    {
+      "id": "quay-vong",
+      "nhan": "Vốn đang quay vòng",
+      "value": 10000000,
+      "unit": "đ"
+    },
+    {
+      "id": "kiem",
+      "nhan": "Ô Kiểm",
+      "value": "Khớp"
+    }
+  ],
+  "actual": [
+    {
+      "id": "tien",
+      "value": 13000000,
+      "khop": true
+    },
+    {
+      "id": "ton",
+      "value": 4000000,
+      "khop": true
+    },
+    {
+      "id": "khach-no",
+      "value": 6000000,
+      "khop": true
+    },
+    {
+      "id": "minh-no",
+      "value": 0,
+      "khop": true
+    },
+    {
+      "id": "tong",
+      "value": 23000000,
+      "khop": true
+    },
+    {
+      "id": "quay-vong",
+      "value": 10000000,
+      "khop": true
+    },
+    {
+      "id": "kiem",
+      "value": "Khớp",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T095058Z-lam-lai/06-check.png",
+      "step": 6,
+      "file": "06-check.png",
+      "sha256": "37d836e3f80bdc7c4f6358133844c725bea5fe7b526db11a3cec432de33f1727",
+      "raw_sha256": "d572773eee827d0b20a9e8693267fd40b709a9dabd19431e26c9a4a3cf74fc13",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:51:27.095Z",
+      "alt": "Ô Kiểm báo Khớp khi so với tiền chủ bỏ vào và lãi gộp"
+    },
+    {
+      "id": "20270102T095058Z-lam-lai/07-quen-khach-no.png",
+      "step": "ca-sai",
+      "file": "07-quen-khach-no.png",
+      "sha256": "81cb405020638dfd28bdef61085cca8f0edd79bd75c7da73868f5f355905ad36",
+      "raw_sha256": "69155a8a27c8fe84090b8f42e5e5471c626d971e23d6c27789328340da93bedf",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:51:36.243Z",
+      "alt": "Quên tiền khách nợ: tổng còn 17.000.000, ô Kiểm báo Lệch"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Quên tiền khách đang nợ",
+      "dat": true,
+      "thay": "tổng 17000000; Lệch"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:51:36.434Z",
+  "elapsed_sec": 38
+}

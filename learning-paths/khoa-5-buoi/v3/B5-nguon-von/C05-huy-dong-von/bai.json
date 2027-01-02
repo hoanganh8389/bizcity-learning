@@ -1,0 +1,85 @@
+{
+ "app": null,
+ "phieu": true,
+ "fixture": "Phiếu năm cách có thêm 5.000.000đ, số giả",
+ "FE": "N/A",
+ "mo_dau": "Cửa hàng cần thêm 5 triệu để nhập hàng. Có người góp, có người cho vay, có khách còn nợ. Cách nào cũng giúp có thêm vốn để nhập hàng, nhưng không phải cách nào cũng có thêm tiền mặt, và nghĩa vụ đi kèm thì khác hẳn nhau.",
+ "claim": "Tôi hiểu khác nhau giữa vốn tự có, tiền thu hồi về và vốn huy động.",
+ "ket_qua": "Bạn có bảng so sánh 5 cách và chọn ra 2 cách để tìm hiểu tiếp.",
+ "chuan_bi": [
+  "Mở phiếu bằng Excel hoặc Google Trang tính. Các ô vàng đang trống.",
+  "Mỗi cách đều thử với cùng một số: **5.000.000đ**. Ô không thay đổi thì gõ `0`, ô giảm thì gõ số âm. Máy bạn có thể hiện dấu phẩy thay dấu chấm, số vẫn đúng."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Điền hai cách dùng vốn của chủ và người góp",
+   "lam": "Dòng **1. Giữ lại lợi nhuận**: tiền lãi đã nằm trong két, chỉ là không rút ra tiêu, nên không có gì thay đổi: cả 5 ô đều là `0`. Dòng **2. Chủ hoặc đối tác góp thêm**: **Tiền mặt** `5000000`, **Vốn của chủ** `5000000`, ba ô còn lại `0`.",
+   "anh": "start",
+   "thay": "Cột **Kiểm** của cách 1 và cách 2 đều báo **Khớp**. Các cách chưa làm tới báo **Chưa điền đủ**."
+  },
+  {
+   "tieu_de": "Điền hai cách phải trả lại",
+   "lam": "Dòng **3. Mua hàng, nhà cung cấp cho trả chậm**: **Hàng trong kho** `5000000`, **Mình nợ người khác** `5000000`, còn lại `0`. Dòng **4. Vay tiền**: **Tiền mặt** `5000000`, **Mình nợ người khác** `5000000`, còn lại `0`.",
+   "anh": "phai-tra",
+   "thay": "Hai dòng đều **Khớp**. Cả hai cách đều làm khoản mình nợ tăng 5.000.000.",
+   "neu_sai": "Cột Kiểm báo **Lệch** nghĩa là tiền có mà chưa ghi nó đến từ đâu. Xem lại cột **Mình nợ người khác**."
+  },
+  {
+   "tieu_de": "Điền cách thu tiền khách nợ",
+   "lam": "Dòng **5. Thu tiền khách đang nợ**: **Tiền mặt** `5000000`, **Khách nợ mình** `-5000000`, còn lại `0`.",
+   "anh": "thu-no",
+   "thay": "Dòng này báo **Khớp**. Tiền tăng mà không thêm nợ, cũng không thêm vốn: đây là tiền của mình quay về. Nhìn lại cả phiếu: cách 1 là vốn tự có, cách 5 là tiền thu hồi về. Cách 2, 3 và 4 là vốn huy động; riêng phần chủ tự góp vẫn là vốn tự có."
+  },
+  {
+   "tieu_de": "Chọn hai cách để tìm hiểu tiếp",
+   "lam": "Đọc cột **Phải hỏi trước**. Gõ `x` vào ô **Chọn** của đúng 2 cách hợp với cửa hàng bạn. Bài mẫu chọn cách 2 và cách 5.",
+   "anh": "result",
+   "thay": "Ô kết quả báo **Đủ 2 cách để tìm hiểu tiếp**."
+  }
+ ],
+ "expected": [
+  {
+   "id": "tang-tien",
+   "nhan": "Số cách làm tăng tiền mặt",
+   "value": 3,
+   "unit": "cách"
+  },
+  {
+   "id": "tang-no",
+   "nhan": "Số cách làm tăng nợ",
+   "value": 2,
+   "unit": "cách"
+  },
+  {
+   "id": "da-chon",
+   "nhan": "Số cách đã chọn",
+   "value": 2,
+   "unit": "cách"
+  },
+  {
+   "id": "ket-qua",
+   "nhan": "Kết quả của phiếu",
+   "value": "Đủ 2 cách để tìm hiểu tiếp"
+  }
+ ],
+ "ca_sai": {
+  "tieu_de": "vay mà quên ghi nợ",
+  "lam": "Ở dòng **4. Vay tiền**, đổi **Mình nợ người khác** thành `0`.",
+  "anh": "quen-ghi-no",
+  "thay": "Dòng vay báo **Lệch** và ô kết quả nhắc còn dòng lệch. Tiền vay luôn đi cùng khoản phải trả. Đặt lại `5000000` để sửa."
+ },
+ "tu_lam": {
+  "de": "Thử một cách pha trộn: vay 3.000.000đ và chủ góp 2.000.000đ cùng lúc. Đoán trước: tiền tăng bao nhiêu, nợ tăng bao nhiêu, vốn tăng bao nhiêu? Rồi ở dòng **4. Vay tiền**, gõ số mới đè lên 5 ô vàng từ **Tiền mặt** đến **Vốn của chủ**. Đừng xóa cả dòng, vì sẽ mất công thức. Kiểm xong, gõ lại số của bước 2 cho dòng này.",
+  "dap_an": "Tiền mặt 5.000.000, mình nợ 3.000.000, vốn của chủ 2.000.000, hai ô còn lại 0. Dòng báo **Khớp**."
+ },
+ "giu_lai": "Phiếu đã điền, với 2 cách được chọn và câu hỏi phải hỏi cho mỗi cách. Bài cuối dùng lại phiếu này để lập kế hoạch 30 ngày.",
+ "dieu_kien_dat": [
+  "Cả 5 dòng báo Khớp.",
+  "Bạn nói được bằng lời mình: vì sao tiền góp thêm và tiền vay không phải là doanh thu hay lãi.",
+  "Mỗi cách được chọn có ít nhất một câu phải hỏi trước khi quyết định."
+ ],
+ "luu_y": [
+  "Bài này giúp bạn so sánh, không phải lời khuyên vay hay góp vốn. Trước khi ký, hãy hỏi người có chuyên môn về điều khoản và khả năng trả."
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

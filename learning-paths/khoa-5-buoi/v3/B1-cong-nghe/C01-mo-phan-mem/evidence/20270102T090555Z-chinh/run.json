@@ -1,0 +1,172 @@
+{
+  "run_id": "20270102T090555Z-chinh",
+  "chapter_id": "V3.B1.C01",
+  "kind": "chinh",
+  "curriculum_version": "V3.0",
+  "mode": "APP_LAB",
+  "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: doanh nghiệp \"Cửa hàng An Việt (mẫu)\", 1 tài khoản quản trị",
+  "kich_ban_sha": "2567aa3bc145c62e40115b7574295028bf1f18322e3411a1ac928fa7dadcac10",
+  "started_at": "2027-01-02T09:05:55.972Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "ten",
+      "nhan": "Tên doanh nghiệp",
+      "value": "Cửa hàng An Việt (mẫu)"
+    },
+    {
+      "id": "phien-ban",
+      "nhan": "Phiên bản phần nền",
+      "value": "0.8.0"
+    },
+    {
+      "id": "dia-chi",
+      "nhan": "Địa chỉ đang mở",
+      "value": "127.0.0.1:18088"
+    },
+    {
+      "id": "sau-thoat",
+      "nhan": "Trang hiện ra sau khi thoát",
+      "value": "Đăng nhập ERP"
+    },
+    {
+      "id": "vao-lai",
+      "nhan": "Tên doanh nghiệp khi vào lại",
+      "value": "Cửa hàng An Việt (mẫu)"
+    }
+  ],
+  "actual": [
+    {
+      "id": "ten",
+      "value": "Cửa hàng An Việt (mẫu)",
+      "khop": true
+    },
+    {
+      "id": "phien-ban",
+      "value": "0.8.0",
+      "khop": true
+    },
+    {
+      "id": "dia-chi",
+      "value": "127.0.0.1:18088",
+      "khop": true
+    },
+    {
+      "id": "sau-thoat",
+      "value": "Đăng nhập ERP",
+      "khop": true
+    },
+    {
+      "id": "vao-lai",
+      "value": "Cửa hàng An Việt (mẫu)",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T090555Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "cae776dbfbdb346fe16379208820adc4296309984265f6a4e15d07a0c4cc3004",
+      "raw_sha256": "c565bbe5e2e6cb03da80ac94bcb3f6326701cb5c9f953a4b78b33b191f23e051",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/dang-nhap",
+      "at": "2027-01-02T09:06:19.513Z",
+      "alt": "Trang Đăng nhập ERP với ba ô Mã đơn vị, Email và Mật khẩu còn trống"
+    },
+    {
+      "id": "20270102T090555Z-chinh/02-ten-doanh-nghiep.png",
+      "step": 2,
+      "file": "02-ten-doanh-nghiep.png",
+      "sha256": "7ac040e4be4fe8b3a6b8dc47289805d660e55f5c0ceab43b14a5e82ebd35af88",
+      "raw_sha256": "7a031b8f813bb6ded0e0528f45850e3848dcba519b0ff50cec4a819867775c03",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/",
+      "at": "2027-01-02T09:06:22.832Z",
+      "alt": "Trang Tổng quan sau khi đăng nhập, tên Cửa hàng An Việt (mẫu) dưới lời chào"
+    },
+    {
+      "id": "20270102T090555Z-chinh/03-result.png",
+      "step": 3,
+      "file": "03-result.png",
+      "sha256": "0209ccdb00e0333cf6953ee5255ff1882671d92e3fd711d132da9dc015a3d19e",
+      "raw_sha256": "7bd9163e049566686fdf3bee2fad106688849767e4e77c13d14fe1f041ef6725",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/",
+      "at": "2027-01-02T09:06:23.827Z",
+      "alt": "Số phiên bản Open Silk 0.8.0 ở góc dưới bên phải"
+    },
+    {
+      "id": "20270102T090555Z-chinh/04-dang-xuat.png",
+      "step": 4,
+      "file": "04-dang-xuat.png",
+      "sha256": "f146be47ecb352d3402f74b36f9f32ac2826b4522b24c40b27d793fcd33e0a6a",
+      "raw_sha256": "0d85df9c2f1528a0e7082a3c9eb3232c74f0ce77a6be92975402442951dce4dd",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/",
+      "at": "2027-01-02T09:06:25.046Z",
+      "alt": "Bấm vòng tròn QT, nút Đăng xuất ở cuối bảng vừa mở"
+    },
+    {
+      "id": "20270102T090555Z-chinh/05-check.png",
+      "step": 5,
+      "file": "05-check.png",
+      "sha256": "9a9ac0491c6c2c195fb0bfd32e573d6f30f3f1e2d39c0013183f05245d681fd1",
+      "raw_sha256": "e0092ae8e29a442fdaf96294cb07fcee6a8726d6d2491058b7f9f24f560a555f",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/",
+      "at": "2027-01-02T09:06:27.931Z",
+      "alt": "Vào lại phần mềm, tên Cửa hàng An Việt (mẫu) vẫn đúng"
+    },
+    {
+      "id": "20270102T090555Z-chinh/06-sai-mat-khau.png",
+      "step": "ca-sai",
+      "file": "06-sai-mat-khau.png",
+      "sha256": "1bf682bf0a5a594573a6b75bab4bbb0307b1fc54891c8e7a28d383c8f042416e",
+      "raw_sha256": "c4c064714ff9360fcccbc1e4585474f3dea350be5acec3c0aed3524e99026795",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/dang-nhap",
+      "at": "2027-01-02T09:06:50.119Z",
+      "alt": "Gõ sai mật khẩu: dòng đỏ Email hoặc mật khẩu không đúng, vẫn ở trang đăng nhập"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Sai mật khẩu",
+      "dat": true,
+      "thay": "Email hoặc mật khẩu không đúng; mở thẳng trang trong vẫn bị đưa về trang đăng nhập"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:06:52.203Z",
+  "elapsed_sec": 56
+}

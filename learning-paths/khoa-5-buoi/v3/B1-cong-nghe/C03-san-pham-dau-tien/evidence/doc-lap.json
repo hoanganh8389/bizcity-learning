@@ -1,0 +1,5 @@
+{"result":"PASS","by":"phiên AI độc lập","at":"2027-01-02T16:40:32+07:00",
+"ket_qua":{"ma_tu_cap":"100011001","mo_lai":"100011001 — Túi giấy mẫu C","gia_mo_lai":30000,"the_hang":"Thẻ hàng đủ thông tin","trung_ten":"Tên hàng trùng với mã SP-A. (ITEM-BLOCK-005)","mon_2":"100011002 — Túi giấy mẫu D","gia_mon_2":45000},
+"ca_sai":true,"tu_lam":true,
+"ket":["Bấm Huỷ bỏ thì trình duyệt hiện hộp hỏi “Bỏ mặt hàng đang nhập?”; trang không nhắc. Phải bấm OK mới thoát, bấm Cancel thì hộp vẫn mở."],
+"gop_y":["Thử làm sai: nếu bấm Tiếp tục ngay khi vừa gõ xong thì phần mềm vẫn cho sang bước 2 (kiểm tên chạy trễ); đợi 0,3 giây trở lên thì báo đúng. Nếu lọt qua, bấm Ghi mặt hàng vẫn bị chặn. Nên thêm “chờ dòng đỏ hiện dưới ô Tên hàng rồi bấm Tiếp tục”.","Bước 1: màn Danh mục có hai dòng gần giống nhau, “Danh sách hàng hoá, dịch vụ” và “Danh mục hàng hoá, dịch vụ” nằm ngay dưới. Nên nhắc chọn dòng thứ hai.","Đến lượt bạn không nói thuế suất cho món D; nên ghi chọn 8% như món C.","Ảnh 07: lời chỉ nói dòng đỏ trên cùng, ảnh có ba chỗ đỏ; không sai, chỉ hơi rối.","Ảnh 05 khoanh cả dòng thay vì ô 30.000."]}

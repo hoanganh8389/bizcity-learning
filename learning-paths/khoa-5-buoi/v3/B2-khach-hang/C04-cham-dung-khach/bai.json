@@ -1,0 +1,28 @@
+{
+ "app": "cake", "phieu": true, "fixture": "Shop Hoa Mai: 2 khách mẫu trên phần mềm, 5 khách trên phiếu", "FE": 2,
+ "mo_dau": "Gửi cùng một câu cho tất cả mọi người là cách nhanh nhất để khách chặn shop. Người đang hỏi cần một lời khác, người đã mua cần một lời khác, người đã từ chối thì không nhắn.",
+ "claim": "Tôi có cách chăm khách phù hợp.",
+ "ket_qua": "Bạn có 2 nhóm khách, 2 lời nhắn nháp lưu sẵn và một danh sách đã bỏ người từ chối.",
+ "chuan_bi": ["Mở bản thử Open Cake. Góc trên bên trái màn hình ghi **Open CRM**, vậy là đúng chỗ.", "Anh Khoa và chị Hương có trên phần mềm, cả hai đang hỏi hàng. Từ sau bài 2, anh Bình đã mua hàng. Chị An, anh Bình, cô Chi đều đã mua, chỉ có trên phiếu.", "Bài này chỉ lưu lời nhắn để dùng sau, không gửi cho ai."],
+ "steps": [
+  {"tieu_de": "Tạo nhãn của riêng shop", "lam": "Ở cột biểu tượng bên trái, bấm **Cài đặt** (bánh răng), kéo xuống mục **Danh mục nhỏ**, rồi bấm ô **Nhãn**. Bấm **Thêm**. Ô **Tên nhãn** gõ `Đang hỏi`, ô **Màu** chọn **pri** (xanh dương), bấm **Lưu**.", "anh": "start", "thay": "Danh sách có dòng **Đang hỏi**.", "neu_sai": "Nhãn này đã có từ lần làm trước thì bỏ qua, sang bước 2."},
+  {"tieu_de": "Gắn nhãn cho hai khách đang hỏi", "lam": "Bấm **Hộp thư** (bong bóng chat). Bấm vào tin “Còn size M không shop?” của **Nguyễn Thu Hương**, rồi bấm nhãn **Đang hỏi** ở hàng nhãn phía dưới. Làm y như vậy với **Anh Khoa - sỉ HN**.", "anh": "gan-nhan", "thay": "Nhãn **Đang hỏi** hiện dưới tên của cả hai khách. Các nhãn có sẵn đã nhường chỗ cho nhãn shop tự tạo."},
+  {"tieu_de": "Lọc ra nhóm đang hỏi", "lam": "Bấm **Danh bạ** (tấm thẻ), rồi bấm nhãn **Đang hỏi** ở hàng trên cùng.", "anh": "loc-nhom", "thay": "Nhãn chuyển sang màu xanh và danh sách còn đúng **2 liên hệ**."},
+  {"tieu_de": "Viết sẵn hai lời nhắn", "lam": "Bấm **Cài đặt**, kéo xuống mục **Danh mục nhỏ**, rồi bấm ô **Tin nhắn nhanh**. Bấm **Thêm**, gõ hai ô **Tên** và **Nội dung**, để trống ô **Phím tắt**, bấm **Lưu**. Làm hai lần:\n\n- Tên `Lời 1 - Khách đang hỏi`, nội dung `Chào {ten_khach}, món bạn hỏi shop đã ghi lại. Bạn cần thêm ảnh hay số đo thì nhắn shop nhé.`\n- Tên `Lời 2 - Khách đã mua`, nội dung `Chào {ten_khach}, cảm ơn bạn đã mua ở shop. Đồ dùng có vừa ý không? Cần đổi size thì nhắn shop nhé.`\n\nGõ nguyên chữ `{ten_khach}` kể cả hai dấu ngoặc: đó là chỗ dành cho tên khách.", "anh": "loi-nhan", "thay": "Danh sách có 2 dòng, mỗi dòng một lời nhắn. Chưa có gì được gửi đi."},
+  {"tieu_de": "Chọn ai nhận lời nào", "lam": "Mở phiếu. Cột **Gửi lời số**: khách **Đang hỏi** gõ `1`, khách **Đã mua** gõ `2`. Anh Bình đã từ chối nên **để trống**.", "anh": "result", "thay": "2 khách nhận lời 1, 2 khách nhận lời 2. Dòng anh Bình báo **Loại, không nhắn**."}
+ ],
+ "expected": [
+  {"id": "loc-dang-hoi", "nhan": "Khách mang nhãn Đang hỏi trên phần mềm", "value": 2, "unit": "khách"},
+  {"id": "loi-nhan", "nhan": "Lời nhắn đã lưu", "value": 2, "unit": "lời"},
+  {"id": "nhan-loi-1", "nhan": "Khách đang hỏi, nhận lời 1", "value": 2, "unit": "khách"},
+  {"id": "nhan-loi-2", "nhan": "Khách đã mua, nhận lời 2", "value": 2, "unit": "khách"},
+  {"id": "bi-loai", "nhan": "Khách bị loại vì từ chối", "value": 1, "unit": "khách"},
+  {"id": "ket-qua", "nhan": "Kết quả của phiếu", "value": "Đúng người, đúng lời nhắn"}
+ ],
+ "ca_sai": {"tieu_de": "nhắn cho người đã từ chối", "lam": "Trên phiếu, gõ `2` vào dòng anh Bình.", "anh": "nhan-nguoi-tu-choi", "thay": "Phiếu báo **Sai: khách đã từ chối** và nhắc phải bỏ người này. Xóa số `2` để sửa. Anh Bình từng mua hàng, nhưng đã nói không thì mình tôn trọng."},
+ "tu_lam": {"de": "1. Chị An vừa nhắn: “Đừng gửi tin cho chị nữa nhé.” Sửa hai ô ở dòng chị An: **Cho phép nhắn tin?** và **Gửi lời số**. Anh Bình để trống như bước 5. Đoán trước: còn mấy người nhận tin, mấy người bị loại?\n\n2. Trên phần mềm, tự viết thêm **lời 3** dành riêng cho khách hỏi size, lưu vào **Tin nhắn nhanh**. Nói bằng lời của bạn: vì sao lời này không gửi cho khách đã mua?", "dap_an": "1. Dòng chị An: **Cho phép nhắn tin?** sửa thành `Từ chối`, xóa số ở **Gửi lời số**. Còn **3 người nhận** (2 lời 1, 1 lời 2), **2 người bị loại**.\n\n2. Danh sách có **3 lời nhắn**. Khách đã mua không còn chờ câu trả lời về size, họ cần được hỏi thăm món đã mua."},
+ "giu_lai": "Hai lời nhắn nằm trong **Tin nhắn nhanh** và phiếu chọn người nhận. Khi cần, mở phiếu trước để biết ai không được nhắn.",
+ "dieu_kien_dat": ["Hai nhóm nhận hai lời khác nhau.", "Người từ chối không nằm trong danh sách nhận.", "Bạn giải thích được vì sao chọn nhóm đó và lời đó."],
+ "luu_y": ["Ở bản này, phần mềm chưa tự chặn người từ chối. Chính bạn phải kiểm trên phiếu trước khi nhắn.", "Khi shop có nhãn riêng, các nhãn có sẵn như **Khách VIP** không hiện nữa. Cần thì tạo lại trong **Nhãn**."],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

@@ -1,0 +1,128 @@
+{
+  "run_id": "20270102T092201Z-lam-lai",
+  "chapter_id": "V3.B4.C05",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.0",
+  "mode": "SIMULATED_WORKSHEET",
+  "app": null,
+  "fixture": "Phiếu hai quầy giả, số một tuần",
+  "phieu_sha": "3aceed377ed07ed4387b61a1fe9555c477e24e0004b939ed7c92994662a689fa",
+  "kich_ban_sha": "8c29c75ac9acb9a857b691db3cd08fe4dd7d4b19247c54faaf826d6f6747dee0",
+  "started_at": "2027-01-02T09:22:01.540Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "tb-1",
+      "nhan": "Quầy 1: trung bình mỗi đơn",
+      "value": 175000,
+      "unit": "đ"
+    },
+    {
+      "id": "tb-2",
+      "nhan": "Quầy 2: trung bình mỗi đơn",
+      "value": 200000,
+      "unit": "đ"
+    },
+    {
+      "id": "lech-1",
+      "nhan": "Quầy 1: số ca còn lệch",
+      "value": 0,
+      "unit": "ca"
+    },
+    {
+      "id": "lech-2",
+      "nhan": "Quầy 2: số ca còn lệch",
+      "value": 2,
+      "unit": "ca"
+    },
+    {
+      "id": "san-sang",
+      "nhan": "Số việc đã sẵn sàng",
+      "value": 2,
+      "unit": "việc"
+    },
+    {
+      "id": "ket-luan",
+      "nhan": "Kết luận của phiếu",
+      "value": "Chưa mở thêm: còn 1 việc chưa xong"
+    }
+  ],
+  "actual": [
+    {
+      "id": "tb-1",
+      "value": 175000,
+      "khop": true
+    },
+    {
+      "id": "tb-2",
+      "value": 200000,
+      "khop": true
+    },
+    {
+      "id": "lech-1",
+      "value": 0,
+      "khop": true
+    },
+    {
+      "id": "lech-2",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "san-sang",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "ket-luan",
+      "value": "Chưa mở thêm: còn 1 việc chưa xong",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T092201Z-lam-lai/04-result.png",
+      "step": 4,
+      "file": "04-result.png",
+      "sha256": "79c35cb27e2cc8497a96b317edfa69823f443abbeaa444e6b74dadf419cc8319",
+      "raw_sha256": "d09e133df64d45ee051b7e47ee8fb398564659320dffc73d16ee9e7de752f34a",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:22:13.404Z",
+      "alt": "Kết luận của phiếu: chưa mở thêm, còn 1 việc chưa xong"
+    },
+    {
+      "id": "20270102T092201Z-lam-lai/05-khong-ai-lo.png",
+      "step": "ca-sai",
+      "file": "05-khong-ai-lo.png",
+      "sha256": "ac1964952e9cd9bef8234069d98014a4436f58adcc360e5c69d68fb101d9e1c2",
+      "raw_sha256": "c3f21d6e54e68b07705030a67e96c10dd42ae1ba23fe604ec120ee2296e0707f",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:22:20.034Z",
+      "alt": "Ba việc đều ghi có nhưng nhân sự không có người lo, phiếu báo còn việc chưa có người lo"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Ghi đủ ba việc nhưng bỏ trống người lo",
+      "dat": true,
+      "thay": "3 việc ghi có; Còn việc chưa có người lo"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:22:21.542Z",
+  "elapsed_sec": 20
+}

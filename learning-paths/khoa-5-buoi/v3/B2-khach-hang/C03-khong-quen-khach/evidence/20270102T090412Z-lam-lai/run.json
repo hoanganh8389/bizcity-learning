@@ -1,0 +1,129 @@
+{
+  "run_id": "20270102T090412Z-lam-lai",
+  "chapter_id": "V3.B2.C03",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "cake",
+    "commit": "d0a34f13022d60b3a2a4dbbcefee4dfac3aa58dd",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "Shop Hoa Mai: 2 hội thoại đang chờ trả lời",
+  "kich_ban_sha": "2d81ee3f6040e4662708f9789d20ff2c11690180ea0adb8747e2cc1bec09e4e3",
+  "started_at": "2027-01-02T09:04:12.051Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "dang-cho",
+      "nhan": "Hội thoại đang chờ trả lời",
+      "value": 2,
+      "unit": "hội thoại"
+    },
+    {
+      "id": "nguoi-lo",
+      "nhan": "Người giữ hội thoại của chị Hương",
+      "value": "Chủ shop (dev)"
+    },
+    {
+      "id": "con-nhap",
+      "nhan": "Bản nháp khi mở lại",
+      "value": "Còn nguyên"
+    },
+    {
+      "id": "tin-da-gui",
+      "nhan": "Tin nhắn shop đã gửi cho chị Hương",
+      "value": 0,
+      "unit": "tin"
+    },
+    {
+      "id": "viec-du",
+      "nhan": "Việc ghi đủ trên phiếu",
+      "value": 1,
+      "unit": "việc"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Việc nào cũng có người lo và có hạn"
+    }
+  ],
+  "actual": [
+    {
+      "id": "dang-cho",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "nguoi-lo",
+      "value": "Chủ shop (dev)",
+      "khop": true
+    },
+    {
+      "id": "con-nhap",
+      "value": "Còn nguyên",
+      "khop": true
+    },
+    {
+      "id": "tin-da-gui",
+      "value": 0,
+      "khop": true
+    },
+    {
+      "id": "viec-du",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Việc nào cũng có người lo và có hạn",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T090412Z-lam-lai/06-result.png",
+      "step": 6,
+      "file": "06-result.png",
+      "sha256": "bb45766a24c1ae3e7fd86905e0bf8d6ee24296f78029dc9d33df320a1d76ba2b",
+      "raw_sha256": "30dee46911eab4a1a43e491adf4816cc77542180f5501c4293b5d3c3dda1c1c5",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:04:34.169Z",
+      "alt": "Phiếu việc đủ: cần trả lời gì, ai lo, hạn lúc nào, thông tin lấy từ đâu"
+    },
+    {
+      "id": "20270102T090412Z-lam-lai/07-thieu-han.png",
+      "step": "ca-sai",
+      "file": "07-thieu-han.png",
+      "sha256": "514ca1a6c2c29e45db7bb3ea321f061499e96c2d9cd9f3d7e4db1450c2f11867",
+      "raw_sha256": "cac167c6ed4a0699b4e11a0d6e93e9405617a61a157e7394ae12e1dd68107f18",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:04:42.376Z",
+      "alt": "Việc trả lời chị Hương chưa có hạn, phiếu báo Thiếu hạn"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Việc không có hạn",
+      "dat": true,
+      "thay": "Thiếu hạn; Còn việc chưa đủ"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:04:42.698Z",
+  "elapsed_sec": 31
+}

@@ -9,7 +9,7 @@ Mục đích: biết chủ cửa hàng thật có **tự làm được** không,
 | Đợt | Ai | Làm gì | Chỉ đi tiếp khi |
 |---|---|---|---|
 | 1. Một người làm lại | 1 người không tham gia viết, không rành kỹ thuật | SW-003 trên giấy, rồi SW-008 từ README | Xong không cần nhắc, hoặc mọi chỗ kẹt đã sửa và làm lại được |
-| 2. Nhóm nhỏ | 3 đến 5 chủ cửa hàng, 1 kế toán | Buổi 1 và buổi 3 của [khóa 5 buổi](../learning-paths/khoa-5-buoi/README.md) | Từ 80% người tham gia đạt Small Win của buổi |
+| 2. Nhóm nhỏ | 3 đến 5 chủ cửa hàng, 1 kế toán | Buổi 1 và buổi 3 của [khóa 5 buổi](../learning-paths/khoa-5-buoi/v3/README.md) | Từ 80% người tham gia đạt Small Win của buổi |
 | 3. Đủ khóa | 10 đến 20 người | Cả 5 buổi | Chủ dự án xem báo cáo và quyết |
 
 Nếu buổi 1 hỏng vì cài đặt, sửa phần chuẩn bị trước. Đừng cắt phần nghiệp vụ để bù giờ.

@@ -1,0 +1,124 @@
+{
+  "run_id": "20270102T090201Z-lam-lai",
+  "chapter_id": "V3.B2.C01",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "cake",
+    "commit": "d0a34f13022d60b3a2a4dbbcefee4dfac3aa58dd",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "Shop Hoa Mai: 2 khách mẫu trên phần mềm, khách thứ ba trên phiếu",
+  "kich_ban_sha": "1b56b1b0cec797787fb163feacc1c83f2043f5ff0a01a36fca8fe77d1b139fa9",
+  "started_at": "2027-01-02T09:02:01.538Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "tren-phan-mem",
+      "nhan": "Khách đang có trên phần mềm",
+      "value": 2,
+      "unit": "khách"
+    },
+    {
+      "id": "ghi-chu",
+      "nhan": "Câu trả lời ghi cho anh Khoa",
+      "value": "Đồng ý nhận tin"
+    },
+    {
+      "id": "ghi-du",
+      "nhan": "Khách ghi đủ trong sổ",
+      "value": 3,
+      "unit": "khách"
+    },
+    {
+      "id": "cho-nhan",
+      "nhan": "Khách cho phép nhắn tin",
+      "value": 3,
+      "unit": "khách"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Sổ đã đủ từ 3 khách"
+    }
+  ],
+  "actual": [
+    {
+      "id": "tren-phan-mem",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "ghi-chu",
+      "value": "Đồng ý nhận tin",
+      "khop": true
+    },
+    {
+      "id": "ghi-du",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "cho-nhan",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Sổ đã đủ từ 3 khách",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T090201Z-lam-lai/05-result.png",
+      "step": 5,
+      "file": "05-result.png",
+      "sha256": "102a1aa5ec708ddd9c1d8175cd02ce1908258768e5cc173d24fd1c2a8f2a025b",
+      "raw_sha256": "4aec0c805cc98e328d54d2cb8117d4d66b414554914f6e0057a2789a57294c21",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:02:19.566Z",
+      "alt": "Sổ có ba khách, mỗi khách một mã, một nguồn và câu trả lời có cho nhắn tin không"
+    },
+    {
+      "id": "20270102T090201Z-lam-lai/06-trung-ma.png",
+      "step": "ca-sai",
+      "file": "06-trung-ma.png",
+      "sha256": "ed01c4968b634f7f4401150df03d4c3b6afab556bec51f8e11ab979cc4c4caa2",
+      "raw_sha256": "86e229828506d410d0c503dfb195f6baeeab4ca32b52b3f822d6839a6d844e99",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:02:27.349Z",
+      "alt": "Chị An dùng lại mã KH02, phiếu báo Trùng mã ở cả hai dòng"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Hai khách dùng chung một mã",
+      "dat": true,
+      "thay": "Trùng mã, Trùng mã; Có mã bị trùng, sửa lại"
+    },
+    {
+      "mo_ta": "Chưa hỏi mà tự cho là khách đồng ý",
+      "dat": true,
+      "thay": "Chưa hỏi khách"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:02:28.158Z",
+  "elapsed_sec": 27
+}

@@ -1,0 +1,17 @@
+{
+ "title": "Sổ khách hàng của tôi",
+ "dau": [1],
+ "nhap": ["A2","B2","C2","D2","A3","B3","C3","D3","A4","B4","C4","D4","A5","B5","C5","D5","A6","B6","C6","D6"],
+ "rows": [
+  ["Mã khách","Tên khách","Biết shop từ đâu","Cho phép nhắn tin?","Kiểm"],
+  ["","","","","=IF(A2=0,\"\",IF(COUNTIF(A2:A6,A2)>1,\"Trùng mã\",IF(B2=0,\"Thiếu tên\",IF(C2=0,\"Thiếu nguồn\",IF(OR(D2=\"Đồng ý\",D2=\"Từ chối\"),\"Đủ\",\"Chưa hỏi khách\")))))"],
+  ["","","","","=IF(A3=0,\"\",IF(COUNTIF(A2:A6,A3)>1,\"Trùng mã\",IF(B3=0,\"Thiếu tên\",IF(C3=0,\"Thiếu nguồn\",IF(OR(D3=\"Đồng ý\",D3=\"Từ chối\"),\"Đủ\",\"Chưa hỏi khách\")))))"],
+  ["","","","","=IF(A4=0,\"\",IF(COUNTIF(A2:A6,A4)>1,\"Trùng mã\",IF(B4=0,\"Thiếu tên\",IF(C4=0,\"Thiếu nguồn\",IF(OR(D4=\"Đồng ý\",D4=\"Từ chối\"),\"Đủ\",\"Chưa hỏi khách\")))))"],
+  ["","","","","=IF(A5=0,\"\",IF(COUNTIF(A2:A6,A5)>1,\"Trùng mã\",IF(B5=0,\"Thiếu tên\",IF(C5=0,\"Thiếu nguồn\",IF(OR(D5=\"Đồng ý\",D5=\"Từ chối\"),\"Đủ\",\"Chưa hỏi khách\")))))"],
+  ["","","","","=IF(A6=0,\"\",IF(COUNTIF(A2:A6,A6)>1,\"Trùng mã\",IF(B6=0,\"Thiếu tên\",IF(C6=0,\"Thiếu nguồn\",IF(OR(D6=\"Đồng ý\",D6=\"Từ chối\"),\"Đủ\",\"Chưa hỏi khách\")))))"],
+  ["","","","",""],
+  ["Số khách ghi đủ","=COUNTIF(E2:E6,\"Đủ\")","","",""],
+  ["Số khách cho phép nhắn tin","=COUNTIF(D2:D6,\"Đồng ý\")","","",""],
+  ["Kết quả","=IF(COUNTIF(E2:E6,\"Trùng mã\")>0,\"Có mã bị trùng, sửa lại\",IF(B8>=3,\"Sổ đã đủ từ 3 khách\",\"Chưa đủ 3 khách\"))","","",""]
+ ]
+}

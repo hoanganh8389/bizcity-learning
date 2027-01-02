@@ -1,0 +1,28 @@
+{
+ "app": "kiot", "phieu": true, "fixture": "An Việt: SP-A giá 150.000đ, tồn 100, quầy Q1, tài khoản quản lý cửa hàng", "FE": 2,
+ "mo_dau": "Khách mang hàng quay lại, bạn trả bao nhiêu tiền và món hàng đó tính vào đâu? Bài này nhận lại 1 cái từ đơn đã bán 2 cái, rồi kiểm cả kho lẫn két.",
+ "claim": "Tôi biết kiểm việc đổi trả.",
+ "ket_qua": "Bạn có một phiếu hoàn 150.000đ gắn với đơn gốc, kho tăng lại 1 cái và két giảm đúng 150.000đ.",
+ "chuan_bi": ["Mở bản thử Open Kiot, đăng nhập bằng **tài khoản quản lý** người dẫn lớp đưa. Thu ngân không lập được phiếu hoàn.", "Bắt đầu bằng **ca mới**, tiền đầu ca `500000`. Ca trước còn mở thì chốt ca đó trước.", "Hàng mẫu: `SP-A` giá 150.000đ. Kho có 100 cái trước khi bán. Nếu kho đang ở số khác, cứ ghi số bạn thấy vào phiếu."],
+ "steps": [
+  {"tieu_de": "Bán đơn gốc", "lam": "Bán 2 cái `SP-A`, nhấn **F7**, ô **Khách đưa** gõ `300000`, bấm **Xác nhận (Enter)**. Ghi số đơn, rồi bấm **Bán đơn mới (Enter)**.", "anh": "start", "thay": "Đơn 300.000đ đã chốt. Lúc này kho còn 98 cái, két phải có 800.000đ. Xem kho ở **Kho**, **Thẻ kho chi tiết**; xem két ở **Tổng quan**, **Ca bán**. Ghi hai số này vào phiếu."},
+  {"tieu_de": "Mở đơn gốc và nhận lại 1 cái", "lam": "Bấm **Tổng quan**, chọn **Đơn hàng**, bấm vào số đơn, rồi bấm **Hoàn hàng**. Ở cột **Hoàn lần này** gõ `1`, để **Nguyên vẹn** và **Tiền mặt**. Ở ô **Lý do** gõ `Khách đổi ý, hàng còn nguyên`.", "anh": "hoan-mot", "thay": "**Trả khách** tự ra 150.000, đúng giá một cái. Cột **Đã bán** vẫn ghi 2.", "neu_sai": "Thấy dòng “Tài khoản này không lập được phiếu hoàn” thì bạn chưa vào bằng tài khoản quản lý."},
+  {"tieu_de": "Xác nhận hoàn", "lam": "Nhìn lại số lượng và số tiền, rồi bấm **Xác nhận hoàn**.", "anh": "result", "thay": "Hộp báo đã hoàn, có số phiếu bắt đầu bằng `TH-` và số tiền 150.000. Ghi số phiếu, bấm **Đóng**."},
+  {"tieu_de": "Kiểm hàng đã về kho", "lam": "Bấm **Kho**, chọn **Thẻ kho chi tiết**. Gõ `SP-A` vào **Tìm mã hàng** rồi bấm **Sản phẩm A**.", "anh": "kho", "thay": "Dòng **Nhập lại (hoàn)** mang số phiếu vừa ghi, nhập 1 cái, tồn lên 99."},
+  {"tieu_de": "Kiểm tiền trong két", "lam": "Bấm **Tổng quan**, chọn **Ca bán**.", "anh": "ket", "thay": "**Tiền mặt hoàn (1 phiếu)** là 150.000. **Két phải có** từ 800.000 xuống 650.000."},
+  {"tieu_de": "Tự tính và so trên phiếu", "lam": "Điền giá, số đã bán, số khách trả, số kho và số tiền két **trước** khi trả. Sau đó điền ba số phần mềm vừa ghi.", "anh": "check", "thay": "Ba dòng đều báo Khớp, **Kết quả** ghi Đúng cả ba."}
+ ],
+ "expected": [
+  {"id": "tien-hoan", "nhan": "Tiền trả lại khách", "value": 150000, "unit": "đ"},
+  {"id": "nhap-lai", "nhan": "Hàng nhập lại kho", "value": 1, "unit": "cái"},
+  {"id": "ton-sau", "nhan": "Kho sau khi khách trả", "value": 99, "unit": "cái"},
+  {"id": "ket-sau", "nhan": "Két phải có sau khi trả tiền", "value": 650000, "unit": "đ"},
+  {"id": "phieu", "nhan": "Phiếu: kết quả", "value": "Đúng cả ba", "unit": ""}
+ ],
+ "ca_sai": {"tieu_de": "trả nhiều hơn số còn được trả", "lam": "Mở lại đơn vừa rồi, bấm **Hoàn hàng**. Khách chỉ còn giữ 1 cái, nhưng bạn gõ `2` rồi bấm sang ô **Lý do**. Xem xong bấm **Huỷ (Esc)**.", "anh": "hoan-qua", "thay": "Ô số lượng tự hạ từ 2 xuống **1**, tiền trả chỉ 150.000. Phần mềm không hiện câu báo, nên luôn nhìn lại số lượng trước khi xác nhận. Chưa có phiếu hoàn thứ hai nào được tạo."},
+ "tu_lam": {"de": "Bán **3 cái** `SP-B` (50.000đ một cái), khách trả tiền mặt. Sau đó khách trả lại **2 cái** còn nguyên. Hộp đơn cũ còn mở thì bấm **Đóng** trước. Tự tính trước: trả khách bao nhiêu, kho `SP-B` từ 100 còn bao nhiêu, khách còn trả thêm được mấy cái? Làm trên phần mềm rồi so.", "dap_an": "Trả khách 100.000đ. Kho sau khi bán là 97, nhận lại 2 thành 99. Khách còn trả thêm được 1 cái."},
+ "giu_lai": "Số đơn gốc, số phiếu hoàn và phiếu so đã điền. Ba thứ này đi cùng nhau khi có thắc mắc về sau.",
+ "dieu_kien_dat": ["Phiếu hoàn gắn với đúng đơn gốc và có lý do.", "Bạn kiểm đủ ba chỗ: tiền trả khách, hàng trong kho, tiền trong két.", "Bạn không trả quá số khách đã mua."],
+ "luu_y": ["Nhận hàng rồi mới trả tiền, và xem hàng còn nguyên không. Bài này chỉ làm với hàng còn nguyên.", "Cửa hàng phải có quy định đổi trả rõ ràng: trong mấy ngày, hàng phải thế nào. Trên màn hoàn hàng có ghi hạn đổi trả của đơn.", "Bài này kiểm kho và két của quầy. Sổ kế toán phải xem riêng."],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

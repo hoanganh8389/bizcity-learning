@@ -1,0 +1,82 @@
+{
+ "title": "Bản đồ vốn của cửa hàng",
+ "dau": [
+  1
+ ],
+ "nhap": [
+  "B2",
+  "B3",
+  "B4",
+  "B6",
+  "B9",
+  "B10"
+ ],
+ "rows": [
+  [
+   "Vốn đang nằm ở đâu",
+   "Số tiền (đ)",
+   "Phần trăm",
+   "Đọc ở báo cáo nào"
+  ],
+  [
+   "Tiền mặt",
+   "",
+   "=IF(B5=0,0,ROUND(B2/B5*100,0))",
+   "Sổ quỹ tiền mặt"
+  ],
+  [
+   "Hàng trong kho",
+   "",
+   "=IF(B5=0,0,ROUND(B3/B5*100,0))",
+   "Tổng hợp tồn kho"
+  ],
+  [
+   "Khách còn nợ mình",
+   "",
+   "=IF(B5=0,0,ROUND(B4/B5*100,0))",
+   "Tổng hợp công nợ phải thu khách hàng"
+  ],
+  [
+   "Cộng tiền, hàng và khách nợ",
+   "=B2+B3+B4",
+   "",
+   ""
+  ],
+  [
+   "Mình nợ người khác",
+   "",
+   "",
+   "Tổng hợp công nợ phải trả nhà cung cấp"
+  ],
+  [
+   "Vốn đang quay vòng",
+   "=B3+B4-B6",
+   "",
+   "Hàng + khách nợ − mình nợ"
+  ],
+  [
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Tiền chủ bỏ vào lúc đầu",
+   "",
+   "",
+   "Số tồn đầu kỳ trên Sổ quỹ tiền mặt"
+  ],
+  [
+   "Lãi gộp",
+   "",
+   "",
+   "Lãi gộp theo mặt hàng"
+  ],
+  [
+   "Kiểm",
+   "=IF(OR(B5=0,B9=0),\"Chưa điền đủ\",IF(B5-B6=B9+B10,\"Khớp\",\"Lệch\"))",
+   "",
+   "Cộng lại − mình nợ = chủ bỏ vào + lãi gộp"
+  ]
+ ]
+}

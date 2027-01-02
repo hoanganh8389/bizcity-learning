@@ -1,0 +1,191 @@
+{
+  "run_id": "20270102T091500Z-chinh",
+  "chapter_id": "V3.B3.C04",
+  "kind": "chinh",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "eddc26a5c2913b447e62a91cc75995603c2c21df",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: SP-A giá 150.000đ, tồn 100, quầy Q1, tài khoản quản lý cửa hàng",
+  "kich_ban_sha": "f5cf598acad0723255a9efe930eabcd43ade20f746fc44067fc5de72851c232b",
+  "started_at": "2027-01-02T09:15:00.377Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "tien-hoan",
+      "nhan": "Tiền trả lại khách",
+      "value": 150000,
+      "unit": "đ"
+    },
+    {
+      "id": "nhap-lai",
+      "nhan": "Hàng nhập lại kho",
+      "value": 1,
+      "unit": "cái"
+    },
+    {
+      "id": "ton-sau",
+      "nhan": "Kho sau khi khách trả",
+      "value": 99,
+      "unit": "cái"
+    },
+    {
+      "id": "ket-sau",
+      "nhan": "Két phải có sau khi trả tiền",
+      "value": 650000,
+      "unit": "đ"
+    },
+    {
+      "id": "phieu",
+      "nhan": "Phiếu: kết quả",
+      "value": "Đúng cả ba",
+      "unit": ""
+    }
+  ],
+  "actual": [
+    {
+      "id": "tien-hoan",
+      "value": 150000,
+      "khop": true
+    },
+    {
+      "id": "nhap-lai",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "ton-sau",
+      "value": 99,
+      "khop": true
+    },
+    {
+      "id": "ket-sau",
+      "value": 650000,
+      "khop": true
+    },
+    {
+      "id": "phieu",
+      "value": "Đúng cả ba",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T091500Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "529de450eca75a2f59b204c6150eba6cb407ae7a1ab74ef916ca6f3faa459c97",
+      "raw_sha256": "2de74c4f560e289d9e10f0a82d582f58f9e6786cacbc0eb57692e1f08c1f1a46",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:15:42.052Z",
+      "alt": "Đơn gốc bán 2 Sản phẩm A, tổng 300.000 đồng"
+    },
+    {
+      "id": "20270102T091500Z-chinh/02-hoan-mot.png",
+      "step": 2,
+      "file": "02-hoan-mot.png",
+      "sha256": "05f93448688b9a18e00cec43ace0acbf251719be46be392197a1ca802fa8d65d",
+      "raw_sha256": "65c36130bbedee7b93fbf9b6c1c370c668ce7b52d72a32242fa5d7bb2b256473",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/hoan-hang?don=HD-2027-0001&ma=kiot.sale%3A01MBATXV9WAT00SY2H12TJJJXP",
+      "at": "2027-01-02T09:15:49.047Z",
+      "alt": "Hộp hoàn hàng: trả 1 cái, trả khách 150.000 đồng"
+    },
+    {
+      "id": "20270102T091500Z-chinh/03-result.png",
+      "step": 3,
+      "file": "03-result.png",
+      "sha256": "eda50960b6e0a80f3b32b18e28a1bab74f37724e29e0ada0812fd4fa77ae381f",
+      "raw_sha256": "ee1d93c884f1b57043d294be1fb1f4c65eaa5017fbd69201279e24517c662c02",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/hoan-hang?don=HD-2027-0001&ma=kiot.sale%3A01MBATXV9WAT00SY2H12TJJJXP",
+      "at": "2027-01-02T09:15:50.921Z",
+      "alt": "Phiếu hoàn đã lập, trả khách 150.000 đồng"
+    },
+    {
+      "id": "20270102T091500Z-chinh/04-kho.png",
+      "step": 4,
+      "file": "04-kho.png",
+      "sha256": "a8758fa8e33da63861d675084892b34f02d6560cc06a684446e6d974fb7401f7",
+      "raw_sha256": "c06216cfe6d6292d2948910ecf284cc0643e63240ca83d621f042b99c7dd7cb0",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/kho/the?ma=SP-A",
+      "at": "2027-01-02T09:15:53.926Z",
+      "alt": "Thẻ kho: phiếu hoàn nhập lại 1 cái, tồn 99"
+    },
+    {
+      "id": "20270102T091500Z-chinh/05-ket.png",
+      "step": 5,
+      "file": "05-ket.png",
+      "sha256": "ac9aca32914ec32344fdcb13361264ceb087fc742121f0264f24f07cd23b0e8e",
+      "raw_sha256": "e3a2db83d89041b43e662f7a222745bda1a4fb7d935f76653d2cd71b18236fd9",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ca",
+      "at": "2027-01-02T09:15:56.247Z",
+      "alt": "Ca bán: tiền mặt hoàn 150.000, két phải có 650.000"
+    },
+    {
+      "id": "20270102T091500Z-chinh/06-check.png",
+      "step": 6,
+      "file": "06-check.png",
+      "sha256": "455b5ad157757f7546040a0872064d966721767a605e894c20be4e6ca3898b20",
+      "raw_sha256": "2caf04567c7a76f9b9c3b518b50e5c88417fbb2e3682a979e66ffd1c4387f461",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:15:58.250Z",
+      "alt": "Phiếu so ba dòng: tiền trả khách, hàng trong kho, tiền trong két đều Khớp"
+    },
+    {
+      "id": "20270102T091500Z-chinh/07-hoan-qua.png",
+      "step": "ca-sai",
+      "file": "07-hoan-qua.png",
+      "sha256": "9d4ba63c03dc231e39247cc054cc80c6459be4c9efc982377ef1c1424a58b4f6",
+      "raw_sha256": "6d6ab914e95226ea53e26011bf88fad4c6ec7482f908204fbbf20e2e6f78a1f1",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/hoan-hang?don=HD-2027-0001&ma=kiot.sale%3A01MBATZHDS5YPSFVRHBWWVEFM7",
+      "at": "2027-01-02T09:16:44.430Z",
+      "alt": "Gõ trả 2 cái khi chỉ còn 1 cái trả được: phần mềm hạ xuống 1 và 150.000 đồng"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Trả 2 cái khi chỉ còn 1 cái được trả",
+      "dat": true,
+      "thay": "ô số lượng còn 1, tiền trả 150000; vẫn 1 phiếu hoàn"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:16:45.803Z",
+  "elapsed_sec": 105
+}

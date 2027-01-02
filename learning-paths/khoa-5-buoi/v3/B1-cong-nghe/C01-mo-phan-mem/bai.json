@@ -1,0 +1,95 @@
+{
+ "app": "ketoan",
+ "fixture": "An Việt: doanh nghiệp \"Cửa hàng An Việt (mẫu)\", 1 tài khoản quản trị",
+ "FE": 3,
+ "mo_dau": "Phần mềm của bạn nằm ở đâu, vào bằng cách nào, và làm sao biết mình đang ở đúng cửa hàng? Bài này mở phần mềm, đăng nhập, xem tên doanh nghiệp, rồi thoát ra và vào lại.",
+ "claim": "Tôi mở được hệ thống của mình.",
+ "ket_qua": "Bạn vào được phần mềm mang tên Cửa hàng An Việt (mẫu), đọc được số phiên bản và tự thoát, tự vào lại.",
+ "chuan_bi": [
+  "Xin người phụ trách máy 4 thứ: **địa chỉ** mở phần mềm, **mã đơn vị**, **email** và **mật khẩu**.",
+  "Bài mẫu dùng địa chỉ `http://127.0.0.1:18088`, mã đơn vị `demo`, email `admin@ketoan.local`.",
+  "Mật khẩu chỉ người dùng tài khoản biết. Không dán mật khẩu vào tin nhắn nhóm hay ảnh chụp."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Mở phần mềm",
+   "lam": "Mở trình duyệt (Chrome hoặc Cốc Cốc). Gõ `http://127.0.0.1:18088` vào thanh địa chỉ trên cùng rồi nhấn **Enter**.",
+   "anh": "start",
+   "thay": "Trang **Đăng nhập ERP** có ba ô trống: **Mã đơn vị**, **Email**, **Mật khẩu**.",
+   "neu_sai": "Trình duyệt báo không mở được trang thì bản thử đang tắt, hoặc bạn đang ở máy khác. Nhờ người phụ trách máy bật lên."
+  },
+  {
+   "tieu_de": "Đăng nhập và tìm tên doanh nghiệp",
+   "lam": "Gõ `demo` vào **Mã đơn vị**, `admin@ketoan.local` vào **Email**, mật khẩu được phát vào **Mật khẩu**. Bấm **Đăng nhập**.",
+   "anh": "ten-doanh-nghiep",
+   "thay": "Dưới dòng **Xin chào, Quản trị** có tên **Cửa hàng An Việt (mẫu)**. Trên cùng có dải vàng **BẢN THỬ · dữ liệu thử**."
+  },
+  {
+   "tieu_de": "Xem phiên bản",
+   "lam": "Nhìn góc dưới bên phải màn hình. Chép số phiên bản ra giấy.",
+   "anh": "result",
+   "thay": "Dòng chữ nhỏ **Open Silk phiên bản 0.8.0**. Đây là phiên bản phần nền của phần mềm. Khi cần hỗ trợ, bạn đọc số này cho người giúp."
+  },
+  {
+   "tieu_de": "Thoát ra",
+   "lam": "Bấm vòng tròn có chữ **QT** ở góc trên bên phải, rồi bấm **Đăng xuất**.",
+   "anh": "dang-xuat",
+   "thay": "Phần mềm quay về trang **Đăng nhập ERP**. Người khác ngồi vào máy sẽ không thấy số của bạn."
+  },
+  {
+   "tieu_de": "Vào lại",
+   "lam": "Đăng nhập thêm một lần với đúng mã đơn vị, email và mật khẩu vừa dùng.",
+   "anh": "check",
+   "thay": "Tên **Cửa hàng An Việt (mẫu)** hiện lại. Bạn đã vào đúng chỗ cũ."
+  }
+ ],
+ "expected": [
+  {
+   "id": "ten",
+   "nhan": "Tên doanh nghiệp",
+   "value": "Cửa hàng An Việt (mẫu)"
+  },
+  {
+   "id": "phien-ban",
+   "nhan": "Phiên bản phần nền",
+   "value": "0.8.0"
+  },
+  {
+   "id": "dia-chi",
+   "nhan": "Địa chỉ đang mở",
+   "value": "127.0.0.1:18088"
+  },
+  {
+   "id": "sau-thoat",
+   "nhan": "Trang hiện ra sau khi thoát",
+   "value": "Đăng nhập ERP"
+  },
+  {
+   "id": "vao-lai",
+   "nhan": "Tên doanh nghiệp khi vào lại",
+   "value": "Cửa hàng An Việt (mẫu)"
+  }
+ ],
+ "ca_sai": {
+  "tieu_de": "gõ sai mật khẩu",
+  "lam": "Thoát ra. Gõ đúng mã đơn vị và email, nhưng ở ô **Mật khẩu** gõ `sai-mat-khau` rồi bấm **Đăng nhập**.",
+  "anh": "sai-mat-khau",
+  "thay": "Dòng đỏ **Email hoặc mật khẩu không đúng** hiện ra và bạn vẫn ở trang đăng nhập. Không có mật khẩu đúng thì không xem được số của cửa hàng."
+ },
+ "tu_lam": {
+  "de": "Mở một **cửa sổ ẩn danh** của trình duyệt (nhấn `Ctrl + Shift + N`). Tự đăng nhập lại, không nhìn hướng dẫn. Sau đó bấm nút vàng **Chọn chi nhánh** ở trên cùng và chọn **Chi nhánh 01**. Trả lời ba câu: nút vàng đổi thành chữ gì? Tên doanh nghiệp có đổi không? Địa chỉ `127.0.0.1` có phải tên miền của cửa hàng không?",
+  "dap_an": "Nút đổi thành **CN01** và không còn màu vàng. Tên doanh nghiệp vẫn là Cửa hàng An Việt (mẫu): một doanh nghiệp có nhiều chi nhánh. `127.0.0.1` nghĩa là “chính máy này”, không phải tên miền của cửa hàng."
+ },
+ "giu_lai": "Một tờ giấy ghi: địa chỉ mở phần mềm, mã đơn vị, email đăng nhập, số phiên bản và tên người phụ trách máy. Không ghi mật khẩu lên tờ này.",
+ "dieu_kien_dat": [
+  "Bạn tự vào, tự thoát và tự vào lại, không ai gõ hộ.",
+  "Bạn chỉ được chỗ ghi tên doanh nghiệp và số phiên bản.",
+  "Bạn nói được: địa chỉ thử này chưa phải tên miền của mình."
+ ],
+ "luu_y": [
+  "`127.0.0.1:18088` chỉ mở được trên máy đang chạy bản thử. Gửi địa chỉ này cho khách thì khách không vào được.",
+  "Mở được phần mềm chưa có nghĩa là bạn đã sở hữu tên miền và máy chủ. Bài sau sẽ kiểm từng thứ.",
+  "Tên cửa hàng, tài khoản và số liệu ở đây là mẫu."
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

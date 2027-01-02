@@ -1,0 +1,224 @@
+{
+ "curriculum_version": "V3.0",
+ "modules": [
+  {
+   "id": "B1",
+   "dir": "B1-cong-nghe",
+   "title": "Làm chủ công nghệ",
+   "minutes": 75,
+   "app": "Open Kế Toán, Open Kiot và phiếu mẫu"
+  },
+  {
+   "id": "B2",
+   "dir": "B2-khach-hang",
+   "title": "Làm chủ khách hàng",
+   "minutes": 75,
+   "app": "Open Cake"
+  },
+  {
+   "id": "B3",
+   "dir": "B3-ban-hang",
+   "title": "Làm chủ doanh số",
+   "minutes": 75,
+   "app": "Open Kiot"
+  },
+  {
+   "id": "B4",
+   "dir": "B4-tang-truong",
+   "title": "Tăng trưởng và nhân bản",
+   "minutes": 75,
+   "app": "Open Cake, Open Kiot và phiếu mẫu"
+  },
+  {
+   "id": "B5",
+   "dir": "B5-nguon-von",
+   "title": "Làm chủ và gia tăng nguồn vốn",
+   "minutes": 90,
+   "app": "Open Kế Toán và phiếu mẫu"
+  }
+ ],
+ "bai": [
+  {
+   "id": "V3.B1.C01",
+   "mode": "APP_LAB",
+   "minutes": 15,
+   "dir": "B1-cong-nghe/C01-mo-phan-mem",
+   "title": "Mở phần mềm mang tên doanh nghiệp mình"
+  },
+  {
+   "id": "V3.B1.C02",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B1-cong-nghe/C02-toi-dang-so-huu-gi",
+   "title": "Tôi đang sở hữu những gì?"
+  },
+  {
+   "id": "V3.B1.C03",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B1-cong-nghe/C03-san-pham-dau-tien",
+   "title": "Tạo sản phẩm đầu tiên của tôi"
+  },
+  {
+   "id": "V3.B1.C04",
+   "mode": "SIMULATED_WORKSHEET",
+   "minutes": 15,
+   "dir": "B1-cong-nghe/C04-ban-do-phan-mem",
+   "title": "Tôi có khách, có hàng, có phần mềm của mình"
+  },
+  {
+   "id": "V3.B1.C05",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B1-cong-nghe/C05-lay-lai-tai-san",
+   "title": "Lấy lại tài sản khi cần"
+  },
+  {
+   "id": "V3.B2.C01",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B2-khach-hang/C01-so-khach-hang",
+   "title": "Có bao nhiêu khách thuộc về doanh nghiệp tôi?"
+  },
+  {
+   "id": "V3.B2.C02",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B2-khach-hang/C02-khach-can-gi",
+   "title": "Khách nào đang muốn mua gì?"
+  },
+  {
+   "id": "V3.B2.C03",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B2-khach-hang/C03-khong-quen-khach",
+   "title": "Đừng để mất một khách vì quên trả lời"
+  },
+  {
+   "id": "V3.B2.C04",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B2-khach-hang/C04-cham-dung-khach",
+   "title": "Chăm đúng khách, đúng thời điểm"
+  },
+  {
+   "id": "V3.B2.C05",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B2-khach-hang/C05-bang-co-hoi",
+   "title": "Nhìn được cơ hội bán hàng mỗi ngày"
+  },
+  {
+   "id": "V3.B3.C01",
+   "mode": "APP_LAB",
+   "minutes": 15,
+   "dir": "B3-ban-hang/C01-ban-don-dau-tien",
+   "title": "Bán đơn hàng đầu tiên"
+  },
+  {
+   "id": "V3.B3.C02",
+   "mode": "APP_LAB",
+   "minutes": 15,
+   "dir": "B3-ban-hang/C02-con-bao-nhieu-hang",
+   "title": "Bán xong còn bao nhiêu hàng?"
+  },
+  {
+   "id": "V3.B3.C03",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B3-ban-hang/C03-khach-mua-gi",
+   "title": "Khách nào mua gì, mua bao nhiêu?"
+  },
+  {
+   "id": "V3.B3.C04",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B3-ban-hang/C04-doi-tra",
+   "title": "Khi khách đổi trả, số hàng và tiền phải đúng"
+  },
+  {
+   "id": "V3.B3.C05",
+   "mode": "APP_LAB",
+   "minutes": 15,
+   "dir": "B3-ban-hang/C05-chot-ca",
+   "title": "Chốt ca: hôm nay tôi thực thu bao nhiêu?"
+  },
+  {
+   "id": "V3.B4.C01",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B4-tang-truong/C01-khach-cu-quay-lai",
+   "title": "Làm sao khách cũ quay lại?"
+  },
+  {
+   "id": "V3.B4.C02",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B4-tang-truong/C02-ban-them",
+   "title": "Bán thêm cho mỗi khách thay vì tìm khách mới"
+  },
+  {
+   "id": "V3.B4.C03",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B4-tang-truong/C03-ly-do-mua-lai",
+   "title": "Tạo lý do để khách mua lần tiếp theo"
+  },
+  {
+   "id": "V3.B4.C04",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B4-tang-truong/C04-giao-viec",
+   "title": "Tôi không ở cửa hàng, nhân viên vẫn làm đúng"
+  },
+  {
+   "id": "V3.B4.C05",
+   "mode": "SIMULATED_WORKSHEET",
+   "minutes": 15,
+   "dir": "B4-tang-truong/C05-mo-diem-ban",
+   "title": "Mở thêm một điểm bán cần điều gì?"
+  },
+  {
+   "id": "V3.B5.C01",
+   "mode": "APP_LAB",
+   "minutes": 15,
+   "dir": "B5-nguon-von/C01-ban-va-con-tien",
+   "title": "Tôi bán được bao nhiêu và thật sự còn bao nhiêu tiền?"
+  },
+  {
+   "id": "V3.B5.C02",
+   "mode": "APP_LAB",
+   "minutes": 15,
+   "dir": "B5-nguon-von/C02-von-nam-o-dau",
+   "title": "Vốn của tôi đang nằm ở đâu?"
+  },
+  {
+   "id": "V3.B5.C03",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B5-nguon-von/C03-thu-tien-ve",
+   "title": "Tăng tiền sẵn có mà chưa cần vay"
+  },
+  {
+   "id": "V3.B5.C04",
+   "mode": "HYBRID_LAB",
+   "minutes": 15,
+   "dir": "B5-nguon-von/C04-quay-vong-von",
+   "title": "Quay vòng vốn nhanh hơn, tạo thêm lợi nhuận"
+  },
+  {
+   "id": "V3.B5.C05",
+   "mode": "SIMULATED_WORKSHEET",
+   "minutes": 15,
+   "dir": "B5-nguon-von/C05-huy-dong-von",
+   "title": "Tôi có thể huy động vốn bằng cách nào?"
+  },
+  {
+   "id": "V3.B5.C06",
+   "mode": "SIMULATED_WORKSHEET",
+   "minutes": 15,
+   "dir": "B5-nguon-von/C06-ke-hoach-30-ngay",
+   "title": "Kế hoạch tăng vốn 30 ngày của doanh nghiệp tôi"
+  }
+ ]
+}

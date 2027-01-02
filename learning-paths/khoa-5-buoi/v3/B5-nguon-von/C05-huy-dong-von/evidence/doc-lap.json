@@ -1,0 +1,32 @@
+{
+ "result": "PASS",
+ "by": "phiên AI độc lập",
+ "at": "2027-01-02T09:26:44Z",
+ "ket_qua": {
+  "so_cach_tang_tien_mat": 3,
+  "so_cach_tang_no": 2,
+  "so_cach_da_chon": 2,
+  "ket_qua_phieu": "Đủ 2 cách để tìm hiểu tiếp",
+  "ca_sai": "Dòng 4 báo Lệch; Kết quả: Còn dòng lệch, xem lại; đặt lại 5000000 thì hết",
+  "den_luot_ban": "Dòng 4 (5.000.000 / 0 / 0 / 3.000.000 / 2.000.000) báo Khớp"
+ },
+ "ca_sai": true,
+ "tu_lam": true,
+ "ket": [],
+ "gop_y": [
+  "tu_lam ghi false: phần Đến lượt bạn đã làm trong Excel và số khớp, nhưng người làm đã thấy đáp án khi đọc cả trang một lượt, nên không phải đoán trước.",
+  "Mở bài nói 'Cách nào cũng thấy tiền tăng', trái với phiếu: chỉ 3 trong 5 cách làm tăng tiền mặt.",
+  "Mục tiêu hứa phân biệt vốn tự có, tiền thu hồi về và vốn huy động, nhưng trang không xếp 5 cách vào ba nhóm này.",
+  "Đến lượt bạn gõ đè lên dòng 4 mà không nhắc trả lại số cũ, trong khi mục Giữ lại bảo giữ phiếu đã điền.",
+  "Bước 1 gọi 'Giữ lại lợi nhuận' là 'cách làm chủ bỏ vốn' dù không có tiền mới; chưa nói vì sao cả 5 ô bằng 0 mà vẫn là một cách có thêm vốn.",
+  "Excel cài kiểu Mỹ hiện 5,000,000, ảnh và lời ghi 5.000.000; nên có một câu báo trước."
+ ],
+ "tu_lam_ghi_chu": "Phiên thứ nhất đã thấy đáp án nên không tính; kết quả lấy từ phiên tự làm không thấy đáp án.",
+ "tu_lam_khong_thay_dap_an": {
+  "by": "phiên AI khác, chỉ được đưa bản trang đã cắt đáp án",
+  "at": "2027-01-02",
+  "cach": "excel",
+  "ket_qua": "Excel: dòng 4 với 5.000.000 / 0 / 0 / 3.000.000 / 2.000.000 = Khớp; tiền tăng 5.000.000đ, nợ tăng 3.000.000đ, vốn tăng 2.000.000đ; Số cách tăng tiền mặt = 3, tăng nợ = 2; Kết quả = Đủ 2 cách để tìm hiểu tiếp. Gõ lại số bước 2 vẫn Khớp.",
+  "khop_dap_an": true
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "title": "Thẻ hàng của tôi",
+ "dau": [1],
+ "nhap": ["B2", "B3", "B4", "B5", "B6", "B7"],
+ "rows": [
+  ["Thông tin", "Món của tôi", "Cách điền"],
+  ["Mã hàng", "", "Gõ chữ Mã rồi chép mã phần mềm đã cấp"],
+  ["Tên hàng", "", "Giống hệt tên trong phần mềm"],
+  ["Đơn vị tính", "", "Cái, hộp, kg"],
+  ["Giá bán một đơn vị", "", "Đã gồm thuế"],
+  ["Để ở kho nào", "", "Nơi người khác tìm thấy hàng"],
+  ["Ai được sửa giá", "", "Một người chịu trách nhiệm"],
+  ["", "", ""],
+  ["Kết quả", "=IF(COUNTIF(B2:B7,\"\")>0,\"Còn ô trống\",IF(B5<1000,\"Giá quá thấp, xem lại\",\"Thẻ hàng đủ thông tin\"))", ""]
+ ]
+}

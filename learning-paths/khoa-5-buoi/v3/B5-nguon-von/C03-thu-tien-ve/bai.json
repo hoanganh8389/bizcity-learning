@@ -1,0 +1,111 @@
+{
+ "app": "ketoan",
+ "phieu": true,
+ "fixture": "An Việt tháng 01/2027: Khách mẫu Bình còn nợ 6.000.000đ của đơn BH0001; kế hoạch thu 4.000.000đ trên phiếu",
+ "FE": 1,
+ "mo_dau": "Cần thêm tiền nhập hàng, nhiều người nghĩ ngay tới đi vay. Hãy xem sổ nợ trước: khách đang giữ 6 triệu của bạn. Bài này tìm khoản đã đến hạn và lên kế hoạch thu về.",
+ "claim": "Tôi biết thu hồi vốn bị chiếm dụng để có dòng tiền.",
+ "ket_qua": "Bạn có kế hoạch thu 4 triệu: tiền từ 13 lên 17 triệu, khách nợ từ 6 xuống 2 triệu, và một câu nhắc lịch sự.",
+ "chuan_bi": [
+  "Mở bản thử Open Kế Toán và đăng nhập như ở bài [Mở phần mềm mang tên doanh nghiệp mình](../../B1-cong-nghe/C01-mo-phan-mem/README.md).",
+  "Mở phiếu bằng Excel hoặc Google Trang tính.",
+  "Phần mềm cho biết ai đang nợ. Việc thu 4 triệu là **kế hoạch trên phiếu**, chưa có đồng nào về két."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Mở danh sách khoản khách nợ quá hạn",
+   "lam": "Ở trang **Tổng quan**, nhìn khung **Hôm nay** bên phải. Bấm dòng **Khoản phải thu quá hạn**.",
+   "anh": "start",
+   "thay": "Dòng này ghi 6.000.000. Bấm vào thì mở trang **Khoản công nợ và đối trừ**. Số đỏ 26.000.000 trên trang này gồm cả 20 triệu vốn chủ, bước 2 sẽ lọc ra phần khách nợ.",
+   "neu_sai": "Không thấy dòng này thì xem lại mã đơn vị lúc đăng nhập có đúng `demo` không, rồi tải lại trang."
+  },
+  {
+   "tieu_de": "Chỉ xem khoản người khác nợ mình",
+   "lam": "Ở ô **Bên**, chọn **Ghi Nợ**.",
+   "anh": "khoan-no",
+   "thay": "Còn đúng một dòng: đơn **BH0001** của **Khách mẫu Bình**, hạn 01/01/2027, **Còn lại** 6.000.000."
+  },
+  {
+   "tieu_de": "Xét khoản đó có được tính không",
+   "lam": "Sang phiếu, dòng 2. Gõ **Số tiền nợ** `6000000`, **Đã đến hạn** `có`, **Đang tranh chấp** `không`, **Dự định thu** `4000000`.",
+   "anh": "xet-khoan",
+   "thay": "Ô **Được tính** tự ra 4.000.000, vì khoản này đã đến hạn và hai bên không cãi nhau về nó."
+  },
+  {
+   "tieu_de": "Xem tiền thay đổi ra sao",
+   "lam": "Gõ **Tiền mặt** `13000000` và **Hàng trong kho** `4000000` ở cột **Bây giờ**.",
+   "anh": "result",
+   "thay": "Cột **Sau khi thu**: tiền 17.000.000, khách nợ 2.000.000. Dòng **Cộng** vẫn 23.000.000 và **Tăng thêm** là 0: tiền của mình quay về, không phải lãi mới."
+  },
+  {
+   "tieu_de": "Soạn câu nhắc lịch sự",
+   "lam": "Gõ **Gọi khách là** `anh Bình`, **Số đơn** `BH0001`, **Số tiền nhắc** `4 triệu`, **Hẹn trả** `thứ Sáu này`.",
+   "anh": "check",
+   "thay": "Câu nhắc hiện đủ tên, số đơn, số tiền và ngày hẹn. Đọc to một lần, thấy dễ nghe thì giữ lại."
+  }
+ ],
+ "expected": [
+  {
+   "id": "khach-no",
+   "nhan": "Khách đang nợ (đọc trên phần mềm)",
+   "value": 6000000,
+   "unit": "đ"
+  },
+  {
+   "id": "han",
+   "nhan": "Hạn trả của đơn BH0001",
+   "value": "01/01/2027"
+  },
+  {
+   "id": "duoc-tinh",
+   "nhan": "Tiền được tính vào kế hoạch",
+   "value": 4000000,
+   "unit": "đ"
+  },
+  {
+   "id": "tien-sau",
+   "nhan": "Tiền sau khi thu",
+   "value": 17000000,
+   "unit": "đ"
+  },
+  {
+   "id": "no-sau",
+   "nhan": "Khách còn nợ sau khi thu",
+   "value": 2000000,
+   "unit": "đ"
+  },
+  {
+   "id": "tong-sau",
+   "nhan": "Cộng sau khi thu",
+   "value": 23000000,
+   "unit": "đ"
+  },
+  {
+   "id": "tang-them",
+   "nhan": "Tăng thêm (không có lãi mới)",
+   "value": 0,
+   "unit": "đ"
+  }
+ ],
+ "ca_sai": {
+  "tieu_de": "tính cả khoản chưa đến hạn hoặc đang tranh chấp",
+  "lam": "Ở dòng 2, đổi **Đã đến hạn** thành `không`. Xem kết quả, rồi đổi lại `có` và thử **Đang tranh chấp** là `có`.",
+  "anh": "chua-den-han",
+  "thay": "Cả hai lần, **Được tính** về 0, tiền vẫn là 13.000.000 và phiếu không soạn câu nhắc nữa. Khoản chưa đến hạn hoặc còn cãi nhau thì không được hứa là sẽ có tiền."
+ },
+ "tu_lam": {
+  "de": "Một cửa hàng khác (số mẫu): tiền đang có 9.000.000, hàng 6.000.000. Dòng 2: khách nợ 5.000.000, đã đến hạn, không tranh chấp, dự định thu 3.000.000. Dòng 3: khách nợ 2.000.000, **chưa** đến hạn, không tranh chấp, dự định thu cả 2.000.000. Đoán trước: sau khi thu có bao nhiêu tiền, khách còn nợ bao nhiêu? Rồi điền vào phiếu.",
+  "dap_an": "Chỉ tính 3.000.000 của dòng 2. Tiền thành 12.000.000đ, khách còn nợ 4.000.000đ. Dòng Cộng vẫn 22.000.000đ."
+ },
+ "giu_lai": "Phiếu kế hoạch thu tiền và câu nhắc. Khi áp dụng thật, hãy tự kiểm lại với khách trước khi gửi.",
+ "dieu_kien_dat": [
+  "Khoản được chọn đọc từ phần mềm, đã đến hạn, không tranh chấp.",
+  "Bạn giải thích được vì sao tiền tăng 4 triệu mà không có thêm lãi.",
+  "Câu nhắc có tên, số đơn, số tiền và ngày hẹn, không có lời đe dọa."
+ ],
+ "luu_y": [
+  "4 triệu là giả định để lập kế hoạch. Khi khách trả thật, tiền mới vào két và sổ mới đổi.",
+  "Đừng gửi câu nhắc mẫu này cho ai: Khách mẫu Bình không có thật."
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

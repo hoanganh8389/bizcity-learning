@@ -1,0 +1,107 @@
+{
+ "title": "Phiếu 4 quyền của cửa hàng",
+ "dau": [
+  1
+ ],
+ "nhap": [
+  "B2",
+  "C2",
+  "E2",
+  "F2",
+  "B3",
+  "C3",
+  "E3",
+  "F3",
+  "B4",
+  "C4",
+  "E4",
+  "F4",
+  "B5",
+  "C5",
+  "E5",
+  "F5"
+ ],
+ "rows": [
+  [
+   "Quyền",
+   "Ai đứng tên",
+   "Ai vào được",
+   "Kiểm bằng cách nào",
+   "Trạng thái (Đã kiểm / Chờ)",
+   "Hỏi ai, ngày nào",
+   "Kiểm"
+  ],
+  [
+   "Tên miền",
+   "",
+   "",
+   "Xem tên chủ ở nơi mua tên miền",
+   "",
+   "",
+   "=IF(COUNTIF(B2:C2,\"\")>0,\"Thiếu người giữ\",IF(E2=\"Đã kiểm\",\"Xong\",IF(E2=\"Chờ\",IF(COUNTIF(F2:F2,\"\")>0,\"Thiếu ngày hẹn\",\"Chờ\"),\"Ghi Đã kiểm hoặc Chờ\")))"
+  ],
+  [
+   "Máy chủ",
+   "",
+   "",
+   "Xem tên trên hóa đơn thuê máy",
+   "",
+   "",
+   "=IF(COUNTIF(B3:C3,\"\")>0,\"Thiếu người giữ\",IF(E3=\"Đã kiểm\",\"Xong\",IF(E3=\"Chờ\",IF(COUNTIF(F3:F3,\"\")>0,\"Thiếu ngày hẹn\",\"Chờ\"),\"Ghi Đã kiểm hoặc Chờ\")))"
+  ],
+  [
+   "Quản trị phần mềm",
+   "",
+   "",
+   "Mở được trang sửa giá bán",
+   "",
+   "",
+   "=IF(COUNTIF(B4:C4,\"\")>0,\"Thiếu người giữ\",IF(E4=\"Đã kiểm\",\"Xong\",IF(E4=\"Chờ\",IF(COUNTIF(F4:F4,\"\")>0,\"Thiếu ngày hẹn\",\"Chờ\"),\"Ghi Đã kiểm hoặc Chờ\")))"
+  ],
+  [
+   "Dữ liệu",
+   "",
+   "",
+   "Tự xuất được tệp và mở lại",
+   "",
+   "",
+   "=IF(COUNTIF(B5:C5,\"\")>0,\"Thiếu người giữ\",IF(E5=\"Đã kiểm\",\"Xong\",IF(E5=\"Chờ\",IF(COUNTIF(F5:F5,\"\")>0,\"Thiếu ngày hẹn\",\"Chờ\"),\"Ghi Đã kiểm hoặc Chờ\")))"
+  ],
+  [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Số quyền đã kiểm",
+   "=COUNTIF(G2:G5,\"Xong\")",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Số quyền còn chờ",
+   "=COUNTIF(G2:G5,\"Chờ\")",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Kết quả",
+   "=IF(B7+B8<4,\"Còn dòng phải điền thêm\",IF(B8=0,\"Đã kiểm đủ 4 quyền\",\"Đủ 4 quyền, còn \"&B8&\" việc chờ\"))",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ ]
+}

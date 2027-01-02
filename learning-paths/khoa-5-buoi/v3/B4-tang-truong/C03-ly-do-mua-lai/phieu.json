@@ -1,0 +1,148 @@
+{
+ "title": "Luật tích điểm và sổ điểm của một khách",
+ "dau": [
+  1,
+  7
+ ],
+ "nhap": [
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "A8",
+  "A9",
+  "A10",
+  "A11",
+  "B8",
+  "B9",
+  "B10",
+  "B11",
+  "C8",
+  "C9",
+  "C10",
+  "C11",
+  "B13"
+ ],
+ "rows": [
+  [
+   "Luật của cửa hàng",
+   "Điền vào đây",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Mua bao nhiêu tiền được 1 điểm (đ)",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Khách đồng ý cho lưu số điện thoại? (có / chưa)",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Đủ bao nhiêu điểm thì có quà",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Quà là gì",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Khách phải mua bao nhiêu để có quà (đ)",
+   "=B2*B4",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Số đơn",
+   "Bán hay trả",
+   "Số tiền (đ)",
+   "Tiền đơn còn lại (đ)",
+   "Điểm cộng, trừ",
+   "Ghi nhận"
+  ],
+  [
+   "",
+   "",
+   "",
+   "=IF(A8=0,0,IF(B8=\"trả\",0-C8,IF(1=0,0,C8)))",
+   "=IF(B2=0,0,INT(D8/B2)-0)",
+   "=IF(A8=0,\"\",IF(D8<0,\"Trả quá tiền đơn\",IF(B8=\"trả\",\"Trừ điểm\",IF(1=0,\"Đơn này tính rồi\",\"Cộng điểm\"))))"
+  ],
+  [
+   "",
+   "",
+   "",
+   "=IF(A9=0,0,IF(B9=\"trả\",IF(A9=A8,D8,0)-C9,IF(A9=A8,IF(A9=A8,D8,0),C9)))",
+   "=IF(B2=0,0,INT(D9/B2)-IF(A9=0,0,INT(IF(A9=A8,D8,0)/B2)))",
+   "=IF(A9=0,\"\",IF(D9<0,\"Trả quá tiền đơn\",IF(B9=\"trả\",\"Trừ điểm\",IF(A9=A8,\"Đơn này tính rồi\",\"Cộng điểm\"))))"
+  ],
+  [
+   "",
+   "",
+   "",
+   "=IF(A10=0,0,IF(B10=\"trả\",IF(A10=A9,D9,IF(A10=A8,D8,0))-C10,IF(OR(A10=A9,A10=A8),IF(A10=A9,D9,IF(A10=A8,D8,0)),C10)))",
+   "=IF(B2=0,0,INT(D10/B2)-IF(A10=0,0,INT(IF(A10=A9,D9,IF(A10=A8,D8,0))/B2)))",
+   "=IF(A10=0,\"\",IF(D10<0,\"Trả quá tiền đơn\",IF(B10=\"trả\",\"Trừ điểm\",IF(OR(A10=A9,A10=A8),\"Đơn này tính rồi\",\"Cộng điểm\"))))"
+  ],
+  [
+   "",
+   "",
+   "",
+   "=IF(A11=0,0,IF(B11=\"trả\",IF(A11=A10,D10,IF(A11=A9,D9,IF(A11=A8,D8,0)))-C11,IF(OR(A11=A10,A11=A9,A11=A8),IF(A11=A10,D10,IF(A11=A9,D9,IF(A11=A8,D8,0))),C11)))",
+   "=IF(B2=0,0,INT(D11/B2)-IF(A11=0,0,INT(IF(A11=A10,D10,IF(A11=A9,D9,IF(A11=A8,D8,0)))/B2)))",
+   "=IF(A11=0,\"\",IF(D11<0,\"Trả quá tiền đơn\",IF(B11=\"trả\",\"Trừ điểm\",IF(OR(A11=A10,A11=A9,A11=A8),\"Đơn này tính rồi\",\"Cộng điểm\"))))"
+  ],
+  [
+   "Điểm khách đang có",
+   "=SUM(E8:E11)",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Điểm phần mềm đang ghi",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Phần mềm chênh so với luật",
+   "=IF(COUNTIF(B13:B13,\"\")=1,\"Chưa điền\",B13-B12)",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Kết quả",
+   "=IF(B3<>\"có\",\"Hỏi khách trước đã\",IF(B2=0,\"Chưa ghi luật tích điểm\",IF(MIN(D8:D11)<0,\"Có dòng trả quá tiền đơn\",IF(B5=0,\"Ghi quà cho khách\",\"Sổ điểm dùng được\"))))",
+   "",
+   "",
+   "",
+   ""
+  ]
+ ]
+}

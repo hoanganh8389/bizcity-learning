@@ -1,0 +1,43 @@
+const o = (t, x) => t.page.locator(`[data-o=${x}]`);
+const dong = async (t, r, ...v) => { for (const [i, c] of [...'ABCDEF'].entries()) await t.dien(c + r, v[i]); };
+const NHAP = 'Dạ chị Hương ơi, váy hoa giá 390.000đ ạ. Size M em xem kho rồi báo chị trước 16 giờ 30 hôm nay nhé!';
+const choTraLoi = async (t) => { await t.page.locator('.tabs2').getByText('Chờ trả lời').click(); await t.page.getByText(/^chờ \d+/).first().waitFor(); };
+
+export default async (t) => {
+  const p = t.page;
+  await t.mo('/#/inbox'); await choTraLoi(t);
+  t.so('dang-cho', await p.getByRole('option').count());
+  await p.getByRole('option').filter({ hasText: 'Còn size M không shop?' }).click(); await p.waitForTimeout(600);
+  await t.chup('start', 1, 'Tab Chờ trả lời có 2 hội thoại, người chờ lâu nhất là Nguyễn Thu Hương', p.locator('.dlist .items'));
+  await p.getByRole('button', { name: 'Chưa ai giữ' }).click();
+  await t.chup('giao-viec', 2, 'Hộp Giao hội thoại để chọn người lo cho khách này', p.getByRole('button', { name: 'Chủ shop (dev)' }));
+  await p.getByRole('button', { name: 'Chủ shop (dev)' }).click();
+  const giu = p.getByRole('button', { name: /^Giữ: / }); await giu.waitFor();
+  t.so('nguoi-lo', (await giu.innerText()).replace('Giữ: ', '').trim());
+  await p.getByRole('button', { name: 'Ghi chú nội bộ' }).click();
+  await p.getByLabel('Soạn ghi chú nội bộ').fill('Việc: báo chị Hương còn size M không. Hạn: 16 giờ 30 hôm nay.');
+  await p.getByRole('button', { name: 'Lưu ghi chú' }).click();
+  const ghi = p.locator('.msgs .note').filter({ hasText: 'Hạn: 16 giờ 30' }); await ghi.waitFor();
+  await t.chup('ghi-chu', 3, 'Ghi chú nội bộ màu vàng nêu việc cần làm và hạn 16 giờ 30', ghi);
+  await p.getByRole('button', { name: 'Trả lời khách' }).click();
+  await p.getByLabel('Soạn tin').fill(NHAP);
+  await t.chup('ban-nhap', 4, 'Bản nháp nằm trong ô soạn tin, chưa gửi', p.getByLabel('Soạn tin'));
+  await p.locator('.tabs2').getByText('Của tôi').click(); await p.getByRole('option').first().waitFor(); await p.waitForTimeout(800);
+  await p.getByRole('option').first().click(); await p.waitForTimeout(800);
+  t.so('con-nhap', (await p.getByLabel('Soạn tin').inputValue()) === NHAP ? 'Còn nguyên' : 'Mất nháp');
+  await p.getByRole('button', { name: 'Mở Contact 360' }).click(); await p.getByText('Dòng thời gian').waitFor(); await p.waitForTimeout(1000);
+  const ra = (await p.locator('.card').filter({ hasText: 'Dòng thời gian' }).innerText()).split('→ ra').slice(1);
+  t.so('tin-da-gui', ra.filter((s) => /^\s*Tin nhắn:/.test(s)).length);
+  await t.chup('check', 5, 'Dòng thời gian của chị Hương không có tin nhắn nào shop vừa gửi, chỉ có bình luận cũ', p.locator('.card').filter({ hasText: 'Dòng thời gian' }));
+  await t.phieu();
+  await dong(t, 2, 'KH02 Chị Hương', 'Còn size M không?', 'Chủ shop', '16 giờ 30 hôm nay', 'Giá trong bình luận', 'x');
+  t.so('viec-du', await t.o('B6')); t.so('ket-qua', await t.o('B7'));
+  await t.chup('result', 6, 'Phiếu việc đủ: cần trả lời gì, ai lo, hạn lúc nào, thông tin lấy từ đâu', o(t, 'G2'));
+};
+export const caSai = async (t) => {
+  await t.phieu();
+  await dong(t, 2, 'KH02 Chị Hương', 'Còn size M không?', 'Chủ shop', '', 'Giá trong bình luận', 'x');
+  await t.chup('thieu-han', 'ca-sai', 'Việc trả lời chị Hương chưa có hạn, phiếu báo Thiếu hạn', o(t, 'G2'));
+  const g = await t.o('G2'), k = await t.o('B7');
+  t.saiDung('Việc không có hạn', g === 'Thiếu hạn' && k === 'Còn việc chưa đủ', `${g}; ${k}`);
+};

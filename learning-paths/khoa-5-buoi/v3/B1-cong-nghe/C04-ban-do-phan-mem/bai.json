@@ -1,0 +1,26 @@
+{
+ "app": null, "phieu": true, "fixture": "Phiếu bản đồ một trang, câu trả lời của AI là mẫu viết sẵn", "FE": "N/A",
+ "mo_dau": "Khách hỏi lại một đơn, bạn mở phần mềm nào? Muốn biết tháng này lãi bao nhiêu, mở cái nào? Bài này vẽ cho bạn một tấm bản đồ một trang để không phải lục từng chỗ.",
+ "claim": "Tôi hiểu mỗi phần mềm giúp tôi làm gì.",
+ "ket_qua": "Bạn có một trang ghi rõ: khách ở đâu, đơn ở đâu, sổ tiền ở đâu, và cách kiểm lại khi hỏi AI.",
+ "chuan_bi": ["Mở phiếu bằng Excel hoặc Google Trang tính. Các ô vàng đang trống, trừ ô **Số trong câu trả lời mẫu của AI** đã ghi sẵn 350.000.", "Ba tên cần nhớ: **Open Cake** giữ khách và cuộc trò chuyện. **Open Kiot** giữ hàng ở quầy và đơn bán. **Open Kế Toán** giữ chứng từ và sổ tiền.", "Gõ đúng tên phần mềm như trên, hoặc chép từ cột **Ba lựa chọn** rồi dán vào ô."],
+ "steps": [
+  {"tieu_de": "Tìm chỗ của khách hàng", "lam": "Dòng 2 hỏi: muốn xem lại cuộc trò chuyện với khách thì mở gì? Ở cột **Mở phần mềm nào**, gõ `Open Cake`.", "anh": "start", "thay": "Cột **Kiểm** của dòng 2 báo **Đúng chỗ**. Các dòng chưa điền báo **Xem lại**."},
+  {"tieu_de": "Tìm chỗ của đơn hàng", "lam": "Dòng 3 hỏi đơn đã bán hôm nay. Dòng 4 hỏi hàng còn ở quầy. Cả hai gõ `Open Kiot`.", "anh": "don-hang", "thay": "Dòng 3 và dòng 4 báo **Đúng chỗ**."},
+  {"tieu_de": "Tìm chỗ của sổ tiền", "lam": "Dòng 5 hỏi chứng từ thu chi. Dòng 6 hỏi lãi gộp trong tháng. Cả hai gõ `Open Kế Toán`.", "anh": "so-tien", "thay": "**Số dòng đúng chỗ** tăng lên 5."},
+  {"tieu_de": "Nhớ rằng ba bản thử đang tách riêng", "lam": "Ô **Ba bản thử có tự gửi số cho nhau không?**, gõ `Chưa`.", "anh": "tach-rieng", "thay": "Dòng này báo **Đúng**. Bán một đơn ở quầy thử không làm sổ kế toán thử thay đổi theo."},
+  {"tieu_de": "Hỏi AI rồi kiểm lại", "lam": "Đọc câu hỏi và câu trả lời mẫu trong phiếu: AI nói hôm nay bán được 350.000đ. Ô **Mở đâu để kiểm** gõ `Open Kiot`. Ô **Số thấy trong phần mềm** gõ `350000`. Bài này cho sẵn số, bạn chưa cần mở phần mềm. Ở cửa hàng thật, bạn lấy số này trong Open Kiot.", "anh": "result", "thay": "**Kiểm câu trả lời** báo **Khớp** và **Kết quả** báo **Bản đồ đã xong**.", "neu_sai": "Nếu báo **Lệch**, tin số trong phần mềm và hỏi lại AI lấy số từ đâu."}
+ ],
+ "expected": [
+  {"id": "dung-cho", "nhan": "Số dòng đúng chỗ", "value": 5, "unit": "dòng"},
+  {"id": "tach-rieng", "nhan": "Ba bản thử có tự gửi số cho nhau", "value": "Đúng"},
+  {"id": "kiem-ai", "nhan": "Kiểm câu trả lời của AI", "value": "Khớp"},
+  {"id": "ket-qua", "nhan": "Kết quả của phiếu", "value": "Bản đồ đã xong"}
+ ],
+ "ca_sai": {"tieu_de": "tưởng các phần mềm tự gửi số cho nhau", "lam": "Đổi ô **Ba bản thử có tự gửi số cho nhau không?** từ `Chưa` thành `Có`.", "anh": "tuong-tu-noi", "thay": "Dòng đó báo **Sai, ba bản thử tách riêng** và **Kết quả** chuyển thành **Xem lại các dòng chưa đúng**. Nếu tin là số tự chạy sang, bạn sẽ bỏ sót đơn chưa vào sổ. Gõ lại `Chưa` để sửa."},
+ "tu_lam": {"de": "Hôm khác, AI nói cửa hàng bán được 450.000đ. Bạn mở phần mềm thì tổng đơn là 420.000đ. Sửa ô **Số trong câu trả lời mẫu của AI** và ô **Số thấy trong phần mềm**. Đoán trước xem phiếu báo gì, lệch bao nhiêu, và bạn tin con số nào.", "dap_an": "Phiếu báo **Lệch**, chênh 30.000đ. Tin 420.000đ trong Open Kiot, vì đó là nơi giữ đơn thật sự đã bán. Ô **Kết quả** ghi **Xem lại các dòng chưa đúng** là bình thường ở đây."},
+ "giu_lai": "Tấm bản đồ một trang. Dán ở quầy để ai cũng biết cần gì thì mở đâu.",
+ "dieu_kien_dat": ["Cả 5 dòng báo Đúng chỗ.", "Bạn nói được một ví dụ cho mỗi phần mềm mà không nhìn phiếu.", "Bạn biết phải mở phần mềm nào để kiểm lại câu trả lời của AI."],
+ "luu_y": ["Câu trả lời của AI trong phiếu là mẫu viết sẵn, không phải số của cửa hàng bạn.", "Không dán tên, số điện thoại thật của khách vào AI khi chưa được phép."],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

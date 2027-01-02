@@ -1,0 +1,165 @@
+{
+  "run_id": "20270102T091401Z-lam-lai",
+  "chapter_id": "V3.B5.C04",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt tháng 01/2027: còn 40 cái Sản phẩm A, giá vốn 4.000.000đ; kịch bản bán 20 cái trên phiếu",
+  "kich_ban_sha": "7bab210e9ae38fe7c41823b36063e9d88aae3f63f0c516af1fd6e1210da1ef3e",
+  "started_at": "2027-01-02T09:14:01.223Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "so-cai",
+      "nhan": "Số cái đang tồn (đọc trên phần mềm)",
+      "value": 40,
+      "unit": "cái"
+    },
+    {
+      "id": "ton",
+      "nhan": "Hàng trong kho (đọc trên phần mềm)",
+      "value": 4000000,
+      "unit": "đ"
+    },
+    {
+      "id": "gia-von-1",
+      "nhan": "Giá vốn một cái",
+      "value": 100000,
+      "unit": "đ"
+    },
+    {
+      "id": "doanh-thu",
+      "nhan": "Tiền bán 20 cái",
+      "value": 3000000,
+      "unit": "đ"
+    },
+    {
+      "id": "tien-sau",
+      "nhan": "Tiền mặt sau khi bán",
+      "value": 16000000,
+      "unit": "đ"
+    },
+    {
+      "id": "ton-sau",
+      "nhan": "Hàng còn lại",
+      "value": 2000000,
+      "unit": "đ"
+    },
+    {
+      "id": "von-ve",
+      "nhan": "Vốn lấy về từ kho",
+      "value": 2000000,
+      "unit": "đ"
+    },
+    {
+      "id": "lai-gop",
+      "nhan": "Lãi gộp của lần bán",
+      "value": 1000000,
+      "unit": "đ"
+    },
+    {
+      "id": "moi-ngay",
+      "nhan": "Mỗi ngày cần bán",
+      "value": 2,
+      "unit": "cái"
+    }
+  ],
+  "actual": [
+    {
+      "id": "so-cai",
+      "value": 40,
+      "khop": true
+    },
+    {
+      "id": "ton",
+      "value": 4000000,
+      "khop": true
+    },
+    {
+      "id": "gia-von-1",
+      "value": 100000,
+      "khop": true
+    },
+    {
+      "id": "doanh-thu",
+      "value": 3000000,
+      "khop": true
+    },
+    {
+      "id": "tien-sau",
+      "value": 16000000,
+      "khop": true
+    },
+    {
+      "id": "ton-sau",
+      "value": 2000000,
+      "khop": true
+    },
+    {
+      "id": "von-ve",
+      "value": 2000000,
+      "khop": true
+    },
+    {
+      "id": "lai-gop",
+      "value": 1000000,
+      "khop": true
+    },
+    {
+      "id": "moi-ngay",
+      "value": 2,
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T091401Z-lam-lai/05-check.png",
+      "step": 5,
+      "file": "05-check.png",
+      "sha256": "b9e94449841e73faf7e9c0d0ece381b1e0924bcf845da6ca0d9d1adb2c4a0143",
+      "raw_sha256": "bd9bb913ed5c1fa4d3b412fe0bba25bc2ce9a0f8e7f457fb80ac053eff91a732",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:14:31.161Z",
+      "alt": "Dự định bán trong 10 ngày: mỗi ngày cần bán 2 cái"
+    },
+    {
+      "id": "20270102T091401Z-lam-lai/06-ban-lo.png",
+      "step": "ca-sai",
+      "file": "06-ban-lo.png",
+      "sha256": "8edc56abe02cc5c20cf8fe1ef171b754433d6fd11a5c5d496111e029540b556b",
+      "raw_sha256": "feb8e586406f32145c16896ef54bd1b02618860b5cd97f90afbf58b14e316b34",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:14:46.707Z",
+      "alt": "Bán 90.000 một cái: tiền tăng lên 14.800.000 nhưng lãi gộp âm 200.000"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Bán rẻ hơn giá vốn",
+      "dat": true,
+      "thay": "tiền 14800000, lãi gộp -200000; Tiền về nhưng lỗ, xem lại giá"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:14:46.980Z",
+  "elapsed_sec": 46
+}

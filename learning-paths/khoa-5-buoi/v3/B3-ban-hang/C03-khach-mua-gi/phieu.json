@@ -1,0 +1,13 @@
+{"title":"Khách nào mua gì, mua bao nhiêu?","dau":[1],"nhap":["B2","B3","B4","B5","B6","B7","B8","B9","B10"],"rows":[
+["Cần biết","Ghi lại","Lấy ở đâu"],
+["Tên khách","","Màn Khách hàng"],
+["Số điện thoại (gõ có dấu cách)","","Màn Khách hàng"],
+["Số đơn","","Màn Đơn hàng, bắt đầu bằng HD-"],
+["Khách đã mua gì, mấy cái","","Mở đơn ra xem"],
+["Tiền của đơn","","Dòng Tổng trong đơn"],
+["Tổng chi của khách","","Màn Khách hàng, ô Tổng chi"],
+["Đơn đến từ đâu","","Dòng Nguồn bán trong đơn"],
+["Khách đồng ý lưu số để làm gì","","Hỏi khách, ghi đúng lời khách"],
+["Ai hỏi, hỏi ngày nào","","Người bán tự ghi"],
+["Kiểm tiền","=IF(B6=0,\"Chưa điền\",IF(B6=B7,\"Khớp\",\"Lệch\"))","Khách mới có một đơn thì hai số phải bằng nhau"],
+["Kiểm phần đã điền","=IF(COUNTIF(B2:B10,\"\")>0,\"Còn ô trống\",\"Đủ\")","Chưa hỏi khách thì chưa được nhắn tin chào hàng"]]}

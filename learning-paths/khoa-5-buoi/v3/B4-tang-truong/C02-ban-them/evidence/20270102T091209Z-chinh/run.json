@@ -1,0 +1,212 @@
+{
+  "run_id": "20270102T091209Z-chinh",
+  "chapter_id": "V3.B4.C02",
+  "kind": "chinh",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "eddc26a5c2913b447e62a91cc75995603c2c21df",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: SP-A 150.000đ, SP-B 50.000đ, quầy Q1",
+  "kich_ban_sha": "56b5928345af477df035ac9472eee5d1b3ee70a72bd36b591eeb9d359660edbd",
+  "started_at": "2027-01-02T09:12:09.933Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "don-1",
+      "nhan": "Đơn không mời thêm",
+      "value": 150000,
+      "unit": "đ"
+    },
+    {
+      "id": "don-2",
+      "nhan": "Đơn có lấy thêm túi",
+      "value": 200000,
+      "unit": "đ"
+    },
+    {
+      "id": "so-don",
+      "nhan": "Số đơn trên phần mềm",
+      "value": 2,
+      "unit": "đơn"
+    },
+    {
+      "id": "tong",
+      "nhan": "Tổng doanh thu trên phần mềm",
+      "value": 350000,
+      "unit": "đ"
+    },
+    {
+      "id": "trung-binh",
+      "nhan": "Trung bình mỗi đơn (phiếu)",
+      "value": 175000,
+      "unit": "đ"
+    },
+    {
+      "id": "tang-them",
+      "nhan": "Trung bình tăng thêm (phiếu)",
+      "value": 25000,
+      "unit": "đ"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Đơn trung bình tăng, chưa biết lãi"
+    }
+  ],
+  "actual": [
+    {
+      "id": "don-1",
+      "value": 150000,
+      "khop": true
+    },
+    {
+      "id": "don-2",
+      "value": 200000,
+      "khop": true
+    },
+    {
+      "id": "so-don",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "tong",
+      "value": 350000,
+      "khop": true
+    },
+    {
+      "id": "trung-binh",
+      "value": 175000,
+      "khop": true
+    },
+    {
+      "id": "tang-them",
+      "value": 25000,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Đơn trung bình tăng, chưa biết lãi",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T091209Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "f08d781e0abea92b39c4795c865229a85254d466bd1002bea51655d3b33117e7",
+      "raw_sha256": "7ea310a52a0bb883750e80f4510d96e74552658e15043caece5c951e1bf4f8b4",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:12:45.087Z",
+      "alt": "Hóa đơn thứ nhất: một Sản phẩm A, tổng 150.000 đồng"
+    },
+    {
+      "id": "20270102T091209Z-chinh/02-moi-them.png",
+      "step": 2,
+      "file": "02-moi-them.png",
+      "sha256": "d8a51e1579d978fecc862b1d3919c61eb91c53fcefbe34f6d54854d2e21cc0cb",
+      "raw_sha256": "7df4ed18c7048faed599885538e791613e6e42211b21487a5caddfda452cad51",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:12:48.727Z",
+      "alt": "Giỏ của đơn thứ hai có Sản phẩm A và Túi đựng mẫu B, tổng thanh toán 200.000 đồng"
+    },
+    {
+      "id": "20270102T091209Z-chinh/03-don-hai.png",
+      "step": 3,
+      "file": "03-don-hai.png",
+      "sha256": "13afe37d7c731127936b64fac1a54f5cb097a67d22db19e6b01f0961f60f0a5c",
+      "raw_sha256": "f661610b9e79aec6694791c4984c06c778c3a58513cfab3d7cd00de3f479f6cd",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:12:50.272Z",
+      "alt": "Hóa đơn thứ hai: tổng 200.000 đồng"
+    },
+    {
+      "id": "20270102T091209Z-chinh/04-tong-quan.png",
+      "step": 4,
+      "file": "04-tong-quan.png",
+      "sha256": "05f4a24c624c6775484705f0f13f4582a756b41bee57d5d80d2ce47a2fd1e90f",
+      "raw_sha256": "2e848bd624d135c57986cf639a214ec507747e5a95990f6bfed614feec46df2e",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/tong-quan",
+      "at": "2027-01-02T09:12:54.365Z",
+      "alt": "Màn Tổng quan hôm nay: 2 đơn, tổng doanh thu 350.000 đồng"
+    },
+    {
+      "id": "20270102T091209Z-chinh/05-result.png",
+      "step": 5,
+      "file": "05-result.png",
+      "sha256": "8fe95ed2cd91d2ead0f20355339f64cd14cee9f31c6839326bfea63f9df58459",
+      "raw_sha256": "cc4203674b965db87e9f20f7cb4becefe574844cb15512272703b6718b3bdbaf",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:12:55.971Z",
+      "alt": "Phiếu tính ra trung bình mỗi đơn 175.000 đồng, tăng thêm 25.000 đồng"
+    },
+    {
+      "id": "20270102T091209Z-chinh/06-check.png",
+      "step": 6,
+      "file": "06-check.png",
+      "sha256": "0a917d4be0a69e50a02d70fc18e9b3557a339bf2a6cce2a17736552f2fb4846b",
+      "raw_sha256": "881c0d272fe4ca69bb68daee3a5cbe09fe07ac494f117339805ac7164f69def4",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:12:57.300Z",
+      "alt": "Phiếu có câu mời khách, giá vốn ghi chưa biết và ô kết quả nhắc chưa biết lãi"
+    },
+    {
+      "id": "20270102T091209Z-chinh/07-bo-sot-don.png",
+      "step": "ca-sai",
+      "file": "07-bo-sot-don.png",
+      "sha256": "b689bed75786189aa25d8130e29f095f909045a436322d9293216579e27fcf1f",
+      "raw_sha256": "70b31db2acf5dd3d3945809f37e970aef2a67c58612bcb66a0b903668e30c839",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:13:39.403Z",
+      "alt": "Phiếu chỉ ghi đơn 200.000 đồng nên ô kết quả báo số đơn chưa khớp phần mềm"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Chỉ tính đơn có mua thêm, bỏ sót đơn còn lại",
+      "dat": true,
+      "thay": "trung bình ra 200000 nhưng phiếu báo: Số đơn chưa khớp phần mềm"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:13:39.683Z",
+  "elapsed_sec": 90
+}

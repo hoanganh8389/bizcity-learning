@@ -1,0 +1,35 @@
+{
+ "result": "PASS",
+ "by": "phiên AI độc lập",
+ "at": "2027-01-02T09:21:35.991Z",
+ "ket_qua": {
+  "nhu_cau_anh_khoa": "20 bộ, hỏi giá sỉ",
+  "nhan": "Chờ phản hồi",
+  "moi": 1,
+  "dang_hoi": 2,
+  "da_mua": 1,
+  "chua_biet": 1,
+  "ket_qua_phieu": "Đã rõ cả 4 khách",
+  "ca_sai": "Chưa có căn cứ, ghi Chưa biết",
+  "tu_lam": "lọc còn 2 liên hệ; 0 mới, 3 đang hỏi, 1 đã mua, 0 chưa biết"
+ },
+ "ca_sai": true,
+ "tu_lam": true,
+ "ket": [],
+ "gop_y": [
+  "Chị An vừa có hóa đơn váy vừa hỏi kẹp: theo định nghĩa thì vừa \"Đã mua\" vừa \"Đang hỏi\", trang không nói chọn bước nào trước.",
+  "Nhu cầu anh Khoa ghi hai kiểu: phần mềm \"20 bộ, hỏi giá sỉ\", phiếu \"20 bộ, giá sỉ\"."
+ ],
+ "gioi_han": [
+  "Trang được đọc trọn một lượt nên phần đáp án đã lọt vào mắt trước khi làm \"Đến lượt bạn\"; kết quả vẫn được làm thật trên phần mềm và phiếu rồi mới đối chiếu, nhưng không phải đoán mù.",
+  "Phiếu tính lại bằng tinhPhieu từ công thức trong phieu.xlsx, chưa mở bằng Excel thật.",
+  "Người làm là AI điều khiển trình duyệt bằng Playwright, màn 1366x768, không phải chủ cửa hàng."
+ ],
+ "tu_lam_khong_thay_dap_an": {
+  "by": "phiên AI khác, chỉ được đưa bản trang đã cắt đáp án",
+  "at": "2027-01-02",
+  "cach": "cả hai",
+  "ket_qua": "Excel: Mới = 0; Đang hỏi = 3; Đã mua = 1; Chưa biết nhu cầu = 0; 4 dòng Đủ; Kết quả = Đã rõ cả 4 khách. Suy ra trên phần mềm: lọc Chờ phản hồi còn 2 khách (anh Khoa, chị Hương).",
+  "khop_dap_an": true
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "app": "ketoan",
+ "fixture": "An Việt tháng 01/2027: góp 20.000.000đ, mua 100 cái × 100.000đ trả đủ, bán 60 cái × 150.000đ, khách trả 3.000.000đ",
+ "FE": 3,
+ "mo_dau": "Bán được 9 triệu, sao trong tay chỉ thêm 3 triệu? Bài này mở 4 báo cáo, đọc đúng 7 con số. Bạn sẽ thấy tiền bán hàng, tiền thu về và tiền lãi là ba chuyện khác nhau.",
+ "claim": "Tôi đọc được số vận hành quan trọng.",
+ "ket_qua": "Bạn có bảng 7 số của tháng 01/2027, mỗi số biết rõ đọc ở báo cáo nào.",
+ "chuan_bi": [
+  "Mở bản thử Open Kế Toán và đăng nhập như ở bài [Mở phần mềm mang tên doanh nghiệp mình](../../B1-cong-nghe/C01-mo-phan-mem/README.md).",
+  "Kẻ sẵn 7 dòng trên giấy: bán được, vốn của hàng đã bán, lãi gộp, hàng còn trong kho, khách còn nợ, tiền thực thu, tiền đang có.",
+  "Chuyện của An Việt (số mẫu): chủ bỏ vào 20 triệu. Mua 100 cái, mỗi cái 100.000đ, trả tiền ngay. Bán 60 cái, mỗi cái 150.000đ. Khách mới trả 3 triệu."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Chọn đúng cửa hàng",
+   "lam": "Bấm nút vàng **Chọn chi nhánh** ở trên cùng, rồi chọn **An Việt - Cửa hàng 1**.",
+   "anh": "start",
+   "thay": "Nút đổi thành **AV01** và không còn màu vàng. Các báo cáo mở sau đó sẽ xem theo cửa hàng này."
+  },
+  {
+   "tieu_de": "Đọc tiền bán được và lãi gộp",
+   "lam": "Bấm **Báo cáo** ở trên cùng. Gõ `lãi gộp` vào ô **Tìm báo cáo theo tên hoặc mã** rồi bấm **Lãi gộp theo mặt hàng**. Gõ `01/01/2027` vào ô ngày đầu, `31/01/2027` vào ô ngày cuối, rồi bấm **Tìm kiếm**.",
+   "anh": "lai-gop",
+   "thay": "Ba ô lớn: **Doanh thu thuần** 9.000.000 (bán được), **Giá vốn** 6.000.000 (vốn của 60 cái đã bán), **Lãi gộp** 3.000.000.",
+   "neu_sai": "Cả ba ô là 0 thì xem lại hai ô ngày và chi nhánh."
+  },
+  {
+   "tieu_de": "Đọc hàng còn trong kho",
+   "lam": "Bấm **Báo cáo**, gõ `tổng hợp tồn kho`, bấm **Tổng hợp tồn kho**. Hai ô ngày vẫn là tháng 01/2027. Giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải, tới cột **Cuối kỳ**.",
+   "anh": "ton-kho",
+   "thay": "Dòng **Sản phẩm A**, cột **Cuối kỳ**: còn 40 cái, giá trị 4.000.000."
+  },
+  {
+   "tieu_de": "Đọc tiền khách còn nợ",
+   "lam": "Bấm **Báo cáo**, gõ `công nợ phải thu`, bấm **Tổng hợp công nợ phải thu khách hàng**. Giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải, tới cột **Số dư cuối kỳ**.",
+   "anh": "khach-no",
+   "thay": "Dòng **Khách mẫu Bình**, cột **Số dư cuối kỳ**, ô **Nợ**: 6.000.000. Đó là tiền khách còn nợ bạn."
+  },
+  {
+   "tieu_de": "Đọc tiền thu về và tiền đang có",
+   "lam": "Bấm **Báo cáo**, gõ `sổ quỹ`, bấm **Sổ quỹ tiền mặt**.",
+   "anh": "result",
+   "thay": "Dòng **BH0001** ở cột **Thu**: 3.000.000, là tiền thực thu từ khách. Dòng **Số tồn cuối kỳ**: 13.000.000, là tiền đang có."
+  },
+  {
+   "tieu_de": "Soát chéo ở trang Tổng quan",
+   "lam": "Bấm **Tổng quan**, rồi bấm **Thu gọn** ở cuối cột bên trái cho màn hình rộng ra. Ở khung **Tình hình tài chính**, đổi **Tháng này** thành **Năm nay**.",
+   "anh": "check",
+   "thay": "**Tiền** 13.000.000, **Phải thu** 6.000.000, **Doanh thu** 9.000.000, khớp với giấy của bạn. Đừng chép ô **Lợi nhuận** ở đây: phần mềm ghi vốn của hàng đã bán vào ngày cuối tháng, nên đầu tháng ô này chưa trừ giá vốn."
+  }
+ ],
+ "expected": [
+  {
+   "id": "doanh-thu",
+   "nhan": "1. Bán được (doanh thu)",
+   "value": 9000000,
+   "unit": "đ"
+  },
+  {
+   "id": "gia-von",
+   "nhan": "2. Vốn của hàng đã bán (giá vốn)",
+   "value": 6000000,
+   "unit": "đ"
+  },
+  {
+   "id": "lai-gop",
+   "nhan": "3. Lãi gộp",
+   "value": 3000000,
+   "unit": "đ"
+  },
+  {
+   "id": "ton",
+   "nhan": "4. Hàng còn trong kho",
+   "value": 4000000,
+   "unit": "đ"
+  },
+  {
+   "id": "khach-no",
+   "nhan": "5. Khách còn nợ",
+   "value": 6000000,
+   "unit": "đ"
+  },
+  {
+   "id": "thuc-thu",
+   "nhan": "6. Tiền thực thu từ khách",
+   "value": 3000000,
+   "unit": "đ"
+  },
+  {
+   "id": "tien-cuoi",
+   "nhan": "7. Tiền đang có",
+   "value": 13000000,
+   "unit": "đ"
+  },
+  {
+   "id": "soat-tien",
+   "nhan": "Soát chéo: ô Tiền ở Tổng quan",
+   "value": 13000000,
+   "unit": "đ"
+  }
+ ],
+ "ca_sai": {
+  "tieu_de": "xem nhầm tháng",
+  "lam": "Mở lại **Lãi gộp theo mặt hàng**. Gõ `01/12/2026` và `31/12/2026` vào hai ô ngày rồi bấm **Tìm kiếm**.",
+  "anh": "nham-thang",
+  "thay": "**Doanh thu thuần** về 0 và bảng ghi **Không có hàng bán trong khoảng này**. Cửa hàng không mất số: bạn đang xem nhầm tháng. Luôn đọc hai ô ngày trước khi đọc số tiền."
+ },
+ "tu_lam": {
+  "de": "Đặt lại kỳ tháng 01/2027 rồi tự tìm thêm 4 số, không nhìn hướng dẫn: (1) còn bao nhiêu **cái** Sản phẩm A; (2) lãi gộp chiếm bao nhiêu phần trăm tiền bán; (3) đã trả nhà cung cấp bao nhiêu tiền mặt; (4) mình còn nợ nhà cung cấp bao nhiêu. Ô để trống nghĩa là 0.",
+  "dap_an": "(1) 40 cái, ở **Tổng hợp tồn kho**. (2) 33.3%, ở **Lãi gộp theo mặt hàng**. (3) 10.000.000đ, dòng **PC0001** cột **Chi** của **Sổ quỹ tiền mặt**. (4) 0đ: ở **Tổng hợp công nợ phải trả nhà cung cấp**, hai ô **Số dư cuối kỳ** của dòng Nhà cung cấp mẫu để trống."
+ },
+ "giu_lai": "Bảng 7 số trên giấy, kèm tên báo cáo và kỳ tháng 01/2027. Ba bài sau dùng lại đúng bảng này.",
+ "dieu_kien_dat": [
+  "Đủ 7 số, đúng tháng và đúng cửa hàng.",
+  "Bạn giải thích được vì sao bán 9 triệu mà mới thu 3 triệu: khách còn nợ 6 triệu.",
+  "Bạn không gọi lãi gộp là tiền lời bỏ túi."
+ ],
+ "luu_y": [
+  "Lãi gộp chưa trừ tiền thuê nhà, lương, điện, vận chuyển và thuế.",
+  "Số ở đây là số mẫu. Với số thật của cửa hàng, hãy nhờ kế toán xác nhận trước khi quyết định."
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

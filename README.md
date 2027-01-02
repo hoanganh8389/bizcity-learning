@@ -8,7 +8,7 @@ Chương trình dành cho chủ doanh nghiệp Việt Nam và đội ngũ của 
 
 Đây không phải khóa học sử dụng AI. AI là phương tiện; người chủ giữ quyền quyết định.
 
-> **Trạng thái 02/01/2027:** 36 bài đều đã có bảng để điền và lời giải mẫu, và đều là bản nháp. 15 bài có lần làm thử được ghi lại do AI thực hiện; chưa có người thật làm lại. Chưa bài nào được nghiệm thu để mở lớp. Xem [bảng tiến độ](governance/SCOREBOARD.md).
+> **Trạng thái 02/01/2027:** 36 bài đều đã có bảng để điền và lời giải mẫu, và đều là bản nháp. 15 bài có lần làm thử được ghi lại do AI thực hiện; chưa có người thật làm lại. Chưa bài nào được nghiệm thu để mở lớp. Xem [bảng tiến độ](governance/SCOREBOARD.md). Khóa 5 buổi có [bảng tiến độ riêng](learning-paths/khoa-5-buoi/v3/SCOREBOARD.md).
 
 ## Thử một câu hỏi
 
@@ -31,7 +31,7 @@ Tổng đề xuất 60 giờ: 36 giờ nghiệp vụ, 16,5 giờ thực hành, 7
 
 ## Chọn lối vào
 
-- [Khóa ngắn 5 buổi, 20 giờ](learning-paths/khoa-5-buoi/README.md): Tôi muốn bắt đầu bằng phần mềm của chính mình. Bản nháp, chưa mở đăng ký.
+- **[Khóa 5 buổi, 26 bài, mỗi bài 15 phút](learning-paths/khoa-5-buoi/v3/README.md)**: Tôi muốn tự tay làm: có khách, bán hàng, chốt ca, biết vốn đang nằm ở đâu. Có ảnh từng bước.
 - [Chủ cửa hàng](learning-paths/chu-cua-hang.md): Tôi muốn biết mỗi ngày tiền, đơn, hàng ra sao.
 - [Chủ doanh nghiệp đang tăng trưởng](learning-paths/chu-doanh-nghiep.md): Tôi muốn biết mình đang khỏe thật hay chỉ chạy theo doanh số.
 - [Chủ chuỗi và người điều hành](learning-paths/chuoi-ban-le.md): Tôi muốn nhiều cửa hàng theo một quy tắc mà vẫn rõ trách nhiệm.

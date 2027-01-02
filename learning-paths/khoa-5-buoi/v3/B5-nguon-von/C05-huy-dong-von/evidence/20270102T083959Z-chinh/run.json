@@ -1,0 +1,143 @@
+{
+  "run_id": "20270102T083959Z-chinh",
+  "chapter_id": "V3.B5.C05",
+  "kind": "chinh",
+  "curriculum_version": "V3.0",
+  "mode": "SIMULATED_WORKSHEET",
+  "app": null,
+  "fixture": "Phiếu năm cách có thêm 5.000.000đ, số giả",
+  "kich_ban_sha": "3778c47c6ec0125414dc6908d018ad945e90c44660d246d874a71afdbb306b0f",
+  "started_at": "2027-01-02T08:39:59.350Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "tang-tien",
+      "nhan": "Số cách làm tăng tiền mặt",
+      "value": 3,
+      "unit": "cách"
+    },
+    {
+      "id": "tang-no",
+      "nhan": "Số cách làm tăng nợ",
+      "value": 2,
+      "unit": "cách"
+    },
+    {
+      "id": "da-chon",
+      "nhan": "Số cách đã chọn",
+      "value": 2,
+      "unit": "cách"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Đủ 2 cách để tìm hiểu tiếp"
+    }
+  ],
+  "actual": [
+    {
+      "id": "tang-tien",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "tang-no",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "da-chon",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Đủ 2 cách để tìm hiểu tiếp",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T083959Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "179e3835b6b8e2a2f86a4e0b7b73fb0eae11dcdefc93fc5df259f0cd060fdce5",
+      "raw_sha256": "39b506d72bfceeff87ea37d8a421710b79897459a2ca5f604b06bff98f5761f7",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T08:40:03.286Z",
+      "alt": "Phiếu sau khi điền cách giữ lại lợi nhuận và cách góp thêm vốn, cột Kiểm báo Khớp"
+    },
+    {
+      "id": "20270102T083959Z-chinh/02-phai-tra.png",
+      "step": 2,
+      "file": "02-phai-tra.png",
+      "sha256": "ffb2fa702cf55784edb7712b975abc97b96c17b0cc77628ac89b709184a357d9",
+      "raw_sha256": "52d7a4bee2f1dd96f9bb54259849661aeebdd71d20652ce0515a0c9399962d9c",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T08:40:05.603Z",
+      "alt": "Hai cách trả chậm và vay: cột Mình nợ người khác cùng tăng 5.000.000"
+    },
+    {
+      "id": "20270102T083959Z-chinh/03-thu-no.png",
+      "step": 3,
+      "file": "03-thu-no.png",
+      "sha256": "a9ac97ccac4ff5bb73d04f7322cff2b788ac092da2edb8668d794ae0b65d359a",
+      "raw_sha256": "4b2fcd21da1a3ce4035b3d56c81edb0fbcdf068a32d66e8b64a0a85b83283d95",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T08:40:07.132Z",
+      "alt": "Thu tiền khách nợ: tiền tăng 5.000.000, khách nợ giảm 5.000.000"
+    },
+    {
+      "id": "20270102T083959Z-chinh/04-result.png",
+      "step": 4,
+      "file": "04-result.png",
+      "sha256": "8c033640b84f43025b6e693f12f582c197eadc8e93cb414eeec35a3552b87d13",
+      "raw_sha256": "74277a0b8bc4cbbf3ca9486685e531f20e8db78d082824bf4f2505bd64c2d44c",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T08:40:08.368Z",
+      "alt": "Phiếu hoàn chỉnh: đã chọn 2 cách để tìm hiểu tiếp"
+    },
+    {
+      "id": "20270102T083959Z-chinh/05-quen-ghi-no.png",
+      "step": "ca-sai",
+      "file": "05-quen-ghi-no.png",
+      "sha256": "717aea618ffe051c1dc120f435a5006ab287cea9e46376e4f138adb71483e01c",
+      "raw_sha256": "5ae211cf4c5b86bf465c0912080f081c52818fe6fa2d2f5fb15123c657cf0b2d",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T08:40:13.012Z",
+      "alt": "Dòng vay báo Lệch khi quên ghi khoản nợ"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Vay mà quên ghi nợ",
+      "dat": true,
+      "thay": "Lệch; Còn dòng lệch, xem lại"
+    }
+  ],
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T08:40:13.357Z",
+  "elapsed_sec": 14
+}

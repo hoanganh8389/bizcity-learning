@@ -1,0 +1,145 @@
+{
+  "run_id": "20270102T090301Z-lam-lai",
+  "chapter_id": "V3.B2.C02",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "cake",
+    "commit": "d0a34f13022d60b3a2a4dbbcefee4dfac3aa58dd",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "Shop Hoa Mai: 2 khách mẫu trên phần mềm, 4 khách trên phiếu",
+  "kich_ban_sha": "fe99cb0a25e001af50db3d4ffb0cde38d46fddf71f88b4eae567fcd79f32e3b4",
+  "started_at": "2027-01-02T09:03:01.883Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "nhu-cau",
+      "nhan": "Nhu cầu đã lưu của anh Khoa",
+      "value": "20 bộ, hỏi giá sỉ"
+    },
+    {
+      "id": "nhan",
+      "nhan": "Nhãn của anh Khoa",
+      "value": "Chờ phản hồi"
+    },
+    {
+      "id": "moi",
+      "nhan": "Khách mới",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "dang-hoi",
+      "nhan": "Khách đang hỏi",
+      "value": 2,
+      "unit": "khách"
+    },
+    {
+      "id": "da-mua",
+      "nhan": "Khách đã mua",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "chua-biet",
+      "nhan": "Khách chưa biết nhu cầu",
+      "value": 1,
+      "unit": "khách"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Đã rõ cả 4 khách"
+    }
+  ],
+  "actual": [
+    {
+      "id": "nhu-cau",
+      "value": "20 bộ, hỏi giá sỉ",
+      "khop": true
+    },
+    {
+      "id": "nhan",
+      "value": "Chờ phản hồi",
+      "khop": true
+    },
+    {
+      "id": "moi",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "dang-hoi",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "da-mua",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "chua-biet",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Đã rõ cả 4 khách",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T090301Z-lam-lai/05-result.png",
+      "step": 5,
+      "file": "05-result.png",
+      "sha256": "da9b3fe598494c8022aba57cada2b8ed37db1c0d05b3381f7f4439f75465db45",
+      "raw_sha256": "f59bb7b3d9f6f11cc6c6cf8a9490b789d8c530a35875f40e2ddd9c1b96fc8d6c",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:03:21.196Z",
+      "alt": "Phiếu bốn khách: hai đang hỏi, một đã mua, một mới và chưa biết nhu cầu"
+    },
+    {
+      "id": "20270102T090301Z-lam-lai/06-doan-nhu-cau.png",
+      "step": "ca-sai",
+      "file": "06-doan-nhu-cau.png",
+      "sha256": "743dd2d8d28591ed1ace924def2c34bab076837fbf271c19821dbaed9584c513",
+      "raw_sha256": "4c05008ff903ae9e6de0d08cd7a657a8db1c4b7321c82ec56a81399e9de1e3ae",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:03:34.962Z",
+      "alt": "Dòng Anh Bình chỉ có tên mà ghi nhu cầu Áo khoác, phiếu báo chưa có căn cứ"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Để trống nhu cầu trên phần mềm",
+      "dat": true,
+      "thay": "nút Lưu bị khoá khi ô Giá trị trống"
+    },
+    {
+      "mo_ta": "Đoán nhu cầu của khách chỉ có tên",
+      "dat": true,
+      "thay": "Chưa có căn cứ, ghi Chưa biết; Còn dòng phải sửa"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:03:35.301Z",
+  "elapsed_sec": 33
+}

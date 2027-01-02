@@ -1,0 +1,35 @@
+{
+ "result": "PASS",
+ "by": "phiên AI độc lập",
+ "at": "2027-01-02T09:29:00.886Z",
+ "ket_qua": {
+  "so_don": 1,
+  "tong_chi": 300000,
+  "ten_khach": "Khách Mẫu 01",
+  "so_sp_a": 2,
+  "nguon_ban": "Giới thiệu",
+  "kiem_tien": "Khớp",
+  "kiem_phan_da_dien": "Đủ",
+  "ca_sai": "đơn 150.000 ghi Khách lẻ; Khách Mẫu 01 vẫn 1 đơn, 300.000",
+  "tu_lam": "Khách Mẫu 02: 1 đơn 250.000, 1 SP-A + 2 SP-B, Zalo; phiếu Khớp, Đủ"
+ },
+ "ca_sai": true,
+ "tu_lam": true,
+ "ket": [
+  "Kẹt nhỏ: xem khách xong, phần Thử làm sai và Đến lượt bạn bảo bán tiếp nhưng trang không nói cách quay lại; phải tự bấm thẻ Bán hàng ở hàng thẻ dưới thanh đầu trang.",
+  "Bước 6: phiếu có dòng Ai hỏi, hỏi ngày nào và dòng Khách đồng ý…, trang không cho chữ mẫu nên phải tự nghĩ; bỏ trống thì báo Còn ô trống."
+ ],
+ "gop_y": [
+  "Ảnh 07-quen-gan-khach.png: đơn HD-2027-0001 của Khách Mẫu 01 ghi Nguồn bán là Gần shop, trong khi bài bảo chọn Giới thiệu (lần chạy của tôi ghi Giới thiệu). Cần chụp lại.",
+  "Bill trên màn in câu Quý khách vui lòng không đổi / trả, trái với mục đích lưu số để đổi trả.",
+  "Ghi chú về cách làm: đáp án phần tự làm hiện ra ngoài ý muốn khi script tự làm bị đứt giữa chừng. Số 250.000đ, hàng và nguồn Zalo đã được tính và viết vào script trước đó; phần chạy trên phần mềm hoàn tất sau khi đã thấy đáp án."
+ ],
+ "tu_lam_ghi_chu": "Phiên thứ nhất đã thấy đáp án nên không tính; kết quả lấy từ phiên tự làm không thấy đáp án.",
+ "tu_lam_khong_thay_dap_an": {
+  "by": "phiên AI khác, chỉ được đưa bản trang đã cắt đáp án",
+  "at": "2027-01-02",
+  "cach": "Dự đoán trước: 1×150.000 + 2×50.000 = 250.000. Thêm khách, bán, mở Tổng quan › Khách hàng, tìm 0900000002, mở đơn; điền phiếu mới.",
+  "ket_qua": "Khách Mẫu 02 mua 1 Sản phẩm A và 2 Túi đựng mẫu B, hết 250.000đ, đến từ Zalo, 1 đơn. Phiếu: kiểm tiền Khớp, kiểm phần đã điền Đủ.",
+  "khop_dap_an": true
+ }
+}

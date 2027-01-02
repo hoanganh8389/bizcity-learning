@@ -1,0 +1,4 @@
+{"result":"PASS","by":"phiên AI độc lập","at":"2027-01-02T16:35:35+07:00",
+"ket_qua":{"ten_doanh_nghiep":"Cửa hàng An Việt (mẫu)","phien_ban":"0.8.0","dia_chi":"127.0.0.1:18088","sau_khi_thoat":"Đăng nhập ERP","ten_khi_vao_lai":"Cửa hàng An Việt (mẫu)","nut_chi_nhanh":"CN01"},
+"ca_sai":true,"tu_lam":true,"ket":[],
+"gop_y":["Bước 5 và Thử làm sai: “đúng email và mật khẩu vừa dùng” thiếu mã đơn vị; sau khi thoát ô Mã đơn vị cũng phải có demo. Nên ghi “đúng mã đơn vị, email và mật khẩu vừa dùng”.","Ảnh 02 và 05: khung đỏ kéo dài gần hết chiều ngang và cắt sát chữ “Xin chào, Quản trị”; nên khoanh vừa tên doanh nghiệp.","Sau khi chọn chi nhánh, nút CN01 không còn màu vàng (chuyển trắng); đáp án nên nói thêm để người học khỏi tìm nút vàng.","Trang Tổng quan hiện Lợi nhuận 9.000.000 và Chi phí 0 (chưa trừ giá vốn); bài B5.C01 nên nhắc đừng lấy số này làm lãi."]}

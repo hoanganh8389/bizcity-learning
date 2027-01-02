@@ -1,0 +1,159 @@
+{
+  "run_id": "20270102T090057Z-chinh",
+  "chapter_id": "V3.B1.C04",
+  "kind": "chinh",
+  "curriculum_version": "V3.0",
+  "mode": "SIMULATED_WORKSHEET",
+  "app": null,
+  "fixture": "Phiếu bản đồ một trang, câu trả lời của AI là mẫu viết sẵn",
+  "kich_ban_sha": "bfb22c0bf25766baa61126f533a20989946d95878c86c06edd356c8f634aff5d",
+  "started_at": "2027-01-02T09:00:57.271Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "dung-cho",
+      "nhan": "Số dòng đúng chỗ",
+      "value": 5,
+      "unit": "dòng"
+    },
+    {
+      "id": "tach-rieng",
+      "nhan": "Ba bản thử có tự gửi số cho nhau",
+      "value": "Đúng"
+    },
+    {
+      "id": "kiem-ai",
+      "nhan": "Kiểm câu trả lời của AI",
+      "value": "Khớp"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Bản đồ đã xong"
+    }
+  ],
+  "actual": [
+    {
+      "id": "dung-cho",
+      "value": 5,
+      "khop": true
+    },
+    {
+      "id": "tach-rieng",
+      "value": "Đúng",
+      "khop": true
+    },
+    {
+      "id": "kiem-ai",
+      "value": "Khớp",
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Bản đồ đã xong",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T090057Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "bab1e88c5f3d569c2e0010dd3f53d5844ec321f52b2d68db1e799d077c1c8728",
+      "raw_sha256": "03a99e095f189f8e9eeca73e3261a7cd5a581fd54873fd680eb32039f6c47820",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:01:00.849Z",
+      "alt": "Dòng cuộc trò chuyện với khách đã điền Open Cake và báo Đúng chỗ"
+    },
+    {
+      "id": "20270102T090057Z-chinh/02-don-hang.png",
+      "step": 2,
+      "file": "02-don-hang.png",
+      "sha256": "12eb82aa61e1c8be4cc3377ea9b5e67f3d127c5d03918f3ef90c897fa8e98b26",
+      "raw_sha256": "f149aae6a5f5aa82942dc7ce4918be6bcbbff917ef7decafad60ee470c61a879",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:01:02.347Z",
+      "alt": "Hai dòng đơn bán và hàng ở quầy điền Open Kiot, báo Đúng chỗ"
+    },
+    {
+      "id": "20270102T090057Z-chinh/03-so-tien.png",
+      "step": 3,
+      "file": "03-so-tien.png",
+      "sha256": "f810063f08cf1b4dcd058e9f4a00313a33bc154855d8d7855a576a8065f71272",
+      "raw_sha256": "902cc59aad5941f896de9086ed095e861e6f145b93ff772a43ac71a6808ab8b4",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:01:03.802Z",
+      "alt": "Đủ 5 dòng đúng chỗ sau khi điền Open Kế Toán"
+    },
+    {
+      "id": "20270102T090057Z-chinh/04-tach-rieng.png",
+      "step": 4,
+      "file": "04-tach-rieng.png",
+      "sha256": "cab1a05e1c45afd6bde704a0d5fef6683140a218b980d1027af9aa8e18685d0a",
+      "raw_sha256": "52d7f34dbd518e372a188cbba12862379fa7a668010f5a8c0a99a2295c8fe663",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:01:05.211Z",
+      "alt": "Ghi nhận ba bản thử chưa tự gửi số cho nhau"
+    },
+    {
+      "id": "20270102T090057Z-chinh/05-result.png",
+      "step": 5,
+      "file": "05-result.png",
+      "sha256": "2c9aa1c497f5bdafeee8ec363e1ad4e0b0161a680e5099f9395cf4b9a48f2790",
+      "raw_sha256": "8acf345dfb007ee89cf9a653a85f84c4bfd163b522d381c66b89e447c488aa55",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:01:07.203Z",
+      "alt": "Bản đồ hoàn chỉnh: câu trả lời của AI khớp với số trong phần mềm"
+    },
+    {
+      "id": "20270102T090057Z-chinh/06-tuong-tu-noi.png",
+      "step": "ca-sai",
+      "file": "06-tuong-tu-noi.png",
+      "sha256": "2fd201a24da7cfdd5b4e025c900c6ec319c137db84c561436a9e16d3ca1ecf5d",
+      "raw_sha256": "6cd7c43be07a1f4c026061c79918722f4e8db5e3b4d88daffd9116294e9df86e",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:01:11.477Z",
+      "alt": "Ghi Có ở dòng tự gửi số: phiếu báo sai và chưa cho hoàn thành"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Tưởng các phần mềm tự gửi số cho nhau",
+      "dat": true,
+      "thay": "Sai, ba bản thử tách riêng; Xem lại các dòng chưa đúng"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:01:15.033Z",
+  "elapsed_sec": 18
+}

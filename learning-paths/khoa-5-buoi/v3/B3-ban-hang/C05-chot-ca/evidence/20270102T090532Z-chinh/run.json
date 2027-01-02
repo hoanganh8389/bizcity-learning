@@ -1,0 +1,202 @@
+{
+  "run_id": "20270102T090532Z-chinh",
+  "chapter_id": "V3.B3.C05",
+  "kind": "chinh",
+  "curriculum_version": "V3.0",
+  "mode": "APP_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "eddc26a5c2913b447e62a91cc75995603c2c21df",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: SP-A giá 150.000đ, tồn 100, quầy Q1, chưa có ca nào",
+  "kich_ban_sha": "50f4679ba9f109a69f35a423bd77e41c51d7cab81d4e94571d1c06d05d9c5ccf",
+  "started_at": "2027-01-02T09:05:32.860Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "ket-phai-co",
+      "nhan": "Két phải có",
+      "value": 800000,
+      "unit": "đ"
+    },
+    {
+      "id": "lech-lan-1",
+      "nhan": "Lệch khi mới đếm 500.000đ",
+      "value": -300000,
+      "unit": "đ"
+    },
+    {
+      "id": "dem-duoc",
+      "nhan": "Tiền đếm đủ",
+      "value": 800000,
+      "unit": "đ"
+    },
+    {
+      "id": "lech-lan-2",
+      "nhan": "Lệch sau khi đếm đủ",
+      "value": 0,
+      "unit": "đ"
+    },
+    {
+      "id": "so-don",
+      "nhan": "Số đơn của ca",
+      "value": 1,
+      "unit": "đơn"
+    },
+    {
+      "id": "tong-don",
+      "nhan": "Tổng tiền đơn",
+      "value": 300000,
+      "unit": "đ"
+    }
+  ],
+  "actual": [
+    {
+      "id": "ket-phai-co",
+      "value": 800000,
+      "khop": true
+    },
+    {
+      "id": "lech-lan-1",
+      "value": -300000,
+      "khop": true
+    },
+    {
+      "id": "dem-duoc",
+      "value": 800000,
+      "khop": true
+    },
+    {
+      "id": "lech-lan-2",
+      "value": 0,
+      "khop": true
+    },
+    {
+      "id": "so-don",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "tong-don",
+      "value": 300000,
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T090532Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "7151b34228fbb932469cb6ed776322b1aae118285dfa9ef7bd084a5215a795d3",
+      "raw_sha256": "2e49cfbea8799fc5ea4589ffecbf506f40237826186b8a6170644917d7db011a",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:06:06.016Z",
+      "alt": "Hộp mở ca với tiền đầu ca 500.000 đồng"
+    },
+    {
+      "id": "20270102T090532Z-chinh/02-ban-hang.png",
+      "step": 2,
+      "file": "02-ban-hang.png",
+      "sha256": "33bc3ae7182ce560d3e9064e87e7290e3f8b68be7998a247964abbc248543bcb",
+      "raw_sha256": "9390258bd8086f0b1061354ba1c466df058a6391d17a552a2675fe5129ebb12f",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:06:13.073Z",
+      "alt": "Đơn 300.000 đồng trả bằng tiền mặt đã chốt"
+    },
+    {
+      "id": "20270102T090532Z-chinh/03-phai-co.png",
+      "step": 3,
+      "file": "03-phai-co.png",
+      "sha256": "fc844a25bdb9958c8c98e92d78802586d35f71679bdd20361717ea66d411b29f",
+      "raw_sha256": "8ec9ede8d033676ebef0c4942d395cf9b889218034eb551ba6fba4b966840983",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:06:14.503Z",
+      "alt": "Hộp chốt ca: tiền đầu ca 500.000, tiền mặt bán 300.000, két phải có 800.000"
+    },
+    {
+      "id": "20270102T090532Z-chinh/04-dem-thieu.png",
+      "step": 4,
+      "file": "04-dem-thieu.png",
+      "sha256": "02ef46dc24bc58cf8ff78dd3e884cd10d04829492ab896c90a10d7a2bd9f36f8",
+      "raw_sha256": "4a2dcd7e14b151a3ac0adc30c0304305819e324dd0a0c2de56e90791c210e5eb",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:06:15.775Z",
+      "alt": "Mới đếm 500.000 đồng: phần mềm báo thiếu 300.000"
+    },
+    {
+      "id": "20270102T090532Z-chinh/05-result.png",
+      "step": 5,
+      "file": "05-result.png",
+      "sha256": "c845882fec62014c5b2e8547b132e89fc42ff6bef09ab89fdb27b8b3357d3c3d",
+      "raw_sha256": "34727a919e7dc3b0105fd79924728371c01e3405760b3190f531eba78aeb1c64",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:06:18.003Z",
+      "alt": "Ca đã chốt, khớp két với 800.000 đồng"
+    },
+    {
+      "id": "20270102T090532Z-chinh/06-check.png",
+      "step": 6,
+      "file": "06-check.png",
+      "sha256": "731d4e87ca05ef7a184fda636105e1b9aa8226647c586b89132c8d7427720592",
+      "raw_sha256": "ba6e9febdba0ba616d6759477d11fe819f13b0e233bda703779b1f2bf67e9233",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/don-hang",
+      "at": "2027-01-02T09:06:20.608Z",
+      "alt": "Danh sách đơn có đúng một đơn 300.000 đồng của ca vừa chốt"
+    },
+    {
+      "id": "20270102T090532Z-chinh/07-chua-dem.png",
+      "step": "ca-sai",
+      "file": "07-chua-dem.png",
+      "sha256": "50737092adbc8175a942f5fe28d233d142cc039bd023746f78f5ae203094894c",
+      "raw_sha256": "3bcae5f366be9b72b5223ed331ba9cad9178713c67da0254cf480352f09d3342",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:07:06.440Z",
+      "alt": "Bấm Chốt ca khi chưa đếm tiền: phần mềm báo phải đếm trước"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Chốt ca khi chưa đếm tiền",
+      "dat": true,
+      "thay": "Đếm tiền trong két theo mệnh giá (két trống thì ghi 0 ở Tiền lẻ khác).; ca vẫn đang mở"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:07:06.934Z",
+  "elapsed_sec": 94
+}

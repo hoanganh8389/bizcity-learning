@@ -1,0 +1,28 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T09:33:47.675Z",
+  "ket_qua": {
+    "he_thu": "bản 4, tài khoản chủ",
+    "man_hinh": {
+      "don": 2,
+      "tong": 350000
+    },
+    "tep": {
+      "don": 2,
+      "tong": 350000
+    },
+    "ket_qua_phieu": "Bản sao đã kiểm, có người giữ",
+    "ca_sai": "lọc 0001: tệp 1 đơn 300.000, phiếu Lệch, Tệp chưa khớp, xuất lại; xoá lọc xuất lại đủ 2 đơn",
+    "tu_lam": "đoán trước 3 đơn 500.000; màn và tệp đều 3 đơn 500.000"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [],
+  "gop_y": [
+    "Ba lần xuất trong cùng một phút cho cùng một tên tệp; trong Tải xuống dễ mở nhầm tệp cũ. Nên dặn mở tệp mới nhất.",
+    "Ngày lưu ghi Hôm nay thì tháng sau đọc lại không biết là ngày nào; nên cho gõ ngày thật, ví dụ 02/01/2027.",
+    "Ca sai: màn hình có ghi Tổng cộng (đang lọc), nên chỉ cho người học dấu hiệu này.",
+    "Đến lượt bạn: trên trang không nhắc mở thẻ Bán hàng để quay lại bán."
+  ]
+}

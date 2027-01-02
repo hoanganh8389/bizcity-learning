@@ -1,0 +1,35 @@
+{
+ "result": "PASS",
+ "by": "phiên AI độc lập",
+ "at": "2027-01-02T16:46:42+07:00",
+ "ket_qua": {
+  "khach_no": 6000000,
+  "han": "01/01/2027",
+  "duoc_tinh": 4000000,
+  "tien_sau": 17000000,
+  "khach_no_sau": 2000000,
+  "cong_sau": 23000000,
+  "tang_them": 0,
+  "ca_sai": {
+   "chua_den_han": 0,
+   "tranh_chap": 0,
+   "tien": 13000000
+  },
+  "tu_lam": {
+   "tien": 12000000,
+   "khach_no": 4000000,
+   "cong": 22000000
+  }
+ },
+ "ca_sai": true,
+ "tu_lam": true,
+ "ket": [],
+ "gop_y": [
+  "Bước 1, lối phụ “Nếu chưa đúng”: Sổ công nợ theo hạn thanh toán mở được và có BH0001 6.000.000, nhưng cột Ngày phải TT trống, Hạn thanh toán ghi 0 và không có ô Bên, nên đi lối này không làm tiếp được bước 2 và không đọc được hạn 01/01/2027. Nên đổi sang: kiểm đã đăng nhập đúng đơn vị demo, rồi bấm Làm mới.",
+  "Bước 1: trang vừa mở hiện hai dòng và chữ đỏ “Trong đó quá hạn: 26.000.000”, gồm 20 triệu vốn chủ. Người học dễ hoảng; nên báo trước bước 2 sẽ lọc còn 6.000.000.",
+  "Ảnh 02: khung đỏ kéo ra ngoài mép phải của bảng và cắt qua cột biểu tượng.",
+  "Bước 2: nên thêm một câu nghĩa của “Ghi Nợ” (người khác nợ mình) và “Quá hạn 1 ngày”.",
+  "Thử làm sai: khi khoản chưa đến hạn hoặc tranh chấp, câu nhắc trên phiếu vẫn ghi “đã đến hạn”; nên dặn đừng dùng câu nhắc trong trường hợp này."
+ ],
+ "sau_phien": "Sau phiên này công thức phiếu được sửa theo góp ý và chạy lại hai lượt đạt; số của bài không đổi."
+}

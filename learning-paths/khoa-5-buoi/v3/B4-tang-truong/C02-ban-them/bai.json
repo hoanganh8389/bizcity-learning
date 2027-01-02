@@ -1,0 +1,30 @@
+{
+ "app": "kiot", "phieu": true, "fixture": "An Việt: SP-A 150.000đ, SP-B 50.000đ, quầy Q1", "FE": 2,
+ "mo_dau": "Tìm một khách mới thường tốn công hơn mời khách đang đứng trước mặt lấy thêm một món. Nhưng mời thêm rồi thì đơn hàng tăng được bao nhiêu? Bài này bán thử hai đơn rồi tính ra con số.",
+ "claim": "Tôi biết cách thử tăng giá trị mỗi đơn.",
+ "ket_qua": "Bạn có một câu mời khách và con số trung bình mỗi đơn: 175.000đ, so với 150.000đ khi chưa mời thêm.",
+ "chuan_bi": ["Mở bản thử Open Kiot, vào màn **Bán hàng**. Chọn **Quầy 1 (Q1)** và **Mở ca** với `500000`.", "Hàng mẫu: **Sản phẩm A** (`SP-A`) giá 150.000đ, **Túi đựng mẫu B** (`SP-B`) giá 50.000đ.", "Hôm nay đã bán thử đơn khác? Nhờ người phụ trách máy trả dữ liệu về ban đầu, nếu không màn **Tổng quan** sẽ cộng cả các đơn đó.", "Chưa quen bán trên phần mềm? Làm bài [Bán đơn hàng đầu tiên](../../B3-ban-hang/C01-ban-don-dau-tien/README.md) trước."],
+ "steps": [
+  {"tieu_de": "Bán đơn thứ nhất, không mời thêm", "lam": "Ở ô **Tìm sản phẩm**, gõ `SP-A`, nhấn **Enter**. Nhấn **F7**, gõ **Khách đưa** `200000`, bấm **Xác nhận (Enter)**.", "anh": "start", "thay": "Hộp **Đã chốt đơn** ghi **Tổng** 150.000. Đây là mức để so sánh.", "neu_sai": "Nút **Xác nhận** mờ nghĩa là khách đưa chưa đủ tiền. Xem lại số ở ô **Khách đưa**."},
+  {"tieu_de": "Mời khách thứ hai lấy thêm túi", "lam": "Bấm **Bán đơn mới (Enter)**. Thêm `SP-A`. Nói thử thành tiếng: “Anh chị lấy thêm túi đựng 50.000đ nhé?”. Khách đồng ý thì thêm `SP-B`.", "anh": "moi-them", "thay": "Giỏ có 2 món. **Tổng thanh toán** từ 150.000 lên 200.000. Khách nói không thì thôi, bạn vẫn bán như đơn thứ nhất."},
+  {"tieu_de": "Thu tiền đơn thứ hai", "lam": "Nhấn **F7**, gõ **Khách đưa** `200000`, bấm **Xác nhận (Enter)**.", "anh": "don-hai", "thay": "Hộp **Đã chốt đơn** ghi **Tổng** 200.000."},
+  {"tieu_de": "Xem tổng của hai đơn", "lam": "Đóng hộp vừa xong. Trên thanh đầu trang, bấm **Tổng quan**, rồi chọn dòng **Tổng quan** có hình cột. Để khoảng ngày là **Hôm nay**.", "anh": "tong-quan", "thay": "**Số đơn** là 2. **Tổng doanh thu** là 350.000."},
+  {"tieu_de": "Tính trung bình mỗi đơn trên phiếu", "lam": "Mở phiếu. Đơn 1 gõ `150000`. Đơn 2 gõ `200000` và `x` ở cột lấy thêm món. **Số đơn trên phần mềm** gõ `2`. **Một đơn khi chưa mời thêm** gõ `150000`.", "anh": "result", "thay": "**Trung bình mỗi đơn** ra 175.000. **Trung bình tăng thêm** là 25.000. So lại với màn **Tổng quan**: cuộn xuống dưới biểu đồ, khối **Theo kênh** cũng ghi **TB 175.000**."},
+  {"tieu_de": "Ghi câu mời và điều chưa biết", "lam": "Ô **Câu mời khách** ghi câu bạn vừa nói. Ô **Giá vốn của món mời thêm** gõ `chưa biết`.", "anh": "check", "thay": "Ô **Kết quả** báo **Đơn trung bình tăng, chưa biết lãi**. Muốn biết lãi, phải hỏi được túi đựng nhập vào bao nhiêu tiền."}
+ ],
+ "expected": [
+  {"id": "don-1", "nhan": "Đơn không mời thêm", "value": 150000, "unit": "đ"},
+  {"id": "don-2", "nhan": "Đơn có lấy thêm túi", "value": 200000, "unit": "đ"},
+  {"id": "so-don", "nhan": "Số đơn trên phần mềm", "value": 2, "unit": "đơn"},
+  {"id": "tong", "nhan": "Tổng doanh thu trên phần mềm", "value": 350000, "unit": "đ"},
+  {"id": "trung-binh", "nhan": "Trung bình mỗi đơn (phiếu)", "value": 175000, "unit": "đ"},
+  {"id": "tang-them", "nhan": "Trung bình tăng thêm (phiếu)", "value": 25000, "unit": "đ"},
+  {"id": "ket-qua", "nhan": "Kết quả của phiếu", "value": "Đơn trung bình tăng, chưa biết lãi"}
+ ],
+ "ca_sai": {"tieu_de": "chỉ tính đơn đẹp", "lam": "Giữ nguyên phiếu đang làm. Tải thêm một phiếu mới để thử: Đơn 1 gõ `200000` và `x`, bỏ quên đơn 150.000đ. **Số đơn trên phần mềm** vẫn gõ `2`, **Một đơn khi chưa mời thêm** gõ `150000`.", "anh": "bo-sot-don", "thay": "Trung bình nhảy lên 200.000, nhìn rất đẹp. Nhưng ô **Kết quả** báo **Số đơn chưa khớp phần mềm**. Phải tính cả khách không mua thêm thì số mới thật."},
+ "tu_lam": {"de": "Bán thêm hai đơn nữa trong cùng ca. Đơn 3: 2 Sản phẩm A và 1 túi. Đơn 4: 1 Sản phẩm A, khách không lấy túi. Đoán trước trung bình của cả 4 đơn, rồi mở lại **Tổng quan** và điền tiếp vào phiếu để kiểm.", "dap_an": "Đơn 3 là 350.000đ, đơn 4 là 150.000đ. **Tổng quan** ghi 4 đơn, 850.000đ. Nhớ sửa **Số đơn trên phần mềm** thành `4`. Trung bình mỗi đơn 212.500đ, tăng thêm 62.500đ."},
+ "giu_lai": "Phiếu có câu mời và con số trung bình mỗi đơn. Bài 5 của buổi này dùng lại nó khi chọn việc thử cho tuần tới.",
+ "dieu_kien_dat": ["Số đơn và tổng tiền trên phiếu khớp màn **Tổng quan**.", "Bạn tự tính được trung bình: tổng tiền chia cho số đơn.", "Bạn nói được vì sao đơn lớn hơn chưa chắc đã lãi hơn."],
+ "luu_y": ["Mời một lần, khách từ chối thì dừng. Không ép, không tự bỏ thêm món vào giỏ.", "Hai đơn mẫu chỉ để tập cách tính. Ở cửa hàng thật, hãy ghi ít nhất một tuần trước khi kết luận."],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

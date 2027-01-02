@@ -1,0 +1,86 @@
+{
+ "title": "Tờ giao việc một ca bán",
+ "dau": [
+  1
+ ],
+ "nhap": [
+  "B2",
+  "B3",
+  "B4",
+  "C2",
+  "C3",
+  "C4",
+  "E2",
+  "E3",
+  "E4",
+  "F2",
+  "F3",
+  "F4",
+  "B5"
+ ],
+ "rows": [
+  [
+   "Việc",
+   "Ai làm",
+   "Làm khi nào",
+   "Xong khi",
+   "Phải thấy",
+   "Người làm thử ra",
+   "So"
+  ],
+  [
+   "1. Bán một đơn",
+   "",
+   "",
+   "Hóa đơn có số đơn, đúng tổng tiền",
+   "",
+   "",
+   "=IF(F2=0,\"Chưa thử\",IF(F2=E2,\"Đúng\",\"Lệch\"))"
+  ],
+  [
+   "2. Xem hàng còn lại",
+   "",
+   "",
+   "Số trên màn bằng số đếm trên kệ",
+   "",
+   "",
+   "=IF(F3=0,\"Chưa thử\",IF(F3=E3,\"Đúng\",\"Lệch\"))"
+  ],
+  [
+   "3. Đếm két, chốt ca",
+   "",
+   "",
+   "Màn hình báo Khớp két",
+   "",
+   "",
+   "=IF(F4=0,\"Chưa thử\",IF(F4=E4,\"Đúng\",\"Lệch\"))"
+  ],
+  [
+   "Người kiểm lại",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Số việc làm đúng",
+   "=COUNTIF(G2:G4,\"Đúng\")",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Kết quả",
+   "=IF(COUNTIF(B2:C4,\"\")>0,\"Còn việc thiếu người hoặc giờ\",IF(B5=0,\"Chưa có người kiểm lại\",IF(B5=B4,\"Người kiểm phải khác người chốt ca\",IF(B6=3,\"Bàn giao được\",\"Chưa bàn giao, xem dòng chưa Đúng\"))))",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ ]
+}

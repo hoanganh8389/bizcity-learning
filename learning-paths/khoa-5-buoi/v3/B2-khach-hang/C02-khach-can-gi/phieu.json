@@ -1,0 +1,18 @@
+{
+ "title": "Khách nào đang muốn mua gì?",
+ "dau": [1],
+ "nhap": ["C2","D2","E2","C3","D3","E3","C4","D4","E4","C5","D5","E5"],
+ "rows": [
+  ["Mã","Khách","Đang có gì về khách","Nhu cầu","Đang ở bước","Kiểm"],
+  ["KH01","Anh Khoa - sỉ HN","Tin nhắn trên phần mềm","","","=IF(D2=0,\"Còn trống\",IF(AND(C2=\"Chỉ có tên\",D2<>\"Chưa biết\"),\"Chưa có căn cứ, ghi Chưa biết\",IF(OR(E2=\"Mới\",E2=\"Đang hỏi\",E2=\"Đã mua\"),\"Đủ\",\"Chọn lại bước\")))"],
+  ["KH02","Nguyễn Thu Hương","Tin nhắn trên phần mềm","","","=IF(D3=0,\"Còn trống\",IF(AND(C3=\"Chỉ có tên\",D3<>\"Chưa biết\"),\"Chưa có căn cứ, ghi Chưa biết\",IF(OR(E3=\"Mới\",E3=\"Đang hỏi\",E3=\"Đã mua\"),\"Đủ\",\"Chọn lại bước\")))"],
+  ["KH03","Chị An","Hóa đơn váy, hỏi kẹp","","","=IF(D4=0,\"Còn trống\",IF(AND(C4=\"Chỉ có tên\",D4<>\"Chưa biết\"),\"Chưa có căn cứ, ghi Chưa biết\",IF(OR(E4=\"Mới\",E4=\"Đang hỏi\",E4=\"Đã mua\"),\"Đủ\",\"Chọn lại bước\")))"],
+  ["KH04","Anh Bình","Chỉ có tên","","","=IF(D5=0,\"Còn trống\",IF(AND(C5=\"Chỉ có tên\",D5<>\"Chưa biết\"),\"Chưa có căn cứ, ghi Chưa biết\",IF(OR(E5=\"Mới\",E5=\"Đang hỏi\",E5=\"Đã mua\"),\"Đủ\",\"Chọn lại bước\")))"],
+  ["","","","","",""],
+  ["Mới","=COUNTIF(E2:E5,\"Mới\")","","","",""],
+  ["Đang hỏi","=COUNTIF(E2:E5,\"Đang hỏi\")","","","",""],
+  ["Đã mua","=COUNTIF(E2:E5,\"Đã mua\")","","","",""],
+  ["Chưa biết nhu cầu","=COUNTIF(D2:D5,\"Chưa biết\")","","","",""],
+  ["Kết quả","=IF(COUNTIF(F2:F5,\"Đủ\")=4,\"Đã rõ cả 4 khách\",\"Còn dòng phải sửa\")","","","",""]
+ ]
+}

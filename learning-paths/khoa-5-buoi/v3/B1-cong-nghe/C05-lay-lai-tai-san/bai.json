@@ -1,0 +1,107 @@
+{
+ "app": "kiot",
+ "phieu": true,
+ "fixture": "An Việt: SP-A giá 150.000đ, SP-B giá 50.000đ, quầy Q1, chưa có đơn nào; tài khoản chủ mẫu",
+ "FE": 2,
+ "mo_dau": "Nếu ngày mai máy ở quầy hỏng, bạn còn gì trong tay? Bài này lấy danh sách đơn ra một tệp Excel, mở lại xem có đủ không, rồi ghi rõ ai giữ bản sao.",
+ "claim": "Tôi biết cách giữ dữ liệu, ai giúp tôi lấy lại khi cần.",
+ "ket_qua": "Bạn có một tệp Excel gồm 2 đơn, tổng 350.000đ, khớp với màn hình. Kèm theo là phiếu ghi hai nơi cất và người giữ.",
+ "chuan_bi": [
+  "Mở bản thử Open Kiot, đăng nhập bằng tài khoản **chủ cửa hàng** người dẫn lớp đưa. Máy cần mở được tệp Excel (Excel, LibreOffice hoặc Google Trang tính).",
+  "Hàng mẫu: **Sản phẩm A** mã `SP-A` giá 150.000đ, **Túi đựng mẫu B** mã `SP-B` giá 50.000đ.",
+  "Bản thử chưa có đơn nào, nên bạn bán 2 đơn mẫu trước để có dữ liệu mà xuất."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Bán đơn mẫu thứ nhất",
+   "lam": "Chọn **Quầy 1 (Q1)**, bấm **Mở ca**, tiền đầu ca `500000`, bấm **Mở ca**. Ở ô **Tìm sản phẩm** gõ `SP-A`, nhấn **Enter**, rồi làm lại lần nữa. Nhấn **F7**, ô **Khách đưa** gõ `300000`, bấm **Xác nhận (Enter)**.",
+   "anh": "start",
+   "thay": "Hộp **Đã chốt đơn** ghi **Tổng** 300.000."
+  },
+  {
+   "tieu_de": "Bán đơn mẫu thứ hai",
+   "lam": "Bấm **Bán đơn mới (Enter)**. Tìm `SP-B`, nhấn **Enter** một lần. Nhấn **F7**, ô **Khách đưa** gõ `50000`, bấm **Xác nhận (Enter)**.",
+   "anh": "don-hai",
+   "thay": "Hộp **Đã chốt đơn** ghi **Tổng** 50.000. Đóng hộp."
+  },
+  {
+   "tieu_de": "Chép số trên màn hình",
+   "lam": "Trên thanh đầu trang, bấm **Tổng quan**, chọn **Đơn hàng**. Nhìn dòng **Tổng cộng** ở cuối bảng, chép số đơn và tổng tiền ra giấy.",
+   "anh": "man-hinh",
+   "thay": "Dòng **Tổng cộng** ghi **2 đơn** và 350.000."
+  },
+  {
+   "tieu_de": "Xuất ra Excel",
+   "lam": "Vẫn ở màn **Đơn hàng**, bấm **Xuất Excel**.",
+   "anh": "xuat",
+   "thay": "Trình duyệt tải về một tệp có tên bắt đầu bằng `don-hang`. Thường nằm trong thư mục **Tải xuống** của máy.",
+   "neu_sai": "Không thấy tệp thì xem góc trình duyệt có hỏi cho phép tải về không."
+  },
+  {
+   "tieu_de": "Mở lại tệp và so với màn hình",
+   "lam": "Mở tệp vừa tải, đếm số dòng đơn và xem **Tổng tiền** ở dòng cuối. Mở phiếu, cột **Trên màn hình** gõ `2` và `350000`. Cột **Trong tệp** gõ đúng số bạn thấy trong tệp.",
+   "anh": "check",
+   "thay": "Hai dòng **Số đơn** và **Tổng tiền các đơn** đều báo **Khớp**."
+  },
+  {
+   "tieu_de": "Giao người giữ bản sao",
+   "lam": "Chép tệp sang một nơi nữa, ví dụ ổ cứng rời. Trong phiếu, **Để ở đâu**: `Máy tính cửa hàng` và `Ổ cứng rời ở nhà`. **Ai giữ**: `Chủ cửa hàng` và `Chị Mai quản lý`. **Ngày lưu**: gõ ngày hôm nay, ví dụ `02/01/2027`, ở cả hai ô. **Khi cần lấy lại, gọi ai**: `Anh Nam giữ máy`.",
+   "anh": "result",
+   "thay": "**Kết quả** báo **Bản sao đã kiểm, có người giữ**."
+  }
+ ],
+ "expected": [
+  {
+   "id": "don-man-hinh",
+   "nhan": "Số đơn trên màn hình",
+   "value": 2,
+   "unit": "đơn"
+  },
+  {
+   "id": "tien-man-hinh",
+   "nhan": "Tổng tiền trên màn hình",
+   "value": 350000,
+   "unit": "đ"
+  },
+  {
+   "id": "don-trong-tep",
+   "nhan": "Số dòng đơn trong tệp Excel",
+   "value": 2,
+   "unit": "đơn"
+  },
+  {
+   "id": "tien-trong-tep",
+   "nhan": "Tổng tiền các đơn trong tệp Excel",
+   "value": 350000,
+   "unit": "đ"
+  },
+  {
+   "id": "ket-qua",
+   "nhan": "Kết quả của phiếu",
+   "value": "Bản sao đã kiểm, có người giữ"
+  }
+ ],
+ "ca_sai": {
+  "tieu_de": "quên bỏ bộ lọc trước khi xuất",
+  "lam": "Ở màn **Đơn hàng**, gõ `0001` vào ô lọc dưới cột **Mã đơn**, rồi bấm **Xuất Excel**. Mở tệp mới tải và so với số 2 đơn, 350.000đ đã chép lúc trước.",
+  "anh": "tep-thieu",
+  "thay": "Tệp chỉ có 1 đơn, 300.000đ. Phiếu báo **Lệch** và **Tệp chưa khớp, xuất lại**. Xóa ô lọc rồi xuất lại thì đủ 2 đơn."
+ },
+ "tu_lam": {
+  "de": "Bán thêm một đơn **3 cái** Túi đựng mẫu B, khách đưa 150.000đ. Xuất Excel lần nữa. Trước khi mở tệp, đoán xem tệp có mấy đơn và tổng bao nhiêu tiền.",
+  "dap_an": "Tệp có 3 đơn, tổng 500.000đ, khớp dòng **Tổng cộng** trên màn hình."
+ },
+ "giu_lai": "Tệp Excel ở hai nơi và phiếu ghi người giữ. Mỗi tháng làm lại một lần và ghi ngày mới.",
+ "dieu_kien_dat": [
+  "Bạn đã mở lại tệp, không chỉ bấm tải về.",
+  "Số đơn và tổng tiền trong tệp khớp với màn hình.",
+  "Có hai nơi cất khác nhau, mỗi nơi có tên một người.",
+  "Bạn nói được ai sẽ giúp khi cần lấy lại dữ liệu."
+ ],
+ "luu_y": [
+  "Tệp này là danh sách đơn để xem lại. Nó chưa đưa được cả phần mềm trở về như cũ.",
+  "Hãy hỏi người phụ trách máy: bản sao lưu cả phần mềm đang ở đâu và lần gần nhất thử lấy lại là ngày nào.",
+  "Tệp thật sẽ có tên khách. Đừng gửi vào nhóm chat chung."
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

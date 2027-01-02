@@ -1,0 +1,17 @@
+{
+ "title": "Bảng cơ hội hôm nay",
+ "dau": [1],
+ "nhap": ["C2","D2","E2","F2","C3","D3","E3","F3","C4","D4","E4","F4"],
+ "rows": [
+  ["Mã","Khách","Chuyện đang có","Đang ở cột","Việc tiếp theo","Ưu tiên (x)","Kiểm"],
+  ["KH01","Anh Khoa - sỉ HN","Chờ bảng giá sỉ","","","","=IF(OR(D2=\"Đang hỏi\",D2=\"Đã mua\",D2=\"Cần chăm\"),IF(E2=0,\"Thiếu việc tiếp theo\",\"Đủ\"),\"Chưa xếp cột\")"],
+  ["KH02","Nguyễn Thu Hương","Hỏi còn size M","","","","=IF(OR(D3=\"Đang hỏi\",D3=\"Đã mua\",D3=\"Cần chăm\"),IF(E3=0,\"Thiếu việc tiếp theo\",\"Đủ\"),\"Chưa xếp cột\")"],
+  ["KH03","Chị An","Mua váy hôm qua","","","","=IF(OR(D4=\"Đang hỏi\",D4=\"Đã mua\",D4=\"Cần chăm\"),IF(E4=0,\"Thiếu việc tiếp theo\",\"Đủ\"),\"Chưa xếp cột\")"],
+  ["","","","","","",""],
+  ["Đang hỏi","=COUNTIF(D2:D4,\"Đang hỏi\")","","","","",""],
+  ["Đã mua","=COUNTIF(D2:D4,\"Đã mua\")","","","","",""],
+  ["Cần chăm","=COUNTIF(D2:D4,\"Cần chăm\")","","","","",""],
+  ["Việc ưu tiên","=COUNTIF(F2:F4,\"x\")","","","","",""],
+  ["Kết quả","=IF(COUNTIF(G2:G4,\"Đủ\")<3,\"Còn khách chưa xếp xong\",IF(B9=1,\"Đủ 3 khách, 1 việc ưu tiên\",\"Chỉ chọn đúng 1 việc ưu tiên\"))","","","","",""]
+ ]
+}

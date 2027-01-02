@@ -1,0 +1,34 @@
+{
+ "result": "PASS",
+ "by": "phiên AI độc lập",
+ "at": "2027-01-02T09:18:59.030Z",
+ "ket_qua": {
+  "cong_cu": "Excel 16 thật (COM), script nhập từng ô theo trang",
+  "so_dong_dung_cho": 5,
+  "ba_ban_thu": "Đúng",
+  "kiem_cau_tra_loi": "Khớp",
+  "ket_qua": "Bản đồ đã xong",
+  "ca_sai": "Sai, ba bản thử tách riêng / Xem lại các dòng chưa đúng",
+  "tu_lam": {
+   "kiem": "Lệch",
+   "chenh": 30000
+  }
+ },
+ "ca_sai": true,
+ "tu_lam": true,
+ "ket": [
+  "Chuẩn bị nói các ô vàng đang trống, nhưng B13 đã có sẵn 350000.",
+  "Bước 5 bảo gõ 350000 là \"tổng đơn mẫu\" nhưng người học không được xem số này ở đâu."
+ ],
+ "gop_y": [
+  "Giữ lại nhắc \"một câu hỏi bạn hay cần\" nhưng bài không có bước viết câu hỏi đó.",
+  "Trang để đáp án trong cùng tệp README nên phiên AI đã thấy đáp án khi đọc trang; số \"tự làm\" do Excel thật tính ra, không chép từ đáp án."
+ ],
+ "tu_lam_khong_thay_dap_an": {
+  "by": "phiên AI khác, chỉ được đưa bản trang đã cắt đáp án",
+  "at": "2027-01-02",
+  "cach": "excel",
+  "ket_qua": "Excel: Kiểm câu trả lời = Lệch; Chênh bao nhiêu = 30.000; Số dòng đúng chỗ = 5; Kết quả = Xem lại các dòng chưa đúng. Tin 420.000đ trong phần mềm, hỏi lại AI lấy số từ đâu.",
+  "khop_dap_an": true
+ }
+}

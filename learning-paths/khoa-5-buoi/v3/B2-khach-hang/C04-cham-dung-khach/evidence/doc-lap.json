@@ -1,0 +1,37 @@
+{
+ "result": "PASS",
+ "by": "phiên AI độc lập",
+ "at": "2027-01-02T09:21:35.993Z",
+ "ket_qua": {
+  "nhan_dang_hoi": 2,
+  "loi_nhan": 2,
+  "nhan_loi_1": 2,
+  "nhan_loi_2": 2,
+  "bi_loai": 1,
+  "ket_qua_phieu": "Đúng người, đúng lời nhắn",
+  "ca_sai": "Sai: khách đã từ chối; Phải bỏ người đã từ chối",
+  "tu_lam": "3 người nhận (2 lời 1, 1 lời 2), 2 bị loại; 3 lời nhắn"
+ },
+ "ca_sai": true,
+ "tu_lam": true,
+ "ket": [
+  "Bấm Cài đặt xong không thấy ô Nhãn / Tin nhắn nhanh ở màn 1366x768: phải kéo xuống mục \"Danh mục nhỏ (lớp dữ liệu mềm)\", trang không nhắc."
+ ],
+ "gop_y": [
+  "Anh Bình ở Bài 2 là khách \"Mới\", chỉ có tên; sang bài này thành \"Đã mua\" mà không giải thích.",
+  "Ảnh 03-loc-nhom khoanh nút lọc, không khoanh dòng \"2 liên hệ\" mà lời bảo nhìn.",
+  "Hộp Thêm tin nhắn nhanh còn ô \"Phím tắt\", nên nói để trống."
+ ],
+ "gioi_han": [
+  "Trang được đọc trọn một lượt nên phần đáp án đã lọt vào mắt trước khi làm \"Đến lượt bạn\"; kết quả vẫn được làm thật trên phần mềm và phiếu rồi mới đối chiếu, nhưng không phải đoán mù.",
+  "Phiếu tính lại bằng tinhPhieu từ công thức trong phieu.xlsx, chưa mở bằng Excel thật.",
+  "Người làm là AI điều khiển trình duyệt bằng Playwright, màn 1366x768, không phải chủ cửa hàng."
+ ],
+ "tu_lam_khong_thay_dap_an": {
+  "by": "phiên AI khác, chỉ được đưa bản trang đã cắt đáp án",
+  "at": "2027-01-02",
+  "cach": "cả hai",
+  "ket_qua": "Excel: nhận lời 1 = 2; nhận lời 2 = 1; tổng 3 người nhận; Khách bị loại = 2; Kết quả = Đúng người, đúng lời nhắn. Suy ra trên phần mềm: Tin nhắn nhanh có 3 lời. Lời 3 không gửi khách đã mua vì họ đã có món và size, không còn hỏi size.",
+  "khop_dap_an": true
+ }
+}

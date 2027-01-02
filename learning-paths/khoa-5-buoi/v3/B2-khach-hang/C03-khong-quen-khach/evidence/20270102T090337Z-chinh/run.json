@@ -1,0 +1,199 @@
+{
+  "run_id": "20270102T090337Z-chinh",
+  "chapter_id": "V3.B2.C03",
+  "kind": "chinh",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "cake",
+    "commit": "d0a34f13022d60b3a2a4dbbcefee4dfac3aa58dd",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "Shop Hoa Mai: 2 hội thoại đang chờ trả lời",
+  "kich_ban_sha": "2d81ee3f6040e4662708f9789d20ff2c11690180ea0adb8747e2cc1bec09e4e3",
+  "started_at": "2027-01-02T09:03:37.066Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "dang-cho",
+      "nhan": "Hội thoại đang chờ trả lời",
+      "value": 2,
+      "unit": "hội thoại"
+    },
+    {
+      "id": "nguoi-lo",
+      "nhan": "Người giữ hội thoại của chị Hương",
+      "value": "Chủ shop (dev)"
+    },
+    {
+      "id": "con-nhap",
+      "nhan": "Bản nháp khi mở lại",
+      "value": "Còn nguyên"
+    },
+    {
+      "id": "tin-da-gui",
+      "nhan": "Tin nhắn shop đã gửi cho chị Hương",
+      "value": 0,
+      "unit": "tin"
+    },
+    {
+      "id": "viec-du",
+      "nhan": "Việc ghi đủ trên phiếu",
+      "value": 1,
+      "unit": "việc"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Việc nào cũng có người lo và có hạn"
+    }
+  ],
+  "actual": [
+    {
+      "id": "dang-cho",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "nguoi-lo",
+      "value": "Chủ shop (dev)",
+      "khop": true
+    },
+    {
+      "id": "con-nhap",
+      "value": "Còn nguyên",
+      "khop": true
+    },
+    {
+      "id": "tin-da-gui",
+      "value": 0,
+      "khop": true
+    },
+    {
+      "id": "viec-du",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Việc nào cũng có người lo và có hạn",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T090337Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "7d192e263721ecc9f5426007827429505a7606f402e543524fdef51072538177",
+      "raw_sha256": "9230a79d402dcd68d99060c7906c18a2f4f8005337bcbf87e2bafbe7fca3295c",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/inbox?filter=unanswered&conv=01MBAR9QY2NYCW86RRBX03J7NV",
+      "at": "2027-01-02T09:03:49.997Z",
+      "alt": "Tab Chờ trả lời có 2 hội thoại, người chờ lâu nhất là Nguyễn Thu Hương"
+    },
+    {
+      "id": "20270102T090337Z-chinh/02-giao-viec.png",
+      "step": 2,
+      "file": "02-giao-viec.png",
+      "sha256": "a73bc38d20b7e23c736de1939aef2573f51201af6390b1cbda4d7f4f422bc9cf",
+      "raw_sha256": "2bbc5954d0b7b3b045e3668532296a9fa8a32fdc131b009bd770f89061c08e28",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/inbox?filter=unanswered&conv=01MBAR9QY2NYCW86RRBX03J7NV",
+      "at": "2027-01-02T09:03:50.997Z",
+      "alt": "Hộp Giao hội thoại để chọn người lo cho khách này"
+    },
+    {
+      "id": "20270102T090337Z-chinh/03-ghi-chu.png",
+      "step": 3,
+      "file": "03-ghi-chu.png",
+      "sha256": "a2b3c89d0c1019a56c08eb5a4e370777a1245ee54cee5fccf84873f18b420b56",
+      "raw_sha256": "4f78aa41d762ff67431c30ac6246eb7f0888c0269c51612d5881762228faf1ac",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/inbox?filter=unanswered&conv=01MBAR9QY2NYCW86RRBX03J7NV",
+      "at": "2027-01-02T09:03:53.866Z",
+      "alt": "Ghi chú nội bộ màu vàng nêu việc cần làm và hạn 16 giờ 30"
+    },
+    {
+      "id": "20270102T090337Z-chinh/04-ban-nhap.png",
+      "step": 4,
+      "file": "04-ban-nhap.png",
+      "sha256": "fa08cac749a7d079112c3f2a7aca60bf2e6c9605b1bb1440fe125239e9ececba",
+      "raw_sha256": "8c1caa8f172fa30a76c24129c62f0d157ef666cb99d35f4582980e05aa3b66b0",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/inbox?filter=unanswered&conv=01MBAR9QY2NYCW86RRBX03J7NV",
+      "at": "2027-01-02T09:03:55.058Z",
+      "alt": "Bản nháp nằm trong ô soạn tin, chưa gửi"
+    },
+    {
+      "id": "20270102T090337Z-chinh/05-check.png",
+      "step": 5,
+      "file": "05-check.png",
+      "sha256": "be60a169dcf4562f1d86063b0178b2538823bd73e81091ad382a86db8069d5ed",
+      "raw_sha256": "f32d6be611d9c9fa2f61960bde5a78eb59550c924364cddf7eff98fa5b847cdb",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/contacts/01MBAR9QW8CYBXVZR20740H6MJ",
+      "at": "2027-01-02T09:03:59.177Z",
+      "alt": "Dòng thời gian của chị Hương không có tin nhắn nào shop vừa gửi, chỉ có bình luận cũ"
+    },
+    {
+      "id": "20270102T090337Z-chinh/06-result.png",
+      "step": 6,
+      "file": "06-result.png",
+      "sha256": "bb45766a24c1ae3e7fd86905e0bf8d6ee24296f78029dc9d33df320a1d76ba2b",
+      "raw_sha256": "30dee46911eab4a1a43e491adf4816cc77542180f5501c4293b5d3c3dda1c1c5",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:04:01.003Z",
+      "alt": "Phiếu việc đủ: cần trả lời gì, ai lo, hạn lúc nào, thông tin lấy từ đâu"
+    },
+    {
+      "id": "20270102T090337Z-chinh/07-thieu-han.png",
+      "step": "ca-sai",
+      "file": "07-thieu-han.png",
+      "sha256": "514ca1a6c2c29e45db7bb3ea321f061499e96c2d9cd9f3d7e4db1450c2f11867",
+      "raw_sha256": "cac167c6ed4a0699b4e11a0d6e93e9405617a61a157e7394ae12e1dd68107f18",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:04:09.821Z",
+      "alt": "Việc trả lời chị Hương chưa có hạn, phiếu báo Thiếu hạn"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Việc không có hạn",
+      "dat": true,
+      "thay": "Thiếu hạn; Còn việc chưa đủ"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:04:10.475Z",
+  "elapsed_sec": 33
+}

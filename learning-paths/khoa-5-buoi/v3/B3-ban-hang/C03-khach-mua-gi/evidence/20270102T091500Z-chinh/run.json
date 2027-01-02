@@ -1,0 +1,213 @@
+{
+  "run_id": "20270102T091500Z-chinh",
+  "chapter_id": "V3.B3.C03",
+  "kind": "chinh",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "eddc26a5c2913b447e62a91cc75995603c2c21df",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: SP-A giá 150.000đ, tồn 100, quầy Q1, chưa có khách nào",
+  "kich_ban_sha": "b1fadbc15a8c6803f6b4c5f606acb4798da88b02af86fd95509a0f9af6b483c4",
+  "started_at": "2027-01-02T09:15:00.465Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "so-don",
+      "nhan": "Số đơn của khách",
+      "value": 1,
+      "unit": "đơn"
+    },
+    {
+      "id": "tong-chi",
+      "nhan": "Khách đã mua hết",
+      "value": 300000,
+      "unit": "đ"
+    },
+    {
+      "id": "khach-tren-don",
+      "nhan": "Tên khách trên đơn",
+      "value": "Khách Mẫu 01",
+      "unit": ""
+    },
+    {
+      "id": "so-luong",
+      "nhan": "Số Sản phẩm A đã mua",
+      "value": 2,
+      "unit": "cái"
+    },
+    {
+      "id": "nguon",
+      "nhan": "Đơn đến từ đâu",
+      "value": "Giới thiệu",
+      "unit": ""
+    },
+    {
+      "id": "kiem-tien",
+      "nhan": "Phiếu: kiểm tiền",
+      "value": "Khớp",
+      "unit": ""
+    },
+    {
+      "id": "du-phieu",
+      "nhan": "Phiếu: kiểm phần đã điền",
+      "value": "Đủ",
+      "unit": ""
+    }
+  ],
+  "actual": [
+    {
+      "id": "so-don",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "tong-chi",
+      "value": 300000,
+      "khop": true
+    },
+    {
+      "id": "khach-tren-don",
+      "value": "Khách Mẫu 01",
+      "khop": true
+    },
+    {
+      "id": "nguon",
+      "value": "Giới thiệu",
+      "khop": true
+    },
+    {
+      "id": "so-luong",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "kiem-tien",
+      "value": "Khớp",
+      "khop": true
+    },
+    {
+      "id": "du-phieu",
+      "value": "Đủ",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T091500Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "779c343be655844da50c1c6ee514e1913d93adb8a8bb75d166b8c77769265d99",
+      "raw_sha256": "dc9587cdfe5c57896b8a08fbae551c1841b9dcd666f3781d562c0f28260eba02",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:15:38.856Z",
+      "alt": "Hộp Thêm khách đã điền số điện thoại và tên khách mẫu"
+    },
+    {
+      "id": "20270102T091500Z-chinh/02-gan-khach.png",
+      "step": 2,
+      "file": "02-gan-khach.png",
+      "sha256": "308f2f12d89daf541089c1943d1e8770f6bbf2d291f23831c28f9df4fc36363f",
+      "raw_sha256": "2ff549c9243a7b474640b20395a76fce5849290827151e05677af10154d56986",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:15:42.605Z",
+      "alt": "Đơn có 2 Sản phẩm A, gắn Khách Mẫu 01, nguồn bán là Giới thiệu"
+    },
+    {
+      "id": "20270102T091500Z-chinh/03-chot-don.png",
+      "step": 3,
+      "file": "03-chot-don.png",
+      "sha256": "87604c04592417416395fe37fb0bbce9fc940ee8935823721c23e6be1fadcb22",
+      "raw_sha256": "606eb49e8799e03071672f93a5f0749f4529553a33337f56de2504d38ec626c7",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T09:15:44.685Z",
+      "alt": "Đơn đã chốt, dòng Khách ghi Khách Mẫu 01"
+    },
+    {
+      "id": "20270102T091500Z-chinh/04-result.png",
+      "step": 4,
+      "file": "04-result.png",
+      "sha256": "3f599ffad44e1f184046fa4b5e420ae46ce5eab84c54d2eee01483dcdfecce90",
+      "raw_sha256": "182dae16997920d35814ec7ab0f43959d31f81d48138af9e90ef7f0e7292356e",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/khach?q=0900000001&ma=0900000001",
+      "at": "2027-01-02T09:15:48.948Z",
+      "alt": "Lịch sử đơn hàng của Khách Mẫu 01: 1 đơn, tổng chi 300.000"
+    },
+    {
+      "id": "20270102T091500Z-chinh/05-chi-tiet.png",
+      "step": 5,
+      "file": "05-chi-tiet.png",
+      "sha256": "cb5dd51f26f1293cd4ee21936c4b3a3ba0fd95524a860dd099e91cf39b272761",
+      "raw_sha256": "883aee4755c0b24499f04d673d043275046e7187b34b94b41d897a83646795f0",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/don-hang/kiot.sale%3A01MBATXXGX7Z004JZHP4RXX2F2",
+      "at": "2027-01-02T09:15:50.942Z",
+      "alt": "Chi tiết đơn: Khách Mẫu 01 mua 2 Sản phẩm A, tổng 300.000, nguồn bán Giới thiệu"
+    },
+    {
+      "id": "20270102T091500Z-chinh/06-check.png",
+      "step": 6,
+      "file": "06-check.png",
+      "sha256": "70c1a810590a1a6708531023d60f4f47f4f052e8f218dd777836f90b04f56eba",
+      "raw_sha256": "ebfd51783ded1d7a34ebea344b261e58b8d629173826ab689ce939ac76ee9de4",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:15:53.118Z",
+      "alt": "Phiếu đã điền đủ: kiểm tiền Khớp, có ghi khách đồng ý việc gì"
+    },
+    {
+      "id": "20270102T091500Z-chinh/07-quen-gan-khach.png",
+      "step": "ca-sai",
+      "file": "07-quen-gan-khach.png",
+      "sha256": "ca272af77f1ad9e1377bb9b1e804562ac24679d438e6f95b6e9ddc977fa4c910",
+      "raw_sha256": "b76a079e9d47fed42fd8cd63da43589dc21d8868a8c4fce5e71add2b64203298",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/don-hang",
+      "at": "2027-01-02T09:16:33.288Z",
+      "alt": "Danh sách đơn: đơn 150.000 ghi Khách lẻ, không thuộc về Khách Mẫu 01"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Bán mà quên gắn khách",
+      "dat": true,
+      "thay": "khách vẫn 1 đơn, tổng chi 300000; đơn 150.000 nằm ở Khách lẻ"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:16:33.764Z",
+  "elapsed_sec": 93
+}

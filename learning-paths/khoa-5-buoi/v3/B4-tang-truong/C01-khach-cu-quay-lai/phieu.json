@@ -1,0 +1,22 @@
+{
+ "title": "Khách cũ nào cần mời quay lại?",
+ "dau": [1],
+ "nhap": ["D2","E2","D3","E3","D4","E4","D5","E5","D6","E6","B8","B12","B14"],
+ "rows": [
+  ["Mã","Khách","Số ngày chưa mua lại","Cho phép nhắn tin?","Mời (x)","Kiểm"],
+  ["KH01","Anh Khoa - sỉ HN",42,"Đồng ý","","=IF(B8=0,\"Chưa có mốc ngày\",IF(D2=\"Từ chối\",IF(E2=\"x\",\"Sai: khách đã từ chối\",\"Loại, không nhắn\"),IF(C2>B8,IF(E2=\"x\",\"Mời quay lại\",\"Lâu chưa mua, chưa chọn\"),IF(E2=\"x\",\"Mới mua, chưa cần mời\",\"Mới mua\"))))"],
+  ["KH02","Nguyễn Thu Hương",12,"Đồng ý","","=IF(B8=0,\"Chưa có mốc ngày\",IF(D3=\"Từ chối\",IF(E3=\"x\",\"Sai: khách đã từ chối\",\"Loại, không nhắn\"),IF(C3>B8,IF(E3=\"x\",\"Mời quay lại\",\"Lâu chưa mua, chưa chọn\"),IF(E3=\"x\",\"Mới mua, chưa cần mời\",\"Mới mua\"))))"],
+  ["KH03","Chị An",6,"Đồng ý","","=IF(B8=0,\"Chưa có mốc ngày\",IF(D4=\"Từ chối\",IF(E4=\"x\",\"Sai: khách đã từ chối\",\"Loại, không nhắn\"),IF(C4>B8,IF(E4=\"x\",\"Mời quay lại\",\"Lâu chưa mua, chưa chọn\"),IF(E4=\"x\",\"Mới mua, chưa cần mời\",\"Mới mua\"))))"],
+  ["KH04","Anh Bình",18,"Từ chối","","=IF(B8=0,\"Chưa có mốc ngày\",IF(D5=\"Từ chối\",IF(E5=\"x\",\"Sai: khách đã từ chối\",\"Loại, không nhắn\"),IF(C5>B8,IF(E5=\"x\",\"Mời quay lại\",\"Lâu chưa mua, chưa chọn\"),IF(E5=\"x\",\"Mới mua, chưa cần mời\",\"Mới mua\"))))"],
+  ["KH05","Cô Chi",65,"Đồng ý","","=IF(B8=0,\"Chưa có mốc ngày\",IF(D6=\"Từ chối\",IF(E6=\"x\",\"Sai: khách đã từ chối\",\"Loại, không nhắn\"),IF(C6>B8,IF(E6=\"x\",\"Mời quay lại\",\"Lâu chưa mua, chưa chọn\"),IF(E6=\"x\",\"Mới mua, chưa cần mời\",\"Mới mua\"))))"],
+  ["","","","","",""],
+  ["Quá bao nhiêu ngày là lâu?","","","","",""],
+  ["Số khách quá mốc ngày","=IF(B8=0,0,IF(C2>B8,1,0)+IF(C3>B8,1,0)+IF(C4>B8,1,0)+IF(C5>B8,1,0)+IF(C6>B8,1,0))","","","",""],
+  ["Số khách được mời","=COUNTIF(F2:F6,\"Mời quay lại\")","","","",""],
+  ["Số khách bị loại","=COUNTIF(F2:F6,\"Loại, không nhắn\")","","","",""],
+  ["Mong mấy khách quay lại?","","","","",""],
+  ["Tỷ lệ quay lại mong muốn (%)","=IF(B10=0,0,ROUND(B12/B10*100,0))","","","",""],
+  ["Đếm lại sau mấy ngày?","","","","",""],
+  ["Kết quả","=IF(COUNTIF(F2:F6,\"Sai: khách đã từ chối\")>0,\"Phải bỏ người đã từ chối\",IF(COUNTIF(F2:F6,\"Lâu chưa mua, chưa chọn\")+COUNTIF(F2:F6,\"Mới mua, chưa cần mời\")>0,\"Xem lại cột Mời\",IF(OR(B12=0,B14=0),\"Điền mục tiêu và ngày đếm lại\",IF(B12>B10,\"Mục tiêu nhiều hơn số khách được mời\",\"Danh sách và mục tiêu đã rõ\"))))","","","",""]
+ ]
+}

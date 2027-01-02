@@ -1,0 +1,154 @@
+{
+  "run_id": "20270102T090855Z-lam-lai",
+  "chapter_id": "V3.B5.C01",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.0",
+  "mode": "APP_LAB",
+  "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt tháng 01/2027: góp 20.000.000đ, mua 100 cái × 100.000đ trả đủ, bán 60 cái × 150.000đ, khách trả 3.000.000đ",
+  "kich_ban_sha": "d00708f20782079f538b4c6535ce82515b9bdea675c4d8bb9fd57e612a247785",
+  "started_at": "2027-01-02T09:08:55.725Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "doanh-thu",
+      "nhan": "1. Bán được (doanh thu)",
+      "value": 9000000,
+      "unit": "đ"
+    },
+    {
+      "id": "gia-von",
+      "nhan": "2. Vốn của hàng đã bán (giá vốn)",
+      "value": 6000000,
+      "unit": "đ"
+    },
+    {
+      "id": "lai-gop",
+      "nhan": "3. Lãi gộp",
+      "value": 3000000,
+      "unit": "đ"
+    },
+    {
+      "id": "ton",
+      "nhan": "4. Hàng còn trong kho",
+      "value": 4000000,
+      "unit": "đ"
+    },
+    {
+      "id": "khach-no",
+      "nhan": "5. Khách còn nợ",
+      "value": 6000000,
+      "unit": "đ"
+    },
+    {
+      "id": "thuc-thu",
+      "nhan": "6. Tiền thực thu từ khách",
+      "value": 3000000,
+      "unit": "đ"
+    },
+    {
+      "id": "tien-cuoi",
+      "nhan": "7. Tiền đang có",
+      "value": 13000000,
+      "unit": "đ"
+    },
+    {
+      "id": "soat-tien",
+      "nhan": "Soát chéo: ô Tiền ở Tổng quan",
+      "value": 13000000,
+      "unit": "đ"
+    }
+  ],
+  "actual": [
+    {
+      "id": "doanh-thu",
+      "value": 9000000,
+      "khop": true
+    },
+    {
+      "id": "gia-von",
+      "value": 6000000,
+      "khop": true
+    },
+    {
+      "id": "lai-gop",
+      "value": 3000000,
+      "khop": true
+    },
+    {
+      "id": "ton",
+      "value": 4000000,
+      "khop": true
+    },
+    {
+      "id": "khach-no",
+      "value": 6000000,
+      "khop": true
+    },
+    {
+      "id": "thuc-thu",
+      "value": 3000000,
+      "khop": true
+    },
+    {
+      "id": "tien-cuoi",
+      "value": 13000000,
+      "khop": true
+    },
+    {
+      "id": "soat-tien",
+      "value": 13000000,
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T090855Z-lam-lai/06-check.png",
+      "step": 6,
+      "file": "06-check.png",
+      "sha256": "a340f9917d039d4cea403a27915bc4e06669fe1f289ab147d771b82ea55217a6",
+      "raw_sha256": "c41cf9246c9dca957ca5dc1cee33418e718911040361f3d0b7d0dffec072dd47",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/",
+      "at": "2027-01-02T09:09:28.723Z",
+      "alt": "Trang Tổng quan: Tiền 13.000.000, Phải thu 6.000.000, Doanh thu 9.000.000"
+    },
+    {
+      "id": "20270102T090855Z-lam-lai/07-nham-thang.png",
+      "step": "ca-sai",
+      "file": "07-nham-thang.png",
+      "sha256": "30202995c23c4bdd880eb36e7d960674b9fac60cbdb02a869a60f889f07f480f",
+      "raw_sha256": "772caa0e94aa6292a4be5a7fd1c0ce8792590f0439ff444048288bb81d9099bd",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/ban-hang/lai-gop",
+      "at": "2027-01-02T09:09:48.895Z",
+      "alt": "Xem nhầm tháng 12/2026: doanh thu 0 và báo không có hàng bán trong khoảng này"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Xem nhầm tháng",
+      "dat": true,
+      "thay": "doanh thu 0; Không có hàng bán trong khoảng này"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:09:49.258Z",
+  "elapsed_sec": 54
+}

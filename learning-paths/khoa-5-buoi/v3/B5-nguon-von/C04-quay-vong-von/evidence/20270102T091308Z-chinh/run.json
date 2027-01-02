@@ -1,0 +1,221 @@
+{
+  "run_id": "20270102T091308Z-chinh",
+  "chapter_id": "V3.B5.C04",
+  "kind": "chinh",
+  "curriculum_version": "V3.0",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt tháng 01/2027: còn 40 cái Sản phẩm A, giá vốn 4.000.000đ; kịch bản bán 20 cái trên phiếu",
+  "kich_ban_sha": "7bab210e9ae38fe7c41823b36063e9d88aae3f63f0c516af1fd6e1210da1ef3e",
+  "started_at": "2027-01-02T09:13:08.113Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "so-cai",
+      "nhan": "Số cái đang tồn (đọc trên phần mềm)",
+      "value": 40,
+      "unit": "cái"
+    },
+    {
+      "id": "ton",
+      "nhan": "Hàng trong kho (đọc trên phần mềm)",
+      "value": 4000000,
+      "unit": "đ"
+    },
+    {
+      "id": "gia-von-1",
+      "nhan": "Giá vốn một cái",
+      "value": 100000,
+      "unit": "đ"
+    },
+    {
+      "id": "doanh-thu",
+      "nhan": "Tiền bán 20 cái",
+      "value": 3000000,
+      "unit": "đ"
+    },
+    {
+      "id": "tien-sau",
+      "nhan": "Tiền mặt sau khi bán",
+      "value": 16000000,
+      "unit": "đ"
+    },
+    {
+      "id": "ton-sau",
+      "nhan": "Hàng còn lại",
+      "value": 2000000,
+      "unit": "đ"
+    },
+    {
+      "id": "von-ve",
+      "nhan": "Vốn lấy về từ kho",
+      "value": 2000000,
+      "unit": "đ"
+    },
+    {
+      "id": "lai-gop",
+      "nhan": "Lãi gộp của lần bán",
+      "value": 1000000,
+      "unit": "đ"
+    },
+    {
+      "id": "moi-ngay",
+      "nhan": "Mỗi ngày cần bán",
+      "value": 2,
+      "unit": "cái"
+    }
+  ],
+  "actual": [
+    {
+      "id": "so-cai",
+      "value": 40,
+      "khop": true
+    },
+    {
+      "id": "ton",
+      "value": 4000000,
+      "khop": true
+    },
+    {
+      "id": "gia-von-1",
+      "value": 100000,
+      "khop": true
+    },
+    {
+      "id": "doanh-thu",
+      "value": 3000000,
+      "khop": true
+    },
+    {
+      "id": "tien-sau",
+      "value": 16000000,
+      "khop": true
+    },
+    {
+      "id": "ton-sau",
+      "value": 2000000,
+      "khop": true
+    },
+    {
+      "id": "von-ve",
+      "value": 2000000,
+      "khop": true
+    },
+    {
+      "id": "lai-gop",
+      "value": 1000000,
+      "khop": true
+    },
+    {
+      "id": "moi-ngay",
+      "value": 2,
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T091308Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "5386dbf4d64198544b8127ef4c6335e175bb9bf6437d4af315a46361788dbba9",
+      "raw_sha256": "a883a3cb689cfbe0fe9aef105fd59e77fab54e175375863dc1c6ac569b3b8be2",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/bao-cao/nhap-xuat-ton",
+      "at": "2027-01-02T09:13:32.473Z",
+      "alt": "Tổng hợp tồn kho tháng 01/2027: Sản phẩm A còn 40 cái, giá trị 4.000.000"
+    },
+    {
+      "id": "20270102T091308Z-chinh/02-so-goc.png",
+      "step": 2,
+      "file": "02-so-goc.png",
+      "sha256": "4390eeeb3c95abb98400825a00481dec852df901c3c160a69fae091f46a554bd",
+      "raw_sha256": "1d2d2023dd744253802681ab64cf3c2db65b0464178172daa02742549cfb8132",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:13:34.241Z",
+      "alt": "Chép số sang phiếu, giá vốn một cái tự ra 100.000"
+    },
+    {
+      "id": "20270102T091308Z-chinh/03-result.png",
+      "step": 3,
+      "file": "03-result.png",
+      "sha256": "ac6d89bbc880834f59a186926962c077f77775d6d94bc12b039e865d56a438e7",
+      "raw_sha256": "b8d69a878341db9cf01e1b140c4ad1b96e88f27b41ead89abe76135e30945c13",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:13:35.583Z",
+      "alt": "Bán 20 cái: tiền 16.000.000, hàng còn 2.000.000, lãi gộp 1.000.000"
+    },
+    {
+      "id": "20270102T091308Z-chinh/04-tach-lai.png",
+      "step": 4,
+      "file": "04-tach-lai.png",
+      "sha256": "379786597541ac41d71d813af47f243038dd9b3fa90f8ed142409ad885b96d92",
+      "raw_sha256": "b8d69a878341db9cf01e1b140c4ad1b96e88f27b41ead89abe76135e30945c13",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:13:36.498Z",
+      "alt": "Ba triệu thu về gồm 2.000.000 vốn lấy về từ kho và 1.000.000 lãi gộp"
+    },
+    {
+      "id": "20270102T091308Z-chinh/05-check.png",
+      "step": 5,
+      "file": "05-check.png",
+      "sha256": "b9e94449841e73faf7e9c0d0ece381b1e0924bcf845da6ca0d9d1adb2c4a0143",
+      "raw_sha256": "bd9bb913ed5c1fa4d3b412fe0bba25bc2ce9a0f8e7f457fb80ac053eff91a732",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:13:37.602Z",
+      "alt": "Dự định bán trong 10 ngày: mỗi ngày cần bán 2 cái"
+    },
+    {
+      "id": "20270102T091308Z-chinh/06-ban-lo.png",
+      "step": "ca-sai",
+      "file": "06-ban-lo.png",
+      "sha256": "8edc56abe02cc5c20cf8fe1ef171b754433d6fd11a5c5d496111e029540b556b",
+      "raw_sha256": "feb8e586406f32145c16896ef54bd1b02618860b5cd97f90afbf58b14e316b34",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T09:13:59.077Z",
+      "alt": "Bán 90.000 một cái: tiền tăng lên 14.800.000 nhưng lãi gộp âm 200.000"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Bán rẻ hơn giá vốn",
+      "dat": true,
+      "thay": "tiền 14800000, lãi gộp -200000; Tiền về nhưng lỗ, xem lại giá"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T09:13:59.572Z",
+  "elapsed_sec": 51
+}
