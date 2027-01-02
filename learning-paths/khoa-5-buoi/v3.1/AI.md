@@ -1,7 +1,7 @@
 <!-- Sinh từ ai/ và goi/ bằng tools/v3/sinh.mjs, không sửa tay. -->
 # Trợ lý AI trong khóa V3.1
 
-2/21 công thức dùng được ngay, 2 công thức chờ phát hành, 17 công thức chưa thử. Bài nào cũng làm tay được trọn vẹn.
+2/21 công thức dùng được ngay, 1 công thức chờ phát hành, 18 công thức chưa thử. Bài nào cũng làm tay được trọn vẹn.
 
 Trạng thái tính từ [bằng chứng](ai/evidence/): đổi câu lệnh sau khi chạy thì công thức tự về “chưa thử”.
 
@@ -25,7 +25,7 @@ Trạng thái tính từ [bằng chứng](ai/evidence/): đổi câu lệnh sau 
 | B2.C03 Không bỏ sót tin nhắn, không quên lịch hẹn | Đọc | Chưa thử | Phần mềm chưa có giờ hẹn và nhắc hẹn. | Phần mềm chưa có giờ hẹn và nhắc hẹn. |
 | B2.C04 Chăm đúng khách, đúng lúc để họ quay lại | Đọc, soạn nháp | Chưa thử | Chưa nối được khách ở Open Cake với đơn bán ở Open Kiot. | Chưa nối được khách ở Open Cake với đơn bán ở Open Kiot. |
 | B2.C05 Đo năng suất CRM và nhìn thấy cơ hội bán hàng | Đọc | Chưa thử | Chưa chạy trợ lý với câu lệnh này. | — |
-| B3.C01 Tự bán được đơn hàng đầu tiên | Đọc | Chờ phát hành | [Đúng trên nhánh feat/mcp-doc, PR open-kiot 354; chờ gộp và phát hành.](ai/evidence/B3.C01.json) | — |
+| B3.C01 Tự bán được đơn hàng đầu tiên | Đọc | Chưa thử | [Câu lệnh đã đổi sau lần chạy.](ai/evidence/B3.C01.json) | — |
 | B3.C02 Biết hàng nào còn để không bỏ lỡ đơn | Đọc | Chưa thử | Chưa chạy trợ lý với câu lệnh này. | — |
 | B3.C03 Tăng giá trị mỗi đơn và tạo cơ hội khách quay lại | Đọc | Chưa thử | Chưa chạy trợ lý với câu lệnh này. | — |
 | B3.C04 Không thất thoát tiền khi đổi trả | Đọc | Chưa thử | Chưa chạy trợ lý với câu lệnh này. | — |
@@ -86,7 +86,7 @@ Công cụ: `cake.contact.list`, `cake.conversation.list`
 
 ### B3.C01 Tự bán được đơn hàng đầu tiên
 
-> Trong Open Kiot, quầy QUAY1: tìm giá và số còn bán được của SP-A, rồi đọc đơn tôi vừa bán hôm nay. Cho tôi mã đơn, số lượng, tổng tiền, tiền khách trả và cho biết tồn SP-A có khớp với đơn không, biết trước khi bán có 100 cái.
+> Trong Open Kiot, quầy Q1: tìm giá và số còn bán được của SP-A, rồi đọc đơn tôi vừa bán hôm nay. Cho tôi mã đơn, số lượng, tổng tiền, tiền khách trả và cho biết tồn SP-A có khớp với đơn không, biết trước khi bán có 100 cái.
 
 Trợ lý làm: Đọc giá, số còn bán được và đơn bạn vừa bán; đối chiếu tồn với đơn. Bạn tự kiểm: Mở danh sách đơn ở quầy, tìm đúng mã đơn: 2 cái, 300.000đ. Ô tồn SP-A còn 98.
 
@@ -94,7 +94,7 @@ Công cụ: `kiot.sale.search_items`, `kiot.sale.list`, `kiot.sale.get`
 
 ### B3.C02 Biết hàng nào còn để không bỏ lỡ đơn
 
-> Trong Open Kiot, quầy QUAY1: liệt kê mặt hàng còn bao nhiêu, mặt hàng nào sắp hết. Đọc đơn vừa bán và giải thích tồn thay đổi vì đơn nào. Không sửa kho.
+> Trong Open Kiot, quầy Q1: liệt kê mặt hàng còn bao nhiêu, mặt hàng nào sắp hết. Đọc đơn vừa bán và giải thích tồn thay đổi vì đơn nào. Không sửa kho.
 
 Trợ lý làm: Đọc số còn bán được và nối với đơn vừa lập. Bạn tự kiểm: So số còn lại với màn bán hàng, trước và sau đơn.
 
@@ -102,7 +102,7 @@ Công cụ: `kiot.sale.search_items`, `kiot.sale.items_now`, `kiot.sale.list`, `
 
 ### B3.C03 Tăng giá trị mỗi đơn và tạo cơ hội khách quay lại
 
-> Khách ở quầy QUAY1 đang mua SP-A. Trong Open Kiot, tìm mặt hàng còn bán được để gợi ý mua kèm, so tổng tiền giỏ có và không có món kèm. Không thêm vào giỏ, không hứa lãi nếu không có giá vốn.
+> Khách ở quầy Q1 đang mua SP-A. Trong Open Kiot, tìm mặt hàng còn bán được để gợi ý mua kèm, so tổng tiền giỏ có và không có món kèm. Không thêm vào giỏ, không hứa lãi nếu không có giá vốn.
 
 Trợ lý làm: Đọc giá và tồn, so giá trị hai giỏ hàng. Bạn tự kiểm: Tự cộng lại hai giỏ trên phiếu, rồi quyết định có gợi ý hay không.
 
@@ -118,7 +118,7 @@ Công cụ: `kiot.sale.list`, `kiot.sale.get`, `kiot.return.list`
 
 ### B3.C05 Chốt ca để biết hôm nay bán được bao nhiêu
 
-> Đọc ca đang mở của quầy QUAY1 trong Open Kiot: đầu ca bao nhiêu, bán bao nhiêu, theo từng hình thức thanh toán, két phải có bao nhiêu. Liệt kê việc tôi cần kiểm trước khi chốt. Không chốt ca.
+> Đọc ca đang mở của quầy Q1 trong Open Kiot: đầu ca bao nhiêu, bán bao nhiêu, theo từng hình thức thanh toán, két phải có bao nhiêu. Liệt kê việc tôi cần kiểm trước khi chốt. Không chốt ca.
 
 Trợ lý làm: Đọc ca đang mở, tính tiền két phải có. Bạn tự kiểm: Đếm tiền thật trong két, so với số trợ lý nêu, rồi tự bấm chốt ca.
 

@@ -135,6 +135,6 @@ Cất phiếu ở nơi chỉ bạn và một người bạn tin mở được. L
 
 ---
 
-[Mục lục](../../README.md) · [Bài sau →: Gom khách hàng về một danh sách của doanh nghiệp](../../B2-crm/C01-gom-khach-ve-mot-danh-sach/README.md)
+[← Bài trước: Dữ liệu từ CRM đến POS và Kế toán liền mạch thế nào?](../../B1-lam-chu-cong-nghe/C04-du-lieu-lien-mach/README.md) · [Mục lục](../../README.md) · [Bài sau →: Gom khách hàng về một danh sách của doanh nghiệp](../../B2-crm/C01-gom-khach-ve-mot-danh-sach/README.md)
 
 <sub>V3.1.B1.C05 · chạy trên Open Cake bản [a4ee35f4](https://github.com/hoanganh8389/open-cake/tree/a4ee35f4eaf4c01142bc7c3fccafc042d9769b71) · cập nhật 2027-01-02 · dữ liệu mẫu, không phải khách thật</sub>

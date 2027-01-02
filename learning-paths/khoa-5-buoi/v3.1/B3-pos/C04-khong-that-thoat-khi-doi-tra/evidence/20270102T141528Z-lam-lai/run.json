@@ -1,0 +1,138 @@
+{
+  "run_id": "20270102T141528Z-lam-lai",
+  "chapter_id": "V3.1.B3.C04",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.1",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "60d4842cf72cab2302deb26784cb4e38c6c237d5",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: SP-A giá 150.000đ, tồn 100, quầy Q1, tài khoản quản lý cửa hàng",
+  "phieu_sha": "d8a075d180a2ba8b92fa6fa6b557ddca8ade88c48d6a22231e86f5cb59ad68a2",
+  "kich_ban_sha": "361023a37b8ca9b9384913f9fb80f47bfbf0dfddf3c43de14eab6db1a035c040",
+  "started_at": "2027-01-02T14:15:28.505Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "tien-hoan",
+      "nhan": "Tiền trả lại khách",
+      "value": 150000,
+      "unit": "đ"
+    },
+    {
+      "id": "nhap-lai",
+      "nhan": "Hàng nhập lại kho",
+      "value": 1,
+      "unit": "cái"
+    },
+    {
+      "id": "ton-sau",
+      "nhan": "Kho sau khi khách trả",
+      "value": 99,
+      "unit": "cái"
+    },
+    {
+      "id": "ket-sau",
+      "nhan": "Két phải có sau khi trả tiền",
+      "value": 650000,
+      "unit": "đ"
+    },
+    {
+      "id": "doanh-thu",
+      "nhan": "Doanh thu sau khi trừ hàng trả lại",
+      "value": 150000,
+      "unit": "đ"
+    },
+    {
+      "id": "phieu",
+      "nhan": "Phiếu: kết quả",
+      "value": "Đúng cả ba",
+      "unit": ""
+    }
+  ],
+  "actual": [
+    {
+      "id": "tien-hoan",
+      "value": 150000,
+      "khop": true
+    },
+    {
+      "id": "nhap-lai",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "ton-sau",
+      "value": 99,
+      "khop": true
+    },
+    {
+      "id": "ket-sau",
+      "value": 650000,
+      "khop": true
+    },
+    {
+      "id": "doanh-thu",
+      "value": 150000,
+      "khop": true
+    },
+    {
+      "id": "phieu",
+      "value": "Đúng cả ba",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T141528Z-lam-lai/06-check.png",
+      "step": 6,
+      "file": "06-check.png",
+      "sha256": "37c4d80ab09a5542cbfc08e28677e64bb5371e248bda13ed203f8a799262ac89",
+      "raw_sha256": "2caf04567c7a76f9b9c3b518b50e5c88417fbb2e3682a979e66ffd1c4387f461",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:16:50.216Z",
+      "alt": "Phiếu so ba dòng: tiền trả khách, hàng trong kho, tiền trong két đều Khớp"
+    },
+    {
+      "id": "20270102T141528Z-lam-lai/07-hoan-qua.png",
+      "step": "ca-sai",
+      "file": "07-hoan-qua.png",
+      "sha256": "a8d8004d29b14dd783fe204174210d34e852efc96538d61b44d9b91ce727452f",
+      "raw_sha256": "4c53d610e4ab598fcdf46b349ddce21b9a917619d052b6389f591451f5c3c1b5",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/hoan-hang?don=HD-2027-0001&ma=kiot.sale%3A01MBBC71WTRYBJH7014S95ZZ62",
+      "at": "2027-01-02T14:18:01.027Z",
+      "alt": "Gõ trả 2 cái khi chỉ còn 1 cái trả được: phần mềm hạ xuống 1 và báo Chỉ còn trả được 1"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Trả 2 cái khi chỉ còn 1 cái được trả",
+      "dat": true,
+      "thay": "ô số lượng còn 1, tiền trả 150000, có câu báo; vẫn 1 phiếu hoàn"
+    },
+    {
+      "mo_ta": "Thu ngân tự lập phiếu hoàn",
+      "dat": true,
+      "thay": "màn hình nhắc nhờ quản lý; nút Xác nhận hoàn bị khoá"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:18:16.752Z",
+  "elapsed_sec": 168
+}

@@ -1,0 +1,208 @@
+{
+  "run_id": "20270102T141318Z-chinh",
+  "chapter_id": "V3.1.B3.C04",
+  "kind": "chinh",
+  "curriculum_version": "V3.1",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "60d4842cf72cab2302deb26784cb4e38c6c237d5",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt: SP-A giá 150.000đ, tồn 100, quầy Q1, tài khoản quản lý cửa hàng",
+  "phieu_sha": "d8a075d180a2ba8b92fa6fa6b557ddca8ade88c48d6a22231e86f5cb59ad68a2",
+  "kich_ban_sha": "361023a37b8ca9b9384913f9fb80f47bfbf0dfddf3c43de14eab6db1a035c040",
+  "started_at": "2027-01-02T14:13:18.934Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "tien-hoan",
+      "nhan": "Tiền trả lại khách",
+      "value": 150000,
+      "unit": "đ"
+    },
+    {
+      "id": "nhap-lai",
+      "nhan": "Hàng nhập lại kho",
+      "value": 1,
+      "unit": "cái"
+    },
+    {
+      "id": "ton-sau",
+      "nhan": "Kho sau khi khách trả",
+      "value": 99,
+      "unit": "cái"
+    },
+    {
+      "id": "ket-sau",
+      "nhan": "Két phải có sau khi trả tiền",
+      "value": 650000,
+      "unit": "đ"
+    },
+    {
+      "id": "doanh-thu",
+      "nhan": "Doanh thu sau khi trừ hàng trả lại",
+      "value": 150000,
+      "unit": "đ"
+    },
+    {
+      "id": "phieu",
+      "nhan": "Phiếu: kết quả",
+      "value": "Đúng cả ba",
+      "unit": ""
+    }
+  ],
+  "actual": [
+    {
+      "id": "tien-hoan",
+      "value": 150000,
+      "khop": true
+    },
+    {
+      "id": "nhap-lai",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "ton-sau",
+      "value": 99,
+      "khop": true
+    },
+    {
+      "id": "ket-sau",
+      "value": 650000,
+      "khop": true
+    },
+    {
+      "id": "doanh-thu",
+      "value": 150000,
+      "khop": true
+    },
+    {
+      "id": "phieu",
+      "value": "Đúng cả ba",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T141318Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "44c4c8c668ac610da490f5757b578e15fdda58251240b6544a1b6e948fbc8175",
+      "raw_sha256": "6a937662ed8ba3c499261ddd0b99a0e0e854368f2e7370374a1077629ed10cb7",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ban-hang",
+      "at": "2027-01-02T14:14:08.225Z",
+      "alt": "Đơn gốc bán 2 Sản phẩm A, tổng 300.000 đồng"
+    },
+    {
+      "id": "20270102T141318Z-chinh/02-hoan-mot.png",
+      "step": 2,
+      "file": "02-hoan-mot.png",
+      "sha256": "8e9d52d3fb2913e5aeb29646bf6db1a1c082bc0b607f8a5fcb898e94ebfb30f1",
+      "raw_sha256": "297a0c3a86998d0a7ca7c51a5abbf6536f7f61fb7663c2f3f0ece8e5514ee831",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/hoan-hang?don=HD-2027-0001&ma=kiot.sale%3A01MBBC08TY7ATFFMV0401M922H",
+      "at": "2027-01-02T14:14:15.840Z",
+      "alt": "Hộp hoàn hàng: trả 1 cái, trả khách 150.000 đồng"
+    },
+    {
+      "id": "20270102T141318Z-chinh/03-kho.png",
+      "step": 3,
+      "file": "03-kho.png",
+      "sha256": "a9d11b87e0814c6371bc9cf0adc81117d69a5446c5e657f55010d15fd4f201c0",
+      "raw_sha256": "93588509d5335cf6d4c6bc8851cafb50bb6647e794d97b971c59503763637905",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/kho/the?ma=SP-A",
+      "at": "2027-01-02T14:14:19.582Z",
+      "alt": "Thẻ kho: phiếu hoàn nhập lại 1 cái, tồn 99"
+    },
+    {
+      "id": "20270102T141318Z-chinh/04-ket.png",
+      "step": 4,
+      "file": "04-ket.png",
+      "sha256": "1a840d3450698f59029a453c9742eb25c17769a81f89318129f2e56dd38b1512",
+      "raw_sha256": "9c5fafcd81ac4964a1efc196a45fe8af3f45a67a8a17ecebfd8727b8b555bade",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ca",
+      "at": "2027-01-02T14:14:22.167Z",
+      "alt": "Ca bán: tiền mặt hoàn 150.000, két phải có 650.000"
+    },
+    {
+      "id": "20270102T141318Z-chinh/05-doanh-thu.png",
+      "step": 5,
+      "file": "05-doanh-thu.png",
+      "sha256": "e4ef77cb53e99262ce5707b26610d2372434fec5ce254c205bf2b211cd8f838d",
+      "raw_sha256": "c58399feb89d15b6070698474a6efbf8d765eb1c70a009ea79d8c49a544267ca",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/tong-quan",
+      "at": "2027-01-02T14:14:25.683Z",
+      "alt": "Tổng quan: trừ hàng trả lại 150.000, tổng doanh thu còn 150.000"
+    },
+    {
+      "id": "20270102T141318Z-chinh/06-check.png",
+      "step": 6,
+      "file": "06-check.png",
+      "sha256": "37c4d80ab09a5542cbfc08e28677e64bb5371e248bda13ed203f8a799262ac89",
+      "raw_sha256": "2caf04567c7a76f9b9c3b518b50e5c88417fbb2e3682a979e66ffd1c4387f461",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:14:28.536Z",
+      "alt": "Phiếu so ba dòng: tiền trả khách, hàng trong kho, tiền trong két đều Khớp"
+    },
+    {
+      "id": "20270102T141318Z-chinh/07-hoan-qua.png",
+      "step": "ca-sai",
+      "file": "07-hoan-qua.png",
+      "sha256": "9302ab14f092f186de3fc481a34b0cd51c95ce0c873ef824d99de5519dceec1a",
+      "raw_sha256": "3b6d80362ab791b51caf174dbcb86440acd07f3b5f2395510e0fea662a2d5d22",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/hoan-hang?don=HD-2027-0001&ma=kiot.sale%3A01MBBC22DGR4BC3MR0SYF4H1RC",
+      "at": "2027-01-02T14:15:16.024Z",
+      "alt": "Gõ trả 2 cái khi chỉ còn 1 cái trả được: phần mềm hạ xuống 1 và báo Chỉ còn trả được 1"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Trả 2 cái khi chỉ còn 1 cái được trả",
+      "dat": true,
+      "thay": "ô số lượng còn 1, tiền trả 150000, có câu báo; vẫn 1 phiếu hoàn"
+    },
+    {
+      "mo_ta": "Thu ngân tự lập phiếu hoàn",
+      "dat": true,
+      "thay": "màn hình nhắc nhờ quản lý; nút Xác nhận hoàn bị khoá"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:15:26.918Z",
+  "elapsed_sec": 128
+}

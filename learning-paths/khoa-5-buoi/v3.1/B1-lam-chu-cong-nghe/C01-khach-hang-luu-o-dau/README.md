@@ -122,6 +122,6 @@ Lưu một ảnh chụp hồ sơ và địa chỉ của nó vào thư mục lớ
 
 ---
 
-[Mục lục](../../README.md)
+[Mục lục](../../README.md) · [Bài sau →: Đơn hàng của tôi được quản ở đâu?](../../B1-lam-chu-cong-nghe/C02-don-hang-quan-o-dau/README.md)
 
 <sub>V3.1.B1.C01 · chạy trên Open Cake bản [a4ee35f4](https://github.com/hoanganh8389/open-cake/tree/a4ee35f4eaf4c01142bc7c3fccafc042d9769b71) · cập nhật 2027-01-02 · dữ liệu mẫu, không phải khách thật</sub>

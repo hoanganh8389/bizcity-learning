@@ -1,0 +1,197 @@
+{
+  "run_id": "20270102T142256Z-chinh",
+  "chapter_id": "V3.1.B1.C04",
+  "kind": "chinh",
+  "curriculum_version": "V3.1",
+  "mode": "SIMULATED_WORKSHEET",
+  "app": null,
+  "fixture": "Phiếu bản đồ dữ liệu: Open Cake, Open Kiot, Open Kế Toán chạy riêng; số lần và số phút là số ví dụ",
+  "phieu_sha": "64ba9597329f2a2e258e763fc4a1292d81816c2a7881fa859c46fac93c1e3e16",
+  "kich_ban_sha": "3022df0a8fae45ce35df5d4f82f3433581bfb0def7300cf93792ab7f0555d13d",
+  "started_at": "2027-01-02T14:22:56.840Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "dung",
+      "nhan": "Số dòng bản đồ đúng",
+      "value": 4,
+      "unit": "dòng"
+    },
+    {
+      "id": "chep-tay",
+      "nhan": "Số chỗ còn chép tay",
+      "value": 3,
+      "unit": "chỗ"
+    },
+    {
+      "id": "phut",
+      "nhan": "Ví dụ: số phút nhập lại mỗi ngày",
+      "value": 44,
+      "unit": "phút"
+    },
+    {
+      "id": "ton-nhat",
+      "nhan": "Ví dụ: chép tiền bán sang Open Kế Toán",
+      "value": "Tốn nhất"
+    },
+    {
+      "id": "so-don",
+      "nhan": "Dò số đơn",
+      "value": "Khớp"
+    },
+    {
+      "id": "tien-don",
+      "nhan": "Dò tiền của đơn",
+      "value": "Khớp"
+    },
+    {
+      "id": "ket-qua",
+      "nhan": "Kết quả của phiếu",
+      "value": "Bản đồ đã xong"
+    }
+  ],
+  "actual": [
+    {
+      "id": "dung",
+      "value": 4,
+      "khop": true
+    },
+    {
+      "id": "chep-tay",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "phut",
+      "value": 44,
+      "khop": true
+    },
+    {
+      "id": "ton-nhat",
+      "value": "Tốn nhất",
+      "khop": true
+    },
+    {
+      "id": "so-don",
+      "value": "Khớp",
+      "khop": true
+    },
+    {
+      "id": "tien-don",
+      "value": "Khớp",
+      "khop": true
+    },
+    {
+      "id": "ket-qua",
+      "value": "Bản đồ đã xong",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T142256Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "13194b2a34d2204d22e98f59d07e661de4248840056edbbf443f31caae8acc04",
+      "raw_sha256": "d4c4dda89376cb9603bb7ebae530448973d64c2a75f744541c01866fea6369b1",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:23:01.184Z",
+      "alt": "Dòng khách hỏi mua: từ Open Cake sang Open Kiot, đang chép tay, ô Kiểm báo Đúng"
+    },
+    {
+      "id": "20270102T142256Z-chinh/02-kho.png",
+      "step": 2,
+      "file": "02-kho.png",
+      "sha256": "c0217d9b4ff5be6df13a39970c9688a893ed9e5e0aad64a27846e87e3b6c8811",
+      "raw_sha256": "6110bb6bfec0034aff783ecb4f490a4b98ffcb1ca5173a0ed182543e4680381c",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:23:02.747Z",
+      "alt": "Dòng trừ kho: bán và kho cùng nằm trong Open Kiot nên tự chạy"
+    },
+    {
+      "id": "20270102T142256Z-chinh/03-so-tien.png",
+      "step": 3,
+      "file": "03-so-tien.png",
+      "sha256": "860101f8ea645ee0c193b4e6cf264b0bd93d0cbdec2d27b41658cbafdd5d0238",
+      "raw_sha256": "c35ee80fe1f2b5a2a423b4e8224e812f08d528631e166a1d7f15473a3fec45d6",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:23:04.672Z",
+      "alt": "Đủ bốn dòng bản đồ đúng, ba chỗ còn chép tay"
+    },
+    {
+      "id": "20270102T142256Z-chinh/04-nhap-lai.png",
+      "step": 4,
+      "file": "04-nhap-lai.png",
+      "sha256": "67b6f8992e76b6deabdbdeba6647aa988ceefbb22ba1ff3e371009c7404fda28",
+      "raw_sha256": "05d17520ba8a9c7da7180909948e2cd4adfb01b391d050d3a8909dd0f1ae2727",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:23:06.586Z",
+      "alt": "Cộng 44 phút nhập lại mỗi ngày, chép tiền bán sang Open Kế Toán tốn nhất"
+    },
+    {
+      "id": "20270102T142256Z-chinh/05-result.png",
+      "step": 5,
+      "file": "05-result.png",
+      "sha256": "4c42b161d2de3e45de2eef85fbd2a338a5bec0aabc23ee850705df4ea88b45bf",
+      "raw_sha256": "f6b3b43162ad1e875ffecb199d069628a43112d03cc6d3184dddb175a177a225",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:23:08.316Z",
+      "alt": "Dò lại một đơn: số đơn và tiền khớp, bản đồ đã xong"
+    },
+    {
+      "id": "20270102T142256Z-chinh/06-tuong-tu-chay.png",
+      "step": "ca-sai",
+      "file": "06-tuong-tu-chay.png",
+      "sha256": "95efecd68f92349567b57fde3298069382b78b0acd65f421d81f98860899acdd",
+      "raw_sha256": "80ce9ff16f67b91f868f73a4dafc9cacfa25a1c93d1297186fb0ecbe06c6253e",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:23:13.698Z",
+      "alt": "Ghi Tự chạy ở dòng tiền bán: phiếu báo bản thử chưa tự chạy"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Tưởng tiền bán tự vào sổ kế toán",
+      "dat": true,
+      "thay": "Bản thử chưa tự chạy; Xem lại bản đồ"
+    },
+    {
+      "mo_ta": "Chép thiếu một số 0",
+      "dat": true,
+      "thay": "chênh 270000; Lệch; Dò lại đơn bị lệch"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:23:14.265Z",
+  "elapsed_sec": 17
+}

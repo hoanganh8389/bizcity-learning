@@ -4,6 +4,16 @@ Trang này dành cho người phụ trách lớp. Người học không cần đ
 
 Khóa học dùng một bộ: nền Open Backend và ba module Open Cake, Open Kiot, Open Kế Toán. Chưa có bộ cài chung, nên hiện dựng từng module theo [hướng dẫn của bản V3](../v3/CHUAN-BI.md). Bản V3.1 dùng thêm dữ liệu dưới đây.
 
+## Bài B1.C02: đơn mẫu trong Open Kiot
+
+Chạy ngay trong ngày học, sau khi đã nạp cửa hàng mẫu bằng `an-viet-kiot.mjs`:
+
+```bash
+KIOT_KEY='...' node learning-paths/khoa-5-buoi/v3.1/B1-lam-chu-cong-nghe/C02-don-hang-quan-o-dau/nap-don.mjs http://127.0.0.1:8130
+```
+
+Chạy lại không tạo đơn trùng. Trước buổi 3, trả Open Kiot về dữ liệu ban đầu, vì bài này đã thêm đơn và trừ kho. Bài B3.C04 cần tài khoản quản lý, nạp bằng `tools/an-viet-kiot-nguoi-dung.mjs`.
+
 ## Bài B2.C02: thêm ba khách mẫu vào Open Cake
 
 Bản thử Open Cake có sẵn 2 khách, bài cần 5. Từ thư mục gốc của kho này, chạy:

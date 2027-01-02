@@ -1,0 +1,222 @@
+{
+  "run_id": "20270102T140436Z-chinh",
+  "chapter_id": "V3.1.B1.C02",
+  "kind": "chinh",
+  "curriculum_version": "V3.1",
+  "mode": "APP_LAB",
+  "app": {
+    "ten": "kiot",
+    "commit": "60d4842cf72cab2302deb26784cb4e38c6c237d5",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt ở quầy Q1, nap-don.mjs nạp thêm 2 khách và 4 đơn trong ngày: 300.000đ, 50.000đ, 200.000đ, 150.000đ; ca đã chốt",
+  "kich_ban_sha": "f355d6b6f45c86c0e0f4364ae4856237eca51358104162c69537216274019814",
+  "started_at": "2027-01-02T14:04:36.607Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "so-don",
+      "nhan": "Số đơn trong ngày ở quầy Q1",
+      "value": 4,
+      "unit": "đơn"
+    },
+    {
+      "id": "tong",
+      "nhan": "Tổng tiền 4 đơn",
+      "value": 700000,
+      "unit": "đ"
+    },
+    {
+      "id": "don-khach",
+      "nhan": "Số đơn của Khách Mẫu 01",
+      "value": 2,
+      "unit": "đơn"
+    },
+    {
+      "id": "khach-tren-don",
+      "nhan": "Tên khách trên đơn vừa mở",
+      "value": "Khách Mẫu 01"
+    },
+    {
+      "id": "so-luong",
+      "nhan": "Số Sản phẩm A trên đơn",
+      "value": 2,
+      "unit": "cái"
+    },
+    {
+      "id": "tong-don",
+      "nhan": "Tiền của đơn vừa mở",
+      "value": 300000,
+      "unit": "đ"
+    },
+    {
+      "id": "tong-chi",
+      "nhan": "Khách Mẫu 01 đã mua hết",
+      "value": 500000,
+      "unit": "đ"
+    },
+    {
+      "id": "quay",
+      "nhan": "Quầy bán",
+      "value": "Q1"
+    },
+    {
+      "id": "ca-ban",
+      "nhan": "Doanh thu của ca đã chốt",
+      "value": 700000,
+      "unit": "đ"
+    }
+  ],
+  "actual": [
+    {
+      "id": "so-don",
+      "value": 4,
+      "khop": true
+    },
+    {
+      "id": "tong",
+      "value": 700000,
+      "khop": true
+    },
+    {
+      "id": "don-khach",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "khach-tren-don",
+      "value": "Khách Mẫu 01",
+      "khop": true
+    },
+    {
+      "id": "so-luong",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "tong-don",
+      "value": 300000,
+      "khop": true
+    },
+    {
+      "id": "tong-chi",
+      "value": 500000,
+      "khop": true
+    },
+    {
+      "id": "quay",
+      "value": "Q1",
+      "khop": true
+    },
+    {
+      "id": "ca-ban",
+      "value": 700000,
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T140436Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "60925dba21baee66e85429ec60bd1b17f9ea2cec998c08aaa1e585f42deef8f8",
+      "raw_sha256": "3c9f98ae0bf7c23737457d13205adf617beeb77a68e2f184125635fbf9751325",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/don-hang",
+      "at": "2027-01-02T14:05:20.948Z",
+      "alt": "Màn Đơn hàng của Quầy 1: bốn đơn trong ngày, tổng cộng 700.000 đồng"
+    },
+    {
+      "id": "20270102T140436Z-chinh/02-tim-don.png",
+      "step": 2,
+      "file": "02-tim-don.png",
+      "sha256": "5dae49e0cc1cfc51bd47867bc325cf61ab15eb6bc99b97f50ecb5a978f7f6c17",
+      "raw_sha256": "db0c538f6c2ef9f2417f9dc6cc5cdc8554b46191565cca5cafa678d6712a3126",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/don-hang",
+      "at": "2027-01-02T14:05:23.070Z",
+      "alt": "Gõ số điện thoại 0900000001 vào ô lọc: còn hai đơn của Khách Mẫu 01"
+    },
+    {
+      "id": "20270102T140436Z-chinh/03-result.png",
+      "step": 3,
+      "file": "03-result.png",
+      "sha256": "07e42611b38d2f4588269b7c2942205cfd83835cbcf023b189cfb42ed7894d2d",
+      "raw_sha256": "b9a39273443d606ebeb18e75554549353a06c9c448d42052fb4f0c241fb70cb9",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/don-hang/kiot.sale%3A01MBBBFJT4JEZP58BFCXZMT0DT",
+      "at": "2027-01-02T14:05:25.456Z",
+      "alt": "Chi tiết đơn: Khách Mẫu 01 mua 2 Sản phẩm A, tổng 300.000, trả tiền mặt"
+    },
+    {
+      "id": "20270102T140436Z-chinh/04-khach.png",
+      "step": 4,
+      "file": "04-khach.png",
+      "sha256": "3bf6520ef992f168c93e7873730b2ff4dc04fb817770e9571da26005cd1a8882",
+      "raw_sha256": "66f55011f81a4edaba4e61053ec74ffa9bcf0e61a2c5f5c4b46b3519bbde54a7",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/khach?q=0900000001&ma=0900000001",
+      "at": "2027-01-02T14:05:30.334Z",
+      "alt": "Lịch sử của Khách Mẫu 01: hai đơn, tổng chi 500.000 đồng"
+    },
+    {
+      "id": "20270102T140436Z-chinh/05-check.png",
+      "step": 5,
+      "file": "05-check.png",
+      "sha256": "c788fbbd60cc0f54f7bc52e61edef8853a0d2f4673990b57c9baa170a240f2cc",
+      "raw_sha256": "d6aaa1197383145df332ef2380ac73620d44b8c0c7ab6df060fd34f045db3ac5",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/ca",
+      "at": "2027-01-02T14:05:34.185Z",
+      "alt": "Ca đã chốt của quầy Q1: bốn đơn, doanh thu 700.000 đồng"
+    },
+    {
+      "id": "20270102T140436Z-chinh/06-sai-ngay.png",
+      "step": "ca-sai",
+      "file": "06-sai-ngay.png",
+      "sha256": "fb128f1abd8b4b11ed6dbab7a47651a15ed0f7a0e41e7e068ef62b9fc6a51671",
+      "raw_sha256": "cd49891dbcdf3789032e891bf7ae36dbd23a472da8acbeb407b693897e208638",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/don-hang",
+      "at": "2027-01-02T14:06:45.849Z",
+      "alt": "Chọn nhầm kỳ Hôm qua: danh sách không có đơn nào"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Tìm đơn sai ngày rồi tưởng mất đơn",
+      "dat": true,
+      "thay": "Hôm qua: 0 đơn; chọn lại Hôm nay: 4 đơn"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [
+    "Đã nạp 2 khách, 4 đơn mẫu, tổng 700.000đ, và chốt ca ở quầy Q1.",
+    "Đã nạp 2 khách, 4 đơn mẫu, tổng 700.000đ, và chốt ca ở quầy Q1."
+  ],
+  "result": "PASS",
+  "ended_at": "2027-01-02T14:07:29.543Z",
+  "elapsed_sec": 173
+}

@@ -7,11 +7,11 @@ Chỉ đếm bài có URL mở được không cần đăng nhập, đủ ảnh,
 
 | Chỉ số | Kết quả |
 |---|---:|
-| Chạy đúng và chạy lại đúng từ dữ liệu gốc | 15/26 |
+| Chạy đúng và chạy lại đúng từ dữ liệu gốc | 21/26 |
 | Phiên AI độc lập làm theo trang và đạt | 7/26 |
 | Trang đủ điều kiện công khai | 7/26 |
 | **Trang công khai đã kiểm URL** | **0/26** |
-| Lỗi đã đóng / đã ghi | 0/10 |
+| Lỗi đã đóng / đã ghi | 0/13 |
 | Video (Giai đoạn 2) | 0/26 |
 | Người học thật đã làm đạt (G06) | 0/26 |
 
@@ -31,8 +31,8 @@ Chỉ đếm bài có URL mở được không cần đăng nhập, đủ ảnh,
 |---|---:|
 | Công thức AI đã soạn | 21/21 |
 | Trợ lý thật chạy đúng trên bản đã phát hành | 2/21 |
-| Chạy đúng trên nhánh, chờ phát hành | 2/21 |
-| Chưa thử | 17/21 |
+| Chạy đúng trên nhánh, chờ phát hành | 1/21 |
+| Chưa thử | 18/21 |
 | App đọc được qua MCP ở bản thử | 3/3 |
 | App đọc được qua MCP ở bản đã phát hành | 1/3 |
 | Chuỗi khách → bán → kế toán → tài chính | 0/1 |
@@ -46,9 +46,9 @@ Chi tiết: [trợ lý AI](AI.md) · [gói](GOI.md).
 | Bài | Kiểu | FE | VR /10 | Chạy | Chạy lại | Làm độc lập | G01–05, G07 | Trạng thái | URL | Việc tiếp |
 |---|---|---:|---:|---|---|---|---|---|---|---|
 | B1.C01 [Khách hàng của tôi được lưu ở đâu?](B1-lam-chu-cong-nghe/C01-khach-hang-luu-o-dau/) | A | 3 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
-| B1.C02 Đơn hàng của tôi được quản ở đâu? | A | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B1.C02 [Đơn hàng của tôi được quản ở đâu?](B1-lam-chu-cong-nghe/C02-don-hang-quan-o-dau/) | A | 3 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
 | B1.C03 Tiền và số liệu của tôi được quản ở đâu? | A | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
-| B1.C04 Dữ liệu từ CRM đến POS và Kế toán liền mạch thế nào? | C | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B1.C04 [Dữ liệu từ CRM đến POS và Kế toán liền mạch thế nào?](B1-lam-chu-cong-nghe/C04-du-lieu-lien-mach/) | C | N/A | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
 | B1.C05 [Tôi có thực sự làm chủ công nghệ và dữ liệu?](B1-lam-chu-cong-nghe/C05-lam-chu-cong-nghe-va-du-lieu/) | B | 2 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
 | B2.C01 [Gom khách hàng về một danh sách của doanh nghiệp](B2-crm/C01-gom-khach-ve-mot-danh-sach/) | B | 2 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
 | B2.C02 [Tiếp cận nhiều khách hơn mà không phải làm từng việc từ đầu](B2-crm/C02-tiep-can-nhieu-khach-hon/) | B | 2 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |
@@ -56,10 +56,10 @@ Chi tiết: [trợ lý AI](AI.md) · [gói](GOI.md).
 | B2.C04 [Chăm đúng khách, đúng lúc để họ quay lại](B2-crm/C04-cham-khach-quay-lai/) | B | 2 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
 | B2.C05 [Đo năng suất CRM và nhìn thấy cơ hội bán hàng](B2-crm/C05-do-nang-suat-crm/) | B | 2 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
 | B3.C01 [Tự bán được đơn hàng đầu tiên](B3-pos/C01-ban-don-dau-tien/) | A | 3 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |
-| B3.C02 Biết hàng nào còn để không bỏ lỡ đơn | A | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
-| B3.C03 Tăng giá trị mỗi đơn và tạo cơ hội khách quay lại | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
-| B3.C04 Không thất thoát tiền khi đổi trả | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
-| B3.C05 Chốt ca để biết hôm nay bán được bao nhiêu | A | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B3.C02 [Biết hàng nào còn để không bỏ lỡ đơn](B3-pos/C02-con-bao-nhieu-hang/) | A | 3 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
+| B3.C03 [Tăng giá trị mỗi đơn và tạo cơ hội khách quay lại](B3-pos/C03-tang-gia-tri-moi-don/) | B | 2 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
+| B3.C04 [Không thất thoát tiền khi đổi trả](B3-pos/C04-khong-that-thoat-khi-doi-tra/) | B | 2 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
+| B3.C05 [Chốt ca để biết hôm nay bán được bao nhiêu](B3-pos/C05-chot-ca/) | A | 3 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
 | B4.C01 Một đơn hàng đi từ quầy tới sổ sách thế nào? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B4.C02 [Bán nhiều nhưng thực sự lãi bao nhiêu?](B4-ke-toan/C02-thuc-su-lai-bao-nhieu/) | B | 2 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |
 | B4.C03 Tiền đang bị lãng phí ở đâu? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |

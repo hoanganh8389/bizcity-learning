@@ -1,0 +1,87 @@
+{
+ "app": null,
+ "phieu": true,
+ "fixture": "Phiếu bản đồ dữ liệu: Open Cake, Open Kiot, Open Kế Toán chạy riêng; số lần và số phút là số ví dụ",
+ "FE": "N/A",
+ "tra_loi": "Khách đi từ Open Cake, thành đơn ở Open Kiot, rồi thành tiền trong sổ ở Open Kế Toán. Ở bản thử, ba phần mềm chưa tự nối với nhau, nên chỗ chuyển giữa hai phần mềm vẫn là chép tay và cần dò lại.",
+ "mo_ta": "Vẽ bản đồ một trang: khách, đơn, kho và tiền đang nằm ở đâu, chỗ nào còn chép tay, tốn bao nhiêu phút mỗi ngày và cách dò lại để khỏi nhầm.",
+ "cot_loi": ["chep-tay", "phut", "ket-qua"],
+ "mo_dau": "Khách nhắn tin hỏi mua, nhân viên chép số điện thoại sang máy bán hàng. Tối đến, chị kế toán lại chép tiền bán vào sổ. Một khách, một đơn, mà gõ đi gõ lại ba lần, gõ sai một số 0 thì cả nhà ngồi tìm.",
+ "claim": "Tôi biết dữ liệu của mình đi đường nào và đang phải nhập lại ở đâu.",
+ "ket_qua": "Bạn có bản đồ một trang với 4 đường đi của dữ liệu, chỉ ra 3 chỗ còn chép tay, chỗ tốn thời gian nhất, và cách dò một đơn từ quầy sang sổ.",
+ "chuan_bi": [
+  "Mở phiếu bằng Excel hoặc Google Trang tính. Bài này làm trên phiếu, không cần mở phần mềm.",
+  "Nhớ ba chỗ: **Open Cake** giữ khách và tin nhắn. **Open Kiot** giữ đơn bán và hàng ở quầy. **Open Kế Toán** giữ chứng từ và sổ tiền.",
+  "Gõ đúng tên phần mềm như trên. Cột **Đi bằng cách nào** chỉ gõ `Chép tay` hoặc `Tự chạy`."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Từ khách hỏi đến đơn hàng",
+   "lam": "Khách nhắn tin nên tên và số điện thoại đang nằm ở Open Cake. Muốn bán thì Open Kiot phải có khách này. Ở dòng **Tên, số điện thoại khách hỏi mua**, gõ `Open Cake`, `Open Kiot`, `Chép tay`.",
+   "anh": "start",
+   "thay": "Cột **Kiểm** báo **Đúng**. **Chỗ này đang chép tay:** người bán đọc số điện thoại bên Open Cake rồi tự gõ vào Open Kiot. Số điện thoại là thứ giúp bạn nhận ra cùng một khách ở hai nơi."
+  },
+  {
+   "tieu_de": "Từ đơn hàng đến kho",
+   "lam": "Bán xong thì kho phải trừ. Đơn và kho ở quầy cùng nằm trong một phần mềm. Dòng **Số hàng đã bán, để trừ kho**, gõ `Open Kiot`, `Open Kiot`, `Tự chạy`.",
+   "anh": "kho",
+   "thay": "Dòng này **Đúng**. **Chỗ này tự chạy:** đơn chốt xong là kho trừ luôn, không ai phải nhập lại. Bạn sẽ tự tay kiểm việc này ở buổi 3."
+  },
+  {
+   "tieu_de": "Từ quầy vào sổ, và về lại chỗ chăm khách",
+   "lam": "Dòng **Tiền bán trong ngày, để ghi sổ**: `Open Kiot`, `Open Kế Toán`, `Chép tay`.\n\nDòng **Khách đã mua gì, để chăm lại**: `Open Kiot`, `Open Cake`, `Chép tay`.",
+   "anh": "so-tien",
+   "thay": "**Số dòng bản đồ đúng** là 4, **Số chỗ còn chép tay** là 3. **Cả hai chỗ vừa điền đều đang chép tay:** bán thêm một đơn ở bản thử Open Kiot, sổ bên Open Kế Toán không tự thay đổi."
+  },
+  {
+   "tieu_de": "Tìm chỗ nhập lại tốn nhất",
+   "lam": "Điền số ví dụ vào phần **Chỗ đang nhập lại**: chép khách `8` lần, `2` phút; chép tiền bán `1` lần, `20` phút; ghi lại đơn đã mua `8` lần, `1` phút.",
+   "anh": "nhap-lai",
+   "thay": "Cộng lại là 44 phút mỗi ngày. **Tốn nhất** không phải việc làm nhiều lần nhất mà là chép tiền bán vào sổ, 20 phút. Nếu chỉ sửa được một chỗ, hãy bắt đầu từ đây."
+  },
+  {
+   "tieu_de": "Dò lại một đơn đã chép",
+   "lam": "Còn chép tay thì phải dò. Phần **Dò lại một đơn**, gõ số đơn `HD-2027-0001` và tiền `300000` vào cả hai cột. Đây là số mẫu; ở cửa hàng thật, cột đầu đọc ở Open Kiot, cột sau đọc ở Open Kế Toán.",
+   "anh": "result",
+   "thay": "Hai dòng báo **Khớp** và **Kết quả** ghi **Bản đồ đã xong**. Giữ nguyên số đơn khi chép sang sổ thì sau này mới lần ngược lại được.",
+   "neu_sai": "Còn báo **Xem lại bản đồ** thì có dòng ở phần trên chưa đúng. Hay gặp nhất là gõ thiếu dấu trong “Open Kế Toán” hoặc “Chép tay”."
+  }
+ ],
+ "expected": [
+  {"id": "dung", "nhan": "Số dòng bản đồ đúng", "value": 4, "unit": "dòng"},
+  {"id": "chep-tay", "nhan": "Số chỗ còn chép tay", "value": 3, "unit": "chỗ"},
+  {"id": "phut", "nhan": "Ví dụ: số phút nhập lại mỗi ngày", "value": 44, "unit": "phút"},
+  {"id": "ton-nhat", "nhan": "Ví dụ: chép tiền bán sang Open Kế Toán", "value": "Tốn nhất"},
+  {"id": "so-don", "nhan": "Dò số đơn", "value": "Khớp"},
+  {"id": "tien-don", "nhan": "Dò tiền của đơn", "value": "Khớp"},
+  {"id": "ket-qua", "nhan": "Kết quả của phiếu", "value": "Bản đồ đã xong"}
+ ],
+ "ca_sai": {
+  "tieu_de": "tưởng tiền bán tự vào sổ",
+  "lam": "Ở dòng **Tiền bán trong ngày, để ghi sổ**, đổi `Chép tay` thành `Tự chạy`.",
+  "anh": "tuong-tu-chay",
+  "thay": "Dòng đó báo **Bản thử chưa tự chạy**. **Số dòng bản đồ đúng** còn 3, **Số chỗ còn chép tay** còn 2, **Kết quả** chuyển thành **Xem lại bản đồ**. Tin nhầm chỗ này thì tiền bán cả ngày không vào sổ mà không ai biết. Gõ lại `Chép tay` để sửa."
+ },
+ "tu_lam": {
+  "de": "Hôm sau, đơn `HD-2027-0002` bán 450.000đ nhưng lúc chép sang sổ lại thành 540.000đ. Điền vào phần **Dò lại một đơn**. Đoán trước phiếu báo gì, chênh bao nhiêu, và bạn sửa ở đâu?\n\nSau đó thay số ví dụ ở phần **Chỗ đang nhập lại** bằng số của cửa hàng bạn. Mỗi ngày bạn mất bao nhiêu phút nhập lại, chỗ nào tốn nhất?",
+  "dap_an": "Phiếu báo **Lệch**, chênh −90.000đ, **Kết quả** ghi **Dò lại đơn bị lệch**. Đơn gốc ở Open Kiot là 450.000đ nên sửa bên sổ, không sửa đơn cho khớp sổ.\n\nSố phút là của riêng cửa hàng bạn. Chưa đo bao giờ thì cứ ước lượng hôm nay, mai bấm giờ thật một lần rồi sửa lại."
+ },
+ "giu_lai": "Bản đồ một trang, ghi ngày lập. Ba chỗ chép tay là danh sách việc để sau này bạn hỏi người làm phần mềm: nối chỗ nào trước, và nối xong thì kiểm ra sao.",
+ "dieu_kien_dat": [
+  "Bốn dòng bản đồ đều báo Đúng.",
+  "Bạn chỉ ra được ba chỗ còn chép tay mà không nhìn phiếu.",
+  "Bạn nói được vì sao phải giữ nguyên số điện thoại và số đơn khi chép.",
+  "Bạn dò được một đơn lệch và biết phải tin số ở đâu."
+ ],
+ "luu_y": [
+  "Số lần và số phút trong bài là số ví dụ, không phải số đo ở một cửa hàng nào.",
+  "Ai chép dữ liệu khách cũng thấy số điện thoại của khách. Chỉ giao cho người thật sự cần làm việc đó."
+ ],
+ "lop_phu": [
+  {"hoi": "Ba phần mềm cùng một bộ, sao chưa tự nối?", "dap": "Chúng dùng chung nền Open Backend, nhưng mỗi phần mềm có dữ liệu riêng và phải cài đường nối thì mới gửi cho nhau. Bản thử của lớp chưa cài đường nối nào."},
+  {"hoi": "Tôi thấy trong Open Kiot có mục Kết nối Kế toán, đó là gì?", "dap": "Đó là chỗ khai đường nối sang Open Kế Toán. Bài này không dùng tới. Khi cửa hàng bạn nối thật, vẫn dò vài đơn đầu tiên bằng đúng cách ở bước 5 trước khi bỏ việc chép tay."},
+  {"hoi": "Chép tay thì sai ở đâu nhiều nhất?", "dap": "Thiếu hoặc thừa số 0, đảo hai chữ số, chép một đơn hai lần và bỏ sót đơn. Dò cả số đơn lẫn số tiền, rồi đếm số đơn hai bên, thì bắt được hầu hết các lỗi này."},
+  {"hoi": "Tôi chỉ dùng một trong ba phần mềm thì bản đồ này còn ích gì?", "dap": "Vẫn dùng được. Thay tên phần mềm bằng chỗ bạn đang ghi thật, như sổ tay, nhóm chat hay bảng tính. Chỗ nào cùng một số mà gõ hai lần là chỗ cần xem lại."}
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}

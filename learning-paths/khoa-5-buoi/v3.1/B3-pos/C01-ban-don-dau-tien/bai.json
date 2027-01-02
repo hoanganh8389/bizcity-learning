@@ -95,7 +95,7 @@
  "ke_thua": {
   "tu": "V3.B3.C01",
   "commit": "3da3de6beec6cabc6a9e7442b571c960e7047784",
-  "ly_do": "Thao tác, kịch bản, đáp án và bản phần mềm không đổi; chỉ viết lại lời dẫn."
+  "ly_do": "Thao tác, kịch bản và đáp án không đổi; viết lại lời dẫn và chạy lại hai lượt trên bản Open Kiot mới."
  },
  "tra_loi": "Mở ca, chọn hàng, nhập số tiền khách đưa rồi bấm Xác nhận. Phần mềm tự tính tiền trả lại và cấp số đơn để bạn mở lại bất cứ lúc nào.",
  "mo_ta": "Tự bán một đơn 300.000đ trên Open Kiot: mở ca, chọn hàng, nhận tiền mặt, trả lại đúng và mở lại đơn để kiểm. Có ảnh từng bước.",

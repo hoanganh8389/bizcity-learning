@@ -15,3 +15,6 @@ Mỗi lỗi gặp khi tự chạy bài một dòng, kể cả lỗi đã sửa. 
 | L31-08 | V3.1.B2.C01 | UI_UX | vừa | Open Cake: logo đầu trang còn ghi tên sản phẩm cũ. | Ghi đúng tên Open Cake. | Lời bài chỉ dùng tên Open Cake. | Còn mở |
 | L31-09 | V3.1.B2.C04 | BUG | vừa | Open Cake: đổi bộ lọc Lần mua cuối sang “Chọn khoảng ngày” còn giữ ngày kết thúc cũ nên danh sách trống. | Đổi kiểu lọc thì xoá ngày cũ. | Bài dặn đổi cả hai ô ngày. | Còn mở |
 | L31-10 | V3.1.B2.C04 | BUG | cao | Open Cake: tin mời soạn tay mà không đánh dấu “Tin chào hàng” không bị chặn với khách đã từ chối (đọc từ mã, chưa gửi thử). | Khách đã từ chối thì hỏi lại trước khi gửi tin không đánh dấu. | Bài nói rõ giới hạn, chỉ lưu nháp. | Còn mở |
+| L31-11 | V3.1.B3.C04 | COPY | vừa | Open Kiot: cuối bill luôn in “Quý khách vui lòng không đổi / trả”, kể cả khi cửa hàng nhận trả hàng. | Cửa hàng tự đặt câu này hoặc bỏ đi. | Bài dạy đổi trả trên màn hình, không dựa vào câu trên bill. | Còn mở |
+| L31-12 | V3.1.B3.C04 | UI_UX | vừa | Open Kiot: sau khi hoàn tiền, màn Ca bán ghi Doanh thu 300.000 còn Tổng quan ghi 150.000. | Hai màn cùng nghĩa, hoặc ghi rõ trước hay sau hoàn. | Bài giải thích vì sao hai số khác nhau. | Còn mở |
+| L31-13 | V3.1.B1.C02 | UI_UX | thấp | Open Kiot: chi tiết đơn không ghi quầy; ô Kỳ thiếu nhãn cho trình đọc màn hình. | Có tên quầy và nhãn. | Bài không dùng hai chỗ này. | Còn mở |

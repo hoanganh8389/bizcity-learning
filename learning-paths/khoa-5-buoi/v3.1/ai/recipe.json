@@ -198,7 +198,7 @@
   {
    "id": "V3.1.B3.C01",
    "che_do": "doc",
-   "prompt": "Trong Open Kiot, quầy QUAY1: tìm giá và số còn bán được của SP-A, rồi đọc đơn tôi vừa bán hôm nay. Cho tôi mã đơn, số lượng, tổng tiền, tiền khách trả và cho biết tồn SP-A có khớp với đơn không, biết trước khi bán có 100 cái.",
+   "prompt": "Trong Open Kiot, quầy Q1: tìm giá và số còn bán được của SP-A, rồi đọc đơn tôi vừa bán hôm nay. Cho tôi mã đơn, số lượng, tổng tiền, tiền khách trả và cho biết tồn SP-A có khớp với đơn không, biết trước khi bán có 100 cái.",
    "cong_cu": [
     "kiot.sale.search_items",
     "kiot.sale.list",
@@ -216,7 +216,7 @@
   {
    "id": "V3.1.B3.C02",
    "che_do": "doc",
-   "prompt": "Trong Open Kiot, quầy QUAY1: liệt kê mặt hàng còn bao nhiêu, mặt hàng nào sắp hết. Đọc đơn vừa bán và giải thích tồn thay đổi vì đơn nào. Không sửa kho.",
+   "prompt": "Trong Open Kiot, quầy Q1: liệt kê mặt hàng còn bao nhiêu, mặt hàng nào sắp hết. Đọc đơn vừa bán và giải thích tồn thay đổi vì đơn nào. Không sửa kho.",
    "cong_cu": [
     "kiot.sale.search_items",
     "kiot.sale.items_now",
@@ -232,7 +232,7 @@
   {
    "id": "V3.1.B3.C03",
    "che_do": "doc",
-   "prompt": "Khách ở quầy QUAY1 đang mua SP-A. Trong Open Kiot, tìm mặt hàng còn bán được để gợi ý mua kèm, so tổng tiền giỏ có và không có món kèm. Không thêm vào giỏ, không hứa lãi nếu không có giá vốn.",
+   "prompt": "Khách ở quầy Q1 đang mua SP-A. Trong Open Kiot, tìm mặt hàng còn bán được để gợi ý mua kèm, so tổng tiền giỏ có và không có món kèm. Không thêm vào giỏ, không hứa lãi nếu không có giá vốn.",
    "cong_cu": [
     "kiot.sale.search_items",
     "kiot.sale.items_now"
@@ -261,7 +261,7 @@
   {
    "id": "V3.1.B3.C05",
    "che_do": "doc",
-   "prompt": "Đọc ca đang mở của quầy QUAY1 trong Open Kiot: đầu ca bao nhiêu, bán bao nhiêu, theo từng hình thức thanh toán, két phải có bao nhiêu. Liệt kê việc tôi cần kiểm trước khi chốt. Không chốt ca.",
+   "prompt": "Đọc ca đang mở của quầy Q1 trong Open Kiot: đầu ca bao nhiêu, bán bao nhiêu, theo từng hình thức thanh toán, két phải có bao nhiêu. Liệt kê việc tôi cần kiểm trước khi chốt. Không chốt ca.",
    "cong_cu": [
     "kiot.ca.current",
     "kiot.sale.list"

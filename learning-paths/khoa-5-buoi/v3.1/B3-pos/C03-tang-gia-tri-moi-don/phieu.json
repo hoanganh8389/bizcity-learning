@@ -1,0 +1,29 @@
+{
+ "title": "Mời thêm một món và giữ cơ hội khách quay lại",
+ "dau": [1, 4, 17],
+ "nhap": ["B2", "C2", "A3", "B3", "C3", "B5", "C5", "B6", "C6", "B7", "C7", "B8", "C8", "B11", "B13", "B15", "B18", "B19", "B20", "B21"],
+ "rows": [
+  ["Khách đang mua", "Món mời thêm", "Câu mời khách (nói một lần, ngắn gọn)"],
+  ["Sản phẩm A", "", ""],
+  ["", "", ""],
+  ["Đơn hàng", "Tiền đơn (đ)", "Khách lấy thêm món? (x)"],
+  ["Đơn 1", "", ""],
+  ["Đơn 2", "", ""],
+  ["Đơn 3", "", ""],
+  ["Đơn 4", "", ""],
+  ["Tổng tiền các đơn (đ)", "=SUM(B5:B8)", ""],
+  ["Số đơn đã ghi vào phiếu", "=IF(B5>0,1,0)+IF(B6>0,1,0)+IF(B7>0,1,0)+IF(B8>0,1,0)", ""],
+  ["Số đơn trên phần mềm", "", ""],
+  ["Trung bình mỗi đơn (đ)", "=IF(B10=0,0,B9/B10)", ""],
+  ["Một đơn khi chưa mời thêm (đ)", "", ""],
+  ["Trung bình tăng thêm (đ)", "=B12-B13", ""],
+  ["Giá mua vào của món mời thêm (đ)", "", ""],
+  ["Kết quả các đơn", "=IF(C2=0,\"Viết câu mời khách\",IF(B10=0,\"Ghi tiền từng đơn\",IF(B10<>B11,\"Số đơn chưa khớp phần mềm\",IF(B15=0,\"Ghi giá mua vào, chưa biết thì ghi: chưa biết\",IF(B14<=0,\"Đơn trung bình chưa tăng\",IF(B15=\"chưa biết\",\"Đơn trung bình tăng, chưa biết lãi\",\"Đơn trung bình tăng, tính tiếp được lãi\"))))))", ""],
+  ["Cơ hội khách quay lại", "Điền vào đây, ghi ngắn gọn", ""],
+  ["Tên khách trên phần mềm", "", ""],
+  ["Khách đã mua gì, hết bao nhiêu", "", ""],
+  ["Khách đồng ý cho shop nhắn về việc gì", "", ""],
+  ["Việc sẽ làm và ngày làm", "", ""],
+  ["Kết quả phần khách", "=IF(B18=0,\"Ghi tên khách\",IF(B19=0,\"Ghi khách đã mua gì\",IF(B20=0,\"Chưa hỏi khách thì đừng nhắn\",IF(B21=0,\"Ghi việc sẽ làm\",\"Đủ để chăm lại khách\"))))", ""]
+ ]
+}
