@@ -27,7 +27,7 @@ Bạn có phiếu 7 dòng: 4 thứ đã kiểm là của mình, 1 thứ người
 
 Ở cột biểu tượng bên trái, bấm **Cài đặt** (bánh răng), kéo xuống, bấm **Nhân viên & quyền**.
 
-![Màn Nhân viên có một người mang vai Chủ](evidence/20270102T133753Z-chinh/01-start.png)
+![Màn Nhân viên có một người mang vai Chủ](evidence/20270102T141125Z-chinh/01-start.png)
 
 **Bạn sẽ thấy:** Có **1 người** mang vai **Chủ**. Trong bài, coi người đó là chị Mai. Shop thật mà thấy tên lạ ở vai này thì phải hỏi ngay.
 
@@ -35,7 +35,7 @@ Bạn có phiếu 7 dòng: 4 thứ đã kiểm là của mình, 1 thứ người
 
 Bấm **Danh bạ** (tấm thẻ), đọc số liên hệ. Nhìn góc dưới bên phải màn hình, rồi thử tìm một nút để tải danh sách khách về máy.
 
-![Danh bạ có 2 khách, góc dưới bên phải ghi phiên bản Open Backend](evidence/20270102T133753Z-chinh/02-danh-ba.png)
+![Danh bạ có 2 khách, góc dưới bên phải ghi phiên bản Open Backend](evidence/20270102T141125Z-chinh/02-danh-ba.png)
 
 **Bạn sẽ thấy:** Có **2 liên hệ**, góc dưới ghi **Open Backend phiên bản** kèm con số. Màn này chưa có nút xuất hay sao lưu, nên bản sao phải hỏi người giữ máy chủ.
 
@@ -47,9 +47,9 @@ Mở phiếu. Ô **Chủ doanh nghiệp là ai?** gõ `Chị Mai`. Điền bốn
 - **Tài khoản chủ trong phần mềm**: `Chị Mai` · `Chị Mai` · `Màn Nhân viên, vai Chủ` · `Đã kiểm`
 - **Dữ liệu khách**: `Chị Mai` · `Chị Mai và anh Nam` · `Danh bạ có 2 khách` · `Đã kiểm`
 
-![Phiếu ghi ba thứ bạn vừa tự thấy: bản cài, tài khoản chủ và dữ liệu khách](evidence/20270102T133753Z-chinh/03-tu-kiem.png)
+![Phiếu ghi ba thứ bạn vừa tự thấy: bản cài, tài khoản chủ và dữ liệu khách](evidence/20270102T141125Z-chinh/03-tu-kiem.png)
 
-**Bạn sẽ thấy:** Ba dòng báo **Của mình, đã kiểm**.
+**Bạn sẽ thấy:** Ba dòng vừa điền báo **Của mình, đã kiểm**. Bốn dòng kia còn báo **Thiếu tên người** vì bạn chưa ghi tới.
 
 ### 4. Ghi tên miền và máy chủ
 
@@ -58,7 +58,7 @@ Theo hồ sơ giả ở phần chuẩn bị:
 - **Tên miền**: `Anh Thành làm web` · `Anh Thành làm web` · `Trang quản lý tên miền` · `Đã kiểm`
 - **Máy chủ**: `Chị Mai` · `Anh Nam giữ máy` · `Hóa đơn thuê máy` · `Đã kiểm`
 
-![Tên miền đứng tên người làm web nên phiếu báo Người khác đứng tên](evidence/20270102T133753Z-chinh/04-ten-mien.png)
+![Tên miền đứng tên người làm web nên phiếu báo Người khác đứng tên](evidence/20270102T141125Z-chinh/04-ten-mien.png)
 
 **Bạn sẽ thấy:** Máy chủ là của mình. Tên miền báo **Người khác đứng tên**: bạn đã kiểm rồi, và kết quả là nó chưa phải của bạn.
 
@@ -69,7 +69,7 @@ Bạn chưa thấy tệp sao lưu nào, nên hai dòng cuối để trống cộ
 - **Bản sao lưu**: `Chị Mai` · `Anh Nam giữ máy` · để trống · `Chờ` · `Anh Nam, 09/01`
 - **Lần thử lấy lại từ bản sao lưu**: gõ giống dòng trên
 
-![Phiếu đủ 7 dòng: 4 thứ của mình, 1 thứ người khác đứng tên, 2 việc còn chờ](evidence/20270102T133753Z-chinh/05-result.png)
+![Phiếu đủ 7 dòng: 4 thứ của mình, 1 thứ người khác đứng tên, 2 việc còn chờ](evidence/20270102T141125Z-chinh/05-result.png)
 
 **Bạn sẽ thấy:** **4** thứ của mình, **1** thứ người khác đứng tên, **2** việc còn chờ. Kết quả ghi **Có tài sản đứng tên người khác**. Việc đầu tiên là nói chuyện với anh Thành về tên miền.
 
@@ -89,9 +89,9 @@ Bạn chưa thấy tệp sao lưu nào, nên hai dòng cuối để trống cộ
 
 Anh Nam nhắn: “Chị yên tâm, máy sao lưu hằng ngày mà.” Ở dòng **Bản sao lưu**, đổi `Chờ` thành `Đã kiểm`, xóa ô ngày hẹn, vẫn để trống ô bằng chứng.
 
-![Ghi Đã kiểm cho bản sao lưu khi chưa thấy tệp, phiếu báo Chưa có bằng chứng](evidence/20270102T133753Z-chinh/06-nghe-noi.png)
+![Ghi Đã kiểm cho bản sao lưu khi chưa thấy tệp, phiếu báo Chưa có bằng chứng](evidence/20270102T141125Z-chinh/06-nghe-noi.png)
 
-**Điều đúng phải xảy ra:** Phiếu báo **Chưa có bằng chứng** và **Còn dòng phải điền**. Lời nói không lấy lại được dữ liệu. Chỉ ghi **Đã kiểm** khi chính bạn thấy tệp sao lưu và ngày của nó. Trả lại chữ `Chờ` và `Anh Nam, 09/01`.
+**Điều đúng phải xảy ra:** Dòng đó báo **Chưa có bằng chứng**. **Còn chờ kiểm** tụt từ 2 xuống 1, và kết quả đổi thành **Còn dòng phải điền**. Lời nói không lấy lại được dữ liệu. Chỉ ghi **Đã kiểm** khi chính bạn thấy tệp sao lưu và ngày của nó. Trả lại chữ `Chờ` và `Anh Nam, 09/01`.
 
 ## Đến lượt bạn (7 phút)
 

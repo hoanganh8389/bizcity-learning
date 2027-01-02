@@ -1,7 +1,7 @@
 {
-  "run_id": "20270102T133834Z-lam-lai",
+  "run_id": "20270102T141125Z-chinh",
   "chapter_id": "V3.1.B1.C05",
-  "kind": "lam-lai",
+  "kind": "chinh",
   "curriculum_version": "V3.1",
   "mode": "HYBRID_LAB",
   "app": {
@@ -11,8 +11,8 @@
   },
   "fixture": "Shop Hoa Mai: 2 khách mẫu có sẵn; tên miền hoamai.example, máy chủ may-chu-1.example và tên người là giả",
   "phieu_sha": "aa251a715608d746436f81589a33d9319534e1d4ee9bd8b8cd21ebbbb72f99dc",
-  "kich_ban_sha": "5809e51561a5969b73d02b7c8ad29ac8214cd39227f4263b5e0ad46371c0500a",
-  "started_at": "2027-01-02T13:38:34.330Z",
+  "kich_ban_sha": "09420589b4ac575c7baaf580d499dc0970c4cec82c1e55db06cbc66da2842247",
+  "started_at": "2027-01-02T14:11:25.743Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "viewport": "1440x900",
   "expected": [
@@ -97,7 +97,63 @@
   ],
   "shots": [
     {
-      "id": "20270102T133834Z-lam-lai/05-result.png",
+      "id": "20270102T141125Z-chinh/01-start.png",
+      "step": 1,
+      "file": "01-start.png",
+      "sha256": "d1e9f770d4c286ae912fd11976686fba0fd5ac5a38373b34b96fd0c35567696f",
+      "raw_sha256": "5e791c6fa0489d892dabf411a56764146518232f7d324547e4fb0baf2a14dc7e",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/staff",
+      "at": "2027-01-02T14:11:40.128Z",
+      "alt": "Màn Nhân viên có một người mang vai Chủ"
+    },
+    {
+      "id": "20270102T141125Z-chinh/02-danh-ba.png",
+      "step": 2,
+      "file": "02-danh-ba.png",
+      "sha256": "50638e304ddf383e3250c23b9895b9c4a92778213267968d1fcca6a71a334cb2",
+      "raw_sha256": "06bff976599f8b4cc60c26bbe87b507932f80b7885111e076cafd08cf3badb0b",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "#/contacts",
+      "at": "2027-01-02T14:11:42.270Z",
+      "alt": "Danh bạ có 2 khách, góc dưới bên phải ghi phiên bản Open Backend"
+    },
+    {
+      "id": "20270102T141125Z-chinh/03-tu-kiem.png",
+      "step": 3,
+      "file": "03-tu-kiem.png",
+      "sha256": "738ea6c3c3d669d7eab9299e314d882dea03e61f6a7069b79813784f5852c092",
+      "raw_sha256": "9b539e8baa6b704f4523b75a9001bf496a149db5623118f57ebc5c3d6339f065",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:11:46.249Z",
+      "alt": "Phiếu ghi ba thứ bạn vừa tự thấy: bản cài, tài khoản chủ và dữ liệu khách"
+    },
+    {
+      "id": "20270102T141125Z-chinh/04-ten-mien.png",
+      "step": 4,
+      "file": "04-ten-mien.png",
+      "sha256": "ba1c699388cb02a53b0422d0d8f88f16e8420393883d0489226c2ac9175d43fe",
+      "raw_sha256": "b026c0659cf75fd8157ec22583d8f51e52695438cb5e79cd442d9879ac2bdd95",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T14:11:48.670Z",
+      "alt": "Tên miền đứng tên người làm web nên phiếu báo Người khác đứng tên"
+    },
+    {
+      "id": "20270102T141125Z-chinh/05-result.png",
       "step": 5,
       "file": "05-result.png",
       "sha256": "02fc1ab5d311b81501670c667d035ececc90b854d5982c96d64deb219d834850",
@@ -107,21 +163,21 @@
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:38:55.899Z",
+      "at": "2027-01-02T14:11:51.345Z",
       "alt": "Phiếu đủ 7 dòng: 4 thứ của mình, 1 thứ người khác đứng tên, 2 việc còn chờ"
     },
     {
-      "id": "20270102T133834Z-lam-lai/06-nghe-noi.png",
+      "id": "20270102T141125Z-chinh/06-nghe-noi.png",
       "step": "ca-sai",
       "file": "06-nghe-noi.png",
-      "sha256": "8e8a39e15ca5d993b91f85bfaddab9588a5261fb006af219052d8ca89777bd2d",
+      "sha256": "e3f3d1942ce7396374658766aa724a186b745d35aeeb1c87628a352dbb0b4461",
       "raw_sha256": "9c8da3149f0a737f4fbac8ef47f316f06d850b03d06bc9d174025bc49b5bcd96",
       "phien": "ca sai",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:39:07.199Z",
+      "at": "2027-01-02T14:12:06.437Z",
       "alt": "Ghi Đã kiểm cho bản sao lưu khi chưa thấy tệp, phiếu báo Chưa có bằng chứng"
     }
   ],
@@ -129,7 +185,7 @@
     {
       "mo_ta": "Nghe nói có sao lưu rồi ghi Đã kiểm",
       "dat": true,
-      "thay": "Chưa có bằng chứng; Còn dòng phải điền"
+      "thay": "Chưa có bằng chứng; còn chờ 1; Còn dòng phải điền"
     },
     {
       "mo_ta": "Để Chờ mà không hẹn ngày hỏi",
@@ -143,6 +199,6 @@
   },
   "ghi_chu": [],
   "result": "PASS",
-  "ended_at": "2027-01-02T13:39:07.667Z",
-  "elapsed_sec": 33
+  "ended_at": "2027-01-02T14:12:06.989Z",
+  "elapsed_sec": 41
 }
