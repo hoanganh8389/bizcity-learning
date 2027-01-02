@@ -7,7 +7,7 @@ Chỉ đếm bài có URL mở được không cần đăng nhập, đủ ảnh,
 
 | Chỉ số | Kết quả |
 |---|---:|
-| Chạy đúng và chạy lại đúng từ dữ liệu gốc | 2/26 |
+| Chạy đúng và chạy lại đúng từ dữ liệu gốc | 4/26 |
 | Phiên AI độc lập làm theo trang và đạt | 1/26 |
 | Trang đủ điều kiện công khai | 1/26 |
 | **Trang công khai đã kiểm URL** | **0/26** |
@@ -45,12 +45,12 @@ Chỉ đếm bài có URL mở được không cần đăng nhập, đủ ảnh,
 | B3.C04 Không thất thoát tiền khi đổi trả | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B3.C05 Chốt ca để biết hôm nay bán được bao nhiêu | A | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B4.C01 Một đơn hàng đi từ quầy tới sổ sách thế nào? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
-| B4.C02 Bán nhiều nhưng thực sự lãi bao nhiêu? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B4.C02 [Bán nhiều nhưng thực sự lãi bao nhiêu?](B4-ke-toan/C02-thuc-su-lai-bao-nhieu/) | B | 2 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
 | B4.C03 Tiền đang bị lãng phí ở đâu? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B4.C04 Bớt nhập lại và đối chiếu thủ công mỗi ngày | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B4.C05 Mỗi ngày kiểm một lần, không đợi cuối tháng | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B5.C01 Làm sao để doanh nghiệp có hồ sơ tài chính đáng tin? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
-| B5.C02 Dòng tiền và vốn của tôi đang nằm ở đâu? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B5.C02 [Dòng tiền và vốn của tôi đang nằm ở đâu?](B5-tai-chinh/C02-dong-tien-va-von-o-dau/) | B | 2 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
 | B5.C03 Thu hồi tiền của mình trước khi tìm vốn mới | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B5.C04 Làm thế nào để cùng số vốn quay vòng hiệu quả hơn? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B5.C05 Tôi có những cách huy động vốn nào? | C | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |

@@ -15,10 +15,10 @@ Bạn có một phiếu gồm hai phần: bảng tiền vào, tiền ra của th
 
 ## Chuẩn bị
 
-- Mở bản thử Open Kế Toán và đăng nhập như ở bài [Tiền và số liệu của tôi được quản ở đâu?](../../B1-lam-chu-cong-nghe/C03-tien-va-so-lieu-o-dau/README.md).
+- Mở bản thử Open Kế Toán, đăng nhập bằng tài khoản lớp học mà người phụ trách lớp đưa cho bạn.
 - Bấm nút vàng **Chọn chi nhánh** ở trên cùng, chọn **An Việt - Cửa hàng 1**. Nút đổi thành **AV01** là đúng.
 - Mở phiếu bằng Excel hoặc Google Trang tính, để sẵn bên cạnh. Số từ phần mềm sang phiếu là bạn tự gõ tay.
-- Học ngay sau bài [Bán nhiều nhưng thực sự lãi bao nhiêu?](../../B4-ke-toan/C02-thuc-su-lai-bao-nhieu/README.md) thì nhắc người phụ trách máy gỡ ba khoản chi mẫu của bài đó ra trước.
+- Học ngay sau bài [Bán nhiều nhưng thực sự lãi bao nhiêu?](../../B4-ke-toan/C02-thuc-su-lai-bao-nhieu/README.md) thì nhắc người phụ trách lớp gỡ ba khoản chi mẫu của bài đó ra trước.
 - Chưa có bản thử? Nhờ người phụ trách máy làm theo [trang dựng bản thử](../../../v3/CHUAN-BI.md).
 - Tải phiếu: [phieu.xlsx](phieu.xlsx). Ô vàng để điền, ô xanh tự tính.
 
@@ -130,6 +130,6 @@ Phiếu dòng tiền và bản đồ vốn đã điền. Hai bài sau dùng lạ
 
 ---
 
-[← Bài trước: Làm sao để doanh nghiệp có hồ sơ tài chính đáng tin?](../../B5-tai-chinh/C01-ho-so-tai-chinh-dang-tin/README.md) · [Mục lục](../../README.md) · [Bài sau →: Thu hồi tiền của mình trước khi tìm vốn mới](../../B5-tai-chinh/C03-thu-hoi-tien-cua-minh/README.md)
+[Mục lục](../../README.md)
 
 <sub>V3.1.B5.C02 · chạy trên Open Kế Toán bản [7e652a00](https://github.com/hoanganh8389/open-ketoan/tree/7e652a00b6f3dcfb62a0f467922971ec601f045c) · cập nhật 2027-01-02 · dữ liệu mẫu, không phải khách thật</sub>

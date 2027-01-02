@@ -14,8 +14,8 @@
   "loi-nhuan"
  ],
  "chuan_bi": [
-  "Mở bản thử Open Kế Toán và đăng nhập như ở bài [Tiền và số liệu của tôi được quản ở đâu?](../../B1-lam-chu-cong-nghe/C03-tien-va-so-lieu-o-dau/README.md).",
-  "Bài này cần thêm ba khoản chi mẫu. Nhờ người phụ trách máy nạp trước giờ học bằng tệp [chuan-bi.mjs](chuan-bi.mjs), học xong thì gỡ ra vì các bài buổi 5 không dùng ba khoản đó.",
+  "Mở bản thử Open Kế Toán, đăng nhập bằng tài khoản lớp học mà người phụ trách lớp đưa cho bạn.",
+  "Bài này dùng ba khoản chi mẫu do người phụ trách lớp nạp sẵn. Chưa thấy ở bước 2 thì báo người đó.",
   "Bấm nút vàng **Chọn chi nhánh** ở trên cùng, chọn **An Việt - Cửa hàng 1**. Nút đổi thành **AV01** là đúng.",
   "Mở phiếu bằng Excel hoặc Google Trang tính, để sẵn bên cạnh. Số từ phần mềm sang phiếu là bạn tự gõ tay."
  ],
@@ -32,7 +32,7 @@
    "lam": "Bấm **Báo cáo**, gõ `chi phí`, bấm **Chi tiết chi phí theo khoản mục, đơn vị**. Kiểm hai ô ngày vẫn là `01/01/2027` và `31/01/2027`, rồi bấm **Tìm kiếm**.",
    "anh": "khoan-chi",
    "thay": "Ba dòng ở cột **Phát sinh Nợ**: **Trả tiền thuê cửa hàng** 1.200.000, **Trả tiền điện nước** 300.000, **Trả tiền giao hàng** 500.000. Dòng **Tổng cộng** là 2.000.000.",
-   "neu_sai": "Bảng không có dòng nào thì ba khoản chi mẫu chưa được nạp. Nhờ người phụ trách máy."
+   "neu_sai": "Bảng không có dòng nào thì ba khoản chi mẫu chưa được nạp. Báo người phụ trách lớp."
   },
   {
    "tieu_de": "Trừ từng khoản trên phiếu",

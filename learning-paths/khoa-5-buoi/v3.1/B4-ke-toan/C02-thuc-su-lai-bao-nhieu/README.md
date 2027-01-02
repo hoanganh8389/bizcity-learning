@@ -15,8 +15,8 @@ Bạn có phiếu tính lãi của tháng 01/2027: bán 9.000.000đ, lãi gộp 
 
 ## Chuẩn bị
 
-- Mở bản thử Open Kế Toán và đăng nhập như ở bài [Tiền và số liệu của tôi được quản ở đâu?](../../B1-lam-chu-cong-nghe/C03-tien-va-so-lieu-o-dau/README.md).
-- Bài này cần thêm ba khoản chi mẫu. Nhờ người phụ trách máy nạp trước giờ học bằng tệp [chuan-bi.mjs](chuan-bi.mjs), học xong thì gỡ ra vì các bài buổi 5 không dùng ba khoản đó.
+- Mở bản thử Open Kế Toán, đăng nhập bằng tài khoản lớp học mà người phụ trách lớp đưa cho bạn.
+- Bài này dùng ba khoản chi mẫu do người phụ trách lớp nạp sẵn. Chưa thấy ở bước 2 thì báo người đó.
 - Bấm nút vàng **Chọn chi nhánh** ở trên cùng, chọn **An Việt - Cửa hàng 1**. Nút đổi thành **AV01** là đúng.
 - Mở phiếu bằng Excel hoặc Google Trang tính, để sẵn bên cạnh. Số từ phần mềm sang phiếu là bạn tự gõ tay.
 - Chưa có bản thử? Nhờ người phụ trách máy làm theo [trang dựng bản thử](../../../v3/CHUAN-BI.md).
@@ -42,7 +42,7 @@ Bấm **Báo cáo**, gõ `chi phí`, bấm **Chi tiết chi phí theo khoản m�
 
 **Bạn sẽ thấy:** Ba dòng ở cột **Phát sinh Nợ**: **Trả tiền thuê cửa hàng** 1.200.000, **Trả tiền điện nước** 300.000, **Trả tiền giao hàng** 500.000. Dòng **Tổng cộng** là 2.000.000.
 
-**Nếu chưa đúng:** Bảng không có dòng nào thì ba khoản chi mẫu chưa được nạp. Nhờ người phụ trách máy.
+**Nếu chưa đúng:** Bảng không có dòng nào thì ba khoản chi mẫu chưa được nạp. Báo người phụ trách lớp.
 
 ### 3. Trừ từng khoản trên phiếu
 
@@ -126,6 +126,6 @@ Phiếu tính lãi đã điền, ghi rõ tháng 01/2027. Cuối mỗi tháng, ch
 
 ---
 
-[← Bài trước: Một đơn hàng đi từ quầy tới sổ sách thế nào?](../../B4-ke-toan/C01-don-hang-tu-quay-toi-so/README.md) · [Mục lục](../../README.md) · [Bài sau →: Tiền đang bị lãng phí ở đâu?](../../B4-ke-toan/C03-tien-lang-phi-o-dau/README.md)
+[Mục lục](../../README.md)
 
 <sub>V3.1.B4.C02 · chạy trên Open Kế Toán bản [7e652a00](https://github.com/hoanganh8389/open-ketoan/tree/7e652a00b6f3dcfb62a0f467922971ec601f045c) · cập nhật 2027-01-02 · dữ liệu mẫu, không phải khách thật</sub>
