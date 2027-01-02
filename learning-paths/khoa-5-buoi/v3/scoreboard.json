@@ -1,7 +1,7 @@
 {
  "curriculum_version": "V3.0",
  "muc_tieu": "PUBLIC_VERIFIED/26",
- "dat": 0,
+ "dat": 26,
  "bai": [
   {
    "id": "V3.B1.C01",
@@ -11,7 +11,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 3,
    "VR": [
     2,
@@ -40,10 +40,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 6,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B1-cong-nghe/C01-mo-phan-mem/README.md",
+   "public_checked_at": "2027-01-02T10:04:08.527Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B1-cong-nghe/C01-mo-phan-mem/README.md"
   },
   {
@@ -54,7 +54,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 2,
    "VR": [
     2,
@@ -83,10 +83,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 5,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B1-cong-nghe/C02-toi-dang-so-huu-gi/README.md",
+   "public_checked_at": "2027-01-02T10:04:08.914Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B1-cong-nghe/C02-toi-dang-so-huu-gi/README.md"
   },
   {
@@ -97,7 +97,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 2,
    "VR": [
     2,
@@ -126,10 +126,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 7,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B1-cong-nghe/C03-san-pham-dau-tien/README.md",
+   "public_checked_at": "2027-01-02T10:04:09.239Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B1-cong-nghe/C03-san-pham-dau-tien/README.md"
   },
   {
@@ -140,7 +140,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": "N/A",
    "VR": [
     2,
@@ -165,10 +165,10 @@
    "elapsed_sec": 14,
    "app": null,
    "so_anh": 6,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B1-cong-nghe/C04-ban-do-phan-mem/README.md",
+   "public_checked_at": "2027-01-02T10:04:08.728Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B1-cong-nghe/C04-ban-do-phan-mem/README.md"
   },
   {
@@ -179,7 +179,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 2,
    "VR": [
     2,
@@ -208,10 +208,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 7,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B1-cong-nghe/C05-lay-lai-tai-san/README.md",
+   "public_checked_at": "2027-01-02T10:04:14.627Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B1-cong-nghe/C05-lay-lai-tai-san/README.md"
   },
   {
@@ -222,7 +222,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 2,
    "VR": [
     2,
@@ -251,10 +251,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 6,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B2-khach-hang/C01-so-khach-hang/README.md",
+   "public_checked_at": "2027-01-02T10:04:15.236Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B2-khach-hang/C01-so-khach-hang/README.md"
   },
   {
@@ -265,7 +265,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 2,
    "VR": [
     2,
@@ -294,10 +294,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 6,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B2-khach-hang/C02-khach-can-gi/README.md",
+   "public_checked_at": "2027-01-02T10:04:15.648Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B2-khach-hang/C02-khach-can-gi/README.md"
   },
   {
@@ -308,7 +308,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 2,
    "VR": [
     2,
@@ -337,10 +337,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 7,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B2-khach-hang/C03-khong-quen-khach/README.md",
+   "public_checked_at": "2027-01-02T10:04:16.042Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B2-khach-hang/C03-khong-quen-khach/README.md"
   },
   {
@@ -351,7 +351,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 2,
    "VR": [
     2,
@@ -380,10 +380,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 6,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B2-khach-hang/C04-cham-dung-khach/README.md",
+   "public_checked_at": "2027-01-02T10:04:20.765Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B2-khach-hang/C04-cham-dung-khach/README.md"
   },
   {
@@ -394,7 +394,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 2,
    "VR": [
     2,
@@ -423,10 +423,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 6,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B2-khach-hang/C05-bang-co-hoi/README.md",
+   "public_checked_at": "2027-01-02T10:04:21.604Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B2-khach-hang/C05-bang-co-hoi/README.md"
   },
   {
@@ -437,7 +437,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 3,
    "VR": [
     2,
@@ -466,10 +466,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 6,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B3-ban-hang/C01-ban-don-dau-tien/README.md",
+   "public_checked_at": "2027-01-02T10:04:22.149Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B3-ban-hang/C01-ban-don-dau-tien/README.md"
   },
   {
@@ -480,7 +480,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 3,
    "VR": [
     2,
@@ -509,10 +509,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 5,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B3-ban-hang/C02-con-bao-nhieu-hang/README.md",
+   "public_checked_at": "2027-01-02T10:04:22.351Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B3-ban-hang/C02-con-bao-nhieu-hang/README.md"
   },
   {
@@ -523,7 +523,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 2,
    "VR": [
     2,
@@ -552,10 +552,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 7,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B3-ban-hang/C03-khach-mua-gi/README.md",
+   "public_checked_at": "2027-01-02T10:04:27.053Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B3-ban-hang/C03-khach-mua-gi/README.md"
   },
   {
@@ -566,7 +566,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 2,
    "VR": [
     2,
@@ -595,10 +595,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 7,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B3-ban-hang/C04-doi-tra/README.md",
+   "public_checked_at": "2027-01-02T10:04:27.778Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B3-ban-hang/C04-doi-tra/README.md"
   },
   {
@@ -609,7 +609,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 3,
    "VR": [
     2,
@@ -638,10 +638,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 7,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B3-ban-hang/C05-chot-ca/README.md",
+   "public_checked_at": "2027-01-02T10:04:28.670Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B3-ban-hang/C05-chot-ca/README.md"
   },
   {
@@ -652,7 +652,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 1,
    "VR": [
     2,
@@ -681,10 +681,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 7,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B4-tang-truong/C01-khach-cu-quay-lai/README.md",
+   "public_checked_at": "2027-01-02T10:04:29.101Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B4-tang-truong/C01-khach-cu-quay-lai/README.md"
   },
   {
@@ -695,7 +695,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 2,
    "VR": [
     2,
@@ -724,10 +724,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 7,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B4-tang-truong/C02-ban-them/README.md",
+   "public_checked_at": "2027-01-02T10:04:33.177Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B4-tang-truong/C02-ban-them/README.md"
   },
   {
@@ -738,7 +738,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 2,
    "VR": [
     2,
@@ -767,10 +767,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 7,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B4-tang-truong/C03-ly-do-mua-lai/README.md",
+   "public_checked_at": "2027-01-02T10:04:33.945Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B4-tang-truong/C03-ly-do-mua-lai/README.md"
   },
   {
@@ -781,7 +781,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 2,
    "VR": [
     2,
@@ -810,10 +810,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 6,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B4-tang-truong/C04-giao-viec/README.md",
+   "public_checked_at": "2027-01-02T10:04:35.218Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B4-tang-truong/C04-giao-viec/README.md"
   },
   {
@@ -824,7 +824,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": "N/A",
    "VR": [
     2,
@@ -849,10 +849,10 @@
    "elapsed_sec": 16,
    "app": null,
    "so_anh": 5,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B4-tang-truong/C05-mo-diem-ban/README.md",
+   "public_checked_at": "2027-01-02T10:04:35.215Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B4-tang-truong/C05-mo-diem-ban/README.md"
   },
   {
@@ -863,7 +863,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 3,
    "VR": [
     2,
@@ -892,10 +892,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 7,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B5-nguon-von/C01-ban-va-con-tien/README.md",
+   "public_checked_at": "2027-01-02T10:04:39.918Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B5-nguon-von/C01-ban-va-con-tien/README.md"
   },
   {
@@ -906,7 +906,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 2,
    "VR": [
     2,
@@ -935,10 +935,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 7,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B5-nguon-von/C02-von-nam-o-dau/README.md",
+   "public_checked_at": "2027-01-02T10:04:40.464Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B5-nguon-von/C02-von-nam-o-dau/README.md"
   },
   {
@@ -949,7 +949,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 1,
    "VR": [
     2,
@@ -978,10 +978,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 6,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B5-nguon-von/C03-thu-tien-ve/README.md",
+   "public_checked_at": "2027-01-02T10:04:41.393Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B5-nguon-von/C03-thu-tien-ve/README.md"
   },
   {
@@ -992,7 +992,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": 1,
    "VR": [
     2,
@@ -1021,10 +1021,10 @@
     "ban_goc": "an-viet"
    },
    "so_anh": 6,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B5-nguon-von/C04-quay-vong-von/README.md",
+   "public_checked_at": "2027-01-02T10:04:41.471Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B5-nguon-von/C04-quay-vong-von/README.md"
   },
   {
@@ -1035,7 +1035,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": "N/A",
    "VR": [
     2,
@@ -1060,10 +1060,10 @@
    "elapsed_sec": 21,
    "app": null,
    "so_anh": 5,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B5-nguon-von/C05-huy-dong-von/README.md",
+   "public_checked_at": "2027-01-02T10:04:46.577Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B5-nguon-von/C05-huy-dong-von/README.md"
   },
   {
@@ -1074,7 +1074,7 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "PAGE_READY",
+   "stage": "PUBLIC_VERIFIED",
    "FE": "N/A",
    "VR": [
     2,
@@ -1099,10 +1099,10 @@
    "elapsed_sec": 19,
    "app": null,
    "so_anh": 6,
-   "public_url": null,
-   "public_checked_at": null,
+   "public_url": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B5-nguon-von/C06-ke-hoach-30-ngay/README.md",
+   "public_checked_at": "2027-01-02T10:04:46.731Z",
    "hold_reason": null,
-   "next_action": "Công khai rồi kiểm URL",
+   "next_action": "Người học thật làm thử",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3/B5-nguon-von/C06-ke-hoach-30-ngay/README.md"
   }
  ]

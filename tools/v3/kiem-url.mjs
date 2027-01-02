@@ -18,11 +18,10 @@ async function kiem(b) {
     const c = await br.newContext({ viewport, locale: 'vi-VN' }), p = await c.newPage();
     try {
       const r = await p.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 }); if (r.status() !== 200) { loi.push(`${ten}: HTTP ${r.status()}`); continue; }
-      const A = p.locator('article'); await A.first().waitFor({ timeout: 20000 });
+      const A = p.locator('article'); await A.first().waitFor({ timeout: 20000 }); await p.waitForLoadState('networkidle', { timeout: 15000 }).catch(() => {});
       if ((await A.locator('h1').first().innerText()).trim() !== b.title) loi.push(`${ten}: sai tiêu đề`);
       const im = A.locator('img'), n = await im.count(); if (n < 4) loi.push(`${ten}: chỉ có ${n} ảnh`);
-      for (let i = 0; i < n; i++) await im.nth(i).scrollIntoViewIfNeeded();
-      const hong = await p.waitForFunction(() => [...document.querySelectorAll('article img')].every((x) => x.complete && x.naturalWidth > 0), null, { timeout: 20000 }).then(() => 0, () => 1); if (hong) loi.push(`${ten}: có ảnh không tải được`);
+      const hong = await p.waitForFunction(() => { const x = [...document.querySelectorAll('article img')], c = x.find((i) => !(i.complete && i.naturalWidth > 0)); c?.scrollIntoView(); return x.length > 0 && !c; }, null, { timeout: 45000, polling: 250 }).then(() => 0, () => 1); if (hong) loi.push(`${ten}: có ảnh không tải được`);
       if (await A.first().evaluate((e) => e.scrollWidth > e.clientWidth + 4)) loi.push(`${ten}: tràn ngang`);
       if (anhDir) await p.screenshot({ path: join(anhDir, `${b.id}-${ten}.png`) });
     } catch (e) { loi.push(`${ten}: ${e.message.split('\n')[0]}`); } finally { await c.close(); }
