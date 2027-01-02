@@ -1,0 +1,30 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T14:41:56.923Z",
+  "ket_qua": {
+    "khach_trong_danh_ba": 2,
+    "noi_lien_he": 2,
+    "lan_trao_doi": 3,
+    "tim_huong": 1,
+    "co_o_trinh_duyet_khac": "M",
+    "sai_loc_tu_choi": "Không có liên hệ khớp bộ lọc",
+    "bo_loc_tro_lai": 2,
+    "tu_lam": {
+      "kenh": "Zalo cá nhân",
+      "lan_trao_doi": 3,
+      "nhu_cau": "Mua sỉ 20 bộ, đang chờ bảng giá",
+      "con_o_trinh_duyet_khac": true
+    },
+    "trinh_duyet_thu_hai": "phiên Chromium mới, sạch cookie; không phải Edge"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [],
+  "gop_y": [
+    "Góc trên bên trái phần mềm ghi “Open CRM”, trang chỉ gọi “Open Cake”: nên nói trước một câu.",
+    "Lưu cỡ xong, Dòng thời gian thêm một dòng “Ghi chú”, thành 4 dòng; bảng Kiểm vẫn ghi 3 lần trao đổi. Ảnh bước 5 cũng có 4 dòng.",
+    "Cỡ và M hiện thành hai dòng, trang viết “dòng Cỡ: M”.",
+    "Màn rộng 1366: nút Khách từ chối nhận tin nằm hàng thứ hai, không phải “hàng trên”."
+  ]
+}

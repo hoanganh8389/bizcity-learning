@@ -1,0 +1,35 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T14:41:56.923Z",
+  "ket_qua": {
+    "vai_chu": 1,
+    "khach": 2,
+    "phien_ban": "0.9.18",
+    "nut_xuat_sao_luu": 0,
+    "cua_minh": 4,
+    "nguoi_khac": 1,
+    "con_cho": 2,
+    "ket_qua": "Có tài sản đứng tên người khác",
+    "sai": {
+      "dong_sao_luu": "Chưa có bằng chứng",
+      "con_cho": 1,
+      "ket_qua": "Còn dòng phải điền"
+    },
+    "tu_lam": {
+      "cua_minh": 6,
+      "nguoi_khac": 0,
+      "con_cho": 1,
+      "ket_qua": "Đủ 7 dòng, còn việc phải hỏi"
+    },
+    "phieu": "Excel 16 thật, dấu thập phân là dấu chấm; không ô nào bị cắt chữ"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [],
+  "gop_y": [
+    "Máy chủ báo “Của mình, đã kiểm” dù chỉ anh Nam vào được: phiếu không nhắc rủi ro mà phần Chuẩn bị vừa dạy.",
+    "Bằng chứng “Số phiên bản ở góc dưới” không chứng minh được ai đứng tên bản cài; trái với lời “chỉ ghi Đã kiểm khi thấy bằng chứng”.",
+    "Nút “Đồng bộ từ kênh” và thẻ “Lịch sử” dễ bị tưởng là xuất hoặc sao lưu; nên nhắc tên."
+  ]
+}
