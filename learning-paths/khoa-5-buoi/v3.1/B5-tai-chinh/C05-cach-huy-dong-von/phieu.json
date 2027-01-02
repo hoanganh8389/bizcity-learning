@@ -1,0 +1,313 @@
+{
+ "title": "So sánh các cách có thêm vốn",
+ "dau": [
+  1,
+  8,
+  14,
+  23
+ ],
+ "nhap": [
+  "B3",
+  "C3",
+  "D3",
+  "E3",
+  "F3",
+  "B4",
+  "C4",
+  "D4",
+  "E4",
+  "F4",
+  "B5",
+  "C5",
+  "D5",
+  "E5",
+  "F5",
+  "B6",
+  "C6",
+  "D6",
+  "E6",
+  "F6",
+  "F9",
+  "F10",
+  "F11",
+  "F12",
+  "F13",
+  "B15",
+  "B16",
+  "B17",
+  "B20",
+  "B24",
+  "B25",
+  "B26",
+  "B27",
+  "B28"
+ ],
+ "tien": [
+  "B15",
+  "B17",
+  "B20"
+ ],
+ "rows": [
+  [
+   "Có thêm 5.000.000đ bằng cách nào",
+   "Tiền mặt (đ)",
+   "Hàng trong kho (đ)",
+   "Khách nợ mình (đ)",
+   "Mình nợ người khác (đ)",
+   "Vốn của chủ (đ)",
+   "Kiểm"
+  ],
+  [
+   "1. Giữ lại lãi, không rút ra tiêu",
+   0,
+   0,
+   0,
+   0,
+   0,
+   "Không đổi"
+  ],
+  [
+   "2. Chủ hoặc người khác góp thêm",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "=IF(AND(B3=0,C3=0,D3=0,E3=0,F3=0),\"Chưa điền\",IF(B3+C3+D3=E3+F3,\"Khớp\",\"Lệch\"))"
+  ],
+  [
+   "3. Nhà cung cấp cho trả chậm",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "=IF(AND(B4=0,C4=0,D4=0,E4=0,F4=0),\"Chưa điền\",IF(B4+C4+D4=E4+F4,\"Khớp\",\"Lệch\"))"
+  ],
+  [
+   "4. Vay tiền",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "=IF(AND(B5=0,C5=0,D5=0,E5=0,F5=0),\"Chưa điền\",IF(B5+C5+D5=E5+F5,\"Khớp\",\"Lệch\"))"
+  ],
+  [
+   "5. Thu tiền khách đang nợ",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "=IF(AND(B6=0,C6=0,D6=0,E6=0,F6=0),\"Chưa điền\",IF(B6+C6+D6=E6+F6,\"Khớp\",\"Lệch\"))"
+  ],
+  [
+   "Mấy cách làm số này tăng lên",
+   "=IF(B3>0,1,0)+IF(B4>0,1,0)+IF(B5>0,1,0)+IF(B6>0,1,0)",
+   "=IF(C3>0,1,0)+IF(C4>0,1,0)+IF(C5>0,1,0)+IF(C6>0,1,0)",
+   "=IF(D3>0,1,0)+IF(D4>0,1,0)+IF(D5>0,1,0)+IF(D6>0,1,0)",
+   "=IF(E3>0,1,0)+IF(E4>0,1,0)+IF(E5>0,1,0)+IF(E6>0,1,0)",
+   "=IF(F3>0,1,0)+IF(F4>0,1,0)+IF(F5>0,1,0)+IF(F6>0,1,0)",
+   ""
+  ],
+  [
+   "Mỗi cách đổi lấy gì",
+   "Tốn gì",
+   "Phải làm gì",
+   "Lo nhất điều gì",
+   "Phải hỏi trước",
+   "Chọn (x)",
+   ""
+  ],
+  [
+   "1. Giữ lại lãi, không rút ra tiêu",
+   "Chủ bớt tiền tiêu",
+   "Không nợ ai",
+   "Lãi chưa chắc đã là tiền mặt",
+   "Trừ chi phí và thuế, còn lãi bao nhiêu?",
+   "",
+   ""
+  ],
+  [
+   "2. Chủ hoặc người khác góp thêm",
+   "Chia lời, chia quyền quyết định",
+   "Làm đúng giấy góp vốn",
+   "Bất đồng khi có người muốn rút",
+   "Người góp được quyền gì, rút vốn ra sao?",
+   "",
+   ""
+  ],
+  [
+   "3. Nhà cung cấp cho trả chậm",
+   "Giá có thể cao hơn trả ngay",
+   "Trả đúng hẹn",
+   "Trễ hẹn dễ mất nguồn hàng",
+   "Hẹn ngày nào, giá có đổi không?",
+   "",
+   ""
+  ],
+  [
+   "4. Vay tiền",
+   "Lãi và các loại phí",
+   "Trả gốc và lãi đúng lịch",
+   "Tháng bán ế vẫn phải trả",
+   "Tổng phải trả bao nhiêu, trễ thì sao?",
+   "",
+   ""
+  ],
+  [
+   "5. Thu tiền khách đang nợ",
+   "Công nhắc, có khi phải bớt",
+   "Không nợ thêm ai",
+   "Khách hẹn rồi chưa trả",
+   "Khoản nào đã tới hẹn, không cãi nhau?",
+   "",
+   ""
+  ],
+  [
+   "Nếu vay, thử trả xem sao",
+   "Điền vào đây",
+   "Ghi chú",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Số tiền vay (đ)",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Trả trong mấy tháng",
+   "",
+   "Chia đều tiền gốc",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Lãi và phí mỗi tháng (đ)",
+   "",
+   "Chép từ bảng trả nợ họ đưa",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Mỗi tháng phải trả (đ)",
+   "=IF(B16=0,0,ROUND(B15/B16+B17,0))",
+   "Gốc + lãi và phí",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Tổng lãi và phí (đ)",
+   "=B16*B17",
+   "Giá phải trả để có tiền sớm",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Tiền dư mỗi tháng của cửa hàng (đ)",
+   "",
+   "Tiền vào − mọi khoản phải chi",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Còn lại sau khi trả nợ (đ)",
+   "=B20-B18",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Trả nổi không",
+   "=IF(COUNTIF(B15:B20,\"\")>0,\"Chưa điền đủ\",IF(B21<0,\"Không đủ trả, đừng ký\",\"Trả được mỗi tháng\"))",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Hồ sơ để đi hỏi",
+   "Đã có (x)",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Bảy số của tháng, có giấy tờ kèm",
+   "",
+   "Bài 1 của buổi này",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Danh sách khách nợ, có hạn trả",
+   "",
+   "Bài 3 của buổi này",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Kế hoạch dùng tiền và lịch trả",
+   "",
+   "Bài sau",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Giấy đăng ký kinh doanh, giấy tờ của chủ",
+   "",
+   "Hỏi nơi bạn định làm việc cần thêm gì",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Bản thoả thuận để đọc trước khi ký",
+   "",
+   "Xin mang về, nhờ người hiểu chuyện xem",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Kết luận",
+   "=IF(COUNTIF(G3:G6,\"Khớp\")<4,\"Xem lại cột Kiểm ở bảng đầu\",IF(COUNTIF(F9:F13,\"x\")<>2,\"Hãy chọn đúng 2 cách\",IF(COUNTIF(B24:B28,\"x\")=5,\"Đã chọn 2 cách, đủ hồ sơ để hỏi\",\"Đã chọn 2 cách, còn thiếu \"&(5-COUNTIF(B24:B28,\"x\"))&\" thứ\")))",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ ]
+}

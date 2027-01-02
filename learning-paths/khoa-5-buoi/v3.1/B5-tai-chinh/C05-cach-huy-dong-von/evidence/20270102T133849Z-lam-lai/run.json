@@ -1,0 +1,159 @@
+{
+  "run_id": "20270102T133849Z-lam-lai",
+  "chapter_id": "V3.1.B5.C05",
+  "kind": "lam-lai",
+  "curriculum_version": "V3.1",
+  "mode": "SIMULATED_WORKSHEET",
+  "app": null,
+  "fixture": "Phiếu năm cách có thêm 5.000.000đ và một khoản vay thử: 5.000.000đ, 5 tháng, lãi và phí 100.000đ mỗi tháng, tiền dư 1.500.000đ mỗi tháng. Số giả.",
+  "phieu_sha": "856676fb33f604d10619dfd5849f8a834231d444a18b8076b60d0bcd9da346d9",
+  "kich_ban_sha": "75e7385c6ea2b727e722c6219927a7a96d340953d158162b581dc61faabd5d4b",
+  "started_at": "2027-01-02T13:38:49.424Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "tien-tang",
+      "nhan": "Số cách làm tiền mặt tăng",
+      "value": 3,
+      "unit": "cách"
+    },
+    {
+      "id": "no-tang",
+      "nhan": "Số cách làm mình nợ thêm",
+      "value": 2,
+      "unit": "cách"
+    },
+    {
+      "id": "von-tang",
+      "nhan": "Số cách làm vốn của chủ tăng",
+      "value": 1,
+      "unit": "cách"
+    },
+    {
+      "id": "moi-thang",
+      "nhan": "Mỗi tháng phải trả nếu vay (số mẫu)",
+      "value": 1100000,
+      "unit": "đ"
+    },
+    {
+      "id": "tong-phi",
+      "nhan": "Tổng lãi và phí (số mẫu)",
+      "value": 500000,
+      "unit": "đ"
+    },
+    {
+      "id": "con-lai",
+      "nhan": "Còn lại mỗi tháng sau khi trả nợ",
+      "value": 400000,
+      "unit": "đ"
+    },
+    {
+      "id": "tra-noi",
+      "nhan": "Trả nổi không",
+      "value": "Trả được mỗi tháng"
+    },
+    {
+      "id": "ket-luan",
+      "nhan": "Kết luận của phiếu",
+      "value": "Đã chọn 2 cách, còn thiếu 2 thứ"
+    }
+  ],
+  "actual": [
+    {
+      "id": "tien-tang",
+      "value": 3,
+      "khop": true
+    },
+    {
+      "id": "no-tang",
+      "value": 2,
+      "khop": true
+    },
+    {
+      "id": "von-tang",
+      "value": 1,
+      "khop": true
+    },
+    {
+      "id": "moi-thang",
+      "value": 1100000,
+      "khop": true
+    },
+    {
+      "id": "tong-phi",
+      "value": 500000,
+      "khop": true
+    },
+    {
+      "id": "con-lai",
+      "value": 400000,
+      "khop": true
+    },
+    {
+      "id": "tra-noi",
+      "value": "Trả được mỗi tháng",
+      "khop": true
+    },
+    {
+      "id": "ket-luan",
+      "value": "Đã chọn 2 cách, còn thiếu 2 thứ",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T133849Z-lam-lai/05-check.png",
+      "step": 5,
+      "file": "05-check.png",
+      "sha256": "5156f4700ff3b51e3a2e39be4ff02e9b4cb3248288aa70fd81e0053137aeadef",
+      "raw_sha256": "f5f39a45aa93dc3c76fc575da3e7f30d32434b1b600d3aa7ee70c84ae64c54ca",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T13:38:58.896Z",
+      "alt": "Hồ sơ đã có ba thứ, kết luận còn thiếu 2 thứ"
+    },
+    {
+      "id": "20270102T133849Z-lam-lai/06-thang-e.png",
+      "step": "ca-sai",
+      "file": "06-thang-e.png",
+      "sha256": "e2d7721a28d74baf3b54d054b6335a2e41dfd991887c9be34d1e5f799793d1a9",
+      "raw_sha256": "5291f7fd6c2d031349bcb8d5b9df672e716b56d7c0ad3d28fc08d6eaaacb40bb",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T13:39:03.039Z",
+      "alt": "Tháng bán chậm chỉ dư 800.000: thiếu 300.000, phiếu ghi Không đủ trả, đừng ký"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Thử bằng tháng bán chậm",
+      "dat": true,
+      "thay": "-300000; Không đủ trả, đừng ký"
+    },
+    {
+      "mo_ta": "Vay mà quên ghi nợ",
+      "dat": true,
+      "thay": "Lệch; Xem lại cột Kiểm ở bảng đầu"
+    },
+    {
+      "mo_ta": "Bài tự làm: vay 3 triệu và góp 2 triệu",
+      "dat": true,
+      "thay": "Khớp; 580000; -80000; 480000; 380000; 120000; 800000"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T13:39:04.889Z",
+  "elapsed_sec": 15
+}
