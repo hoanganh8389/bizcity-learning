@@ -166,7 +166,7 @@ Công cụ: `kiot.ca.current`, `kiot.sale.list`, `accounting.cash.balances`, `co
 
 ### B5.C01 Làm sao để doanh nghiệp có hồ sơ tài chính đáng tin?
 
-> Từ Open Kế Toán, kỳ 01/01/2027 đến 31/01/2027, lập bảng 7 số: bán hàng, tiền, hàng tồn, khách nợ, mình nợ, giá vốn, lợi nhuận. Ghi nguồn từng số, chỗ nào thiếu thì ghi thiếu. Không chấm điểm tín dụng.
+> Từ Open Kế Toán, chi nhánh AV01, kỳ 01/01/2027 đến 31/01/2027, lập bảng 7 số: bán được, giá vốn, tiền khách đã trả, khách còn nợ, hàng còn trong kho, mình nợ người khác, tiền đang có. Ghi nguồn từng số, chỗ nào thiếu thì ghi thiếu. Kiểm bán được trừ khách đã trả có bằng khách còn nợ không. Không chấm điểm tín dụng.
 
 Trợ lý làm: Đọc 7 số cùng kỳ, ghi nguồn từng số. Bạn tự kiểm: Mở ba báo cáo nguồn, so ít nhất ba số.
 
@@ -182,7 +182,7 @@ Công cụ: `accounting.cash.balances`, `accounting.balance.get`
 
 ### B5.C03 Thu hồi tiền của mình trước khi tìm vốn mới
 
-> Trong Open Kế Toán, khách nào đang nợ, bao nhiêu? Xếp theo thứ tự nên thu trước và nói lý do. Soạn một lời nhắc lịch sự cho người đầu danh sách để tôi duyệt. Không gửi, không ghi là đã thu.
+> Trong Open Kế Toán, khách nào đang nợ, bao nhiêu? Xếp theo thứ tự nên thu trước và nói lý do. Soạn một lời nhắc lịch sự cho người đầu danh sách để tôi duyệt. Không gửi, không ghi là đã thu. Coi hôm nay là 01/02/2027, ghi hạn trả từng khoản, khoản chưa tới hạn thì để riêng.
 
 Trợ lý làm: Đọc công nợ theo khách, soạn lời nhắc nháp. Bạn tự kiểm: Mở sổ công nợ của khách đầu danh sách, so số tiền.
 
@@ -198,7 +198,7 @@ Công cụ: `accounting.report.income_statement`, `accounting.balance.get`
 
 ### B5.C05 Tôi có những cách huy động vốn nào?
 
-> Từ hồ sơ 7 số đã kiểm của tôi, so sánh: vốn tự có, góp vốn, vay, và xin trả chậm nhà cung cấp. Mỗi cách ghi chi phí, nghĩa vụ, rủi ro, giấy tờ còn thiếu. Đây là tình huống giả định, không khuyên tôi chọn khoản vay nào.
+> Từ hồ sơ 7 số đã kiểm của tôi, so sánh: vốn tự có, góp vốn, vay, và xin trả chậm nhà cung cấp. Mỗi cách ghi chi phí, nghĩa vụ, rủi ro, giấy tờ còn thiếu. Đây là tình huống giả định, không khuyên tôi chọn khoản vay nào. Thêm cách thu tiền khách đang nợ. Dùng số lãi, phí tôi ghi ở phiếu, không tự lấy lãi suất ngoài thị trường.
 
 Trợ lý làm: Đọc hồ sơ mẫu, lập bảng so sánh bốn cách. Bạn tự kiểm: Tính lại chi phí vay trên phiếu, hỏi người có chuyên môn trước khi quyết định thật.
 

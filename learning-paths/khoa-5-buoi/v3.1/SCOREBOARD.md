@@ -7,7 +7,7 @@ Chỉ đếm bài có URL mở được không cần đăng nhập, đủ ảnh,
 
 | Chỉ số | Kết quả |
 |---|---:|
-| Chạy đúng và chạy lại đúng từ dữ liệu gốc | 4/26 |
+| Chạy đúng và chạy lại đúng từ dữ liệu gốc | 9/26 |
 | Phiên AI độc lập làm theo trang và đạt | 4/26 |
 | Trang đủ điều kiện công khai | 4/26 |
 | **Trang công khai đã kiểm URL** | **0/26** |
@@ -65,12 +65,12 @@ Chi tiết: [trợ lý AI](AI.md) · [gói](GOI.md).
 | B4.C03 Tiền đang bị lãng phí ở đâu? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B4.C04 Bớt nhập lại và đối chiếu thủ công mỗi ngày | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B4.C05 Mỗi ngày kiểm một lần, không đợi cuối tháng | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
-| B5.C01 Làm sao để doanh nghiệp có hồ sơ tài chính đáng tin? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B5.C01 [Làm sao để doanh nghiệp có hồ sơ tài chính đáng tin?](B5-tai-chinh/C01-ho-so-tai-chinh-dang-tin/) | B | 3 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
 | B5.C02 [Dòng tiền và vốn của tôi đang nằm ở đâu?](B5-tai-chinh/C02-dong-tien-va-von-o-dau/) | B | 2 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |
-| B5.C03 Thu hồi tiền của mình trước khi tìm vốn mới | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
-| B5.C04 Làm thế nào để cùng số vốn quay vòng hiệu quả hơn? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
-| B5.C05 Tôi có những cách huy động vốn nào? | C | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
-| B5.C06 Tận dụng nguồn vốn để doanh nghiệp mạnh hơn | C | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
+| B5.C03 [Thu hồi tiền của mình trước khi tìm vốn mới](B5-tai-chinh/C03-thu-hoi-tien-cua-minh/) | B | 1 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
+| B5.C04 [Làm thế nào để cùng số vốn quay vòng hiệu quả hơn?](B5-tai-chinh/C04-quay-vong-von/) | B | 2 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
+| B5.C05 [Tôi có những cách huy động vốn nào?](B5-tai-chinh/C05-cach-huy-dong-von/) | C | N/A | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
+| B5.C06 [Tận dụng nguồn vốn để doanh nghiệp mạnh hơn](B5-tai-chinh/C06-tan-dung-nguon-von/) | C | N/A | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
 
 Kiểu A: làm trên phần mềm thử. B: phần mềm thử kèm phiếu mẫu. C: phiếu mẫu. Ý nghĩa FE, VR và G01–08 ở [Cách chấm](../v3/CACH-CHAM.md).
 

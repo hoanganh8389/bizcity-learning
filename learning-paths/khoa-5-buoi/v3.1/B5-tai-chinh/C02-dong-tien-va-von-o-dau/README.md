@@ -134,6 +134,6 @@ Phiếu dòng tiền và bản đồ vốn đã điền. Hai bài sau dùng lạ
 
 ---
 
-[Mục lục](../../README.md)
+[← Bài trước: Làm sao để doanh nghiệp có hồ sơ tài chính đáng tin?](../../B5-tai-chinh/C01-ho-so-tai-chinh-dang-tin/README.md) · [Mục lục](../../README.md) · [Bài sau →: Thu hồi tiền của mình trước khi tìm vốn mới](../../B5-tai-chinh/C03-thu-hoi-tien-cua-minh/README.md)
 
 <sub>V3.1.B5.C02 · chạy trên Open Kế Toán bản [7e652a00](https://github.com/hoanganh8389/open-ketoan/tree/7e652a00b6f3dcfb62a0f467922971ec601f045c) · cập nhật 2027-01-02 · dữ liệu mẫu, không phải khách thật</sub>
