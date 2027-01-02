@@ -25,8 +25,8 @@
     "cach_dem": "Kịch bản bấm và gõ trên trình duyệt thật; trang đếm sự kiện click và input do trình duyệt phát ra. Xóa trắng ô soạn giữa hai cách không tính. Sửa tên ghi riêng ở lan_sua_ten, không tính phím di chuyển, chọn và xóa.",
     "dieu_kien": "Cùng 3 khách, cùng lời nhắn, cùng tiêu chí đúng; cả hai cách đều để tin trong ô soạn, không gửi. Ký tự là ký tự tiếng Việt hoàn chỉnh, gõ Telex hoặc VNI cần nhiều phím hơn.",
     "luot_chay": [
-      "20270102T110059Z-chinh",
-      "20270102T110320Z-lam-lai"
+      "20270102T112044Z-chinh",
+      "20270102T112157Z-lam-lai"
     ],
     "hai_luot_giong_nhau": true,
     "phan_mem": {

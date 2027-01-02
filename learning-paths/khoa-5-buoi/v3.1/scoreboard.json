@@ -137,29 +137,29 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "EVIDENCE_REVIEW",
+   "stage": "PAGE_READY",
    "FE": 2,
    "VR": [
     2,
-    1,
     2,
     2,
-    1
+    2,
+    2
    ],
    "gates": {
     "G01": "PASS",
     "G02": "PASS",
     "G03": "PASS",
     "G04": "PASS",
-    "G05": "PENDING",
+    "G05": "PASS",
     "G06": "PENDING",
     "G07": "PASS",
     "G08": "N/A"
    },
-   "run_id": "20270102T110059Z-chinh",
-   "replay_run_id": "20270102T110320Z-lam-lai",
-   "doc_lap": null,
-   "elapsed_sec": 124,
+   "run_id": "20270102T112044Z-chinh",
+   "replay_run_id": "20270102T112157Z-lam-lai",
+   "doc_lap": "PASS",
+   "elapsed_sec": 66,
    "app": {
     "ten": "cake",
     "commit": "d0a34f13022d60b3a2a4dbbcefee4dfac3aa58dd",
@@ -169,7 +169,7 @@
    "public_url": null,
    "public_checked_at": null,
    "hold_reason": null,
-   "next_action": "Phiên độc lập làm theo trang",
+   "next_action": "Công khai rồi kiểm URL",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B2-crm/C02-tiep-can-nhieu-khach-hon/README.md"
   },
   {

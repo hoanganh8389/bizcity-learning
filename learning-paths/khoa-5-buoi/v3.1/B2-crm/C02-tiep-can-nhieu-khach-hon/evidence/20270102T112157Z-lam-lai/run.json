@@ -1,7 +1,7 @@
 {
-  "run_id": "20270102T110059Z-chinh",
+  "run_id": "20270102T112157Z-lam-lai",
   "chapter_id": "V3.1.B2.C02",
-  "kind": "chinh",
+  "kind": "lam-lai",
   "curriculum_version": "V3.1",
   "mode": "HYBRID_LAB",
   "app": {
@@ -10,9 +10,9 @@
     "ban_goc": "an-viet"
   },
   "fixture": "Shop Hoa Mai: 2 khách mẫu có sẵn và 3 khách nạp bằng nap-khach.mjs; phiếu có cùng 5 khách",
-  "phieu_sha": "9f00df9bb85f6684bf9ddcd6486695380775ed35616ce50381970a32fb51118b",
+  "phieu_sha": "8ec89accd9eb4e3614fbc5e4521a76423245e506484264bca27c2a15f3de9551",
   "kich_ban_sha": "7ca0e2b7b65b7f90e260b7794b45542f0620a20e0b91b9aab204073915d28d0e",
-  "started_at": "2027-01-02T11:00:59.624Z",
+  "started_at": "2027-01-02T11:21:57.238Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "viewport": "1440x900",
   "expected": [
@@ -130,87 +130,31 @@
   ],
   "shots": [
     {
-      "id": "20270102T110059Z-chinh/01-loc-nhom.png",
-      "step": 1,
-      "file": "01-loc-nhom.png",
-      "sha256": "ae2c8e895a1d71411a6869a13f64e5c8064398bd762852cf816d005cfe5a3d77",
-      "raw_sha256": "b0a6305da193b70f485d0f5a73494c7eb27c128aef6268b786240f54f6908cba",
-      "phien": "bài",
-      "khoanh": true,
-      "source_kind": "APP_UI",
-      "scope": "LAB",
-      "route": "#/contacts?tag=%C4%90ang+h%E1%BB%8Fi",
-      "at": "2027-01-02T11:01:22.859Z",
-      "alt": "Danh bạ lọc nhãn Đang hỏi còn 4 liên hệ, Anh Bình có thêm nhãn Từ chối nhận tin"
-    },
-    {
-      "id": "20270102T110059Z-chinh/02-cach-cu.png",
-      "step": 2,
-      "file": "02-cach-cu.png",
-      "sha256": "d688ff4d6447d3f18f61e4478b2a5ec4735ff53ab59903885738ae8dfa756c03",
-      "raw_sha256": "1dc7f3aba9d1c724983bd8cff75b74e8d79206fd7c31ebcf33fc7f460b2b4daf",
-      "phien": "bài",
-      "khoanh": true,
-      "source_kind": "APP_UI",
-      "scope": "LAB",
-      "route": "#/inbox?conv=01MBB0GGT4S1FQDFZT1R1K2TZJ",
-      "at": "2027-01-02T11:01:35.911Z",
-      "alt": "Tin viết tay từ đầu cho Anh Khoa nằm trong ô soạn, chưa gửi"
-    },
-    {
-      "id": "20270102T110059Z-chinh/03-mau.png",
-      "step": 3,
-      "file": "03-mau.png",
-      "sha256": "b386f114ac472fd9268760cda6dced24a7495525a1f1199cd76230ee9011fd15",
-      "raw_sha256": "bfb88b6b51fef239912fc12512ba47d3ff9def1287c9b34c161f7ee4b7607b22",
-      "phien": "bài",
-      "khoanh": true,
-      "source_kind": "APP_UI",
-      "scope": "LAB",
-      "route": "#/records/cake.quick_reply",
-      "at": "2027-01-02T11:01:50.933Z",
-      "alt": "Danh mục Tin nhắn nhanh có một mẫu cho khách đang hỏi"
-    },
-    {
-      "id": "20270102T110059Z-chinh/04-cach-moi.png",
-      "step": 4,
-      "file": "04-cach-moi.png",
-      "sha256": "3db869a541bbb9fb5f5392b5acccfb5eb77807eb614bc107c053290c6cf079b7",
-      "raw_sha256": "1f6f3133798a7c0649169259d60b7662bef8327eddb7e18ca5e8ceb28c8f84f2",
-      "phien": "bài",
-      "khoanh": true,
-      "source_kind": "APP_UI",
-      "scope": "LAB",
-      "route": "#/inbox?conv=01MBB0Z58ZTWN0K4Z323HA3C8P",
-      "at": "2027-01-02T11:02:07.984Z",
-      "alt": "Mẫu đã chèn vào ô soạn của Chị An, tên khách được điền sẵn, chưa gửi"
-    },
-    {
-      "id": "20270102T110059Z-chinh/05-result.png",
+      "id": "20270102T112157Z-lam-lai/05-result.png",
       "step": 5,
       "file": "05-result.png",
-      "sha256": "1ca7c823fecf7319b3c68a7ed83132ff657dbf5395efd3a5a14e2256bac631ac",
-      "raw_sha256": "df13168d3009a0fdbea8b336b7398474675f6f1d1571a1bb78bb8be10cc5a075",
+      "sha256": "c92ddcb61308306b0e9d1fc99794bea4e2c3caae02df177d1de5ee856b0332ce",
+      "raw_sha256": "4a38e4e0b1550c255150c62f865f2881b2e5531a6e4fcca12d70c79adaa43c8a",
       "phien": "bài",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T11:02:17.572Z",
+      "at": "2027-01-02T11:22:46.065Z",
       "alt": "Phiếu với số phút ví dụ 6 và 4: cả hai cách đúng 3 hồ sơ, hệ số 1,5"
     },
     {
-      "id": "20270102T110059Z-chinh/06-nhan-nguoi-tu-choi.png",
+      "id": "20270102T112157Z-lam-lai/06-nhan-nguoi-tu-choi.png",
       "step": "ca-sai",
       "file": "06-nhan-nguoi-tu-choi.png",
-      "sha256": "7841cdc52a3684aede5b35ba499d674fb0220e4d97ef2967578293841369e773",
-      "raw_sha256": "a8de336ebf71a33a8a50be2b16c9622d680877b8df0cb84c3d1d61eaa6cb8aa1",
+      "sha256": "ba879da529494673daea06a791fa238b4a94c89ceb2c2da26a24e2cdf224c8fc",
+      "raw_sha256": "44be22d22a5033c59a874083b934891c5b475c765e66f78d70ac09da89f73b7a",
       "phien": "ca sai",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T11:02:37.727Z",
+      "at": "2027-01-02T11:22:57.455Z",
       "alt": "Soạn nhanh cho cả Anh Bình đã từ chối, phiếu báo Sai và không tính hồ sơ đó"
     }
   ],
@@ -234,6 +178,6 @@
     "thao-tac {\"n\":3,\"cach_cu\":{\"bam\":7,\"ky_tu\":273},\"cach_moi\":{\"viet_mau\":{\"bam\":6,\"ky_tu\":114},\"dung_mau\":{\"bam\":11,\"ky_tu\":0,\"lan_sua_ten\":1}}}"
   ],
   "result": "PASS",
-  "ended_at": "2027-01-02T11:03:03.833Z",
-  "elapsed_sec": 124
+  "ended_at": "2027-01-02T11:22:58.589Z",
+  "elapsed_sec": 61
 }

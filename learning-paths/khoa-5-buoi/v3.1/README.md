@@ -22,7 +22,7 @@ Bản này đang được soạn. Muốn học đủ 26 bài ngay, mở [khóa V
 75 phút · Open Cake
 
 1. Gom khách hàng về một danh sách của doanh nghiệp (đang soạn)
-2. Tiếp cận nhiều khách hơn mà không phải làm từng việc từ đầu (đang soạn)
+2. [Tiếp cận nhiều khách hơn mà không phải làm từng việc từ đầu](B2-crm/C02-tiep-can-nhieu-khach-hon/README.md)
 3. Không bỏ sót tin nhắn, không quên lịch hẹn (đang soạn)
 4. Chăm đúng khách, đúng lúc để họ quay lại (đang soạn)
 5. Đo năng suất CRM và nhìn thấy cơ hội bán hàng (đang soạn)

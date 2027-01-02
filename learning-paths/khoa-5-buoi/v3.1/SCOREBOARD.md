@@ -8,8 +8,8 @@ Chỉ đếm bài có URL mở được không cần đăng nhập, đủ ảnh,
 | Chỉ số | Kết quả |
 |---|---:|
 | Chạy đúng và chạy lại đúng từ dữ liệu gốc | 4/26 |
-| Phiên AI độc lập làm theo trang và đạt | 1/26 |
-| Trang đủ điều kiện công khai | 1/26 |
+| Phiên AI độc lập làm theo trang và đạt | 2/26 |
+| Trang đủ điều kiện công khai | 2/26 |
 | **Trang công khai đã kiểm URL** | **0/26** |
 | Lỗi đã đóng / đã ghi | 0/0 |
 | Video (Giai đoạn 2) | 0/26 |
@@ -20,7 +20,7 @@ Chỉ đếm bài có URL mở được không cần đăng nhập, đủ ảnh,
 | Buổi | Trang công khai | Đủ điều kiện | Tổng |
 |---|---:|---:|---:|
 | B1 Làm chủ công nghệ | 0 | 0 | 5 |
-| B2 CRM: X10 năng lực tiếp cận và chăm sóc khách hàng | 0 | 0 | 5 |
+| B2 CRM: X10 năng lực tiếp cận và chăm sóc khách hàng | 0 | 1 | 5 |
 | B3 POS: Tối đa hóa doanh số | 0 | 1 | 5 |
 | B4 Kế toán: Tối ưu chi phí, tự động hóa hệ thống | 0 | 0 | 5 |
 | B5 Tăng sức mạnh tài chính | 0 | 0 | 6 |
@@ -35,7 +35,7 @@ Chỉ đếm bài có URL mở được không cần đăng nhập, đủ ảnh,
 | B1.C04 Ba phần mềm phối hợp với nhau thế nào? | C | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B1.C05 Tôi có thực sự làm chủ công nghệ và dữ liệu? | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B2.C01 Gom khách hàng về một danh sách của doanh nghiệp | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
-| B2.C02 [Tiếp cận nhiều khách hơn mà không phải làm từng việc từ đầu](B2-crm/C02-tiep-can-nhieu-khach-hon/) | B | 2 | 8 | ✅ | ✅ | — | 5/6 | EVIDENCE_REVIEW | — | Phiên độc lập làm theo trang |
+| B2.C02 [Tiếp cận nhiều khách hơn mà không phải làm từng việc từ đầu](B2-crm/C02-tiep-can-nhieu-khach-hon/) | B | 2 | 10 | ✅ | ✅ | ✅ | 6/6 | PAGE_READY | — | Công khai rồi kiểm URL |
 | B2.C03 Không bỏ sót tin nhắn, không quên lịch hẹn | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B2.C04 Chăm đúng khách, đúng lúc để họ quay lại | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |
 | B2.C05 Đo năng suất CRM và nhìn thấy cơ hội bán hàng | B | — | 0 | — | — | — | 0/6 | QUEUED | — | Soạn bài và chạy thử |

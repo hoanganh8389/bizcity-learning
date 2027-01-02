@@ -105,7 +105,7 @@
    ""
   ],
   [
-   "Hồ sơ được soạn",
+   "Khách được phép soạn",
    "=COUNTIF(D2:D6,\"Khách đang hỏi\")",
    "=COUNTIF(D2:D6,\"Khách đang hỏi\")",
    "",
