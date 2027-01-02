@@ -42,7 +42,7 @@ Bản này đang được soạn. Muốn học đủ 26 bài ngay, mở [khóa V
 75 phút · Open Kế Toán, Open Kiot
 
 1. Một đơn hàng đi từ quầy tới sổ sách thế nào? (đang soạn)
-2. Bán nhiều nhưng thực sự lãi bao nhiêu? (đang soạn)
+2. [Bán nhiều nhưng thực sự lãi bao nhiêu?](B4-ke-toan/C02-thuc-su-lai-bao-nhieu/README.md)
 3. Tiền đang bị lãng phí ở đâu? (đang soạn)
 4. Bớt nhập lại và đối chiếu thủ công mỗi ngày (đang soạn)
 5. Mỗi ngày kiểm một lần, không đợi cuối tháng (đang soạn)
@@ -52,7 +52,7 @@ Bản này đang được soạn. Muốn học đủ 26 bài ngay, mở [khóa V
 90 phút · Open Kế Toán và phiếu mẫu
 
 1. Làm sao để doanh nghiệp có hồ sơ tài chính đáng tin? (đang soạn)
-2. Dòng tiền và vốn của tôi đang nằm ở đâu? (đang soạn)
+2. [Dòng tiền và vốn của tôi đang nằm ở đâu?](B5-tai-chinh/C02-dong-tien-va-von-o-dau/README.md)
 3. Thu hồi tiền của mình trước khi tìm vốn mới (đang soạn)
 4. Làm thế nào để cùng số vốn quay vòng hiệu quả hơn? (đang soạn)
 5. Tôi có những cách huy động vốn nào? (đang soạn)

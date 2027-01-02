@@ -22,19 +22,19 @@
    "Đọc ở đâu"
   ],
   [
-   "Có sẵn đầu tháng (tiền chủ góp)",
+   "Có sẵn đầu tháng (ở bài này là tiền chủ góp)",
    "",
    "Sổ quỹ tiền mặt, Số tồn đầu kỳ"
   ],
   [
    "Tiền vào: khách trả",
    "",
-   "Sổ quỹ tiền mặt, cột Thu"
+   "Sổ quỹ tiền mặt, nhóm Số tiền, cột Thu"
   ],
   [
    "Tiền ra: trả nhà cung cấp",
    "",
-   "Sổ quỹ tiền mặt, cột Chi"
+   "Sổ quỹ tiền mặt, nhóm Số tiền, cột Chi"
   ],
   [
    "Tiền mặt còn lại",
@@ -102,14 +102,14 @@
    "Đọc ở đâu"
   ],
   [
-   "Lãi gộp",
+   "Lãi của tháng (lãi gộp trừ mọi chi phí)",
    "",
-   "Lãi gộp theo mặt hàng"
+   "Lãi gộp theo mặt hàng, rồi trừ các khoản chi"
   ],
   [
    "Kiểm bản đồ",
    "=IF(OR(B13=0,B18=0),\"Chưa điền đủ\",IF(B13-B14=B2+B18,\"Khớp\",\"Lệch\"))",
-   "Cộng ba chỗ − mình nợ = tiền chủ góp + lãi gộp"
+   "Cộng ba chỗ − mình nợ = có sẵn đầu tháng + lãi của tháng"
   ]
  ]
 }

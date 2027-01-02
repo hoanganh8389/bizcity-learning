@@ -1,0 +1,47 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T11:30:53.399Z",
+  "ket_qua": {
+    "doanh_thu": 9000000,
+    "gia_von": 6000000,
+    "lai_gop": 3000000,
+    "thue": 1200000,
+    "dien_nuoc": 300000,
+    "giao_hang": 500000,
+    "cong_chi_phi": 2000000,
+    "loi_nhuan_truoc_thue": 1000000,
+    "giu_lai_tren_100k": 11111,
+    "phan_mem": 1000000,
+    "kiem": "Khớp",
+    "thu_sai": {
+      "loi_nhuan": 1500000,
+      "kiem": "Lệch"
+    },
+    "tu_lam": {
+      "doanh_thu": 10400000,
+      "gia_von": 8000000,
+      "lai_gop": 2400000,
+      "chi_phi": 2700000,
+      "loi_nhuan_truoc_thue": -300000,
+      "kiem": "Chưa điền đủ"
+    }
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Đến lượt bạn: ô Kiểm dừng ở \"Chưa điền đủ\" vì không có số phần mềm; trang không báo trước."
+  ],
+  "gop_y": [
+    "Giải thích vì sao tiền mua hàng 10 triệu không nằm trong chi phí.",
+    "\"giữ lại được 11.111đ\" mâu thuẫn với \"giữ lại còn phụ thuộc thuế\".",
+    "Tiền thuê trả trước nhiều tháng phải chia đều.",
+    "Nhắc lưu bản phiếu 01/2027 trước khi xóa ô vàng."
+  ],
+  "tu_lam_khong_thay_dap_an": {
+    "by": "cùng phiên, chỉ được đưa bản trang đã cắt đáp án và ảnh",
+    "at": "2027-01-02",
+    "khop_dap_an": true
+  },
+  "sau_gop_y": "Làm trên bản chữ trước khi sửa. Đã sửa các chỗ kẹt, cách kiểm bản đồ vốn (so với lãi sau chi phí, không phải lãi gộp) và nhãn phiếu theo góp ý, rồi chạy lại hai lượt bằng kịch bản; chưa có phiên độc lập làm lại trên bản chữ mới. Chưa có người rà chuyên môn kế toán. Chưa đo được thời gian người thật."
+}

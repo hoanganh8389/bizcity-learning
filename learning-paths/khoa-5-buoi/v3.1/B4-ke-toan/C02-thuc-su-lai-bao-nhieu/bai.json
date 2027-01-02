@@ -3,7 +3,7 @@
  "phieu": true,
  "fixture": "An Việt tháng 01/2027: góp 20.000.000đ, mua 100 cái × 100.000đ trả đủ, bán 60 cái × 150.000đ, khách trả 3.000.000đ; chuan-bi.mjs lập thêm ba phiếu chi: thuê cửa hàng 1.200.000đ, điện nước 300.000đ, giao hàng 500.000đ",
  "FE": 2,
- "tra_loi": "Lãi thật bằng tiền bán được, trừ tiền mua số hàng đã bán, rồi trừ tiếp thuê cửa hàng, điện nước, giao hàng và các khoản chi khác. Ở cửa hàng mẫu, bán 9.000.000đ thì còn lại 1.000.000đ trước thuế.",
+ "tra_loi": "Lãi thật bằng tiền bán được, trừ tiền mua số hàng đã bán, rồi trừ tiếp thuê cửa hàng, điện nước, giao hàng và các khoản chi khác. Ở cửa hàng mẫu, bán 9.000.000đ thì lãi 1.000.000đ trước thuế.",
  "mo_ta": "Bán 9 triệu nhưng lãi bao nhiêu? Làm theo ảnh thật: lấy doanh thu trừ giá vốn, trừ từng khoản chi để ra lợi nhuận trước thuế của cửa hàng.",
  "mo_dau": "Cả tháng khách ra vào đều, sổ ghi bán được 9 triệu. Vậy mà trả xong tiền thuê, tiền điện, tiền giao hàng, bạn nhìn lại và tự hỏi: rốt cuộc mình lãi được mấy đồng? Bài này lấy đúng số của một cửa hàng mẫu và trừ từng khoản cho tới khi ra câu trả lời.",
  "claim": "Tôi tính được cửa hàng thực sự lãi bao nhiêu.",
@@ -14,7 +14,7 @@
   "loi-nhuan"
  ],
  "chuan_bi": [
-  "Mở bản thử Open Kế Toán, đăng nhập bằng tài khoản lớp học mà người phụ trách lớp đưa cho bạn.",
+  "Mở bản thử Open Kế Toán, đăng nhập bằng thông tin lớp học mà người phụ trách lớp đưa cho bạn: **đơn vị**, **email** và **mật khẩu**.",
   "Bài này dùng ba khoản chi mẫu do người phụ trách lớp nạp sẵn. Chưa thấy ở bước 2 thì báo người đó.",
   "Bấm nút vàng **Chọn chi nhánh** ở trên cùng, chọn **An Việt - Cửa hàng 1**. Nút đổi thành **AV01** là đúng.",
   "Mở phiếu bằng Excel hoặc Google Trang tính, để sẵn bên cạnh. Số từ phần mềm sang phiếu là bạn tự gõ tay."
@@ -22,27 +22,27 @@
  "steps": [
   {
    "tieu_de": "Xem bán được bao nhiêu, lãi gộp bao nhiêu",
-   "lam": "Bấm **Báo cáo** ở trên cùng. Gõ `lãi gộp` vào ô **Tìm báo cáo theo tên hoặc mã** rồi bấm **Lãi gộp theo mặt hàng**. Gõ `01/01/2027` vào ô ngày đầu, `31/01/2027` vào ô ngày cuối, rồi bấm **Tìm kiếm**.",
+   "lam": "Bấm **Báo cáo** ở trên cùng. Bấm vào và gõ `lãi gộp` ở ô **Tìm báo cáo theo tên hoặc mã** rồi bấm **Lãi gộp theo mặt hàng**. Gõ `01/01/2027` vào ô ngày đầu, `31/01/2027` vào ô ngày cuối, rồi bấm **Tìm kiếm**.",
    "anh": "lai-gop",
    "thay": "**Doanh thu thuần** 9.000.000 là tiền bán 60 cái. **Giá vốn** 6.000.000 là tiền bạn đã bỏ ra mua 60 cái đó. **Lãi gộp** 3.000.000 là phần chênh, chưa trừ khoản chi nào khác.",
    "neu_sai": "Các ô là 0 thì xem lại hai ô ngày và chi nhánh."
   },
   {
    "tieu_de": "Tìm những khoản đã chi để bán hàng",
-   "lam": "Bấm **Báo cáo**, gõ `chi phí`, bấm **Chi tiết chi phí theo khoản mục, đơn vị**. Kiểm hai ô ngày vẫn là `01/01/2027` và `31/01/2027`, rồi bấm **Tìm kiếm**.",
+   "lam": "Bấm **Báo cáo**, gõ `chi phí` vào ô tìm, bấm **Chi tiết chi phí theo khoản mục, đơn vị**. Kiểm hai ô ngày vẫn là `01/01/2027` và `31/01/2027`, rồi bấm **Tìm kiếm**.",
    "anh": "khoan-chi",
-   "thay": "Ba dòng ở cột **Phát sinh Nợ**: **Trả tiền thuê cửa hàng** 1.200.000, **Trả tiền điện nước** 300.000, **Trả tiền giao hàng** 500.000. Dòng **Tổng cộng** là 2.000.000.",
+   "thay": "Ba dòng ở cột **Phát sinh Nợ**, ở báo cáo này là số tiền đã chi: **Trả tiền thuê cửa hàng** 1.200.000, **Trả tiền điện nước** 300.000, **Trả tiền giao hàng** 500.000. Dòng **Tổng cộng** là 2.000.000.\n\nTiền mua hàng không nằm ở đây: 60 cái đã bán đã tính trong giá vốn, 40 cái chưa bán vẫn là hàng của bạn, chưa phải chi phí.",
    "neu_sai": "Bảng không có dòng nào thì ba khoản chi mẫu chưa được nạp. Báo người phụ trách lớp."
   },
   {
    "tieu_de": "Trừ từng khoản trên phiếu",
    "lam": "Sang phiếu. Gõ **Doanh thu** `9000000`, **Giá vốn** `6000000`, **Thuê cửa hàng** `1200000`, **Điện nước** `300000`, **Giao hàng** `500000`. Ô **Khoản chi khác** để trống.",
    "anh": "result",
-   "thay": "**Lãi gộp** 3.000.000, **Cộng chi phí** 2.000.000, **Lợi nhuận trước thuế** 1.000.000. Dòng dưới cho biết cứ bán 100.000đ thì giữ lại được khoảng 11.111đ. Ô **Kiểm** còn ghi **Chưa điền đủ**."
+   "thay": "**Lãi gộp** 3.000.000, **Cộng chi phí** 2.000.000, **Lợi nhuận trước thuế** 1.000.000. Dòng dưới cho biết cứ bán 100.000đ thì lãi khoảng 11.111đ, chưa trừ thuế. Ô **Kiểm** còn ghi **Chưa điền đủ**."
   },
   {
    "tieu_de": "Xem phần mềm tính ra bao nhiêu",
-   "lam": "Quay lại phần mềm. Bấm **Báo cáo**, gõ `cửa hàng`, bấm **Kết quả kinh doanh theo cửa hàng**. Chọn đủ từ `01/01/2027` đến `31/01/2027`, rồi bấm **Tìm kiếm**.",
+   "lam": "Quay lại phần mềm. Bấm **Báo cáo**, gõ `cửa hàng` vào ô tìm, bấm **Kết quả kinh doanh theo cửa hàng**. Chọn đủ từ `01/01/2027` đến `31/01/2027`, rồi bấm **Tìm kiếm**.",
    "anh": "phan-mem",
    "thay": "Ô lớn **Lợi nhuận trước thuế** là 1.000.000.",
    "neu_sai": "Ra 7.000.000 là bạn chưa chọn đến ngày cuối tháng. Phần mềm ghi giá vốn vào ngày 31/01, xem sớm hơn thì giá vốn chưa được trừ."
@@ -105,7 +105,7 @@
   },
   {
    "id": "moi-100",
-   "nhan": "Bán 100.000đ thì giữ lại được",
+   "nhan": "Bán 100.000đ thì lãi, trước thuế",
    "value": 11111,
    "unit": "đ"
   },
@@ -128,8 +128,8 @@
   "thay": "**Lợi nhuận trước thuế** nhảy lên 1.500.000, đẹp hơn sự thật 500.000đ, và ô **Kiểm** báo **Lệch**. Gõ lại `500000` để sửa. Quên hết cả ba khoản thì bạn sẽ tưởng 3.000.000đ lãi gộp là tiền lời bỏ túi."
  },
  "tu_lam": {
-  "de": "Tháng khác (số mẫu), cửa hàng giảm giá để bán nhiều hơn: bán 80 cái × 130.000đ, giá mua vẫn 100.000đ một cái. Thuê cửa hàng 1.200.000đ, điện nước 300.000đ, giao hàng 800.000đ, in tờ rơi 400.000đ. Hãy đoán trước: lãi hay lỗ? Rồi xóa các ô vàng, điền vào phiếu (tờ rơi ghi ở **Khoản chi khác**) và trả lời: (1) lãi gộp bao nhiêu; (2) lợi nhuận trước thuế bao nhiêu; (3) vì sao bán nhiều hơn mà kết quả lại tệ hơn?",
-  "dap_an": "(1) Doanh thu 10.400.000đ trừ giá vốn 8.000.000đ, lãi gộp 2.400.000đ. (2) Chi phí cộng lại 2.700.000đ, nên lợi nhuận trước thuế là −300.000đ: **lỗ 300.000đ**. Ô “Bán 100.000đ thì giữ lại được” ra −2.885. (3) Mỗi cái chỉ còn lãi 30.000đ thay vì 50.000đ, trong khi tiền giao hàng tăng và có thêm tờ rơi. Ô **Kiểm** ghi **Chưa điền đủ** là đúng, vì tháng này không có trên phần mềm."
+  "de": "Tháng khác (số mẫu), cửa hàng giảm giá để bán nhiều hơn: bán 80 cái × 130.000đ, giá mua vẫn 100.000đ một cái. Thuê cửa hàng 1.200.000đ, điện nước 300.000đ, giao hàng 800.000đ, in tờ rơi 400.000đ. Hãy đoán trước: lãi hay lỗ? Lưu phiếu tháng 01/2027 lại, rồi trên một bản sao, xóa các ô vàng và điền số mới (tờ rơi ghi ở **Khoản chi khác**). Ô **Kiểm** sẽ ghi **Chưa điền đủ** vì tháng này không có số trên phần mềm để so, cứ bỏ qua. Trả lời: (1) lãi gộp bao nhiêu; (2) lợi nhuận trước thuế bao nhiêu; (3) vì sao bán nhiều hơn mà kết quả lại tệ hơn?",
+  "dap_an": "(1) Doanh thu 10.400.000đ trừ giá vốn 8.000.000đ, lãi gộp 2.400.000đ. (2) Chi phí cộng lại 2.700.000đ, nên lợi nhuận trước thuế là −300.000đ: **lỗ 300.000đ**. Ô “Bán 100.000đ thì lãi bao nhiêu” ra −2.885. (3) Mỗi cái chỉ còn lãi 30.000đ thay vì 50.000đ, trong khi tiền giao hàng tăng và có thêm tờ rơi."
  },
  "giu_lai": "Phiếu tính lãi đã điền, ghi rõ tháng 01/2027. Cuối mỗi tháng, chép phiếu ra bản mới rồi điền số của cửa hàng bạn.",
  "dieu_kien_dat": [
@@ -140,7 +140,8 @@
  "luu_y": [
   "1.000.000đ là lợi nhuận **trước thuế**. Số tiền thật sự giữ lại còn phụ thuộc vào thuế của bạn: hỏi kế toán.",
   "Lãi không phải là tiền đang có trong két. Khách mới trả 3.000.000đ, còn nợ 6.000.000đ, nhưng cả 9.000.000đ đều đã tính là doanh thu.",
-  "Cửa hàng thật còn có lương, kể cả công của chính bạn, hao mòn máy móc, phí ngân hàng. Thiếu khoản nào thì lãi trên phiếu cao hơn sự thật khoản đó."
+  "Cửa hàng thật còn có lương, kể cả công của chính bạn, hao mòn máy móc, phí ngân hàng. Thiếu khoản nào thì lãi trên phiếu cao hơn sự thật khoản đó.",
+  "Trả tiền thuê một lần cho 6 tháng thì mỗi tháng chỉ tính một phần sáu."
  ],
  "lop_phu": [
   {

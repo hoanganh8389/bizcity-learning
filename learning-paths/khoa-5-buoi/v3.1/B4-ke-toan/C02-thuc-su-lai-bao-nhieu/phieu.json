@@ -65,7 +65,7 @@
    "Lãi gộp − cộng chi phí"
   ],
   [
-   "Bán 100.000đ thì giữ lại được (đ)",
+   "Bán 100.000đ thì lãi bao nhiêu (đ, trước thuế)",
    "=IF(B2=0,0,ROUND(B10/B2*100000,0))",
    "Số âm là đang lỗ"
   ],

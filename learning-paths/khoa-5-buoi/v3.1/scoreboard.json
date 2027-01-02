@@ -391,29 +391,29 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "EVIDENCE_REVIEW",
+   "stage": "PAGE_READY",
    "FE": 2,
    "VR": [
     2,
-    1,
     2,
     2,
-    1
+    2,
+    2
    ],
    "gates": {
     "G01": "PASS",
     "G02": "PASS",
     "G03": "PASS",
     "G04": "PASS",
-    "G05": "PENDING",
+    "G05": "PASS",
     "G06": "PENDING",
     "G07": "PASS",
     "G08": "N/A"
    },
-   "run_id": "20270102T110857Z-chinh",
-   "replay_run_id": "20270102T111132Z-lam-lai",
-   "doc_lap": null,
-   "elapsed_sec": 149,
+   "run_id": "20270102T113440Z-chinh",
+   "replay_run_id": "20270102T113535Z-lam-lai",
+   "doc_lap": "PASS",
+   "elapsed_sec": 53,
    "app": {
     "ten": "ketoan",
     "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
@@ -423,7 +423,7 @@
    "public_url": null,
    "public_checked_at": null,
    "hold_reason": null,
-   "next_action": "Phiên độc lập làm theo trang",
+   "next_action": "Công khai rồi kiểm URL",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B4-ke-toan/C02-thuc-su-lai-bao-nhieu/README.md"
   },
   {
@@ -518,29 +518,29 @@
    "learner_status": "UNKNOWN",
    "production_status": "UNKNOWN",
    "external_recognition_status": "UNKNOWN",
-   "stage": "EVIDENCE_REVIEW",
+   "stage": "PAGE_READY",
    "FE": 2,
    "VR": [
     2,
-    1,
     2,
     2,
-    1
+    2,
+    2
    ],
    "gates": {
     "G01": "PASS",
     "G02": "PASS",
     "G03": "PASS",
     "G04": "PASS",
-    "G05": "PENDING",
+    "G05": "PASS",
     "G06": "PENDING",
     "G07": "PASS",
     "G08": "N/A"
    },
-   "run_id": "20270102T111327Z-chinh",
-   "replay_run_id": "20270102T111445Z-lam-lai",
-   "doc_lap": null,
-   "elapsed_sec": 75,
+   "run_id": "20270102T113227Z-chinh",
+   "replay_run_id": "20270102T113347Z-lam-lai",
+   "doc_lap": "PASS",
+   "elapsed_sec": 58,
    "app": {
     "ten": "ketoan",
     "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
@@ -550,7 +550,7 @@
    "public_url": null,
    "public_checked_at": null,
    "hold_reason": null,
-   "next_action": "Phiên độc lập làm theo trang",
+   "next_action": "Công khai rồi kiểm URL",
    "url_du_kien": "https://github.com/hoanganh8389/bizcity-learning/blob/main/learning-paths/khoa-5-buoi/v3.1/B5-tai-chinh/C02-dong-tien-va-von-o-dau/README.md"
   },
   {

@@ -1,5 +1,5 @@
 {
-  "run_id": "20270102T111132Z-lam-lai",
+  "run_id": "20270102T113535Z-lam-lai",
   "chapter_id": "V3.1.B4.C02",
   "kind": "lam-lai",
   "curriculum_version": "V3.1",
@@ -10,9 +10,9 @@
     "ban_goc": "an-viet"
   },
   "fixture": "An Việt tháng 01/2027: góp 20.000.000đ, mua 100 cái × 100.000đ trả đủ, bán 60 cái × 150.000đ, khách trả 3.000.000đ; chuan-bi.mjs lập thêm ba phiếu chi: thuê cửa hàng 1.200.000đ, điện nước 300.000đ, giao hàng 500.000đ",
-  "phieu_sha": "418dfa92c901eeb443be37245cc3f8ed27d2754677fae64c49a1e663d47cd0c7",
+  "phieu_sha": "885750ff02c9ed920ecbc772aa7ccfa494268e55e7352898e081e4f469c41310",
   "kich_ban_sha": "5693e04affc03990880ca7fa4d0d80336cbbf834b690f6b7581923801bbf5a76",
-  "started_at": "2027-01-02T11:11:32.642Z",
+  "started_at": "2027-01-02T11:35:35.077Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "viewport": "1440x900",
   "expected": [
@@ -66,7 +66,7 @@
     },
     {
       "id": "moi-100",
-      "nhan": "Bán 100.000đ thì giữ lại được",
+      "nhan": "Bán 100.000đ thì lãi, trước thuế",
       "value": 11111,
       "unit": "đ"
     },
@@ -141,31 +141,31 @@
   ],
   "shots": [
     {
-      "id": "20270102T111132Z-lam-lai/05-check.png",
+      "id": "20270102T113535Z-lam-lai/05-check.png",
       "step": 5,
       "file": "05-check.png",
-      "sha256": "15133e082cb927f9a1bff58a48b4228ec0af5c606ecfbf6143bf8580c8f6abd7",
-      "raw_sha256": "14473898487d97283289a31446a521f76f4cd42ee4b99c243072482e47e099ac",
+      "sha256": "710dba02acc6446e1c2053c78823d9158a556204df63b9f13165bdb22de79b89",
+      "raw_sha256": "6c6d394fac2a16391b9bc85535e7633467a1b7dfd1ea0d6baa689b2ea2958373",
       "phien": "bài",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T11:12:34.922Z",
+      "at": "2027-01-02T11:36:11.156Z",
       "alt": "Ô Kiểm báo Khớp: lợi nhuận trước thuế trên phiếu bằng số trên phần mềm"
     },
     {
-      "id": "20270102T111132Z-lam-lai/06-quen-khoan-chi.png",
+      "id": "20270102T113535Z-lam-lai/06-quen-khoan-chi.png",
       "step": "ca-sai",
       "file": "06-quen-khoan-chi.png",
-      "sha256": "d0b9b90b64f48eb31036ada88c82e17be8da1b823f35ab4274cf7969dd7a3464",
-      "raw_sha256": "5d20105dd1cef3929289b0610bfb93ccfcc1b29d8cf8894e8e4db6a08539365e",
+      "sha256": "fb1fa9838ad3af77c9ebf0762d41f4343bb328d463864615a3b141161889da44",
+      "raw_sha256": "009b9fdf7b59dcf10f0b01c8bbae227cc2aba97b6f9f2d6b9b8cc21b3e79390d",
       "phien": "ca sai",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T11:13:24.589Z",
+      "at": "2027-01-02T11:36:32.809Z",
       "alt": "Quên tiền giao hàng: lợi nhuận trên phiếu thành 1.500.000, ô Kiểm báo Lệch"
     }
   ],
@@ -187,6 +187,6 @@
   },
   "ghi_chu": [],
   "result": "PASS",
-  "ended_at": "2027-01-02T11:13:25.016Z",
-  "elapsed_sec": 112
+  "ended_at": "2027-01-02T11:36:33.037Z",
+  "elapsed_sec": 58
 }
