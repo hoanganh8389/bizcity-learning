@@ -1,0 +1,32 @@
+{
+  "result": "FAIL",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T13:55:33.018Z",
+  "ket_qua": {
+    "tong_no": 9000000,
+    "binh": 6000000,
+    "han_binh": "01/01/2027",
+    "viec_binh": "Thu trước",
+    "viec_hoa": "Chờ tới hẹn",
+    "ke_hoach_thu": 4000000,
+    "tien_ke_hoach": 17000000,
+    "no_ke_hoach": 5000000,
+    "tang_them": 0,
+    "tien_that": 14000000,
+    "no_that": 8000000,
+    "ca_sai": "Gỡ vướng trước; tiền kế hoạch 14.000.000",
+    "tu_lam": "Nam trước, rồi Mai; Tú gỡ vướng; tiền 14.000.000, khách còn nợ 6.000.000"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Bước 5: mở phieu.xlsx bằng Excel thật, ô A16 chỉ hiện \"Em chào anh Bình. Hoá đơn BH0001 đã tới hẹn, nhờ anh\" rồi bị cắt (hàng cao 14,5); thiếu số tiền và ngày hẹn, trái với \"Câu nhắc hiện đủ\". Thanh công thức chỉ hiện công thức, phải tự kéo cao hàng 16."
+  ],
+  "gop_y": [
+    "Ảnh 07 chụp khi Đã nhận thật còn trống (thật sự đã có 13.000.000), còn người làm đúng bước 6 thấy 14.000.000 / 8.000.000.",
+    "Ở ca cãi nhau, câu nhắc vẫn đòi anh Bình 3 triệu dù lời bảo đừng nhắc tiền; công thức chỉ chặn khi cả kế hoạch bằng 0.",
+    "Ở ca cãi nhau Lan đổi thành Thu trước, trang không nói.",
+    "Màn công nợ có nút Tự đối trừ (cũ trước) ngay trên bảng; nên dặn đừng bấm.",
+    "Đáp án nằm cùng tệp README.md nên đã lọt vào mắt khi đọc trang; kết quả phần tự làm vẫn được tính lại độc lập bằng Excel thật."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T13:55:33.022Z",
+  "ket_qua": {
+    "tien_tang": 3,
+    "no_them": 2,
+    "von_chu_tang": 1,
+    "moi_thang_tra": 1100000,
+    "tong_lai_phi": 500000,
+    "con_lai": 400000,
+    "tra_noi": "Trả được mỗi tháng",
+    "ket_luan": "Đã chọn 2 cách, còn thiếu 2 thứ",
+    "ca_sai": "-300.000, Không đủ trả, đừng ký",
+    "tu_lam": "Khớp; 6 tháng 580.000 thiếu 80.000; 10 tháng 380.000 dư 120.000, lãi phí 480.000 lên 800.000"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [],
+  "gop_y": [
+    "Phần tự làm nên nhắc: gõ đè dòng 4 thì ô vốn của chủ ở dòng \"Mấy cách\" thành 2, là đúng.",
+    "Đáp án nằm cùng tệp README.md nên đã lọt vào mắt khi đọc trang; kết quả phần tự làm vẫn được tính lại độc lập bằng Excel thật."
+  ]
+}

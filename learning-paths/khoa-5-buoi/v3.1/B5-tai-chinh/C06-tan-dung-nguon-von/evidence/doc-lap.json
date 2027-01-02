@@ -1,0 +1,27 @@
+{
+  "result": "PASS",
+  "by": "phiên AI độc lập",
+  "at": "2027-01-02T13:55:33.023Z",
+  "ket_qua": {
+    "nhap10_dung": 2900000,
+    "nhap10_cham": -100000,
+    "ket_luan10": "Có tuần hết tiền, sửa lại kế hoạch",
+    "nhap7_dung": 5900000,
+    "nhap7_cham": 2900000,
+    "ket_luan7": "Đủ chi và giữ được dự phòng",
+    "khach_cu_con_no": 3000000,
+    "ca_sai": "7.000.000; Chưa ghi tiền phải trả cho vốn huy động",
+    "tu_lam": "7.000.000 / 5.000.000 Đủ chi; không góp còn 2.000.000, lẹm vào dự phòng"
+  },
+  "ca_sai": true,
+  "tu_lam": true,
+  "ket": [
+    "Trang bảo để sẵn kế hoạch thu nợ của bài 3 (khách nợ 9.000.000) nhưng bước 1 gõ khách đang nợ 6.000.000, không giải thích vì sao khác."
+  ],
+  "gop_y": [
+    "Ảnh 03 khoanh dòng Còn lại nếu khách chưa trả nợ nhưng không khoanh Kết luận, trong khi lời nhắc cả hai.",
+    "Ảnh 06 để trống Người lo, Hạn và 4.400.000, khác phiếu người học đã điền ở bước 5.",
+    "Cột Hạn không khoá kiểu ngày: Excel cài vùng Mỹ hiện 10/2/2027.",
+    "Đáp án nằm cùng tệp README.md nên đã lọt vào mắt khi đọc trang; kết quả phần tự làm vẫn được tính lại độc lập bằng Excel thật."
+  ]
+}
