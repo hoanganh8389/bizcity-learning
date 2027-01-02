@@ -22,7 +22,7 @@
  "steps": [
   {
    "tieu_de": "Mở sổ nợ, chỉ xem khách nợ mình",
-   "lam": "Ở trang **Tổng quan**, khung **Hôm nay** bên phải, bấm dòng **Khoản phải thu quá hạn**. Trang **Khoản công nợ và đối trừ** mở ra. Ở ô **Bên**, chọn **Ghi Nợ**.",
+   "lam": "Ở trang **Tổng quan**, khung **Hôm nay** bên phải, bấm dòng **Khoản phải thu quá hạn**. Trang **Khoản công nợ và đối trừ** mở ra. Ở ô **Bên**, chọn **Ghi Nợ**. Chỉ xem, đừng bấm **Tự đối trừ (cũ trước)**.",
    "anh": "start",
    "thay": "Còn ba dòng: **Khách mẫu Bình** 6.000.000, **Khách mẫu Lan** 1.000.000, **Khách mẫu Hoa** 2.000.000. Dòng **Còn lại bên Nợ** ghi 9.000.000. Cột **Quá hạn (ngày)** tính theo ngày bạn mở máy nên có thể khác ảnh.",
    "neu_sai": "Chưa chọn **Ghi Nợ** thì số quá hạn màu đỏ cộng nhầm cả 20.000.000 vốn chủ góp, đừng chép số đó. Chỉ thấy một khách thì báo người phụ trách lớp nạp thêm hai khách mẫu."
@@ -47,9 +47,9 @@
   },
   {
    "tieu_de": "Soạn câu nhắc dễ nghe",
-   "lam": "Gõ **Gọi khách là** `anh Bình`, **Số hoá đơn** `BH0001`, **Số tiền nhắc** `3 triệu`, **Hẹn trả** `thứ Sáu này`.",
+   "lam": "Gõ **Nhắc khách nào** `Bình` (đúng tên ở bảng trên), **Gọi là** `anh`, **Số hoá đơn** `BH0001`, **Số tiền nhắc** `3 triệu`, **Hẹn trả** `thứ Sáu này`.",
    "anh": "cau-nhac",
-   "thay": "Câu nhắc hiện đủ tên, số hoá đơn, số tiền và ngày hẹn. Đọc to một lần, thấy gượng thì sửa lại theo cách bạn vẫn nói với khách."
+   "thay": "Câu nhắc hiện ở hàng cuối phiếu, đủ tên, số hoá đơn, số tiền và ngày hẹn. Đọc to một lần, thấy gượng thì sửa lại theo cách bạn vẫn nói với khách."
   },
   {
    "tieu_de": "Khách trả thật mới ghi vào cột đã nhận",
@@ -127,7 +127,7 @@
   "tieu_de": "trông vào khoản đang cãi nhau",
   "lam": "Khách mẫu Bình bảo có vài cái hàng bị lỗi và chưa chịu trả. Ở dòng Bình, đổi **Đang cãi nhau** thành `có`.",
   "anh": "cai-nhau",
-  "thay": "**Việc cần làm** đổi thành **Gỡ vướng trước**, phần của Bình trong kế hoạch về 0 và tiền mặt theo kế hoạch tụt từ 17.000.000 còn 14.000.000. Nhắc tiền lúc này chỉ làm khách bực thêm: xem lại hàng với họ trước đã. Gõ lại `không` để sửa."
+  "thay": "**Việc cần làm** đổi thành **Gỡ vướng trước**, phần của Bình trong kế hoạch về 0 và tiền mặt theo kế hoạch tụt từ 17.000.000 còn 14.000.000. Lan lên **Thu trước**, vì giờ đó là khoản lớn nhất thu được. Câu nhắc anh Bình cũng biến mất, thay bằng lời nhắc gỡ vướng. Nhắc tiền lúc này chỉ làm khách bực thêm: xem lại hàng với họ trước đã. Gõ lại `không` để sửa."
  },
  "tu_lam": {
   "de": "Một cửa hàng khác (số mẫu), hôm nay là 10/03/2027. Tiền mặt 9.000.000đ, hàng 6.000.000đ. Ba khách nợ: Mai 2.000.000đ hạn 01/03, không vướng gì, dự định thu đủ. Nam 5.000.000đ hạn 05/03, không vướng gì, dự định thu 3.000.000đ. Tú 4.000.000đ hạn 28/02, đang cãi nhau về hàng thiếu, dự định thu 4.000.000đ. Đoán trước, rồi điền vào một bản sao của phiếu: (1) nhắc ai trước; (2) thu đúng kế hoạch thì có bao nhiêu tiền, khách còn nợ bao nhiêu; (3) bạn định nhập lô hàng 15.000.000đ, có nên đặt ngay hôm nay không?",

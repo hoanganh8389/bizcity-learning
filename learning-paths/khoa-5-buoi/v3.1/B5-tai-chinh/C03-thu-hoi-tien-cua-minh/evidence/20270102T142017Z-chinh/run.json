@@ -1,5 +1,5 @@
 {
-  "run_id": "20270102T134001Z-chinh",
+  "run_id": "20270102T142017Z-chinh",
   "chapter_id": "V3.1.B5.C03",
   "kind": "chinh",
   "curriculum_version": "V3.1",
@@ -10,9 +10,9 @@
     "ban_goc": "an-viet"
   },
   "fixture": "An Việt: Khách mẫu Bình còn nợ 6.000.000đ của đơn BH0001; chuan-bi.mjs thêm Khách mẫu Lan nợ 1.000.000đ hạn 15/01/2027, Khách mẫu Hoa nợ 2.000.000đ hạn 15/02/2027",
-  "phieu_sha": "03718fc624cdf27b7100a243eacc6edd83f9d041ccbcf389b5ca17e08b212796",
-  "kich_ban_sha": "ce5099a74434ab0ea0e32f0a28a6cec29c629904f10b4911436e9751822982a0",
-  "started_at": "2027-01-02T13:40:01.169Z",
+  "phieu_sha": "8edd0ac2de004012962d617a43d6e0116d97688824a1b93f46b1a10d00d3baf1",
+  "kich_ban_sha": "2eaadfbd6d74cb4c05bb5d5a0ab16823bfc21eb59c3c57867f6b6ee31734e79d",
+  "started_at": "2027-01-02T14:20:17.883Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "viewport": "1440x900",
   "expected": [
@@ -139,7 +139,7 @@
   ],
   "shots": [
     {
-      "id": "20270102T134001Z-chinh/01-start.png",
+      "id": "20270102T142017Z-chinh/01-start.png",
       "step": 1,
       "file": "01-start.png",
       "sha256": "ee720b888d273a373965c95addb41d4540c4f1cf3ff941561efb0c99f5404e9d",
@@ -149,104 +149,104 @@
       "source_kind": "APP_UI",
       "scope": "LAB",
       "route": "/cong-no/khoan-cong-no",
-      "at": "2027-01-02T13:40:27.103Z",
+      "at": "2027-01-02T14:20:57.491Z",
       "alt": "Khoản công nợ bên Ghi Nợ: Khách mẫu Bình 6.000.000, Khách mẫu Lan 1.000.000, Khách mẫu Hoa 2.000.000"
     },
     {
-      "id": "20270102T134001Z-chinh/02-chep-so.png",
+      "id": "20270102T142017Z-chinh/02-chep-so.png",
       "step": 2,
       "file": "02-chep-so.png",
-      "sha256": "87c9b66a896283483cadfb7c6cb2d1d36e5d1afb019dbc424aa5bd4db16b55ab",
-      "raw_sha256": "707ceda414140af7cc56b16e2339e26f3ca948ffe1b89f20040d2abce2cbaa81",
+      "sha256": "05146d49fa970009690dde52e6f7f77d9bda70182a670482754374e311c7c71b",
+      "raw_sha256": "1c4d74b094d9f6953e22c37bd8386c3d3d281a500d2099d609cfa5703ea11c31",
       "phien": "bài",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:40:29.755Z",
+      "at": "2027-01-02T14:21:00.665Z",
       "alt": "Chép tên, số nợ và hạn trả của ba khách sang phiếu, tổng nợ ra 9.000.000"
     },
     {
-      "id": "20270102T134001Z-chinh/03-xep-viec.png",
+      "id": "20270102T142017Z-chinh/03-xep-viec.png",
       "step": 3,
       "file": "03-xep-viec.png",
-      "sha256": "dea8de22d2a366eef05f9f1c4831159aa3d19336f556348758465a764ef532fd",
-      "raw_sha256": "08b58d7cc053d7ceed2c9888d728382ad160603f55fb95cd648aaec7199115af",
+      "sha256": "adddaae695c1a57012ac868d5c91a7dcf5d6ba4893edf8183c488db0c9df284c",
+      "raw_sha256": "84d290e72a479bc46ed0bf02330074b87d563f3fce23f1970da69c27949444d5",
       "phien": "bài",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:40:32.131Z",
+      "at": "2027-01-02T14:21:03.515Z",
       "alt": "Việc cần làm: Bình thu trước, Lan thu tiếp, Hoa chờ tới hẹn"
     },
     {
-      "id": "20270102T134001Z-chinh/04-result.png",
+      "id": "20270102T142017Z-chinh/04-result.png",
       "step": 4,
       "file": "04-result.png",
-      "sha256": "4acc02d475d296c016729efabfda736241bc62edcd7c719116e52a69b9767c8b",
-      "raw_sha256": "2d6e18119ef7494ae15cf35d96728f8c5fe7334210217b58b9cfcfb65846296d",
+      "sha256": "5463e748c26d960b65e332aea2a3dd8ebef97dea869a0baf4c6d7b99f1bcb9ec",
+      "raw_sha256": "7e1aab3d585eeffc02710198c07d12b4752ffa3866ee5470b6b112902913fb8a",
       "phien": "bài",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:40:33.431Z",
+      "at": "2027-01-02T14:21:05.142Z",
       "alt": "Nếu thu đúng kế hoạch: tiền mặt 17.000.000, khách còn nợ 5.000.000, cộng ba chỗ vẫn 26.000.000"
     },
     {
-      "id": "20270102T134001Z-chinh/05-cau-nhac.png",
+      "id": "20270102T142017Z-chinh/05-cau-nhac.png",
       "step": 5,
       "file": "05-cau-nhac.png",
-      "sha256": "26c99a1fc73b19f96558668eb87b71bb62e2a4436acc52999126a8bbd8220826",
-      "raw_sha256": "f027b8282d7854c4ee4a626f6c518cf675e52eb29c83d65a4860e7e0e2fb7436",
+      "sha256": "47058cad2e9ac90f3dcd009e5d2003e9959c5d07affa0c404bc4beb94158444a",
+      "raw_sha256": "2781f201b60cedc3e2b6db8aede63084092d954abea6de636c0c10d18cca3db1",
       "phien": "bài",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:40:34.979Z",
+      "at": "2027-01-02T14:21:07.005Z",
       "alt": "Câu nhắc lịch sự đủ tên khách, số hoá đơn, số tiền và ngày hẹn"
     },
     {
-      "id": "20270102T134001Z-chinh/06-check.png",
+      "id": "20270102T142017Z-chinh/06-check.png",
       "step": 6,
       "file": "06-check.png",
-      "sha256": "4baf80c28a15cd7c97eb1a67224950ff03b47e1eab8ef6faec4a8b9bff6b565e",
-      "raw_sha256": "37f4a24c4d10f49b6e3b348af2cfa7de0efd26189d75cf6efd2784921112d15b",
+      "sha256": "b7ef76ca8671c519d9e7d05dcaec479471feeda72b50af5ccfbfb788ecbca7b0",
+      "raw_sha256": "e8b8512bfd5bb90e992b23fbbffe667865f97004278f8fe722cd966426c98284",
       "phien": "bài",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:40:36.182Z",
+      "at": "2027-01-02T14:21:08.296Z",
       "alt": "Đã nhận thật 1.000.000: tiền mặt 14.000.000, khách còn nợ 8.000.000, khác với cột kế hoạch"
     },
     {
-      "id": "20270102T134001Z-chinh/07-cai-nhau.png",
+      "id": "20270102T142017Z-chinh/07-cai-nhau.png",
       "step": "ca-sai",
       "file": "07-cai-nhau.png",
-      "sha256": "6a345c61c768e197fe95f8e90d4a89f1923284ddfa0ea15f083e582ed808ce8d",
-      "raw_sha256": "e67a32e2239413f528f33fd0c2c98ed4a3a09520003c2d4aa33baf19075ec430",
+      "sha256": "ef287de4fd58b8929464410fc698ebdeaf3ea13d0d59da59417a85ab62feebd5",
+      "raw_sha256": "470304cfa411a432f8aa59dec827969ee69353aad5142c4e64d257ecab23cb9a",
       "phien": "ca sai",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:40:52.541Z",
-      "alt": "Khoản của Bình đang cãi nhau: việc cần làm là gỡ vướng trước, tiền theo kế hoạch còn 14.000.000"
+      "at": "2027-01-02T14:21:35.208Z",
+      "alt": "Khoản của Bình đang cãi nhau: việc cần làm là gỡ vướng trước, Lan lên thu trước, tiền theo kế hoạch còn 14.000.000"
     }
   ],
   "ca_sai": [
     {
       "mo_ta": "Khoản đang cãi nhau không được tính vào kế hoạch",
       "dat": true,
-      "thay": "Gỡ vướng trước; 0; 14000000"
+      "thay": "Gỡ vướng trước; 0; 14000000; Thu trước; Khoản này đang cãi nhau: gỡ vướng trước, chưa nhắc tiền"
     },
     {
-      "mo_ta": "Chưa khoản nào đến hạn thì không soạn câu nhắc",
+      "mo_ta": "Khoản chưa đến hạn thì không soạn câu nhắc",
       "dat": true,
-      "thay": "Chưa có khoản nào được nhắc trả"
+      "thay": "Khoản này chưa tới hẹn: chưa nhắc trả"
     },
     {
       "mo_ta": "Bài tự làm: Nam trước, Mai sau, Tú gỡ vướng",
@@ -260,6 +260,6 @@
   },
   "ghi_chu": [],
   "result": "PASS",
-  "ended_at": "2027-01-02T13:40:55.465Z",
-  "elapsed_sec": 54
+  "ended_at": "2027-01-02T14:21:38.330Z",
+  "elapsed_sec": 80
 }

@@ -1,5 +1,5 @@
 {
-  "run_id": "20270102T134056Z-lam-lai",
+  "run_id": "20270102T142139Z-lam-lai",
   "chapter_id": "V3.1.B5.C03",
   "kind": "lam-lai",
   "curriculum_version": "V3.1",
@@ -10,9 +10,9 @@
     "ban_goc": "an-viet"
   },
   "fixture": "An Việt: Khách mẫu Bình còn nợ 6.000.000đ của đơn BH0001; chuan-bi.mjs thêm Khách mẫu Lan nợ 1.000.000đ hạn 15/01/2027, Khách mẫu Hoa nợ 2.000.000đ hạn 15/02/2027",
-  "phieu_sha": "03718fc624cdf27b7100a243eacc6edd83f9d041ccbcf389b5ca17e08b212796",
-  "kich_ban_sha": "ce5099a74434ab0ea0e32f0a28a6cec29c629904f10b4911436e9751822982a0",
-  "started_at": "2027-01-02T13:40:56.727Z",
+  "phieu_sha": "8edd0ac2de004012962d617a43d6e0116d97688824a1b93f46b1a10d00d3baf1",
+  "kich_ban_sha": "2eaadfbd6d74cb4c05bb5d5a0ab16823bfc21eb59c3c57867f6b6ee31734e79d",
+  "started_at": "2027-01-02T14:21:39.707Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "viewport": "1440x900",
   "expected": [
@@ -139,44 +139,44 @@
   ],
   "shots": [
     {
-      "id": "20270102T134056Z-lam-lai/06-check.png",
+      "id": "20270102T142139Z-lam-lai/06-check.png",
       "step": 6,
       "file": "06-check.png",
-      "sha256": "4baf80c28a15cd7c97eb1a67224950ff03b47e1eab8ef6faec4a8b9bff6b565e",
-      "raw_sha256": "37f4a24c4d10f49b6e3b348af2cfa7de0efd26189d75cf6efd2784921112d15b",
+      "sha256": "b7ef76ca8671c519d9e7d05dcaec479471feeda72b50af5ccfbfb788ecbca7b0",
+      "raw_sha256": "e8b8512bfd5bb90e992b23fbbffe667865f97004278f8fe722cd966426c98284",
       "phien": "bài",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:41:29.394Z",
+      "at": "2027-01-02T14:22:17.912Z",
       "alt": "Đã nhận thật 1.000.000: tiền mặt 14.000.000, khách còn nợ 8.000.000, khác với cột kế hoạch"
     },
     {
-      "id": "20270102T134056Z-lam-lai/07-cai-nhau.png",
+      "id": "20270102T142139Z-lam-lai/07-cai-nhau.png",
       "step": "ca-sai",
       "file": "07-cai-nhau.png",
-      "sha256": "6a345c61c768e197fe95f8e90d4a89f1923284ddfa0ea15f083e582ed808ce8d",
-      "raw_sha256": "e67a32e2239413f528f33fd0c2c98ed4a3a09520003c2d4aa33baf19075ec430",
+      "sha256": "ef287de4fd58b8929464410fc698ebdeaf3ea13d0d59da59417a85ab62feebd5",
+      "raw_sha256": "470304cfa411a432f8aa59dec827969ee69353aad5142c4e64d257ecab23cb9a",
       "phien": "ca sai",
       "khoanh": true,
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:41:48.158Z",
-      "alt": "Khoản của Bình đang cãi nhau: việc cần làm là gỡ vướng trước, tiền theo kế hoạch còn 14.000.000"
+      "at": "2027-01-02T14:22:42.628Z",
+      "alt": "Khoản của Bình đang cãi nhau: việc cần làm là gỡ vướng trước, Lan lên thu trước, tiền theo kế hoạch còn 14.000.000"
     }
   ],
   "ca_sai": [
     {
       "mo_ta": "Khoản đang cãi nhau không được tính vào kế hoạch",
       "dat": true,
-      "thay": "Gỡ vướng trước; 0; 14000000"
+      "thay": "Gỡ vướng trước; 0; 14000000; Thu trước; Khoản này đang cãi nhau: gỡ vướng trước, chưa nhắc tiền"
     },
     {
-      "mo_ta": "Chưa khoản nào đến hạn thì không soạn câu nhắc",
+      "mo_ta": "Khoản chưa đến hạn thì không soạn câu nhắc",
       "dat": true,
-      "thay": "Chưa có khoản nào được nhắc trả"
+      "thay": "Khoản này chưa tới hẹn: chưa nhắc trả"
     },
     {
       "mo_ta": "Bài tự làm: Nam trước, Mai sau, Tú gỡ vướng",
@@ -190,6 +190,6 @@
   },
   "ghi_chu": [],
   "result": "PASS",
-  "ended_at": "2027-01-02T13:41:51.237Z",
-  "elapsed_sec": 55
+  "ended_at": "2027-01-02T14:22:46.304Z",
+  "elapsed_sec": 67
 }
