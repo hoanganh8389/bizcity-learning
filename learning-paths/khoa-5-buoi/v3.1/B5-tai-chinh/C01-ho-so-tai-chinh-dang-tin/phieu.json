@@ -22,7 +22,14 @@
   "E7",
   "E8",
   "B14",
-  "B15"
+  "B15",
+  "E17",
+  "E18",
+  "E19"
+ ],
+ "chu": [
+  "E17",
+  "E18"
  ],
  "rows": [
   [
@@ -134,28 +141,28 @@
    "Hồ sơ của bạn",
    "Kết quả",
    "",
-   "",
-   ""
+   "Ghi trên hồ sơ",
+   "Điền vào đây"
   ],
   [
    "Lãi gộp (chưa trừ chi phí)",
    "=B2-B3",
    "Bán được − giá vốn",
-   "",
+   "Hồ sơ của tháng",
    ""
   ],
   [
    "Giấy tờ còn thiếu",
    "=7-COUNTIF(E2:E8,\"x\")",
    "Số dòng chưa có dấu x",
-   "",
+   "Ngày lập",
    ""
   ],
   [
    "Kết luận",
    "=IF(COUNTIF(B2:B8,\"\")>0,\"Chưa đủ bảy số\",IF(COUNTIF(E10:E12,\"Lệch\")>0,\"Có chỗ lệch, tìm nguyên nhân\",IF(COUNTIF(E10:E12,\"Khớp\")<3,\"Chưa kiểm xong\",IF(B18=0,\"Số khớp, đủ giấy tờ\",\"Số khớp, còn thiếu \"&B18&\" giấy tờ\"))))",
    "",
-   "",
+   "Người lập",
    ""
   ]
  ]
