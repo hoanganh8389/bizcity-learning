@@ -1,0 +1,86 @@
+{
+ "app": "ketoan",
+ "phieu": true,
+ "fixture": "An Việt tháng 01/2027, chưa có phiếu chi chi phí nào; ba khoản giao hàng 120.000đ, 130.000đ, 250.000đ",
+ "FE": 2,
+ "tra_loi": "Khoản nào ngày nào cũng nhập giống nhau thì đừng gõ lại từ đầu: chép phiếu cũ, chỉ sửa chỗ khác. Nhập xong phải so tổng tiền, vì chép nhanh thì cũng dễ chép sai.",
+ "mo_ta": "Thử bớt nhập liệu kế toán: lập cùng ba phiếu chi bằng hai cách, đếm số ô phải gõ, bấm giờ, rồi so tổng tiền xem cách nhanh có đúng không. Có ảnh.",
+ "mo_dau": "Ngày nào cũng trả tiền giao hàng, ngày nào cũng gõ lại đúng mấy dòng chữ, chỉ khác số tiền. Cộng cả tháng là mất bao nhiêu buổi tối. Bài này thử một cách nhập khác trên cùng bộ số, rồi để đồng hồ và phép cộng trả lời xem có đáng đổi không.",
+ "claim": "Tôi bớt được phần nhập lặp và biết chắc số vẫn đúng.",
+ "ket_qua": "Bạn có một phiếu so hai cách nhập ba khoản chi: số ô phải gõ từ 9 còn 3, tổng tiền hai cách đều 500.000đ, kèm số phút bạn tự đo.",
+ "cot_loi": ["o-go", "o-chep", "kiem"],
+ "chuan_bi": [
+  "Mở bản thử Open Kế Toán, đăng nhập bằng thông tin lớp học mà người phụ trách lớp đưa cho bạn: **đơn vị**, **email** và **mật khẩu**.",
+  "Bấm nút vàng **Chọn chi nhánh** ở trên cùng, chọn **An Việt - Cửa hàng 1**. Nút đổi thành **AV01** là đúng.",
+  "Rê chuột vào **Quỹ** ở cột trái, bấm **Thu, chi tiền**. Ô **Tổng chi** phải là 0. Khác 0 thì nhờ người phụ trách lớp trả bản thử về ban đầu.",
+  "Viết ba số tiền giao hàng ra giấy: 120.000đ, 130.000đ, 250.000đ. Cộng lại là 500.000đ. Để sẵn đồng hồ bấm giờ trên điện thoại."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Cách 1: gõ mới từng phiếu",
+   "lam": "Bấm đồng hồ. Bấm **+ Chi tiền**. Gõ `Trả tiền giao hàng` vào **Lý do chi**. Ở dòng dưới, gõ `64174` vào **TK Nợ** rồi nhấn **Enter**, gõ `120000` vào **Số tiền**. Bấm **Ghi**. Làm lại y như vậy cho `130000` và `250000`. Dừng đồng hồ.",
+   "anh": "go-moi",
+   "thay": "Mỗi phiếu bạn phải gõ 3 ô, ba phiếu là 9 ô. `64174` là số tài khoản kế toán của tiền giao hàng; ở cửa hàng bạn, người làm kế toán sẽ cho biết số nào."
+  },
+  {
+   "tieu_de": "Ghi lại tổng tiền của cách 1",
+   "lam": "Nhìn ô **Tổng chi** ở đầu trang. Chưa đổi thì bấm **Tìm kiếm**. Gõ vào cột **Gõ mới từng phiếu** của phiếu: `3` phiếu, `9` ô phải gõ, số phút bạn vừa đo, tổng tiền `500000`.",
+   "anh": "tong-lan-1",
+   "thay": "**Tổng chi** 500.000, đúng bằng số cộng trên giấy."
+  },
+  {
+   "tieu_de": "Cách 2: chép phiếu cũ, chỉ sửa số tiền",
+   "lam": "Bấm đồng hồ lại từ đầu. Tích ô ở dòng phiếu trên cùng, bấm **Copy**. Sửa **Số tiền** thành `120000`, bấm **Ghi**. Lại tích dòng trên cùng, bấm **Copy** cho `130000`, rồi cho `250000`. Mỗi lần chỉ tích một dòng. Dừng đồng hồ.",
+   "anh": "chep-phieu",
+   "thay": "Lý do chi và tài khoản có sẵn, ngày là hôm nay, số phiếu tự cấp mới. Bạn chỉ gõ 1 ô cho mỗi phiếu, ba phiếu là 3 ô."
+  },
+  {
+   "tieu_de": "Ghi lại tổng tiền của cách 2",
+   "lam": "Nhìn lại ô **Tổng chi**, lấy số đó trừ đi 500.000 của cách 1. Gõ vào cột **Chép phiếu cũ**: `3` phiếu, `3` ô phải gõ, số phút vừa đo, tổng tiền `500000`.",
+   "anh": "tong-lan-2",
+   "thay": "**Tổng chi** 1.000.000: 500.000 của cách 1 và 500.000 của cách 2. Cùng ba khoản mà ghi hai lần là vì đang thử. Ở cửa hàng thật, mỗi khoản chỉ lập một phiếu."
+  },
+  {
+   "tieu_de": "So hai cách",
+   "lam": "Trên phiếu, gõ số phiếu phải sửa lại ở mỗi cách, không có thì gõ `0`. Đọc cột **Bớt được** và ô **Kiểm**.",
+   "anh": "check",
+   "thay": "Số ô phải gõ bớt 6, tức giảm 67%. Ô **Kiểm** báo **Hai cách ra cùng số**. Trong ảnh, dòng số phút để trống vì đó là số của riêng bạn."
+  }
+ ],
+ "expected": [
+  {"id": "o-go", "nhan": "Số ô phải gõ khi gõ mới ba phiếu", "value": 9, "unit": "ô"},
+  {"id": "o-chep", "nhan": "Số ô phải gõ khi chép phiếu cũ", "value": 3, "unit": "ô"},
+  {"id": "bot", "nhan": "Số ô bớt được", "value": 6, "unit": "ô"},
+  {"id": "phan-tram", "nhan": "Số ô gõ giảm", "value": 67, "unit": "%"},
+  {"id": "tong-1", "nhan": "Tổng tiền ba phiếu gõ mới", "value": 500000, "unit": "đ"},
+  {"id": "tong-2", "nhan": "Tổng tiền ba phiếu chép", "value": 500000, "unit": "đ"},
+  {"id": "kiem", "nhan": "Ô Kiểm", "value": "Hai cách ra cùng số"}
+ ],
+ "ca_sai": {
+  "tieu_de": "chép phiếu mà quên sửa số tiền",
+  "lam": "Thử tưởng tượng ở cách 2 bạn bấm **Copy** phiếu 250.000đ rồi bấm **Ghi** luôn, quên sửa thành 120.000đ. Khi đó ba phiếu chép là 250.000đ, 130.000đ và 250.000đ. Trên phiếu, đổi tổng tiền của cách chép thành `630000`.",
+  "anh": "quen-sua-tien",
+  "thay": "Ở cột **Chép phiếu cũ**, **Lệch tiền** từ 0 thành 130.000, ô **Kiểm** báo **Có cách ra số sai**. Số ô phải gõ vẫn giảm 67%, nên nhanh hơn không có nghĩa là đúng. Phần mềm không nhắc, vì 250.000đ vẫn là một số tiền hợp lệ. So tổng với giấy là cách bắt được lỗi này. Gõ lại `500000` để sửa."
+ },
+ "tu_lam": {
+  "de": "Chọn một việc bạn nhập lặp lại ở cửa hàng mình, ví dụ tiền gửi xe hằng ngày. Trước khi thử, tính trên giấy: mỗi ngày 4 phiếu, mỗi phiếu gõ mới 3 ô, chép thì 1 ô. (1) Một ngày bớt bao nhiêu ô? (2) Một tháng 26 ngày bớt bao nhiêu ô? (3) Việc gì vẫn phải làm dù đã chép?",
+  "dap_an": "(1) 4 × 2 = 8 ô. (2) 8 × 26 = 208 ô. (3) Vẫn phải sửa đúng số tiền từng phiếu và so tổng với giấy hoặc biên nhận cuối ngày."
+ },
+ "giu_lai": "Phiếu so hai cách, có số phút của chính bạn. Dùng nó để quyết định việc nào nên đổi cách nhập trước.",
+ "dieu_kien_dat": [
+  "Hai cách nhập cùng ba số tiền, cùng ra 500.000đ.",
+  "Số phút trên phiếu là số bạn tự bấm giờ, không phải đoán.",
+  "Bạn nói được bước nào không được bỏ khi chép phiếu."
+ ],
+ "luu_y": [
+  "Lần đầu làm còn bỡ ngỡ nên số phút chưa nói lên nhiều. Làm lại vài hôm rồi hãy kết luận.",
+  "Gõ ít ô hơn nghĩa là bớt việc nhập, không có nghĩa là cửa hàng bớt chi tiền.",
+  "Đừng chép phiếu cho khoản chi đã có phiếu rồi. Một khoản hai phiếu là tiền bị trừ hai lần trong sổ."
+ ],
+ "lop_phu": [
+  {"hoi": "Chép phiếu có chép luôn ngày cũ không?", "dap": "Không. Phiếu mới lấy ngày hôm nay và số phiếu mới. Nếu lập bù cho hôm trước, bạn phải tự sửa ô Ngày hạch toán."},
+  {"hoi": "Có cách nào nhập cả trăm khoản một lần không?", "dap": "Trên màn này có nút Nhập Excel để đưa nhiều khoản vào từ một tệp. Bài này không dùng tới. Muốn thử, hãy làm trên bản thử với vài dòng trước và nhờ người làm kế toán xem cùng."},
+  {"hoi": "Đơn bán ở quầy có cần nhập lại như thế này không?", "dap": "Trong khóa học, quầy và kế toán chưa nối với nhau nên đơn vẫn chuyển bằng tay. Hãy hỏi người làm kế toán có thể lập một phiếu tổng mỗi ngày thay vì từng đơn."}
+ ],
+ "ra_soat": {"anh": true, "loi_hua": true}
+}
