@@ -16,6 +16,7 @@
  "chuan_bi": [
   "Mở bản thử Open Kế Toán, đăng nhập bằng thông tin lớp học mà người phụ trách lớp đưa cho bạn: **đơn vị**, **email** và **mật khẩu**.",
   "Bấm nút vàng **Chọn chi nhánh** ở trên cùng, chọn **An Việt - Cửa hàng 1**. Nút đổi thành **AV01** là đúng.",
+  "Bấm **Thu gọn** ở cuối cột bên trái cho bảng rộng ra, khỏi phải kéo ngang.",
   "Mở phiếu bằng Excel hoặc Google Trang tính, để sẵn bên cạnh. Số từ phần mềm sang phiếu là bạn tự gõ tay.",
   "Học ngay sau bài [Bán nhiều nhưng thực sự lãi bao nhiêu?](../../B4-ke-toan/C02-thuc-su-lai-bao-nhieu/README.md) thì nhắc người phụ trách lớp gỡ ba khoản chi mẫu của bài đó ra trước.",
   "Số của cột **Bây giờ** đọc trong phần mềm. Cột **Cách mới** là tính thử trên phiếu, không đơn hàng nào được tạo."
@@ -30,15 +31,17 @@
   },
   {
    "tieu_de": "Lấy số hàng còn nằm trong kho",
-   "lam": "Bấm **Báo cáo**, gõ `tổng hợp tồn kho` vào ô tìm, bấm **Tổng hợp tồn kho**. Kiểm hai ô ngày vẫn là cả tháng 01. Giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải, tới cột **Cuối kỳ**.",
+   "lam": "Bấm **Báo cáo**, gõ `tổng hợp tồn kho` vào ô tìm, bấm **Tổng hợp tồn kho**. Kiểm hai ô ngày vẫn là cả tháng 01. Bấm nút **Cột** ở góc phải bảng, bỏ dấu ở hai dòng có chữ **(Nhập chuyển kho)**, rồi bấm **Cột** lần nữa để đóng.",
    "anh": "ton-kho",
-   "thay": "Dòng **Sản phẩm A**, cột **Cuối kỳ**: còn 40 cái, giá trị 4.000.000. Gõ `4000000` vào ô **Hàng trong kho**."
+   "thay": "Dòng **Sản phẩm A**, cột **Cuối kỳ**: còn 40 cái, giá trị 4.000.000. Gõ `4000000` vào ô **Hàng trong kho**.",
+   "neu_sai": "Màn hình nhỏ nên vẫn chưa thấy cột cần đọc thì giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải."
   },
   {
    "tieu_de": "Lấy số khách còn nợ và số mình nợ",
-   "lam": "Bấm **Báo cáo**, gõ `công nợ phải thu` vào ô tìm, bấm **Tổng hợp công nợ phải thu khách hàng**. Giữ **Shift** rồi lăn chuột để kéo tới cột **Số dư cuối kỳ**.\n\nLàm lại y như vậy với `công nợ phải trả`, báo cáo **Tổng hợp công nợ phải trả nhà cung cấp**.",
+   "lam": "Bấm **Báo cáo**, gõ `công nợ phải thu` vào ô tìm, bấm **Tổng hợp công nợ phải thu khách hàng**. Nhìn cột **Số dư cuối kỳ**.\n\nLàm lại y như vậy với `công nợ phải trả`, báo cáo **Tổng hợp công nợ phải trả nhà cung cấp**.",
    "anh": "khach-no",
-   "thay": "**Khách mẫu Bình** còn nợ 6.000.000. Bên nhà cung cấp, hai ô **Số dư cuối kỳ** để trống, nghĩa là 0đ. Gõ `6000000` và `0` vào phiếu."
+   "thay": "**Khách mẫu Bình** còn nợ 6.000.000. Bên nhà cung cấp, hai ô **Số dư cuối kỳ** để trống, nghĩa là 0đ. Gõ `6000000` và `0` vào phiếu.",
+   "neu_sai": "Màn hình nhỏ nên vẫn chưa thấy cột cần đọc thì giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải."
   },
   {
    "tieu_de": "Đọc xem tiền chậm ở đoạn nào",

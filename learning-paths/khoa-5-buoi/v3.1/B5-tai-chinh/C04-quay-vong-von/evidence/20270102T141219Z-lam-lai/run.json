@@ -1,5 +1,5 @@
 {
-  "run_id": "20270102T134259Z-lam-lai",
+  "run_id": "20270102T141219Z-lam-lai",
   "chapter_id": "V3.1.B5.C04",
   "kind": "lam-lai",
   "curriculum_version": "V3.1",
@@ -11,8 +11,8 @@
   },
   "fixture": "An Việt tháng 01/2027: góp 20.000.000đ, mua 100 cái × 100.000đ trả đủ, bán 60 cái × 150.000đ, khách trả 3.000.000đ; cách mới trên phiếu: hàng còn 2.000.000đ, khách nợ 3.000.000đ, nợ nhà cung cấp 1.000.000đ",
   "phieu_sha": "c2ad3a2ced03b03f5a83c0c51670f0f76662dfe0302611757bb79aa3b38f4c10",
-  "kich_ban_sha": "d8778f911c429a01cd62780970b2a87ecc39cec3863ba19bb358c55a35d6e505",
-  "started_at": "2027-01-02T13:42:59.081Z",
+  "kich_ban_sha": "147b669410f70bb4cf11fc8903eec4deb6fdad98222025c792e82a982622cede",
+  "started_at": "2027-01-02T14:12:19.595Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "viewport": "1440x900",
   "expected": [
@@ -164,7 +164,7 @@
   ],
   "shots": [
     {
-      "id": "20270102T134259Z-lam-lai/06-check.png",
+      "id": "20270102T141219Z-lam-lai/06-check.png",
       "step": 6,
       "file": "06-check.png",
       "sha256": "ce9fad2cee534e8bb06e6c4acefed43825024919da445b02e9e4f46c1b440b40",
@@ -174,11 +174,11 @@
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:43:40.103Z",
+      "at": "2027-01-02T14:13:04.173Z",
       "alt": "Tiền được nhả ra 6.000.000, trong đó 1.000.000 là tiền mình nợ thêm"
     },
     {
-      "id": "20270102T134259Z-lam-lai/07-ban-hut.png",
+      "id": "20270102T141219Z-lam-lai/07-ban-hut.png",
       "step": "ca-sai",
       "file": "07-ban-hut.png",
       "sha256": "f46d72f87d2819c8bc00716811a7e1aefd29772e40a1b6d0a55d8596cd2f7701",
@@ -188,7 +188,7 @@
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:44:09.659Z",
+      "at": "2027-01-02T14:13:26.884Z",
       "alt": "Cắt hàng quá tay: một vòng 22,5 ngày nhưng bán ít đi, kết luận nhắc cân lại"
     }
   ],
@@ -215,6 +215,6 @@
   },
   "ghi_chu": [],
   "result": "PASS",
-  "ended_at": "2027-01-02T13:44:14.539Z",
-  "elapsed_sec": 75
+  "ended_at": "2027-01-02T14:13:31.389Z",
+  "elapsed_sec": 72
 }

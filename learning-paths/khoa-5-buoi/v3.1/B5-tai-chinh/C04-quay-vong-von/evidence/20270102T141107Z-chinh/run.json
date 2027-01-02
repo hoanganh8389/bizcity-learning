@@ -1,5 +1,5 @@
 {
-  "run_id": "20270102T134152Z-chinh",
+  "run_id": "20270102T141107Z-chinh",
   "chapter_id": "V3.1.B5.C04",
   "kind": "chinh",
   "curriculum_version": "V3.1",
@@ -11,8 +11,8 @@
   },
   "fixture": "An Việt tháng 01/2027: góp 20.000.000đ, mua 100 cái × 100.000đ trả đủ, bán 60 cái × 150.000đ, khách trả 3.000.000đ; cách mới trên phiếu: hàng còn 2.000.000đ, khách nợ 3.000.000đ, nợ nhà cung cấp 1.000.000đ",
   "phieu_sha": "c2ad3a2ced03b03f5a83c0c51670f0f76662dfe0302611757bb79aa3b38f4c10",
-  "kich_ban_sha": "d8778f911c429a01cd62780970b2a87ecc39cec3863ba19bb358c55a35d6e505",
-  "started_at": "2027-01-02T13:41:52.608Z",
+  "kich_ban_sha": "147b669410f70bb4cf11fc8903eec4deb6fdad98222025c792e82a982622cede",
+  "started_at": "2027-01-02T14:11:07.780Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "viewport": "1440x900",
   "expected": [
@@ -164,49 +164,49 @@
   ],
   "shots": [
     {
-      "id": "20270102T134152Z-chinh/01-start.png",
+      "id": "20270102T141107Z-chinh/01-start.png",
       "step": 1,
       "file": "01-start.png",
-      "sha256": "b3669b365e2df900de9d6d1f2bab6383a2733e41afc9f9be669466bc18db13a8",
-      "raw_sha256": "8dd1b25cdcf32bac205b90a4f803c5005dea3a2d7325c8422fa3610e3505dc58",
+      "sha256": "2dbb0324f982d431b58433e5d604ced9439b46a683a5d0db926a08a97bb6622a",
+      "raw_sha256": "b4cff6659d3e51593b61d3bfcc9f2a16cd8671d6ffa1cb4d042b3782889f90b6",
       "phien": "bài",
       "khoanh": true,
       "source_kind": "APP_UI",
       "scope": "LAB",
       "route": "/ban-hang/lai-gop",
-      "at": "2027-01-02T13:42:20.302Z",
+      "at": "2027-01-02T14:11:36.856Z",
       "alt": "Báo cáo Lãi gộp theo mặt hàng tháng 01/2027: doanh thu thuần 9.000.000, giá vốn 6.000.000"
     },
     {
-      "id": "20270102T134152Z-chinh/02-ton-kho.png",
+      "id": "20270102T141107Z-chinh/02-ton-kho.png",
       "step": 2,
       "file": "02-ton-kho.png",
-      "sha256": "a7d485e0225f2038c29b65f8a3ea7b4b5b23b715137e22d04db163cc3454d8ac",
-      "raw_sha256": "2e55089d9fb3784b0bb47ef1dc3f19fa0c1559317891ea900d4a3c5f69575dd6",
+      "sha256": "5da210223b68e34e1b4aa9810c4ce62760350009bab53a58806f3fb60d5fc076",
+      "raw_sha256": "75e637a9eb7a98869dccb7c3ded5cca4e08b665ad95db7f08a2808f4fa526ff2",
       "phien": "bài",
       "khoanh": true,
       "source_kind": "APP_UI",
       "scope": "LAB",
       "route": "/bao-cao/nhap-xuat-ton",
-      "at": "2027-01-02T13:42:26.043Z",
+      "at": "2027-01-02T14:11:43.054Z",
       "alt": "Tổng hợp tồn kho: Sản phẩm A còn 40 cái, giá trị cuối kỳ 4.000.000"
     },
     {
-      "id": "20270102T134152Z-chinh/03-khach-no.png",
+      "id": "20270102T141107Z-chinh/03-khach-no.png",
       "step": 3,
       "file": "03-khach-no.png",
-      "sha256": "3faff4840783a1a3bf3620abd12a5af2d523d2595f07915c0cdf8be0e0fb5831",
-      "raw_sha256": "3df3b33f38a403e2050583471ecb79acdd3e574b7dbf07e52b2c1159604a5186",
+      "sha256": "07b28fa06bf5d45492a669ea56d8c495da3a68c03ac75a612a13c1eac2e67bc7",
+      "raw_sha256": "e11c4a7c8884cf0d57e7fcd064b534b515ade3ebe6a501d43620a97e1c66bf81",
       "phien": "bài",
       "khoanh": true,
       "source_kind": "APP_UI",
       "scope": "LAB",
       "route": "/bao-cao/cong-no-phai-thu",
-      "at": "2027-01-02T13:42:31.953Z",
+      "at": "2027-01-02T14:11:48.274Z",
       "alt": "Khách mẫu Bình còn nợ 6.000.000 ở cột Số dư cuối kỳ"
     },
     {
-      "id": "20270102T134152Z-chinh/04-bay-gio.png",
+      "id": "20270102T141107Z-chinh/04-bay-gio.png",
       "step": 4,
       "file": "04-bay-gio.png",
       "sha256": "8e73fe5e03b3e534f7a71929fe9962456cb3b79d93e5155dcbee6c42113b32b4",
@@ -216,11 +216,11 @@
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:42:34.177Z",
+      "at": "2027-01-02T14:11:50.333Z",
       "alt": "Cột Bây giờ: hàng nằm kho 20 ngày, chờ khách trả 20 ngày, tiền đi một vòng 40 ngày"
     },
     {
-      "id": "20270102T134152Z-chinh/05-cach-moi.png",
+      "id": "20270102T141107Z-chinh/05-cach-moi.png",
       "step": 5,
       "file": "05-cach-moi.png",
       "sha256": "396ab71f44d05b092bad3cd97f3211c508dc49e23680d479c4b25f73716ea15e",
@@ -230,11 +230,11 @@
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:42:36.161Z",
+      "at": "2027-01-02T14:11:52.592Z",
       "alt": "Cột Cách mới: tiền đi một vòng 15 ngày, một tháng quay được 2 vòng"
     },
     {
-      "id": "20270102T134152Z-chinh/06-check.png",
+      "id": "20270102T141107Z-chinh/06-check.png",
       "step": 6,
       "file": "06-check.png",
       "sha256": "ce9fad2cee534e8bb06e6c4acefed43825024919da445b02e9e4f46c1b440b40",
@@ -244,11 +244,11 @@
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:42:37.220Z",
+      "at": "2027-01-02T14:11:53.816Z",
       "alt": "Tiền được nhả ra 6.000.000, trong đó 1.000.000 là tiền mình nợ thêm"
     },
     {
-      "id": "20270102T134152Z-chinh/07-ban-hut.png",
+      "id": "20270102T141107Z-chinh/07-ban-hut.png",
       "step": "ca-sai",
       "file": "07-ban-hut.png",
       "sha256": "f46d72f87d2819c8bc00716811a7e1aefd29772e40a1b6d0a55d8596cd2f7701",
@@ -258,7 +258,7 @@
       "source_kind": "WORKSHEET",
       "scope": "SIMULATED",
       "route": "phieu",
-      "at": "2027-01-02T13:42:53.871Z",
+      "at": "2027-01-02T14:12:14.344Z",
       "alt": "Cắt hàng quá tay: một vòng 22,5 ngày nhưng bán ít đi, kết luận nhắc cân lại"
     }
   ],
@@ -285,6 +285,6 @@
   },
   "ghi_chu": [],
   "result": "PASS",
-  "ended_at": "2027-01-02T13:42:57.548Z",
-  "elapsed_sec": 65
+  "ended_at": "2027-01-02T14:12:17.983Z",
+  "elapsed_sec": 70
 }
