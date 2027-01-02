@@ -1,0 +1,88 @@
+{
+ "title": "Phiếu tính lãi thật của cửa hàng",
+ "dau": [
+  1,
+  12
+ ],
+ "nhap": [
+  "B2",
+  "B3",
+  "B5",
+  "B6",
+  "B7",
+  "B8",
+  "B13"
+ ],
+ "rows": [
+  [
+   "Lãi của tháng",
+   "Số tiền (đ)",
+   "Đọc ở đâu"
+  ],
+  [
+   "Doanh thu (bán được)",
+   "",
+   "Lãi gộp theo mặt hàng, ô Doanh thu thuần"
+  ],
+  [
+   "Giá vốn (tiền mua số hàng đã bán)",
+   "",
+   "Lãi gộp theo mặt hàng, ô Giá vốn"
+  ],
+  [
+   "Lãi gộp",
+   "=B2-B3",
+   "Doanh thu − giá vốn"
+  ],
+  [
+   "Thuê cửa hàng",
+   "",
+   "Chi tiết chi phí theo khoản mục, đơn vị"
+  ],
+  [
+   "Điện nước",
+   "",
+   "Chi tiết chi phí theo khoản mục, đơn vị"
+  ],
+  [
+   "Giao hàng",
+   "",
+   "Chi tiết chi phí theo khoản mục, đơn vị"
+  ],
+  [
+   "Khoản chi khác",
+   "",
+   "Không có thì để trống"
+  ],
+  [
+   "Cộng chi phí",
+   "=SUM(B5:B8)",
+   ""
+  ],
+  [
+   "Lợi nhuận trước thuế",
+   "=B4-B9",
+   "Lãi gộp − cộng chi phí"
+  ],
+  [
+   "Bán 100.000đ thì giữ lại được (đ)",
+   "=IF(B2=0,0,ROUND(B10/B2*100000,0))",
+   "Số âm là đang lỗ"
+  ],
+  [
+   "Soát với phần mềm",
+   "Số tiền (đ)",
+   ""
+  ],
+  [
+   "Lợi nhuận trước thuế trên phần mềm",
+   "",
+   "Kết quả kinh doanh theo cửa hàng"
+  ],
+  [
+   "Kiểm",
+   "=IF(OR(B2=0,B13=0),\"Chưa điền đủ\",IF(B13=B10,\"Khớp\",\"Lệch\"))",
+   ""
+  ]
+ ]
+}

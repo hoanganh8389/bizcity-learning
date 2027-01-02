@@ -1,0 +1,248 @@
+{
+  "run_id": "20270102T110857Z-chinh",
+  "chapter_id": "V3.1.B4.C02",
+  "kind": "chinh",
+  "curriculum_version": "V3.1",
+  "mode": "HYBRID_LAB",
+  "app": {
+    "ten": "ketoan",
+    "commit": "7e652a00b6f3dcfb62a0f467922971ec601f045c",
+    "ban_goc": "an-viet"
+  },
+  "fixture": "An Việt tháng 01/2027: góp 20.000.000đ, mua 100 cái × 100.000đ trả đủ, bán 60 cái × 150.000đ, khách trả 3.000.000đ; chuan-bi.mjs lập thêm ba phiếu chi: thuê cửa hàng 1.200.000đ, điện nước 300.000đ, giao hàng 500.000đ",
+  "phieu_sha": "418dfa92c901eeb443be37245cc3f8ed27d2754677fae64c49a1e663d47cd0c7",
+  "kich_ban_sha": "5693e04affc03990880ca7fa4d0d80336cbbf834b690f6b7581923801bbf5a76",
+  "started_at": "2027-01-02T11:08:57.389Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "viewport": "1440x900",
+  "expected": [
+    {
+      "id": "doanh-thu",
+      "nhan": "Doanh thu (bán được)",
+      "value": 9000000,
+      "unit": "đ"
+    },
+    {
+      "id": "gia-von",
+      "nhan": "Giá vốn của hàng đã bán",
+      "value": 6000000,
+      "unit": "đ"
+    },
+    {
+      "id": "lai-gop",
+      "nhan": "Lãi gộp",
+      "value": 3000000,
+      "unit": "đ"
+    },
+    {
+      "id": "thue",
+      "nhan": "Thuê cửa hàng",
+      "value": 1200000,
+      "unit": "đ"
+    },
+    {
+      "id": "dien-nuoc",
+      "nhan": "Điện nước",
+      "value": 300000,
+      "unit": "đ"
+    },
+    {
+      "id": "giao-hang",
+      "nhan": "Giao hàng",
+      "value": 500000,
+      "unit": "đ"
+    },
+    {
+      "id": "chi-phi",
+      "nhan": "Cộng chi phí",
+      "value": 2000000,
+      "unit": "đ"
+    },
+    {
+      "id": "loi-nhuan",
+      "nhan": "Lợi nhuận trước thuế",
+      "value": 1000000,
+      "unit": "đ"
+    },
+    {
+      "id": "moi-100",
+      "nhan": "Bán 100.000đ thì giữ lại được",
+      "value": 11111,
+      "unit": "đ"
+    },
+    {
+      "id": "phan-mem",
+      "nhan": "Lợi nhuận trước thuế trên phần mềm",
+      "value": 1000000,
+      "unit": "đ"
+    },
+    {
+      "id": "kiem",
+      "nhan": "Ô Kiểm",
+      "value": "Khớp"
+    }
+  ],
+  "actual": [
+    {
+      "id": "doanh-thu",
+      "value": 9000000,
+      "khop": true
+    },
+    {
+      "id": "gia-von",
+      "value": 6000000,
+      "khop": true
+    },
+    {
+      "id": "thue",
+      "value": 1200000,
+      "khop": true
+    },
+    {
+      "id": "dien-nuoc",
+      "value": 300000,
+      "khop": true
+    },
+    {
+      "id": "giao-hang",
+      "value": 500000,
+      "khop": true
+    },
+    {
+      "id": "phan-mem",
+      "value": 1000000,
+      "khop": true
+    },
+    {
+      "id": "lai-gop",
+      "value": 3000000,
+      "khop": true
+    },
+    {
+      "id": "chi-phi",
+      "value": 2000000,
+      "khop": true
+    },
+    {
+      "id": "loi-nhuan",
+      "value": 1000000,
+      "khop": true
+    },
+    {
+      "id": "moi-100",
+      "value": 11111,
+      "khop": true
+    },
+    {
+      "id": "kiem",
+      "value": "Khớp",
+      "khop": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "20270102T110857Z-chinh/01-lai-gop.png",
+      "step": 1,
+      "file": "01-lai-gop.png",
+      "sha256": "9991e31090f84063d92b2f38abf7fbac547a6d1daa7ec086b544ee0c1e5fad59",
+      "raw_sha256": "cf50177ebd01882662458c8acdb2648ba0091c00443cb7623e6091d0dd665b5c",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/ban-hang/lai-gop",
+      "at": "2027-01-02T11:09:49.724Z",
+      "alt": "Báo cáo Lãi gộp theo mặt hàng tháng 01/2027: doanh thu 9.000.000, giá vốn 6.000.000, lãi gộp 3.000.000"
+    },
+    {
+      "id": "20270102T110857Z-chinh/02-khoan-chi.png",
+      "step": 2,
+      "file": "02-khoan-chi.png",
+      "sha256": "ec2a79e03e36c3565e0e804052721f1eabc77c5465127db4091518cd9add4aa5",
+      "raw_sha256": "da12340b833d75d6acf89204a40fd0d652e1d816d19a57c2b4824e993fcae97f",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/bao-cao/chi-tiet-chi-phi-khoan-muc",
+      "at": "2027-01-02T11:09:55.822Z",
+      "alt": "Chi tiết chi phí tháng 01/2027: thuê cửa hàng 1.200.000, điện nước 300.000, giao hàng 500.000, tổng 2.000.000"
+    },
+    {
+      "id": "20270102T110857Z-chinh/03-phan-mem.png",
+      "step": 4,
+      "file": "03-phan-mem.png",
+      "sha256": "2ecadbe7269fbf687c71e7a19f9ff465afe4a83ab03f1f322796d92a5501b5b4",
+      "raw_sha256": "1ca59c086a23023309cbce30daedddd23e8d3113db493e5c7c1be00714825a7b",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "APP_UI",
+      "scope": "LAB",
+      "route": "/bao-cao/ket-qua-theo-cua-hang",
+      "at": "2027-01-02T11:10:02.692Z",
+      "alt": "Kết quả kinh doanh theo cửa hàng, cả tháng 01/2027: doanh thu thuần 9.000.000, lãi gộp 3.000.000, lợi nhuận trước thuế 1.000.000"
+    },
+    {
+      "id": "20270102T110857Z-chinh/04-result.png",
+      "step": 3,
+      "file": "04-result.png",
+      "sha256": "958527c82b580398b92191362db14c6d72bddd8b90304126149fc070c18fb53b",
+      "raw_sha256": "5ba480ada4449080ffc9f084b6e7faf9e39650bf86a86b224b75b9ef3d33229f",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T11:10:05.872Z",
+      "alt": "Phiếu tính: lãi gộp 3.000.000, cộng chi phí 2.000.000, lợi nhuận trước thuế 1.000.000"
+    },
+    {
+      "id": "20270102T110857Z-chinh/05-check.png",
+      "step": 5,
+      "file": "05-check.png",
+      "sha256": "15133e082cb927f9a1bff58a48b4228ec0af5c606ecfbf6143bf8580c8f6abd7",
+      "raw_sha256": "14473898487d97283289a31446a521f76f4cd42ee4b99c243072482e47e099ac",
+      "phien": "bài",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T11:10:07.351Z",
+      "alt": "Ô Kiểm báo Khớp: lợi nhuận trước thuế trên phiếu bằng số trên phần mềm"
+    },
+    {
+      "id": "20270102T110857Z-chinh/06-quen-khoan-chi.png",
+      "step": "ca-sai",
+      "file": "06-quen-khoan-chi.png",
+      "sha256": "d0b9b90b64f48eb31036ada88c82e17be8da1b823f35ab4274cf7969dd7a3464",
+      "raw_sha256": "5d20105dd1cef3929289b0610bfb93ccfcc1b29d8cf8894e8e4db6a08539365e",
+      "phien": "ca sai",
+      "khoanh": true,
+      "source_kind": "WORKSHEET",
+      "scope": "SIMULATED",
+      "route": "phieu",
+      "at": "2027-01-02T11:10:58.275Z",
+      "alt": "Quên tiền giao hàng: lợi nhuận trên phiếu thành 1.500.000, ô Kiểm báo Lệch"
+    }
+  ],
+  "ca_sai": [
+    {
+      "mo_ta": "Xem báo cáo khi chưa chọn hết tháng: giá vốn chưa được trừ",
+      "dat": true,
+      "thay": "phần mềm hiện lợi nhuận trước thuế 7000000 thay vì 1000000"
+    },
+    {
+      "mo_ta": "Quên một khoản chi",
+      "dat": true,
+      "thay": "lợi nhuận 1500000; Lệch"
+    }
+  ],
+  "vai": {
+    "bai": null,
+    "ca_sai": null
+  },
+  "ghi_chu": [],
+  "result": "PASS",
+  "ended_at": "2027-01-02T11:11:26.734Z",
+  "elapsed_sec": 149
+}

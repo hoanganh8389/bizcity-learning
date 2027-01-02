@@ -1,0 +1,166 @@
+{
+ "app": "ketoan",
+ "phieu": true,
+ "fixture": "An Việt tháng 01/2027: góp 20.000.000đ, mua 100 cái × 100.000đ trả đủ, bán 60 cái × 150.000đ, khách trả 3.000.000đ",
+ "FE": 2,
+ "tra_loi": "Vốn của cửa hàng nằm ở ba chỗ: tiền mặt, hàng trong kho và tiền khách còn nợ, trừ đi phần mình nợ người khác. Ở cửa hàng mẫu là 13 triệu tiền, 4 triệu hàng, 6 triệu khách nợ và mình không nợ ai.",
+ "mo_ta": "Góp 20 triệu, két còn 13 triệu, phần kia ở đâu? Làm theo ảnh thật: lập bảng tiền vào ra, rồi tìm vốn trong tiền, hàng và khách nợ.",
+ "mo_dau": "Bạn bỏ vào cửa hàng 20 triệu. Cuối tháng mở két đếm được 13 triệu, trong khi hàng vẫn bán đều. Có phải đang lỗ 7 triệu? Khoan kết luận: có khi tiền chỉ đổi chỗ, đang nằm trên kệ hàng và trong sổ nợ của khách.",
+ "claim": "Tôi biết tiền đã đi đâu và vốn đang nằm ở đâu.",
+ "ket_qua": "Bạn có một phiếu gồm hai phần: bảng tiền vào, tiền ra của tháng, và bản đồ vốn với tiền 13 triệu, hàng 4 triệu, khách nợ 6 triệu, mình nợ 0đ.",
+ "cot_loi": [
+  "tien",
+  "ton",
+  "khach-no"
+ ],
+ "chuan_bi": [
+  "Mở bản thử Open Kế Toán và đăng nhập như ở bài [Tiền và số liệu của tôi được quản ở đâu?](../../B1-lam-chu-cong-nghe/C03-tien-va-so-lieu-o-dau/README.md).",
+  "Bấm nút vàng **Chọn chi nhánh** ở trên cùng, chọn **An Việt - Cửa hàng 1**. Nút đổi thành **AV01** là đúng.",
+  "Mở phiếu bằng Excel hoặc Google Trang tính, để sẵn bên cạnh. Số từ phần mềm sang phiếu là bạn tự gõ tay.",
+  "Học ngay sau bài [Bán nhiều nhưng thực sự lãi bao nhiêu?](../../B4-ke-toan/C02-thuc-su-lai-bao-nhieu/README.md) thì nhắc người phụ trách máy gỡ ba khoản chi mẫu của bài đó ra trước."
+ ],
+ "steps": [
+  {
+   "tieu_de": "Xem tiền vào, tiền ra trong tháng",
+   "lam": "Bấm **Báo cáo** ở trên cùng, gõ `sổ quỹ`, bấm **Sổ quỹ tiền mặt**. Gõ `01/01/2027` vào ô ngày đầu, `31/01/2027` vào ô ngày cuối, rồi bấm **Tìm kiếm**.",
+   "anh": "start",
+   "thay": "Bốn số cần ghi. **Số tồn đầu kỳ** 20.000.000 là tiền chủ góp. Cột **Thu** có 3.000.000 khách trả. Cột **Chi** có 10.000.000 trả nhà cung cấp. **Số tồn cuối kỳ** 13.000.000 là tiền đang có.",
+   "neu_sai": "Ra 11.000.000 là ba khoản chi mẫu của bài tính lãi còn nằm trong máy, nhờ người phụ trách gỡ ra. Ra số khác thì kiểm lại hai ô ngày."
+  },
+  {
+   "tieu_de": "Tìm phần vốn nằm trong kho",
+   "lam": "Bấm **Báo cáo**, gõ `tổng hợp tồn kho`, bấm **Tổng hợp tồn kho**. Giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải, tới cột **Cuối kỳ**.",
+   "anh": "ton-kho",
+   "thay": "Dòng **Sản phẩm A**, cột **Cuối kỳ**: còn 40 cái, giá trị 4.000.000."
+  },
+  {
+   "tieu_de": "Tìm phần vốn khách đang giữ",
+   "lam": "Bấm **Báo cáo**, gõ `công nợ phải thu`, bấm **Tổng hợp công nợ phải thu khách hàng**. Giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải, tới cột **Số dư cuối kỳ**.",
+   "anh": "khach-no",
+   "thay": "Dòng **Khách mẫu Bình**, cột **Số dư cuối kỳ**, ô **Nợ**: 6.000.000."
+  },
+  {
+   "tieu_de": "Xem mình có đang nợ ai không",
+   "lam": "Bấm **Báo cáo**, gõ `công nợ phải trả`, bấm **Tổng hợp công nợ phải trả nhà cung cấp**. Giữ phím **Shift** rồi lăn chuột trên bảng để kéo sang phải, tới cột **Số dư cuối kỳ**.",
+   "anh": "minh-no",
+   "thay": "Dòng **Nhà cung cấp mẫu** có mua 10.000.000 và đã trả 10.000.000. Hai ô **Số dư cuối kỳ** để trống, nghĩa là không còn nợ: 0đ."
+  },
+  {
+   "tieu_de": "Lập bảng tiền vào, tiền ra",
+   "lam": "Sang phiếu, phần **Dòng tiền trong tháng**. Gõ **Có sẵn đầu tháng** `20000000`, **Tiền vào** `3000000`, **Tiền ra** `10000000`, **Số tồn cuối kỳ trên sổ quỹ** `13000000`.",
+   "anh": "dong-tien",
+   "thay": "**Tiền mặt còn lại** ra 13.000.000 và ô **Kiểm dòng tiền** báo **Khớp**. Trong tháng tiền ra nhiều hơn tiền vào 7.000.000đ, nhưng đó là tiền đi mua hàng, chưa nói lên lãi hay lỗ."
+  },
+  {
+   "tieu_de": "Ghép thành bản đồ vốn",
+   "lam": "Gõ tiếp **Hàng trong kho** `4000000`, **Khách còn nợ mình** `6000000`, **Mình nợ người khác** `0`, **Lãi gộp** `3000000` (số ở bài tính lãi, hoặc đọc ở báo cáo **Lãi gộp theo mặt hàng**).",
+   "anh": "check",
+   "thay": "**Cộng ba chỗ** ra 23.000.000, trong đó chỉ 13.000.000 là tiền mặt. **Vốn đang quay vòng** trong hàng và nợ là 10.000.000. Ô **Kiểm bản đồ** báo **Khớp**: chủ góp 20 triệu, thêm 3 triệu lãi gộp, vừa đúng 23 triệu."
+  }
+ ],
+ "expected": [
+  {
+   "id": "dau-ky",
+   "nhan": "Có sẵn đầu tháng (tiền chủ góp)",
+   "value": 20000000,
+   "unit": "đ"
+  },
+  {
+   "id": "vao",
+   "nhan": "Tiền vào: khách trả",
+   "value": 3000000,
+   "unit": "đ"
+  },
+  {
+   "id": "ra",
+   "nhan": "Tiền ra: trả nhà cung cấp",
+   "value": 10000000,
+   "unit": "đ"
+  },
+  {
+   "id": "tien",
+   "nhan": "Tiền mặt còn lại",
+   "value": 13000000,
+   "unit": "đ"
+  },
+  {
+   "id": "kiem-tien",
+   "nhan": "Ô Kiểm dòng tiền",
+   "value": "Khớp"
+  },
+  {
+   "id": "ton",
+   "nhan": "Hàng trong kho",
+   "value": 4000000,
+   "unit": "đ"
+  },
+  {
+   "id": "khach-no",
+   "nhan": "Khách còn nợ mình",
+   "value": 6000000,
+   "unit": "đ"
+  },
+  {
+   "id": "minh-no",
+   "nhan": "Mình nợ người khác",
+   "value": 0,
+   "unit": "đ"
+  },
+  {
+   "id": "tong",
+   "nhan": "Cộng ba chỗ: tiền, hàng, khách nợ",
+   "value": 23000000,
+   "unit": "đ"
+  },
+  {
+   "id": "quay-vong",
+   "nhan": "Vốn đang quay vòng",
+   "value": 10000000,
+   "unit": "đ"
+  },
+  {
+   "id": "kiem",
+   "nhan": "Ô Kiểm bản đồ",
+   "value": "Khớp"
+  }
+ ],
+ "ca_sai": {
+  "tieu_de": "quên tiền khách đang nợ",
+  "lam": "Trên phiếu, đổi **Khách còn nợ mình** thành `0`.",
+  "anh": "quen-khach-no",
+  "thay": "**Cộng ba chỗ** tụt còn 17.000.000 và ô **Kiểm bản đồ** báo **Lệch**. Chỉ đếm tiền và hàng thì rất dễ tưởng mình hụt vốn. Gõ lại `6000000` để sửa."
+ },
+ "tu_lam": {
+  "de": "Một cửa hàng khác (số mẫu): đầu tháng có 15.000.000đ tiền chủ góp, trong tháng khách trả 6.000.000đ, trả nhà cung cấp 13.000.000đ. Cuối tháng đếm két được 8.000.000đ, hàng còn 7.000.000đ, khách nợ 3.000.000đ, mình nợ nhà cung cấp 2.000.000đ, lãi gộp 1.000.000đ. Điền vào phiếu rồi trả lời: (1) tiền mặt còn lại có khớp két không; (2) vốn đang quay vòng bao nhiêu; (3) két vơi đi 7 triệu, vậy cửa hàng có lỗ 7 triệu không?",
+  "dap_an": "(1) 15 + 6 − 13 = 8.000.000đ, khớp két. (2) 7 + 3 − 2 = 8.000.000đ. (3) Không. Tiền đã thành hàng và nợ của khách. Cộng ba chỗ được 18 triệu, trừ 2 triệu mình nợ còn 16 triệu, bằng 15 triệu chủ góp cộng 1 triệu lãi gộp. Ô **Kiểm bản đồ** báo **Khớp**."
+ },
+ "giu_lai": "Phiếu dòng tiền và bản đồ vốn đã điền. Hai bài sau dùng lại để tìm cách lấy tiền về từ hai chỗ: khách nợ và hàng trong kho.",
+ "dieu_kien_dat": [
+  "Các số đều đọc từ báo cáo, cùng tháng 01/2027, cùng một cửa hàng.",
+  "Ô Kiểm dòng tiền và ô Kiểm bản đồ đều báo Khớp.",
+  "Bạn nói được vì sao két chỉ có 13 triệu mà cộng ba chỗ lại ra 23 triệu."
+ ],
+ "luu_y": [
+  "Tiền đang có không phải là lợi nhuận. 13 triệu trong két có phần lớn là tiền chủ góp.",
+  "23 triệu không phải tiền mặt. Muốn trả tiền ngay hôm nay, bạn chỉ có 13 triệu.",
+  "Tiền chủ góp không phải doanh thu, nên đừng cộng vào tiền bán hàng."
+ ],
+ "lop_phu": [
+  {
+   "hoi": "Sao tiền chủ góp nằm ở Số tồn đầu kỳ mà không nằm ở cột Thu?",
+   "dap": "Cửa hàng mẫu ghi tiền góp là số có sẵn khi bắt đầu dùng phần mềm. Cột Thu và cột Chi chỉ ghi tiền vào, tiền ra sau đó. Gõ tiền góp thêm lần nữa vào ô Tiền vào thì phiếu ra 33 triệu và ô Kiểm dòng tiền báo Lệch."
+  },
+  {
+   "hoi": "Vốn đang quay vòng là gì?",
+   "dap": "Là phần vốn đang nằm trong hàng và nợ của khách, sau khi trừ tiền mình nợ người khác. Ở đây là 4 + 6 − 0 = 10 triệu. Đây chưa phải toàn bộ vốn của chủ."
+  },
+  {
+   "hoi": "Cửa hàng của tôi điền vào thì ô Kiểm bản đồ báo Lệch, có sao không?",
+   "dap": "Bản đồ này giản lược: chỉ có tiền mặt, hàng và công nợ. Cửa hàng thật còn tiền ngân hàng, máy móc, thuế, tiền thuê, lương và tiền chủ rút ra. Chưa tính đủ các khoản đó thì ô Kiểm sẽ lệch. Hãy nhờ kế toán xem cùng."
+  }
+ ],
+ "ra_soat": {
+  "anh": true,
+  "loi_hua": true
+ }
+}
